@@ -1,0 +1,45 @@
+{
+  "review_title": "Geopolitics of digital infrastructure and LLM multi-agent systems (integrative/scoping)",
+  "exclusion_codes": [
+    {"code": "E1", "short": "year", "label": "Outside the strand's year range (strand a: before 2019; strands b, c: before 2024)"},
+    {"code": "E2", "short": "publication type", "label": "Not a peer-reviewed paper, academic book/chapter or preprint (news, blog, vendor page, grey-literature report, slides)"},
+    {"code": "E3", "short": "language", "label": "Not in English"},
+    {"code": "E4", "short": "hardware engineering", "label": "Pure chip-engineering or hardware-design work without a power, dependency or governance angle"},
+    {"code": "E5", "short": "multi-agent without coordination", "label": "Multi-agent work with no orchestration/coordination angle, or non-LLM multi-agent system, and no strand (a)/(c) angle"},
+    {"code": "E6", "short": "out of scope", "label": "None of strands (a) infrastructure geopolitics/governance, (b) LLM multi-agent orchestration, (c) LLM agents for geopolitics/policy/supply chains"},
+    {"code": "E9", "short": "other", "label": "Other (explained)"}
+  ],
+  "core_criteria": ["power, dependency or governance in digital/AI/semiconductor infrastructure, OR orchestration/coordination of LLM multi-agent systems, OR LLM agents applied to geopolitical, policy or supply-chain questions", "year range of that strand"],
+  "personas": {
+    "A": "You are REVIEWER A, an interdisciplinary researcher who works on the political economy of digital infrastructure (semiconductors, cloud, compute, export controls) and also follows research on LLM agents and multi-agent systems.",
+    "B": "You are REVIEWER B, a literature-review methodologist experienced in scoping and integrative reviews across computer science and the social sciences."
+  },
+  "conflict_policy": "adjudicate",
+  "qc": {
+    "near_miss": {
+      "topic": ["semiconductor", "\\bchip", "export control", "compute", "cloud", "sovereign", "infrastructure", "multi-agent", "agents?\\b", "geopolit", "supply chain", "wargam", "diplomac", "polic"],
+      "angle": ["power", "depend", "govern", "geopolit", "control", "orchestrat", "coordinat", "simulat", "sovereign", "leverage", "regulat", "security", "resilien"]
+    },
+    "random_exclusion_sample": 100,
+    "random_seed": 2026,
+    "policy": "advance"
+  },
+  "seeds": [
+    {"label": "van der Vlist, Helmond & Ferrari 2024, Big Data & Society (Big AI)", "doi": "10.1177/20539517241232630", "pmid": "", "title": "Big AI: Cloud infrastructure dependence and the industrialisation of artificial intelligence"},
+    {"label": "Ferrari 2023, Environment and Planning F (Neural production networks)", "doi": "10.1177/26349825231193226", "pmid": "", "title": "Neural production networks: AI's infrastructural geographies"},
+    {"label": "Ferrari 2024, Competition and Change (State roles in platform governance)", "doi": "10.1177/10245294231218335", "pmid": "", "title": "State roles in platform governance: AI's regulatory geographies"},
+    {"label": "Ferrari, van Dijck & van den Bosch 2025, New Media & Society (Observe, inspect, modify)", "doi": "10.1177/14614448231214811", "pmid": "", "title": "Observe, inspect, modify: Three conditions for generative AI governance"},
+    {"label": "Kuai & Ferrari 2026, Information, Communication & Society (Generative AI governance)", "doi": "10.1080/1369118X.2026.2639565", "pmid": "", "title": "Generative AI governance: from regulatory design to institutional reordering"},
+    {"label": "Kamphorst, de Ligny, Ferrari & Schaefer 2026, Journal of Responsible Technology (Opaque procurement)", "doi": "10.1016/j.jrt.2026.100178", "pmid": "", "title": "Opaque procurement: How transparency deficits compromise democratic digital sovereignty"}
+  ],
+  "languages_allowed": ["English"],
+  "models": {"A": "sonnet", "B": "sonnet", "ADJ": "sonnet", "QC": "sonnet", "FTA": "sonnet", "FTB": "sonnet", "FTADJ": "sonnet"},
+  "model_labels": {
+    "A": "Claude Sonnet 5.5 (claude-sonnet-5-5)", "B": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+    "ADJ": "Claude Sonnet 5.5 (claude-sonnet-5-5)", "QC": "Claude Sonnet 5.5 (claude-sonnet-5-5)",
+    "FTA": "Claude Opus 5.5 (claude-opus-5-5), single reviewer, main session", "FTB": "not used (go light)", "FTADJ": "not used (go light)"
+  },
+  "agent_type": "academic-research-skills:screening-reviewer-agent",
+  "batching": {"max_records": 50, "max_chars": 90000, "wrap": 150},
+  "dedup": {"doi_title_guard": true}
+}
