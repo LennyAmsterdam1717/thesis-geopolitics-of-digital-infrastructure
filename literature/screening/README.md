@@ -9,11 +9,10 @@
 | `Screening_TA/` | Title/abstract outputs: logs, RIS groups, PRISMA counts, methods text |
 | `Screening_FT/` | Full-text single-reviewer log and PRISMA counts |
 | `ft_protocol.md` | Full-text protocol (v1.0 + full-text rules) |
-
-Full texts (`fulltext/`, `fulltext_txt/`) are git-ignored.
-
 | `not-retrieved.md` | 103 advanced reports without a legal open-access full text (for the UU library) |
 | `fulltext_meta/` | OA locations and retrieval log |
+
+Full texts (`fulltext/`, `fulltext_txt/`) are git-ignored.
 
 ## Status (26 Nov 2026)
 
