@@ -12,10 +12,13 @@
 
 Full texts (`fulltext/`, `fulltext_txt/`) are git-ignored.
 
-## Status
+| `not-retrieved.md` | 103 advanced reports without a legal open-access full text (for the UU library) |
+| `fulltext_meta/` | OA locations and retrieval log |
 
-1. ✅ Protocol v1.0 confirmed by Frank ("go light", 26 Nov 2026)
-2. ⏳ Title/abstract screening
-3. ⏳ Full text (single AI reviewer)
-4. ⏳ Citation check → `../papers.csv`
+## Status (26 Nov 2026)
+
+1. ✅ Protocol v1.0 confirmed by Frank ("go light", 26 Nov 2026); `ft_protocol.md` written before full-text reading
+2. ✅ Title/abstract screening: 406 → 300 advanced, 106 excluded (29 reviewer calls; pilot override recorded)
+3. ✅ Full text (single AI reviewer): 197 assessed → 167 reports included (165 studies), 30 excluded, 103 not retrieved
+4. ✅ Citation check 165/165 → `../papers.csv`
 5. ⏳ **Frank verifies the included set** – counts are provisional until then

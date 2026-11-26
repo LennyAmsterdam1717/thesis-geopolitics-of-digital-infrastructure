@@ -39,8 +39,12 @@ Details on supervision rules: [`docs/supervision.md`](docs/supervision.md).
 - [`literature/summaries/`](literature/summaries/) – notes on key papers
 - [`literature/background.md`](literature/background.md) – classics, grey literature, out-of-range papers
 - [`literature/methods-draft.md`](literature/methods-draft.md) – methods text for the literature selection
+- [`literature/scholar-check-2026-11-26.md`](literature/scholar-check-2026-11-26.md) – Google Scholar gap check (planned, **not run**: browser not connected)
 - [`research-questions/`](research-questions/) – gap analysis, RQ candidates, shortlist, meeting brief
 
-## Status
+## Status (26 Nov 2026)
 
-- 26 Nov 2026: repository set up; screening protocol v1.0 confirmed ("go light"). Literature search in progress.
+- **Literature review done ("go light"):** 435 records identified → 406 screened (two blinded AI reviewers, κ 0.896) → 300 advanced → 197 assessed at full text (103 not retrieved, listed for the UU library) → **165 studies in `papers.csv`**, all citation-checked (98 peer-reviewed/accepted, 67 preprints; themes 1–5: 77, themes 6–7: 97, both: 9). **Provisional until Frank verifies the included set.**
+- **Gap analysis:** 8 gaps; the two literatures barely meet.
+- **RQs:** 6 candidates (A–E hands-on, F critical). Shortlist: **A** agentic dependency mapping (automating "Big AI"), **D** NLP audit of public AI-infrastructure procurement, **B** simulating semiconductor statecraft with LLM agents.
+- **Next:** meeting with Fabian Ferrari on 2 Dec 2026, 11:00 (brief: `research-questions/meeting-brief-fabian.md`). Send him the rubric and learning goals first.
