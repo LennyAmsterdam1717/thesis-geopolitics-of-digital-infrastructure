@@ -24,14 +24,13 @@ Categories: **Classic** (standard reference, or before the year range of its str
 ## Excluded but useful
 
 - **R00336** (think-tank report, E2 at title/abstract): grey literature; see `Screening_TA/TA_screening_log_All_Records.csv`.
-- Full-text exclusions kept for context are listed under "Full text" in `literature/search-log.md` once the full-text check is done.
 
 ## Full-text exclusions kept as background (26 Nov 2026)
 
 | Record | Reference | Why here |
 |---|---|---|
 | R00002 | Kuai, Ferrari (2026). Generative AI governance: from regulatory design to institutional reordering. *Information, Communication & Society*. https://doi.org/10.1080/1369118X.2026.2639565 | **Seed** (special-issue introduction). Excluded at full text (E6): generative-AI governance broadly, infrastructure one of many sites. Useful for fit with Fabian's current work. Citation check: DOI resolves, Crossref matches |
-| R00099 | European Commission JRC (2026). *Digital sovereignty metrics*. https://doi.org/10.2760/7132257 | Public-body report (grey literature), found at the citation check (DOI registered at the EU Publications Office) |
-| R00305 | General-purpose cloud compute for agentic AI (2026) | Architecture position paper on the compute demands of agentic workloads; relevant for the "compute dependence of agentic AI" angle, but no power/dependency analysis |
-| R00343 | Gorwa (2019). What is platform governance? *Information, Communication & Society* | Classic on platform governance (not infrastructure) |
-| R00397 | Floridi (2020). The fight for digital sovereignty. *Philosophy & Technology* (editorial) | Editorial/commentary on EU digital sovereignty |
+| R00099 | Thabit Gonzalez, S., Isaraj, L., Kotsev, A., et al. (2026). *Digital sovereignty metrics*. Joint Research Centre, European Commission. https://doi.org/10.2760/7132257 | Public-body report (grey literature), found at the citation check (DOI registered at the EU Publications Office) |
+| R00305 | Shanmugavadivelu, P. (2026). General-purpose cloud compute for agentic AI: Architectural evolution for scalable inference. *International Journal of Artificial Intelligence and Machine Learning*. https://doi.org/10.51483/ijaiml.6.9s.2026.1500-1512 | Architecture position paper on the compute demands of agentic workloads; relevant for the "compute dependence of agentic AI" angle, but no power/dependency analysis |
+| R00343 | Gorwa, R. (2019). What is platform governance? *Information, Communication & Society*. https://doi.org/10.1080/1369118X.2019.1573914 | Classic on platform governance (not infrastructure) |
+| R00397 | Floridi, L. (2020). The fight for digital sovereignty: What it is, and why it matters, especially for the EU. *Philosophy & Technology*. https://doi.org/10.1007/s13347-020-00423-6 (editorial) | Editorial/commentary on EU digital sovereignty |
