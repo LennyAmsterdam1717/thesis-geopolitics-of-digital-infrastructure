@@ -1,0 +1,673 @@
+BATCH b006 -- 50 records: R00251 .. R00300
+
+### R00251 | 2024 | preprint | Lang: en
+TI: Deploying Foundation Model Powered Agent Services: A Survey
+AB: Foundation model (FM) powered agent services are regarded as a promising solution to develop intelligent and personalized applications for
+    advancing toward Artificial General Intelligence (AGI). To achieve high reliability and scalability in deploying these agent services, it is
+    essential to collaboratively optimize computational and communication resources, thereby ensuring effective resource allocation and seamless
+    service delivery. In pursuit of this vision, this paper proposes a unified framework aimed at providing a comprehensive survey on deploying
+    FM-based agent services across heterogeneous devices, with the emphasis on the integration of model and resource optimization to establish a
+    robust infrastructure for these services. Particularly, this paper begins with exploring various low-level optimization strategies during
+    inference and studies approaches that enhance system scalability, such as parallelism techniques and resource scaling methods. The paper then
+    discusses several prominent FMs and investigates research efforts focused on inference acceleration, including techniques such as model
+    compression and token reduction. Moreover, the paper also investigates critical components for constructing agent services and highlights notable
+    intelligent applications. Finally, the paper presents potential research directions for developing real-time agent services with high Quality of
+    Service (QoS).
+
+### R00252 | 2025 | preprint | Lang: en
+TI: The Cost of Dynamic Reasoning: Demystifying AI Agents and Test-Time Scaling from an AI Infrastructure Perspective
+AB: Large-language-model (LLM)-based AI agents have recently showcased impressive versatility by employing dynamic reasoning, an adaptive, multi-step
+    process that coordinates with external tools. This shift from static, single-turn inference to agentic, multi-turn workflows broadens task
+    generalization and behavioral flexibility, but it also introduces serious concerns about system-level cost, efficiency, and sustainability. This
+    paper presents the first comprehensive system-level analysis of AI agents, quantifying their resource usage, latency behavior, energy consumption,
+    and datacenter-wide power consumption demands across diverse agent designs and test-time scaling strategies. We further characterize how AI agent
+    design choices, such as few-shot prompting, reflection depth, and parallel reasoning, impact accuracy-cost tradeoffs. Our findings reveal that
+    while agents improve accuracy with increased compute, they suffer from rapidly diminishing returns, widening latency variance, and unsustainable
+    infrastructure costs. Through detailed evaluation of representative agents, we highlight the profound computational demands introduced by AI agent
+    workflows, uncovering a looming sustainability crisis. These results call for a paradigm shift in agent design toward compute-efficient reasoning,
+    balancing performance with deployability under real-world constraints.
+
+### R00253 | 2026 | preprint | Lang: en
+TI: An Internet for the KV Cache: Rethinking Classical Infrastructure Boundaries in the LLM Inference Age
+AB: LLM inference has become a global-scale, heterogeneous workload spanning agents, retrieval, tool-use, code execution and multi-modal reasoning.
+    These workloads naturally enable context reuse from overlapping inputs, creating a major opportunity to store and reuse the contexts' KV Caches
+    instead of recomputing them. However, model-side advances that shrink the KV Cache and system-side advances that reduce compute, storage, and
+    transfer costs are evolve independently within legacy cloud boundaries. We argue that future inference infrastructure should allow decoupling of
+    compute and KV Cache storage across cloud and datacenters. The network becomes an active distribution channel; bandwidth, latency and pricing
+    directly determines how the KV Cache should be managed. We propose a vision for an Internet for the KV Cache, with KV Cache management working as
+    a content-distribution system. In this view, KV Cache storage and recompute decisions are driven by model, infrastructure, and application
+    metrics, to enable adaptive, content-driven decisions for minimizing latency and cost.
+
+### R00254 | 2026 | article | Lang: zh
+TI: “Snow Globe”: a wargaming system based on large language models
+AB: The automation of open-ended (qualitative) wargaming has long faced technical bottlenecks, while the rapid development of large language model
+    technology has provided crucial support for multi-agent systems to overcome these challenges. This paper focuses on the open-source system “Snow
+    Globe” released by the IQT Lab in 2024, providing a comprehensive analysis of its multi-agent system architecture, operational mechanisms, and its
+    applications in AI event response and geopolitical crisis simulation. It summarizes the technical advantages and limitations of the system and
+    conducts a comparative analysis with the U.S. RAND Strategy Assessment System and the WarAgent system in terms of positioning, technical
+    approaches, and application scenarios. Building on this, the paper further proposes feasible pathways to advance the development of domestic
+    qualitative wargaming technology and explores its potential applications in areas such as military training. The aim of this paper is to offer
+    theoretical insights for the research and development of multi-agent qualitative wargaming technology based on large language models, promoting
+    the practical, iterative, and mature evolution of related technologies.
+
+### R00255 | 2026 | article | Lang: en
+TI: Artificial Intelligence Driven Decision Framework for Hexagonal Counter Wargame Based on Vassal Engine
+AB: Hexagonal grid wargame simulations are an important tool for military training and strategic decision-making. This research uses the classic
+    wargame "A Victory Lost" (AVL) as a carrier, focusing on its command sign extraction, control area, supply lines, and unique battle result tables,
+    and constructs a reinforcement learning environment based on the Vassal engine. On this basis, a comparative experiment with the assistance of a
+    large language model (LLM) for decision-making was designed and implemented. This research quantitatively analyzing the impact of LLM on win rate,
+    score progress, and tactical turning points. Experimental results show that LLM assistance can significantly improve the win rate of the using
+    side and change the timing of the turning points of the battle situation. This research also provides a reusable technical path for the
+    development of AI in Vassal modules. It verifies the effectiveness and limitations of large language models in complex turn-based decision support
+    and lays a foundation for subsequent parameter optimization and multi‑agent collaboration.
+
+### R00256 | 2024 | preprint | Lang: en
+TI: LLM as a Mastermind: A Survey of Strategic Reasoning with Large Language Models
+AB: This paper presents a comprehensive survey of the current status and opportunities for Large Language Models (LLMs) in strategic reasoning, a
+    sophisticated form of reasoning that necessitates understanding and predicting adversary actions in multi-agent settings while adjusting
+    strategies accordingly. Strategic reasoning is distinguished by its focus on the dynamic and uncertain nature of interactions among multi-agents,
+    where comprehending the environment and anticipating the behavior of others is crucial. We explore the scopes, applications, methodologies, and
+    evaluation metrics related to strategic reasoning with LLMs, highlighting the burgeoning development in this area and the interdisciplinary
+    approaches enhancing their decision-making performance. It aims to systematize and clarify the scattered literature on this subject, providing a
+    systematic review that underscores the importance of strategic reasoning as a critical cognitive capability and offers insights into future
+    research directions and potential improvements.
+
+### R00257 | 2026 | article | Lang: en
+TI: A framework of large language model commander agent for spatial reasoning in combat simulation
+AB: Large language models (LLMs) demonstrate strong reasoning and planning capabilities in static textual contexts, yet they struggle significantly
+    with dynamic decision-making tasks involving spatial elements, such as point selection in military simulations. These limitations arise from their
+    reduced capacity to integrate real-time geographic data and adapt to spatial conditions, which can lead to crucial errors in positioning
+    decisions. Such deficiencies may result in missed opportunities for tactical advantages, increased vulnerability, and diminished overall
+    effectiveness in combat scenarios. To mitigate these issues, this paper presents the Geo-Commander framework, an innovative multi-task agent to
+    combat simulations by integrate the ReAct reasoning mechanism and spatial encoding. The Geo-Choice module of this framework employs hexagonal grid
+    encoding for preliminary location screening, enabling the agent to establish spatial constraints early in the decision-making process. The ReAct
+    chain of this framework incorporates detailed geographic insights into the reasoning loop, yielding interpretable decisions for point selection.
+    We validate the framework through experiments that reveal substantial performance improvements in both static point selections and real-time
+    dynamic command tasks within a tank detachment combat simulation environment. Results indicate that Geo-Commander consistently surpasses control
+    groups across various metrics, including selection quality, win rate, and overall combat effectiveness. These performance metrics highlight the
+    framework’s potential to meet the demands of dynamic combat environments, ultimately confirming the feasibility of integrating spatial reasoning
+    within LLM frameworks and opening avenues for advancements in multi-agent geospatial intelligence systems and battlefield decision-making support.
+
+### R00258 | 2024 | preprint | Lang: en
+TI: Mastering the Digital Art of War: Developing Intelligent Combat Simulation Agents for Wargaming Using Hierarchical Reinforcement Learning
+AB: In today's rapidly evolving military landscape, advancing artificial intelligence (AI) in support of wargaming becomes essential. Despite
+    reinforcement learning (RL) showing promise for developing intelligent agents, conventional RL faces limitations in handling the complexity
+    inherent in combat simulations. This dissertation proposes a comprehensive approach, including targeted observation abstractions, multi-model
+    integration, a hybrid AI framework, and an overarching hierarchical reinforcement learning (HRL) framework. Our localized observation abstraction
+    using piecewise linear spatial decay simplifies the RL problem, enhancing computational efficiency and demonstrating superior efficacy over
+    traditional global observation methods. Our multi-model framework combines various AI methodologies, optimizing performance while still enabling
+    the use of diverse, specialized individual behavior models. Our hybrid AI framework synergizes RL with scripted agents, leveraging RL for
+    high-level decisions and scripted agents for lower-level tasks, enhancing adaptability, reliability, and performance. Our HRL architecture and
+    training framework decomposes complex problems into manageable subproblems, aligning with military decision-making structures. Although initial
+    tests did not show improved performance, insights were gained to improve future iterations. This study underscores AI's potential to revolutionize
+    wargaming, emphasizing the need for continued research in this domain.
+
+### R00259 | 2026 | article | Lang: en
+TI: Wargaming as a model-based epistemic system: A theory of knowledge production
+AB: This article develops a theory of analytic wargaming as a model-based epistemic system. It addresses a persistent problem in the wargaming
+    literature: war games are widely used to explore complex security problems, but the field lacks a coherent account of how they produce justified
+    knowledge and under what conditions their findings warrant confidence. The theory distinguishes wargaming as a broader methodological process from
+    the war game as a structured play event within that process. It argues that an analytic war game functions as an operationalized theory of a
+    represented problem space: a synthetic world in which assumptions, actors, constraints, relationships, and decision processes are made playable.
+    The theory identifies seven core constructs: Bespoke framing, analytic rigor, contextual representation, knowledge agents, consequential
+    decision-making, adjudication, and immersion. It specifies their relationships through alignment, interaction, and knowledge propositions.
+    Alignment propositions explain the coherence required before play; interaction propositions explain how the system operates during play; and
+    knowledge propositions explain how decisions, rationales, outcomes, observations, and belief changes can become warranted claims. Boundary
+    conditions define the limits within which such claims remain valid. The article also presents the diagnostic value of the theory. It reframes war
+    game pathologies as epistemic failures and shows how milestone-based review can embed pathology prevention into professional design practice. The
+    result is a theory that explains how analytic wargaming can produce conditional, model-dependent knowledge and provides a basis for distinguishing
+    analytic war games that can support justified knowledge claims from those that cannot. The opinions and views expressed herein are those of the
+    author alone and do not necessarily represent those of the U.S. Government, U.S. Department of Defense or its components, to include the
+    Department of the Navy or the U.S. Naval War College.
+
+### R00260 | 2025 | article | Lang: en
+TI: On Large Language Models in National Security Applications
+AB: The overwhelming success of GPT‐4 in early 2023 highlighted the transformative potential of large language models (LLMs) across various sectors,
+    including national security. This article explores the implications of LLM integration within national security contexts, analysing their
+    potential to revolutionise information processing, decision‐making and operational efficiency. Whereas LLMs offer substantial benefits, such as
+    automating tasks and enhancing data analysis, they also pose significant risks, including hallucinations, data privacy concerns, and vulnerability
+    to adversarial attacks. Through their coupling with decision‐theoretic principles and Bayesian reasoning, LLMs can significantly improve
+    decision‐making processes within national security organisations. Namely, LLMs can facilitate the transition from data to actionable decisions,
+    enabling decision‐makers to quickly receive and distill available information with less manpower. Current applications within the US Department of
+    Defense and beyond are explored, for example, the USAF's use of LLMs for wargaming and automatic summarisation, that illustrate their potential to
+    streamline operations and support decision‐making. However, these applications necessitate rigorous safeguards to ensure accuracy and reliability.
+    The broader implications of LLM integration extend to strategic planning, international relations and the broader geopolitical landscape, with
+    adversarial nations leveraging LLMs for disinformation and cyber operations, emphasising the need for robust countermeasures. Despite exhibiting
+    “sparks" of artificial general intelligence, LLMs are best suited for supporting roles rather than leading strategic decisions. Their use in
+    training and wargaming can provide valuable insights and personalised learning experiences for military personnel, thereby improving operational
+    readiness.
+
+### R00261 | 2025 | preprint | Lang: en
+TI: SocioVerse: A World Model for Social Simulation Powered by LLM Agents and A Pool of 10 Million Real-World Users
+AB: Social simulation is transforming traditional social science research by modeling human behavior through interactions between virtual individuals
+    and their environments. With recent advances in large language models (LLMs), this approach has shown growing potential in capturing individual
+    differences and predicting group behaviors. However, existing methods face alignment challenges related to the environment, target users,
+    interaction mechanisms, and behavioral patterns. To this end, we introduce SocioVerse, an LLM-agent-driven world model for social simulation. Our
+    framework features four powerful alignment components and a user pool of 10 million real individuals. To validate its effectiveness, we conducted
+    large-scale simulation experiments across three distinct domains: politics, news, and economics. Results demonstrate that SocioVerse can reflect
+    large-scale population dynamics while ensuring diversity, credibility, and representativeness through standardized procedures and minimal manual
+    adjustments.
+
+### R00262 | 2026 | article | Lang: en
+TI: AI multi-agent reinforcement learning (MARL) for conflict resolution and forecasting in international relations policy
+AB: This paper explores the synergetic integration of Multi-Agent Reinforcement Learning and Large Language Models - an algorithm to advance the
+    fields of proactive diplomacy and evidence-based policymaking. By leveraging the predictive capabilities of MARL within complex international
+    relations simulations and the nuanced interpretive power of LLMs, this research proposes a novel framework for analyzing geopolitical dynamics and
+    optimizing diplomatic strategies (Aoki, 2024) [1]. This approach facilitates a more comprehensive understanding of complex international
+    phenomena, allowing for the analysis of emergent social outcomes from both macro-level trends and micro-level interactions. Such a dual analytical
+    lens is crucial for illuminating the causal mechanisms underpinning international events and for predicting the ramifications of various policy
+    interventions. This integration enables the development of human-like agents capable of executing comprehensive multi-agent missions, encompassing
+    strategic planning, goal-oriented negotiation, and social reasoning. Furthermore, these LLM-based agents can refine their strategies through
+    self-play and memory augmentation, leading to continuous evolution without direct human intervention. This framework facilitates rigorous
+    evaluation of strategic decisions in a simulated environment, optimizing diplomatic initiatives and mitigating unforeseen negative consequences.
+    The continuous refinement of these models, incorporating lessons from real-world events and expert geopolitical analysis, ensures their relevance
+    and accuracy in an ever-evolving international landscape. This iterative process of model refinement, coupled with ongoing validation against
+    empirical data and expert geopolitical analysis, is crucial for maintaining the models' relevance and accuracy in a constantly shifting global
+    environment. This approach not only enhances the quantitative assessment of geopolitical factors but also provides qualitative insights into
+    individual-level social mechanisms, bridging interpretability and predictability in international relations research,
+
+### R00263 | 2024 | preprint | Lang: en
+TI: What if LLMs Have Different World Views: Simulating Alien Civilizations with LLM-based Agents
+AB: This study introduces "CosmoAgent," an innovative artificial intelligence system that utilizes Large Language Models (LLMs) to simulate complex
+    interactions between human and extraterrestrial civilizations. This paper introduces a mathematical model for quantifying the levels of
+    civilization development and further employs a state transition matrix approach to evaluate their trajectories. Through this methodology, our
+    study quantitatively analyzes the growth trajectories of civilizations, providing insights into future decision-making at critical points of
+    growth and saturation. Furthermore, this paper acknowledges the vast diversity of potential living conditions across the universe, which could
+    foster unique cosmologies, ethical codes, and worldviews among different civilizations. Recognizing the Earth-centric bias inherent in current LLM
+    designs, we propose the novel concept of using LLM agents with diverse ethical paradigms and simulating interactions between entities with
+    distinct moral principles. This innovative research not only introduces a novel method for comprehending potential inter-civilizational dynamics
+    but also holds practical value in enabling entities with divergent value systems to strategize, prevent conflicts, and engage in games under
+    conditions of asymmetric information. The accompanying code is available at
+    https://github.com/MingyuJ666/Simulating-Alien-Civilizations-with-LLM-based-Agents.
+
+### R00264 | 2026 | article | Lang: en
+TI: THE ROLE OF ARTIFICIAL INTELLIGENCE IN INTERNATIONAL RELATIONS AND THE TRANSFORMATION OF DIGITAL DIPLOMACY
+AB: This article provides a comprehensive analysis of the integration of Artificial Intelligence (AI) technologies into the modern system of
+    international relations and diplomatic activities. The research highlights the capabilities of AI algorithms in handling Big Data, their role in
+    modeling foreign policy strategies, and forecasting geopolitical crises. The study examines the stages of transformation in digital diplomacy from
+    traditional methods to algorithmic forms, as well as the effectiveness of using neural networks in the "Soft Power" policies of states.
+    Furthermore, the paper scientifically evaluates the impact of the struggle for technological supremacy on international security, data
+    manipulation issues, and ethical dilemmas in cyber-diplomacy. The findings of the research include practical recommendations for developing
+    digital competencies within the diplomatic field to navigate the complexities of the digital age effectively.
+
+### R00265 | 2026 | preprint | Lang: en
+TI: MINDGAMES: A Live Arena for Evaluating Social and Strategic Reasoning in Multi-Agent LLMs
+AB: Large language models (LLMs) are increasingly deployed as interactive agents, yet their capacity for social and strategic reasoning over extended
+    interaction remains poorly understood. Existing evaluations rely on static vignettes or single-game benchmarks that cannot capture the sustained,
+    multi-faceted reasoning that real-world multi-agent settings demand. We introduce Mindgames, a multi-game arena and evaluation platform for LLM
+    agents that operationalizes complementary reasoning demands relevant to ``theory of mind'': belief attribution under hidden information, opponent
+    modeling through repeated strategic interaction, cooperative inference under knowledge asymmetries, and sustained deception in social deduction.
+    Built on TextArena, Mindgames provides a unified interaction interface, TrueSkill-based rating, and full trajectory logging across four game
+    environments. We instantiate Mindgames through a 2025 competition cycle hosted at a major AI conference, which assessed 944 submitted agents from
+    76 teams across four games: Colonel Blotto, Iterated Prisoner's Dilemma, Codenames, and Secret Mafia. Our analysis surfaces both agent-level and
+    evaluation-level limitations: brittle rule adherence remains a major bottleneck, top-performing systems repeatedly rely on explicit structural
+    scaffolding, and leaderboard validity differs sharply across environments. In particular, failure-heavy environments can reward robustness to
+    opponent errors as much as strategic ability, with Secret Mafia exhibiting a pronounced error-survival confound in this cycle. We release a
+    dataset of 29,571 multi-agent games with turn-level observations, actions, and rewards, together with MG-Ref, a deterministic offline tournament
+    protocol that scores new agents against a frozen reference pool of top-ranked, low-error Stage~II submissions under the same error-attribution
+    lens used in this analysis.
+
+### R00266 | 2025 | book | Lang: en
+TI: AI Use Cases for Diplomats: Applying Artificial Intelligence to Diplomacy
+AB: In today’s rapidly changing world, diplomacy is undergoing a revolutionary transformation. Imagine ambassadors using artificial intelligence (AI)
+    to analyze millions of social media posts in real time, crisis responses guided by predictive analytics, and complex negotiations enhanced by
+    unprecedented data‑driven insights. This isn’t the future—it’s diplomacy today, reimagined through AI. Drawing on over 21 years of experience
+    integrating technology into foreign affairs, Donald Kilburg, a retired U.S. diplomat, reveals how AI is revolutionizing diplomatic engagement,
+    crisis management, and public diplomacy. From enhancing communication strategies to optimizing consular services, each chapter presents a vivid
+    exploration of AI’s potential to amplify the effectiveness of diplomatic missions across the globe. Readers will discover practical strategies for
+    implementing AI in diplomatic operations, gain insights into the future of AI‑driven global governance, and learn when—crucially—not to use AI at
+    all. Through vivid case studies and real‑world examples, this book illuminates both the opportunities and ethical complexities at the intersection
+    of technology and international relations. Whether you’re a diplomatic practitioner, a student of international affairs, or fascinated by
+    technology’s impact on global relationships, this groundbreaking guide charts the course for diplomacy’s next evolution—where human wisdom and AI
+    converge to address our world’s most pressing challenges.
+
+### R00267 | 2024 | preprint | Lang: en
+TI: Political-LLM: Large Language Models in Political Science
+AB: In recent years, large language models (LLMs) have been widely adopted in political science tasks such as election prediction, sentiment analysis,
+    policy impact assessment, and misinformation detection. Meanwhile, the need to systematically understand how LLMs can further revolutionize the
+    field also becomes urgent. In this work, we--a multidisciplinary team of researchers spanning computer science and political science--present the
+    first principled framework termed Political-LLM to advance the comprehensive understanding of integrating LLMs into computational political
+    science. Specifically, we first introduce a fundamental taxonomy classifying the existing explorations into two perspectives: political science
+    and computational methodologies. In particular, from the political science perspective, we highlight the role of LLMs in automating predictive and
+    generative tasks, simulating behavior dynamics, and improving causal inference through tools like counterfactual generation; from a computational
+    perspective, we introduce advancements in data preparation, fine-tuning, and evaluation methods for LLMs that are tailored to political contexts.
+    We identify key challenges and future directions, emphasizing the development of domain-specific datasets, addressing issues of bias and fairness,
+    incorporating human expertise, and redefining evaluation criteria to align with the unique requirements of computational political science.
+    Political-LLM seeks to serve as a guidebook for researchers to foster an informed, ethical, and impactful use of Artificial Intelligence in
+    political science. Our online resource is available at: http://political-llm.org/.
+
+### R00268 | 2026 | preprint | Lang: en
+TI: Can LLM Agents Simulate Dynamic Networks? A Case Study on Email Networks with Phishing Synthesis
+AB: While Large Language Model (LLM) multi-agent systems (MAS) offer a transformative approach to simulating human behavior in complex systems, it
+    remains largely unexplored whether these simulations can replicate realistic structural and temporal dynamics from a dynamic network perspective.
+    Our evaluation indicates that existing frameworks excel at generating plausible micro-level interactions but fail to capture the emergent,
+    macroscopic topologies necessary for domains that rely on realistic network dynamics, such as modeling information propagation and cybersecurity
+    threats. To bridge this gap, we introduce two easily integrable extensions to simulation frameworks to ensure they preserve macroscopic network
+    fidelity: 1) augmenting LLM agents with data-driven event triggers to organically sustain long-horizon interactions, and 2) integrating Hawkes
+    processes to accurately model temporal activation dynamics. Our approach allows LLM MAS to capture both plausible micro-level patterns and
+    macroscopic topologies. We further demonstrate the utility of this framework in synthesizing realistic phishing campaigns within evolving
+    communication networks. The study reveals how threats exploit structural vulnerabilities, highlighting the potential of our framework for
+    developing next-generation defenses. Our code is available at https://github.com/Graph-COM/NSL.
+
+### R00269 | 2026 | article | Lang: en
+TI: Large Language Models for Energy Market Analytics: An Exploratory Feasibility Study Across Geopolitical Monitoring, Commodity Summarisation, and
+    Renewable Forecasting
+AB: Large Language Models (LLMs) offer opportunities for processing heterogeneous information streams relevant to energy-market decision-making, but
+    their practical role in forecasting-oriented analytical workflows remains uncertain. This paper presents an exploratory feasibility study of LLM
+    use across four energy-market tasks: geopolitical event monitoring for Dutch Title Transfer Facility (TTF) market context using Global Database of
+    Events, Language, and Tone (GDELT)-based data, structured summarisation of commodity-intelligence articles, prompt-engineered solar-power and
+    grid-load forecasting for Austria, and a short-horizon exploratory TTF price-estimation case. The study is positioned as a pilot investigation and
+    hybrid workflow blueprint rather than as a statistically conclusive forecasting benchmark. A four-layer reference architecture was devised,
+    including structured market data, semi-structured news intelligence, web-scraping concepts, and implemented Twitter/X and GDELT monitoring layers.
+    The empirical cases indicate that LLMs are most useful for text-heavy reasoning, event-context integration, source triage, and structured
+    interpretation. In the 20-article summarisation corpus, Gemini 1.5 Pro achieved higher commodity-direction accuracy than GPT-4, while GPT-4 showed
+    stronger output-format stability. In selected solar case checks, OpenAI models produced plausible generation curves close to the Fraunhofer ISE
+    Energy Charts reference, while Energy Charts remained more accurate for aggregate load estimation in the available benchmark comparison. The
+    two-day TTF experiment illustrated that LLMs can incorporate qualitative geopolitical context into short-horizon reasoning, but it did not
+    establish reliable price-forecasting capability. The Twitter/X monitoring layer is retained as a documented negative pathway, showing the
+    limitations of informal social-media scraping for reproducible market intelligence.
+
+### R00270 | 2026 | article | Lang: en
+TI: LLM4Geopolitics: A Framework Leveraging Large Language Models for Predicting Geopolitical Events
+AB: The accelerating infusion of advanced computational methods into geopolitical analysis has created new opportunities to anticipate unrest,
+    economic shocks and diplomatic shifts. Traditional machine learning pipelines can extract statistical patterns from large event corpora, but they
+    often struggle to incorporate real‐time contextual information or explain their predictions in language accessible to decision‐makers. This study
+    proposes a comprehensive framework, LLM4Geopolitics, that couples a domain‐adapted large language model with a retrieval‐augmented generation
+    mechanism grounded in a structured knowledge graph. The forecasting component employs a transformer architecture tailored to sparse, irregular
+    event streams, while the generative component translates model outputs into dialogue‐ready assessments enriched with up‐to‐date economic and
+    peace‐index indicators. Experiments conducted on the Gdelt dataset demonstrate that the integrated approach improves event‐severity prediction and
+    generates fact‐consistent narratives compared with baseline time series and text‐only models. These findings highlight the potential of combining
+    specialised sequence models, on‐demand knowledge retrieval and generative reasoning to deliver timely and interpretable insights for geopolitical
+    forecasting.
+
+### R00271 | 2025 | article | Lang: en
+TI: Do People Listen to Cassandra? Persuasion and Accuracy in Geopolitical Forecasts
+AB: In a world marked by persistent uncertainty, accurately predicting the future is vital. While certain people ("superforecasters") and practices
+    (aggregation) can produce more accurate forecasts, the utility of these forecasts depends on whether they are persuasive enough to be heeded. This
+    study investigates the relationship between persuasion and accuracy in geopolitical forecasts. In a forecasting competition, 153 forecasters
+    predicted future global events and explained their rationales. Next, 474 evaluators rated these rationales for persuasiveness. Using a neural
+    network-based language model, we found that although forecasting rationales contained valid cues for accuracy, evaluators were no more persuaded
+    by accurate forecasts. Further analyses using large language models revealed that psychological attributes indicating expertise, trustworthiness,
+    and emotional composure were associated with both persuasion and accuracy, while eloquence and confidence, though persuasive, were unrelated to
+    accuracy. We conclude that people are sensitive to valid cues, but are misled by invalid ones, impairing overall calibration.
+
+### R00272 | 2026 | book-chapter | Lang: en
+TI: Crowds, Machines and Foresight: Combining Volunteer Crowds and Large Language Models to Sharpen Strategic Forecasts
+AB: This article investigates how volunteer forecasters, large language models (LLMs) and their combinations can support anticipatory foreign policy
+    analysis in resource-constrained national security contexts. A 9-month quasi-experimental study was conducted with 34 Finnish volunteer
+    forecasters and six LLM-based forecasters, generated by crossing model type (cloud-hosted GPT-4o versus on-premises Gemma 2) with input richness
+    (question only, news summaries, hybrid including human forecasts). In total, 46 geopolitical outcomes were predicted. Forecasts were evaluated
+    both for accuracy, using Brier scores, and for analytical value, through assessments by professional foreign policy analysts. The results show
+    that volunteer forecasters and hybrid configurations achieved essentially the same high level of predictive accuracy, indicating that human input
+    was necessary for producing the most accurate forecasts. At the same time, LLMs consistently generated rationales rated more useful by analysts,
+    with hybrid models again performing best. These findings highlight the complementary strengths of human contextual insight and AI-generated
+    analysis, and demonstrate practical pathways for integrating volunteer forecasters and advanced models into foreign policy workflows, particularly
+    in small states facing rapidly expanding information demands.
+
+### R00273 | 2025 | book-chapter | Lang: en
+TI: Large Language Models (LLMs) for Financial Sentiment Analysis and Market Forecasting
+AB: Financial markets are always volatile and do not depend on a single macro-economic indicator or economic data but on a whole range of factors,
+    primarily events related to government, geopolitical issues, or corporate earnings, as well as investor sentiment. Unlike traditional quantitative
+    models like time series and econometric models, financial text data is very complex, and most of these models are not suitable for capturing such
+    complexities. Large Language Mod- els (LLMs) are a game changer that has brought forth the effective use of NLP techniques to extract meaning from
+    financial news, earnings reports, and social media sentiments. In this study, we test the efficacy of LLMs (Llama3, Gemma2, RoBERTa) in performing
+    financial segment evaluation and financial market prediction. To improve sentiment classification accuracy, the structured methodology employed
+    consists of data preprocessing, tokenization, and fine- tuning using QLoRA. According to experimental results, Llama3 performs better than other
+    models, achieving an accuracy of 86.1%, RoBERTa attains 85.9%, and Gemma2 gets 84.4%. The study demonstrates that LLMs can effectively capture the
+    sentiment-based market movements however, the challenge lies in the interpretability of the model, removal of the model bias, and performing
+    inference in real time. The study findings further indicate that LLMs look very promising to use in financial forecasting, outperforming
+    conventional models on predicting financial outcomes.
+
+### R00274 | 2026 | article | Lang: en
+TI: Forecasting Dynamics of Stock Based on Sparse Neural Networks and Large Language Models
+AB: In the context of modern economic challenges, the effective functioning of the stock market becomes crucial for the sustainable development of the
+    Russian economy. Attracting investments to the real sector requires creating effective tools for market information analysis, which involves
+    processing large volumes of heterogeneous data under conditions of high volatility and geopolitical instability. The aim of the research is to
+    develop an algorithm for building a sparse neural network. This model automatically eliminates insignificant connections between neurons for
+    predicting stock market dynamics. The proposed approachis based on the method of solving a single-point inverse problem with a minimization of the
+    sum of absolute parameter values, which allows reducing the model’s dimensionality. The scientific novelty of the research comprises two aspects.
+    First, the work explores the possibility of using new factors generated by a large language model (an artificial intelligence system for text
+    processing) for predicting stock market dynamics. Second, an original algorithm for constructing a sparse neural network has been developed. The
+    research tested two main hypotheses. The first hypothesis aimed to verify the advantages of sparse neural networks over fully connected
+    architectures in prediction accuracy. The second hypothesis investigated the effectiveness of using features extracted by large language models
+    from unstructured text sources for financial forecasting.Experimental verification on three tasks of stock price and dividend forecasting
+    confirmed both hypotheses. The sparse architecture demonstrated an advantage over fully connected models in prediction accuracy and computational
+    efficiency. Automatic feature selection revealed the relevance of macroeconomic characteristics extracted by the large language model, confirming
+    the promise of integrating modern natural language processing technologies into financial forecasting. The obtained results can be used to form
+    effective strategies of stock market behavior and create intelligent decision support systems. In addition, sparse models can be used in solving
+    other economic problems, including portfolio optimization andfinancial performance management.
+
+### R00275 | 2024 | preprint | Lang: en
+TI: A Comprehensive Evaluation of Large Language Models on Temporal Event Forecasting
+AB: Recently, Large Language Models (LLMs) have demonstrated great potential in various data mining tasks, such as knowledge question answering,
+    mathematical reasoning, and commonsense reasoning. However, the reasoning capability of LLMs on temporal event forecasting has been
+    under-explored. To systematically investigate their abilities in temporal event forecasting, we conduct a comprehensive evaluation of LLM-based
+    methods for temporal event forecasting. Due to the lack of a high-quality dataset that involves both graph and textual data, we first construct a
+    benchmark dataset, named MidEast-TE-mini. Based on this dataset, we design a series of baseline methods, characterized by various input formats
+    and retrieval augmented generation (RAG) modules. From extensive experiments, we find that directly integrating raw texts into the input of LLMs
+    does not enhance zero-shot extrapolation performance. In contrast, fine-tuning LLMs with raw texts can significantly improve performance.
+    Additionally, LLMs enhanced with retrieval modules can effectively capture temporal relational patterns hidden in historical events. However,
+    issues such as popularity bias and the long-tail problem persist in LLMs, particularly in the retrieval-augmented generation (RAG) method. These
+    findings not only deepen our understanding of LLM-based event forecasting methods but also highlight several promising research directions. We
+    consider that this comprehensive evaluation, along with the identified research opportunities, will significantly contribute to future research on
+    temporal event forecasting through LLMs.
+
+### R00276 | 2025 | article | Lang: en
+TI: Applying Large Language Model Analysis and Backend Web Services in Regulatory Technologies for Continuous Compliance Checks
+AB: Regulatory technologies (RegTechs) are a set of electronic and digital technologies applied to check compliance in industrial processes. Such
+    applications also aim to simplify the process of data collection and exchange according to the expected format over the cloud or the internet.
+    Industrial processes are required to meet basic regulatory requirements according to law and follow a set of industry practices. Industry
+    practices must be compliant with the basic regulatory requirements. Such applications also need a high level of privacy to protect the individual
+    participant’s data from competitors but are revealed to the relevant regulatory agencies. However, there cannot be a standard data procurement
+    method, as the industrial processes are different for individual businesses and often involve various stages of data collection with different
+    aims. Also, the regulatory requirements may be changed over time. These challenges can be addressed over an online system that uses large language
+    models (LLM) to perform continuous compliance checks. With LLMs, RegTech can be easily scaled up to meet new requirements. It can also help with
+    data analysis and reformatting for different stakeholders in RegTech, such as producers, supply chains, regulators, and financial institutions. It
+    can check for acceptable values with regards to RegTech through either numeric comparisons or enumerations matching. In this paper, we propose a
+    comprehensive RegTech framework backed by LLM and web services. We propose a method to measure the accuracy of LLM in returning appropriate
+    responses for RegTech queries and herein analyze several LLMs to conclude that they are satisfactory for basic tasks, but a dedicated LLM is
+    needed for RegTech. Furthermore, we test the LLM’s tool-calling capabilities to identify and use dedicated functions in the form of web services
+    to enhance the analytical accuracy and consistency of RegTech-related prompts.
+
+### R00277 | 2026 | book-chapter | Lang: en
+TI: Regulatory Challenges and Opportunities of Export Controls on Quantum Computing
+AB: Quantum technologies are emerging as strategic assets with the potential to confer significant economic, technological, and security advantages to
+    governments and corporations that achieve early leadership. As quantum innovations become strategically vital, export controls on these
+    technologies introduce complex legal and policy dilemmas, including tensions between innovation, collaboration, and national security. Quantum
+    computing, in particular, presents unique regulatory challenges due to its layered technological stack and dual-use potential. This chapter offers
+    an in-depth analysis of recent export control measures on quantum computing adopted by the United States and selected European Union Member
+    States. It maps the scope and structure of these controls, examines how they target specific elements of the quantum supply chain, and highlights
+    the shift toward plurilateral regulatory approaches outside traditional multilateral frameworks. Furthermore, it identifies key governance
+    challenges—such as regulating intangible assets, avoiding fragmentation, and adapting to novel quantum paradigms—and provides a forward-looking
+    framework for regulators to design more coordinated and adaptive export control strategies. In addition to analyzing constraints, the chapter
+    identifies a range of quantum-specific enforcement opportunities that are uniquely tied to the physical, architectural, and access-layer
+    characteristics of the technology. These include the physical footprint and centralization of large-scale infrastructure, the potential of
+    cloud-based access models for dynamic and differentiated control, and the modular nature of hardware that allows for granular, component-level
+    restrictions. Rather than offering a normative assessment, the chapter distills emerging patterns and strategic considerations likely to shape the
+    future of quantum technology governance. It assesses that there are certain opportunities and challenges of export controls with regard to quantum
+    computers that may inform regulators’ strategies in this space and help guide the design of adaptive, forward-compatible regulatory approaches.
+
+### R00278 | 2025 | article | Lang: en
+TI: Explainable Artificial Intelligence Models for Automated Regulatory Compliance and Policy Enforcement
+AB: Rapid digital transformation across finance, healthcare, energy, and public administration has intensified the complexity of regulatory compliance
+    and policy enforcement. Organizations increasingly rely on automated decision systems to monitor transactions, detect anomalies, and enforce
+    governance rules; however, opaque artificial intelligence (AI) models introduce accountability, transparency, and auditability risks. Explainable
+    Artificial Intelligence (XAI) has emerged as a critical scientific advancement to reconcile predictive performance with regulatory oversight
+    requirements. This study examines contemporary XAI models designed for automated regulatory compliance and policy enforcement, synthesizing
+    methodological developments in interpretable machine learning, rule-based hybrid systems, causal inference frameworks, and post-hoc explanation
+    techniques. The paper analyzes intrinsically interpretable models such as decision trees, generalized additive models, and attention-based
+    architectures that embed transparency within model design. It further evaluates post-hoc explanation tools including SHAP, LIME, counterfactual
+    reasoning, and saliency mapping for black-box systems deployed in fraud detection, anti-money laundering monitoring, data privacy compliance, and
+    environmental reporting verification. Emerging hybrid architectures integrate symbolic rule engines with deep learning classifiers to align
+    automated outputs with statutory language and compliance thresholds. Additionally, knowledge graphs and ontology-driven reasoning enhance
+    traceability by mapping regulatory provisions directly to algorithmic decision pathways. A critical contribution of XAI in compliance contexts
+    lies in enabling audit trails, bias detection, and proportional enforcement while supporting human-in-the-loop governance. The study highlights
+    how explainability strengthens stakeholder trust, facilitates regulatory reporting, and satisfies legal mandates such as transparency, due
+    process, and algorithmic accountability. Quantitative evaluation metrics for explanation fidelity, stability, and completeness are examined to
+    assess model robustness under evolving regulatory frameworks. Despite significant progress, challenges persist in balancing interpretability with
+    predictive accuracy, managing domain-specific regulatory complexity, and standardizing explanation reporting across jurisdictions. The findings
+    underscore the need for interdisciplinary collaboration among data scientists, legal scholars, compliance officers, and policymakers to develop
+    harmonized XAI governance standards. By embedding explainability at the core of automated compliance systems, institutions can achieve scalable,
+    transparent, and ethically grounded policy enforcement while mitigating systemic regulatory risk in increasingly data-driven environments.
+
+### R00279 | 2025 | article | Lang: en
+TI: Leveraging natural language processing for automated regulatory compliance in financial reporting
+AB: Natural Language Processing (NLP) is revolutionizing regulatory compliance in the financial sector by automating the interpretation and
+    implementation of complex regulatory frameworks. Financial institutions face mounting challenges in parsing extensive regulatory requirements amid
+    continuously evolving Basel III, Dodd-Frank, and FASB guidelines. This article explores how financial institutions can leverage NLP technologies
+    to transform traditional manual compliance processes into automated, efficient systems. Through advanced techniques including domain-specific
+    language models, semantic analysis, and knowledge graphs, NLP systems process regulatory documents with substantially higher accuracy than
+    conventional review methods. The implementation architecture integrates data acquisition, analytical processing, and business integration layers
+    to create end-to-end compliance traceability. Real-world implementations demonstrate significant improvements in processing time, accuracy, and
+    cost savings. Despite challenges including regulatory ambiguity and cross-jurisdictional variations, the strategic implementation of NLP solutions
+    with human-in-the-loop frameworks and ethical considerations offers transformative potential for regulatory compliance, reducing operational risks
+    while strengthening financial institutions' ability to meet global reporting obligations in an increasingly complex regulatory landscape.
+
+### R00280 | 2024 | article | Lang: en
+TI: A Regulatory Compliance Model for Financial Reporting Across Global Supply Chain Functions
+AB: Global supply chains are increasingly complex, spanning multiple jurisdictions and regulatory environments, which presents significant challenges
+    for financial reporting and compliance. This paper proposes a comprehensive regulatory compliance model tailored to financial reporting functions
+    within global supply chain operations. Through a combination of literature review, theoretical modeling, and comparative analysis, the study
+    examines key international financial regulations, including IFRS, GAAP, and SOX, and highlights the compliance difficulties associated with
+    multi-jurisdictional operations such as regulatory fragmentation, inconsistent data governance, and sector-specific obligations. The paper also
+    addresses the integration of financial controls into procurement and logistics, standardization of financial documentation, and implementation of
+    risk-based auditing mechanisms using advanced technologies like blockchain and ERP systems. Central to the study is the development of a
+    conceptual compliance model that incorporates legal, financial, and supply chain management functions into a unified framework. The model
+    emphasizes core architectural elements including governance layers, feedback loops, and modular adaptability, enabling scalability across
+    different organizational sizes and regulatory regimes. Technological enablers such as AI for anomaly detection and cloud-based platforms for
+    global integration are explored as critical tools for real-time compliance management. The paper concludes by outlining the model’s implications
+    for corporate governance, strategic transparency, and ethical operations, and offers directions for future empirical research and AI-enabled
+    regulatory forecasting. This model represents a significant step toward harmonizing global financial compliance standards within supply chain
+    ecosystems and strengthening financial integrity at both corporate and systemic levels.
+
+### R00281 | 2026 | article | Lang: en
+TI: Natural-language control of parametric road design based on large language models
+AB: Background. Natural-language control forms a new direction in the development of road computer-aided design systems. However, direct conversion of
+    an engineering task into a program script by a large language model does not guarantee geometric, computational, or regulatory correctness of the
+    result. Aim: To assess the applicability of large language models to the formation of parametric road-object models and to substantiate an
+    architecture for their safe integration into the design process. Materials and methods: In the FreeCAD environment, the creation of a model of a
+    road sign and a multicomponent fragment of a category II road based on text prompts was studied. Script execution, geometry editability, the
+    number of refinement cycles, and the volume of tokens used were evaluated. Results: The fundamental feasibility of natural-language control over a
+    multi-component road model was demonstrated. It was established that a direct generative approach retains significant engineering labor and
+    requires an external validation loop for geometric, computational, and regulatory compliance. A target control architecture and a reconstruction
+    completeness criterion are proposed. Conclusion: The functional separation among the language model, geometric kernel, validation tools, and
+    engineer forms the foundation for a new generation of intelligent road CAD systems.
+
+### R00282 | 2025 | article | Lang: en
+TI: GDPR and Large Language Models: Technical and Legal Obstacles
+AB: Large Language Models (LLMs) have revolutionized natural language processing but present significant technical and legal challenges when
+    confronted with the General Data Protection Regulation (GDPR). This paper examines the complexities involved in reconciling the design and
+    operation of LLMs with GDPR requirements. In particular, we analyze how key GDPR provisions—including the Right to Erasure, Right of Access, Right
+    to Rectification, and restrictions on Automated Decision-Making—are challenged by the opaque and distributed nature of LLMs. We discuss issues
+    such as the transformation of personal data into non-interpretable model parameters, difficulties in ensuring transparency and accountability, and
+    the risks of bias and data over-collection. Moreover, the paper explores potential technical solutions such as machine unlearning, explainable AI
+    (XAI), differential privacy, and federated learning, alongside strategies for embedding privacy-by-design principles and automated compliance
+    tools into LLM development. The analysis is further enriched by considering the implications of emerging regulations like the EU’s Artificial
+    Intelligence Act. In addition, we propose a four-layer governance framework that addresses data governance, technical privacy enhancements,
+    continuous compliance monitoring, and explainability and oversight, thereby offering a practical roadmap for GDPR alignment in LLM systems.
+    Through this comprehensive examination, we aim to bridge the gap between the technical capabilities of LLMs and the stringent data protection
+    standards mandated by GDPR, ultimately contributing to more responsible and ethical AI practices.
+
+### R00283 | 2026 | article | Lang: en
+TI: Generative artificial intelligence in international trade documentation: Efficiency gains, hallucination risks, and compliance liability for
+    export-import enterprises
+AB: Generative artificial intelligence — large language models capable of producing human-like text from natural language prompts — is being adopted
+    by export-import enterprises to draft trade documents including bills of lading, certificates of origin, packing lists, and customs declarations.
+    The efficiency gains are real: processing times fall, labour costs shrink, and document turnaround accelerates. But so are the risks. Generative
+    AI systems are prone to hallucination — the confident generation of plausible-sounding but factually incorrect content — and in trade
+    documentation, a hallucinated port code, an invented tariff classification, or a fabricated regulatory approval number can trigger customs delays,
+    financial penalties, and compliance liability cascading through the supply chain. This research examined both sides of the ledger: the efficiency
+    benefits and the hallucination risks of generative AI in international trade documentation, as experienced by export-import enterprises in
+    Thailand. A mixed-methods design combined a controlled document-processing experiment with 192 trade documents (64 processed manually, 64 with AI
+    assistance, and 64 by AI alone), supplemented by semi-structured interviews with 16 trade compliance officers. Document processing times were
+    measured, and all AI-generated outputs were audited for factual accuracy against source shipping data. Results showed that AI-assisted processing
+    reduced median document completion time by 67.6% (from 42.6 to 13.8 minutes) and AI-only processing by 83.6% (to 7.0 minutes). However, the
+    AI-only group contained factual errors in 23.4% of documents, compared to 4.7% in the AI-assisted group and 6.3% in the manual group.
+    Hallucination types included fabricated HS tariff codes (8 instances), incorrect port designations (6 instances), and invented certificate numbers
+    (4 instances). A correlation matrix revealed that document complexity was the strongest predictor of hallucination frequency (r = 0.74, p <
+    0.001). Interviews with compliance officers identified three liability concerns: regulatory accountability for AI-generated errors, insurability
+    of AI-related compliance failures, and the absence of industry standards for AI use in statutory trade documents. A cycle diagram of the AI
+    documentation workflow was developed, marking the points at which hallucination risk is highest and human verification is most needed. The
+    research proposes a
+
+### R00284 | 2025 | article | Lang: en
+TI: Artificial Intelligence and Enterprise Export Price Markup in China’s Economy: Based on Large Language Models
+AB: China’s exports face long-standing challenges of low quality, low price, and low profit margins. Amid intensifying global economic competition and
+    deeper value chains, breaking the ‘low-value-added lock-in’ to boost export enterprises’ profit margins is urgent for addressing foreign trade
+    bottlenecks. This study systematically examines artificial intelligence (AI)’s effect and mechanism on export enterprises’ price markup. It
+    integrates 2007–2016 data from China’s Customs Database and Shanghai and Shenzhen A-share manufacturing listed companies, combined with AI
+    indicators built by extracting annual report text via large language models. Results show AI significantly raises export enterprises’ price
+    markup, with the ‘intelligent empowerment’ model having a stronger promotional effect than ‘machine replacing human’. Mechanism analysis reveals
+    AI’s dual impacts: positive effects from efficiency improvement and technological innovation, and negative effects from intensified market
+    competition and higher information transparency. Heterogeneity analysis finds AI benefits state-owned enterprises, high-productivity enterprises,
+    quality-competitive enterprises, and those exporting to developed countries more. Additionally, it reduces markup dispersion and improves resource
+    allocation efficiency. Overall, AI drives export enterprises to break low-value-added dilemmas, optimise resource allocation, and further boost
+    China’s export economy.
+
+### R00285 | 2025 | article | Lang: en
+TI: AI IN FRAUD DETECTION AND REGULATORY COMPLIANCE
+AB: The increasing sophistication of financial fraud and the complexity of regulatory requirements have driven organizations to integrate artificial
+    intelligence (AI) into fraud detection and compliance systems. This research explores the application of AI, particularly machine learning and
+    natural language processing, in identifying fraudulent activities across domains such as finance, healthcare, and cybersecurity. It examines
+    rule-based and deep learning models, real-time detection capabilities, and human-in-the-loop systems, supported by case studies from leading
+    institutions. The study also addresses key ethical challenges including data bias, lack of explainability, and privacy risks. It concludes with an
+    overview of emerging trends such as Explainable AI (XAI) and federated learning, emphasizing the importance of transparent, scalable, and adaptive
+    AI solutions in ensuring both fraud prevention and regulatory adherence.
+
+### R00286 | 2025 | article | Lang: en
+TI: Digital innovation and supply chain risk: A large language model-based analysis
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00287 | 2025 | preprint | Lang: en
+TI: Understanding the Supply Chain and Risks of Large Language Model Applications
+AB: The rise of Large Language Models (LLMs) has led to the widespread deployment of LLM-based systems across diverse domains. As these systems
+    proliferate, understanding the risks associated with their complex supply chains is increasingly important. LLM-based systems are not standalone
+    as they rely on interconnected supply chains involving pretrained models, third-party libraries, datasets, and infrastructure. Yet, most risk
+    assessments narrowly focus on model or data level, overlooking broader supply chain vulnerabilities. While recent studies have begun to address
+    LLM supply chain risks, there remains a lack of benchmarks for systematic research. To address this gap, we introduce the first comprehensive
+    dataset for analyzing and benchmarking LLM supply chain security. We collect 3,859 real-world LLM applications and perform interdependency
+    analysis, identifying 109,211 models, 2,474 datasets, and 9,862 libraries. We extract model fine-tuning paths, dataset reuse, and library
+    reliance, mapping the ecosystem's structure. To evaluate security, we gather 1,555 risk-related issues-50 for applications, 325 for models, 18 for
+    datasets, and 1,229 for libraries from public vulnerability databases. Using this dataset, we empirically analyze component dependencies and
+    risks. Our findings reveal deeply nested dependencies in LLM applications and significant vulnerabilities across the supply chain, underscoring
+    the need for comprehensive security analysis. We conclude with practical recommendations to guide researchers and developers toward safer, more
+    trustworthy LLM-enabled systems.
+
+### R00288 | 2026 | article | Lang: en
+TI: Lifting the Veil on Composition, Risks, and Mitigations of the Large Language Model Supply Chain
+AB: Large language models (LLMs) have sparked significant impact with regard to both intelligence and productivity. Numerous enterprises have
+    integrated LLMs into their applications to solve their own domain-specific tasks. However, integrating LLMs into specific scenarios is a
+    systematic process that involves substantial components, which are collectively referred to as the LLM supply chain. A comprehensive understanding
+    of LLM supply chain composition, as well as the relationships among its components, is crucial for enabling effective mitigation measures for
+    different related risks. A comprehensive understanding of LLM supply chain composition and the relationships among its components, particularly
+    from a security perspective, is crucial for enabling effective mitigation of associated risks. While existing literature has explored various
+    risks associated with LLMs, there remains a notable gap in systematically characterizing the LLM supply chain from the dual perspectives of
+    contributors and consumers. In this work, we develop a structured taxonomy encompassing risk types, risky actions, and corresponding mitigations
+    across different stakeholders and components of the supply chain. We believe that a thorough review of the LLM supply chain composition, along
+    with its inherent risks and mitigation measures, would be valuable for industry practitioners to avoid potential damages and losses, and
+    enlightening for academic researchers to rethink existing approaches and explore new avenues of research.
+
+### R00289 | 2025 | article | Lang: en
+TI: Measuring firm-level supply chain risk using a generative large language model
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00290 | 2025 | article | Lang: en
+TI: Supply Chain Optimization Based on Large Language Models (LLMs): Global Supply Chain Risk Assessment
+AB: In recent years, the rapid development of Large language models (LLMs) provides a new idea for supply chain risk assessment. In this paper, a
+    global supply chain risk assessment method based on LLMs is proposed. By using named entity identification, relationship extraction, text
+    classification and sentiment analysis, a knowledge map of supply chain risk is constructed, and a risk assessment model is constructed by
+    combining machine learning or deep learning algorithm to achieve accurate assessment and early warning of global supply chain risks. Taking the
+    "Ever Given" Suez Canal stranded in 2021 as an example, LLMs is used to extract features and assess risks. The results show that the model is
+    significantly superior to the traditional methods in terms of comprehensiveness, timeliness and accuracy of risk assessment, and it has won the
+    emergency response time for enterprises. However, LLMs still faces many challenges in data quality and diversity, model interpretability and
+    robustness, and practical application. Therefore, this paper puts forward some countermeasures, such as strengthening data quality management,
+    improving the interpretability and robustness of the model, and optimizing the practical application effect, in order to promote the wide
+    application of supply chain risk assessment methods based on LLMs.
+
+### R00291 | 2025 | article | Lang: en
+TI: Uncovering the risks of digital supply chains: A large language model framework for semantic identification and validation
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00292 | 2026 | article | Lang: en
+TI: Large language model-driven analysis of supply risk dynamics in global electric vehicle supply chain
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00293 | 2026 | book-chapter | Lang: en
+TI: Interactive Causal Inference with Large Language Models for Supply Chain Risk Management
+AB: Mid- to long-term supply chain risk management requires proactively identifying how disruptions such as natural disasters and geopolitical risks
+    may affect the network and preparing countermeasures in advance. In practice, such planning integrates knowledge from multiple disciplines and
+    stakeholders and evolves through iterative scenario exploration rather than one-shot analysis. While recent work shows that large language models
+    (LLMs) can detect causal relations, most approaches are noninteractive and do not reflect how users iteratively introduce novel factors during
+    planning. This limits practical exploratory analysis and hinders alignment between diverse domain expertise and model structure in dynamic supply
+    chain contexts. This study introduces an interactive decision-support framework for causal inference using LLMs that supports transdisciplinary
+    risk analysis. Users propose new factors and specify their placement within the current causal narrative, enabling incremental incorporation of
+    knowledge from different domains. The framework updates causal relationships while enforcing structural consistency constraints and supports
+    repeated edits to explore relationships and compare scenarios. We demonstrate the framework on a supply-chain-motivated case and evaluate it on
+    benchmark causal datasets against representative baselines. Results indicate that the framework preserves coherence and interpretability while
+    enabling transparent and repeatable model updates, providing a practical foundation for transdisciplinary engineering decision-making under
+    uncertainty.
+
+### R00294 | 2026 | article | Lang: en
+TI: Leveraging large language models for enhanced risk management in green supply chains
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00295 | 2026 | article | Lang: en
+TI: Risk Analysis of Software Supply Chain in the Communication Industry Under Large Language Models
+AB: The software supply chain of the communication industry under large language models involves multiple aspects, including product development,
+    testing, and operation and maintenance management, which is a full-lifecycle activity. As an emerging technology, large language models have been
+    widely applied in the software supply chains of various industries in recent years. For traditional software supply chains, they pose relatively
+    significant data security risks to both upstream and downstream sectors. Research has shown that both environmental and data risks need to be
+    analyzed and addressed to effectively reduce the frequency of risks and resolve a series of existing issues. This not only enhances the
+    convenience of people's lives but also mitigates risks caused by data leakage.
+
+### R00296 | 2025 | preprint | Lang: en
+TI: Agent Laboratory: Using LLM Agents as Research Assistants
+AB: Historically, scientific discovery has been a lengthy and costly process, demanding substantial time and resources from initial conception to
+    final results. To accelerate scientific discovery, reduce research costs, and improve research quality, we introduce Agent Laboratory, an
+    autonomous LLM-based framework capable of completing the entire research process. This framework accepts a human-provided research idea and
+    progresses through three stages--literature review, experimentation, and report writing to produce comprehensive research outputs, including a
+    code repository and a research report, while enabling users to provide feedback and guidance at each stage. We deploy Agent Laboratory with
+    various state-of-the-art LLMs and invite multiple researchers to assess its quality by participating in a survey, providing human feedback to
+    guide the research process, and then evaluate the final paper. We found that: (1) Agent Laboratory driven by o1-preview generates the best
+    research outcomes; (2) The generated machine learning code is able to achieve state-of-the-art performance compared to existing methods; (3) Human
+    involvement, providing feedback at each stage, significantly improves the overall quality of research; (4) Agent Laboratory significantly reduces
+    research expenses, achieving an 84% decrease compared to previous autonomous research methods. We hope Agent Laboratory enables researchers to
+    allocate more effort toward creative ideation rather than low-level coding and writing, ultimately accelerating scientific discovery.
+
+### R00297 | 2024 | preprint | Lang: en
+TI: From LLMs to LLM-based Agents for Software Engineering: A Survey of Current, Challenges and Future
+AB: With the rise of large language models (LLMs), researchers are increasingly exploring their applications in var ious vertical domains, such as
+    software engineering. LLMs have achieved remarkable success in areas including code generation and vulnerability detection. However, they also
+    exhibit numerous limitations and shortcomings. LLM-based agents, a novel tech nology with the potential for Artificial General Intelligence (AGI),
+    combine LLMs as the core for decision-making and action-taking, addressing some of the inherent limitations of LLMs such as lack of autonomy and
+    self-improvement. Despite numerous studies and surveys exploring the possibility of using LLMs in software engineering, it lacks a clear
+    distinction between LLMs and LLM based agents. It is still in its early stage for a unified standard and benchmarking to qualify an LLM solution
+    as an LLM-based agent in its domain. In this survey, we broadly investigate the current practice and solutions for LLMs and LLM-based agents for
+    software engineering. In particular we summarise six key topics: requirement engineering, code generation, autonomous decision-making, software
+    design, test generation, and software maintenance. We review and differentiate the work of LLMs and LLM-based agents from these six topics,
+    examining their differences and similarities in tasks, benchmarks, and evaluation metrics. Finally, we discuss the models and benchmarks used,
+    providing a comprehensive analysis of their applications and effectiveness in software engineering. We anticipate this work will shed some lights
+    on pushing the boundaries of LLM-based agents in software engineering for future research.
+
+### R00298 | 2024 | preprint | Lang: en
+TI: AIOS: LLM Agent Operating System
+AB: LLM-based intelligent agents face significant deployment challenges, particularly related to resource management. Allowing unrestricted access to
+    LLM or tool resources can lead to inefficient or even potentially harmful resource allocation and utilization for agents. Furthermore, the absence
+    of proper scheduling and resource management mechanisms in current agent designs hinders concurrent processing and limits overall system
+    efficiency. To address these challenges, this paper proposes the architecture of AIOS (LLM-based AI Agent Operating System) under the context of
+    managing LLM-based agents. It introduces a novel architecture for serving LLM-based agents by isolating resources and LLM-specific services from
+    agent applications into an AIOS kernel. This AIOS kernel provides fundamental services (e.g., scheduling, context management, memory management,
+    storage management, access control) for runtime agents. To enhance usability, AIOS also includes an AIOS SDK, a comprehensive suite of APIs
+    designed for utilizing functionalities provided by the AIOS kernel. Experimental results demonstrate that using AIOS can achieve up to 2.1x faster
+    execution for serving agents built by various agent frameworks. The source code is available at https://github.com/agiresearch/AIOS.
+
+### R00299 | 2026 | article | Lang: en
+TI: The Landscape of Agentic Reinforcement Learning for LLMs: A Survey
+AB: The emergence of agentic reinforcement learning (Agentic RL) marks a paradigm shift from conventional reinforcement learning applied to large
+    language models (LLM RL), reframing LLMs from passive sequence generators into autonomous, decision-making agents embedded in complex, dynamic
+    worlds. This survey formalizes this conceptual shift by contrasting the degenerate single-step Markov Decision Processes (MDPs) of LLM-RL with the
+    temporally extended, partially observable Markov decision processes (POMDPs) that define Agentic RL. Building on this foundation, we propose a
+    comprehensive twofold taxonomy: one organized around core agentic capabilities, including planning, tool use, memory, reasoning, self-improvement,
+    and perception, and the other around their applications across diverse task domains. Central to our thesis is that reinforcement learning serves
+    as the critical mechanism for transforming these capabilities from static, heuristic modules into adaptive, robust agentic behavior. To support
+    and accelerate future research, we consolidate the landscape of open-source environments, benchmarks, and frameworks into a practical compendium.
+    By synthesizing over five hundred recent works, this survey charts the contours of this rapidly evolving field and highlights the opportunities
+    and challenges that will shape the development of scalable, general-purpose AI agents.
+
+### R00300 | 2026 | preprint | Lang: en
+TI: SoK: Agentic Skills -- Beyond Tool Use in LLM Agents
+AB: Agentic systems increasingly rely on reusable procedural capabilities, \textit{a.k.a., agentic skills}, to execute long-horizon workflows
+    reliably. These capabilities are callable modules that package procedural knowledge with explicit applicability conditions, execution policies,
+    termination criteria, and reusable interfaces. Unlike one-off plans or atomic tool calls, skills operate (and often do well) across tasks. This
+    paper maps the skill layer across the full lifecycle (discovery, practice, distillation, storage, composition, evaluation, and update) and
+    introduces two complementary taxonomies. The first is a system-level set of \textbf{seven design patterns} capturing how skills are packaged and
+    executed in practice, from metadata-driven progressive disclosure and executable code skills to self-evolving libraries and marketplace
+    distribution. The second is an orthogonal \textbf{representation $\times$ scope} taxonomy describing what skills \emph{are} (natural language,
+    code, policy, hybrid) and what environments they operate over (web, OS, software engineering, robotics). We analyze the security and governance
+    implications of skill-based agents, covering supply-chain risks, prompt injection via skill payloads, and trust-tiered execution, grounded by a
+    case study of the ClawHavoc campaign in which nearly 1{,}200 malicious skills infiltrated a major agent marketplace, exfiltrating API keys,
+    cryptocurrency wallets, and browser credentials at scale. We further survey deterministic evaluation approaches, anchored by recent benchmark
+    evidence that curated skills can substantially improve agent success rates while self-generated skills may degrade them. We conclude with open
+    challenges toward robust, verifiable, and certifiable skills for real-world autonomous agents.
+
+=== END OF BATCH b006 (50 records) ===

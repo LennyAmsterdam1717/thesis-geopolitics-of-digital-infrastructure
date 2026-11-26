@@ -1,0 +1,6794 @@
+[
+ {
+  "id": "https://openalex.org/W4391835521",
+  "doi": "https://doi.org/10.48550/arxiv.2402.08797",
+  "title": "Computing Power and the Governance of Artificial Intelligence",
+  "display_name": "Computing Power and the Governance of Artificial Intelligence",
+  "publication_year": 2024,
+  "publication_date": "2024-02-13",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5059260582",
+     "display_name": "Girish Sastry",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I136199984",
+      "display_name": "Harvard University",
+      "ror": "https://ror.org/03vek6s52",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sastry, Girish",
+    "raw_affiliation_strings": [
+     "Harvard Kennedy School ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Harvard Kennedy School ,",
+      "institution_ids": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5035147412",
+     "display_name": "Lennart Heim",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2593-266X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2593-266X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4387155932",
+      "display_name": "Centre for the Governance of AI",
+      "ror": "https://ror.org/00z5fvd84",
+      "country_code": "GB",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I4387155932"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Heim, Lennart",
+    "raw_affiliation_strings": [
+     "Centre for the Governance of AI (GovAI) ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Centre for the Governance of AI (GovAI) ,",
+      "institution_ids": [
+       "https://openalex.org/I4387155932"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5040767120",
+     "display_name": "Haydn Belfield",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0603-4311",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0603-4311"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I241749",
+      "display_name": "University of Cambridge",
+      "ror": "https://ror.org/013meh722",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Belfield, Haydn",
+    "raw_affiliation_strings": [
+     "Leverhulme Centre for the Future of Intelligence , Uni. of Cambridge ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Leverhulme Centre for the Future of Intelligence , Uni. of Cambridge ,",
+      "institution_ids": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5005250335",
+     "display_name": "Markus Anderljung",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-8766-9582",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-8766-9582"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4387155932",
+      "display_name": "Centre for the Governance of AI",
+      "ror": "https://ror.org/00z5fvd84",
+      "country_code": "GB",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I4387155932"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Anderljung, Markus",
+    "raw_affiliation_strings": [
+     "Centre for the Governance of AI (GovAI) ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Centre for the Governance of AI (GovAI) ,",
+      "institution_ids": [
+       "https://openalex.org/I4387155932"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5066559387",
+     "display_name": "Miles Brundage",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I136199984",
+      "display_name": "Harvard University",
+      "ror": "https://ror.org/03vek6s52",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Brundage, Miles",
+    "raw_affiliation_strings": [
+     "Harvard Kennedy School ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Harvard Kennedy School ,",
+      "institution_ids": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5013747546",
+     "display_name": "Julian Hazell",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4387155932",
+      "display_name": "Centre for the Governance of AI",
+      "ror": "https://ror.org/00z5fvd84",
+      "country_code": "GB",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I4387155932"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hazell, Julian",
+    "raw_affiliation_strings": [
+     "Centre for the Governance of AI (GovAI) ,",
+     "Oxford Internet Institute ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Centre for the Governance of AI (GovAI) ,",
+      "institution_ids": [
+       "https://openalex.org/I4387155932"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Oxford Internet Institute ,",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5075689333",
+     "display_name": "Cullen O\u2019Keefe",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "O'Keefe, Cullen",
+    "raw_affiliation_strings": [
+     "Institute for Law & AI ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for Law & AI ,",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5000711679",
+     "display_name": "Gillian K. Hadfield",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4124-8187",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4124-8187"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I185261750",
+      "display_name": "University of Toronto",
+      "ror": "https://ror.org/03dbr7087",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I185261750"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210127509",
+      "display_name": "Vector Institute",
+      "ror": "https://ror.org/03kqdja62",
+      "country_code": "CA",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4210127509"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hadfield, Gillian K.",
+    "raw_affiliation_strings": [
+     "University of Toronto",
+     "Vector Institute for AI ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Toronto",
+      "institution_ids": [
+       "https://openalex.org/I185261750"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Vector Institute for AI ,",
+      "institution_ids": [
+       "https://openalex.org/I4210127509"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5019855116",
+     "display_name": "Richard Ngo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7178-3175",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7178-3175"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I136199984",
+      "display_name": "Harvard University",
+      "ror": "https://ror.org/03vek6s52",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ngo, Richard",
+    "raw_affiliation_strings": [
+     "Harvard Kennedy School ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Harvard Kennedy School ,",
+      "institution_ids": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5093219965",
+     "display_name": "Konstantin Pilz",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I184565670",
+      "display_name": "Georgetown University",
+      "ror": "https://ror.org/05vzafd60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I184565670"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Pilz, Konstantin",
+    "raw_affiliation_strings": [
+     "Georgetown University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Georgetown University ,",
+      "institution_ids": [
+       "https://openalex.org/I184565670"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5093932050",
+     "display_name": "George Gor",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Gor, George",
+    "raw_affiliation_strings": [
+     "ILINA Program , 10"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "ILINA Program , 10",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5071500568",
+     "display_name": "Emma Bluemke",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5970-9100",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5970-9100"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4387155932",
+      "display_name": "Centre for the Governance of AI",
+      "ror": "https://ror.org/00z5fvd84",
+      "country_code": "GB",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I4387155932"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bluemke, Emma",
+    "raw_affiliation_strings": [
+     "Centre for the Governance of AI (GovAI) ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Centre for the Governance of AI (GovAI) ,",
+      "institution_ids": [
+       "https://openalex.org/I4387155932"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5085573712",
+     "display_name": "Sarah Shoker",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I136199984",
+      "display_name": "Harvard University",
+      "ror": "https://ror.org/03vek6s52",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shoker, Sarah",
+    "raw_affiliation_strings": [
+     "Harvard Kennedy School ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Harvard Kennedy School ,",
+      "institution_ids": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5113922803",
+     "display_name": "Janet Egan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I136199984",
+      "display_name": "Harvard University",
+      "ror": "https://ror.org/03vek6s52",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Egan, Janet",
+    "raw_affiliation_strings": [
+     "Harvard Kennedy School ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Harvard Kennedy School ,",
+      "institution_ids": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5053047897",
+     "display_name": "Robert Trager",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6201-2811",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6201-2811"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Trager, Robert F.",
+    "raw_affiliation_strings": [
+     "AI Governance Institute , Uni. of Oxford ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "AI Governance Institute , Uni. of Oxford ,",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5059363123",
+     "display_name": "Shahar Avin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7859-1507",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7859-1507"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I241749",
+      "display_name": "University of Cambridge",
+      "ror": "https://ror.org/013meh722",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Avin, Shahar",
+    "raw_affiliation_strings": [
+     "Centre for the Study of Existential Risk , Uni. of Cambridge ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Centre for the Study of Existential Risk , Uni. of Cambridge ,",
+      "institution_ids": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5042278493",
+     "display_name": "Adrian Weller",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1915-7158",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1915-7158"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I241749",
+      "display_name": "University of Cambridge",
+      "ror": "https://ror.org/013meh722",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Weller, Adrian",
+    "raw_affiliation_strings": [
+     "Uni. of Cambridge ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Uni. of Cambridge ,",
+      "institution_ids": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5086198262",
+     "display_name": "Yoshua Bengio",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9322-3515",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9322-3515"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210164802",
+      "display_name": "Mila - Quebec Artificial Intelligence Institute",
+      "ror": "https://ror.org/05c22rx21",
+      "country_code": "CA",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4210164802"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I70931966",
+      "display_name": "Universit\u00e9 de Montr\u00e9al",
+      "ror": "https://ror.org/0161xgx34",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I70931966"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bengio, Yoshua",
+    "raw_affiliation_strings": [
+     "Uni. of Montreal / Mila ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Uni. of Montreal / Mila ,",
+      "institution_ids": [
+       "https://openalex.org/I4210164802",
+       "https://openalex.org/I70931966"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5038965583",
+     "display_name": "Diane Coyle",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7243-1641",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7243-1641"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I241749",
+      "display_name": "University of Cambridge",
+      "ror": "https://ror.org/013meh722",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Coyle, Diane",
+    "raw_affiliation_strings": [
+     "Bennett Institute , Uni. of Cambridge"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Bennett Institute , Uni. of Cambridge",
+      "institution_ids": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2402.08797",
+   "doi": "https://doi.org/10.48550/arxiv.2402.08797",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2402.08797",
+   "pdf_url": "https://arxiv.org/pdf/2402.08797",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "Computing": [
+    0
+   ],
+   "power,": [
+    1
+   ],
+   "or": [
+    2,
+    166,
+    213
+   ],
+   "\"compute,\"": [
+    3
+   ],
+   "is": [
+    4,
+    88,
+    96,
+    102,
+    187
+   ],
+   "crucial": [
+    5
+   ],
+   "for": [
+    6,
+    118,
+    193,
+    208
+   ],
+   "the": [
+    7,
+    43,
+    62,
+    113,
+    136,
+    179,
+    206
+   ],
+   "development": [
+    8,
+    73,
+    169
+   ],
+   "and": [
+    9,
+    20,
+    50,
+    74,
+    84,
+    99,
+    101,
+    138,
+    161,
+    170,
+    176,
+    229
+   ],
+   "deployment": [
+    10
+   ],
+   "of": [
+    11,
+    45,
+    64,
+    93,
+    116,
+    141,
+    153,
+    231
+   ],
+   "artificial": [
+    12
+   ],
+   "intelligence": [
+    13
+   ],
+   "(AI)": [
+    14
+   ],
+   "capabilities.": [
+    15
+   ],
+   "As": [
+    16
+   ],
+   "a": [
+    17,
+    28,
+    89
+   ],
+   "result,": [
+    18
+   ],
+   "governments": [
+    19,
+    35
+   ],
+   "companies": [
+    21
+   ],
+   "have": [
+    22,
+    178
+   ],
+   "started": [
+    23
+   ],
+   "to": [
+    24,
+    30,
+    47,
+    54,
+    70,
+    77,
+    81,
+    128,
+    149,
+    157,
+    181,
+    217,
+    238
+   ],
+   "leverage": [
+    25
+   ],
+   "compute": [
+    26,
+    40,
+    46,
+    52,
+    66,
+    87,
+    117,
+    125,
+    148,
+    218,
+    243
+   ],
+   "as": [
+    27,
+    134
+   ],
+   "means": [
+    29
+   ],
+   "govern": [
+    31,
+    71
+   ],
+   "AI.": [
+    32,
+    142
+   ],
+   "For": [
+    33
+   ],
+   "example,": [
+    34
+   ],
+   "are": [
+    36,
+    197,
+    203
+   ],
+   "investing": [
+    37
+   ],
+   "in": [
+    38,
+    183,
+    190,
+    223
+   ],
+   "domestic": [
+    39
+   ],
+   "capacity,": [
+    41
+   ],
+   "controlling": [
+    42
+   ],
+   "flow": [
+    44
+   ],
+   "competing": [
+    48
+   ],
+   "countries,": [
+    49
+   ],
+   "subsidizing": [
+    51
+   ],
+   "access": [
+    53
+   ],
+   "certain": [
+    55
+   ],
+   "sectors.": [
+    56
+   ],
+   "However,": [
+    57,
+    172
+   ],
+   "these": [
+    58,
+    184,
+    240
+   ],
+   "efforts": [
+    59
+   ],
+   "only": [
+    60
+   ],
+   "scratch": [
+    61
+   ],
+   "surface": [
+    63
+   ],
+   "how": [
+    65
+   ],
+   "can": [
+    67,
+    126
+   ],
+   "be": [
+    68
+   ],
+   "used": [
+    69
+   ],
+   "AI": [
+    72,
+    82,
+    120,
+    168
+   ],
+   "deployment.": [
+    75
+   ],
+   "Relative": [
+    76
+   ],
+   "other": [
+    78
+   ],
+   "key": [
+    79
+   ],
+   "inputs": [
+    80
+   ],
+   "(data": [
+    83
+   ],
+   "algorithms),": [
+    85
+   ],
+   "AI-relevant": [
+    86
+   ],
+   "particularly": [
+    90
+   ],
+   "effective": [
+    91
+   ],
+   "point": [
+    92
+   ],
+   "intervention:": [
+    94
+   ],
+   "it": [
+    95
+   ],
+   "detectable,": [
+    97
+   ],
+   "excludable,": [
+    98
+   ],
+   "quantifiable,": [
+    100
+   ],
+   "produced": [
+    103
+   ],
+   "via": [
+    104
+   ],
+   "an": [
+    105
+   ],
+   "extremely": [
+    106
+   ],
+   "concentrated": [
+    107
+   ],
+   "supply": [
+    108
+   ],
+   "chain.": [
+    109
+   ],
+   "These": [
+    110
+   ],
+   "characteristics,": [
+    111
+   ],
+   "alongside": [
+    112
+   ],
+   "singular": [
+    114
+   ],
+   "importance": [
+    115
+   ],
+   "cutting-edge": [
+    119
+   ],
+   "models,": [
+    121
+   ],
+   "suggest": [
+    122
+   ],
+   "that": [
+    123
+   ],
+   "governing": [
+    124
+   ],
+   "contribute": [
+    127
+   ],
+   "achieving": [
+    129
+   ],
+   "common": [
+    130
+   ],
+   "policy": [
+    131
+   ],
+   "objectives,": [
+    132
+   ],
+   "such": [
+    133
+   ],
+   "ensuring": [
+    135
+   ],
+   "safety": [
+    137
+   ],
+   "beneficial": [
+    139,
+    159
+   ],
+   "use": [
+    140,
+    147
+   ],
+   "More": [
+    143
+   ],
+   "precisely,": [
+    144
+   ],
+   "policymakers": [
+    145
+   ],
+   "could": [
+    146
+   ],
+   "facilitate": [
+    150
+   ],
+   "regulatory": [
+    151
+   ],
+   "visibility": [
+    152
+   ],
+   "AI,": [
+    154
+   ],
+   "allocate": [
+    155
+   ],
+   "resources": [
+    156
+   ],
+   "promote": [
+    158
+   ],
+   "outcomes,": [
+    160
+   ],
+   "enforce": [
+    162
+   ],
+   "restrictions": [
+    163
+   ],
+   "against": [
+    164
+   ],
+   "irresponsible": [
+    165
+   ],
+   "malicious": [
+    167
+   ],
+   "usage.": [
+    171
+   ],
+   "while": [
+    173,
+    201
+   ],
+   "compute-based": [
+    174
+   ],
+   "policies": [
+    175
+   ],
+   "technologies": [
+    177
+   ],
+   "potential": [
+    180
+   ],
+   "assist": [
+    182
+   ],
+   "areas,": [
+    185
+   ],
+   "there": [
+    186
+   ],
+   "significant": [
+    188,
+    221
+   ],
+   "variation": [
+    189
+   ],
+   "their": [
+    191
+   ],
+   "readiness": [
+    192
+   ],
+   "implementation.": [
+    194
+   ],
+   "Some": [
+    195
+   ],
+   "ideas": [
+    196
+   ],
+   "currently": [
+    198
+   ],
+   "being": [
+    199
+   ],
+   "piloted,": [
+    200
+   ],
+   "others": [
+    202
+   ],
+   "hindered": [
+    204
+   ],
+   "by": [
+    205,
+    235
+   ],
+   "need": [
+    207
+   ],
+   "fundamental": [
+    209
+   ],
+   "research.": [
+    210
+   ],
+   "Furthermore,": [
+    211
+   ],
+   "naive": [
+    212
+   ],
+   "poorly": [
+    214
+   ],
+   "scoped": [
+    215
+   ],
+   "approaches": [
+    216
+   ],
+   "governance": [
+    219
+   ],
+   "carry": [
+    220
+   ],
+   "risks": [
+    222,
+    241
+   ],
+   "areas": [
+    224
+   ],
+   "like": [
+    225
+   ],
+   "privacy,": [
+    226
+   ],
+   "economic": [
+    227
+   ],
+   "impacts,": [
+    228
+   ],
+   "centralization": [
+    230
+   ],
+   "power.": [
+    232
+   ],
+   "We": [
+    233
+   ],
+   "end": [
+    234
+   ],
+   "suggesting": [
+    236
+   ],
+   "guardrails": [
+    237
+   ],
+   "minimize": [
+    239
+   ],
+   "from": [
+    242
+   ],
+   "governance.": [
+    244
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4410966107",
+  "doi": "https://doi.org/10.2139/ssrn.5270641",
+  "title": "Full-Stack AI Governance",
+  "display_name": "Full-Stack AI Governance",
+  "publication_year": 2025,
+  "publication_date": "2025-01-01",
+  "type": "preprint",
+  "language": "it",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5069976717",
+     "display_name": "Maroussia L\u00e9vesque",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7081-6353",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7081-6353"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I136199984",
+      "display_name": "Harvard University",
+      "ror": "https://ror.org/03vek6s52",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Maroussia L\u00e9vesque",
+    "raw_affiliation_strings": [
+     "Harvard Law School, 1575 Massachusetts, Hauser 406, Cambridge, MA 02138, United States"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Harvard Law School, 1575 Massachusetts, Hauser 406, Cambridge, MA 02138, United States",
+      "institution_ids": [
+       "https://openalex.org/I136199984"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2139/ssrn.5270641",
+   "doi": "https://doi.org/10.2139/ssrn.5270641",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.5270641",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W7223032014",
+  "doi": "https://doi.org/10.64153/gtla9857",
+  "title": "China\u2019s outbound AI strategy starts with models and governance and ends with chips",
+  "display_name": "China\u2019s outbound AI strategy starts with models and governance and ends with chips",
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5000514546",
+     "display_name": "Alicia Garc\u00eda-Herrero",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4916-7293",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4916-7293"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alicia Garc\u00eda-Herrero",
+    "raw_affiliation_strings": [],
+    "raw_orcid": "https://orcid.org/0000-0003-4916-7293",
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5073615393",
+     "display_name": "Th\u00e9o H. Storella",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0001-1125-057X",
+     "observed_orcids": [
+      "https://orcid.org/0009-0001-1125-057X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Th\u00e9o Storella",
+    "raw_affiliation_strings": [],
+    "raw_orcid": "https://orcid.org/0009-0001-1125-057X",
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.64153/gtla9857",
+   "doi": "https://doi.org/10.64153/gtla9857",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.64153/gtla9857",
+   "pdf_url": "https://www.bruegel.org/sites/default/files/2026-10/china%E2%80%99s-outbound-ai-strategy-starts-with-models-and-governance-and-ends-with-chips-12624.pdf",
+   "source": null,
+   "license": "public-domain",
+   "license_id": "https://openalex.org/licenses/public-domain",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Analysis 2026",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Beijing": [
+    0
+   ],
+   "is": [
+    1
+   ],
+   "strategically": [
+    2
+   ],
+   "planning": [
+    3
+   ],
+   "to": [
+    4
+   ],
+   "export": [
+    5
+   ],
+   "AI": [
+    6
+   ],
+   "rules": [
+    7
+   ],
+   "and": [
+    8
+   ],
+   "models": [
+    9
+   ],
+   "before": [
+    10
+   ],
+   "its": [
+    11
+   ],
+   "chips;": [
+    12
+   ],
+   "how": [
+    13
+   ],
+   "should": [
+    14
+   ],
+   "Europe": [
+    15
+   ],
+   "engage?": [
+    16
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7151451654",
+  "doi": "https://doi.org/10.48550/arxiv.2604.04712",
+  "title": "Hardware-Level Governance of AI Compute: A Feasibility Taxonomy for Regulatory Compliance and Treaty Verification",
+  "display_name": "Hardware-Level Governance of AI Compute: A Feasibility Taxonomy for Regulatory Compliance and Treaty Verification",
+  "publication_year": 2026,
+  "publication_date": "2026-04-06",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5133118367",
+     "display_name": "Samar Ansari",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I137265193",
+      "display_name": "University of Chester",
+      "ror": "https://ror.org/01drpwb22",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I137265193"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Ansari, Samar",
+    "raw_affiliation_strings": [
+     "School of Computing and Engineering Sciences University of Chester Chester , CH1 4BJ , United Kingdom"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Computing and Engineering Sciences University of Chester Chester , CH1 4BJ , United Kingdom",
+      "institution_ids": [
+       "https://openalex.org/I137265193"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2604.04712",
+   "doi": "https://doi.org/10.48550/arxiv.2604.04712",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2604.04712",
+   "pdf_url": "https://arxiv.org/pdf/2604.04712",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    201
+   ],
+   "governance": [
+    1,
+    35,
+    46,
+    91,
+    161,
+    222
+   ],
+   "of": [
+    2,
+    43,
+    82
+   ],
+   "frontier": [
+    3
+   ],
+   "AI": [
+    4,
+    34
+   ],
+   "increasingly": [
+    5
+   ],
+   "relies": [
+    6
+   ],
+   "on": [
+    7,
+    59
+   ],
+   "controlling": [
+    8
+   ],
+   "access": [
+    9
+   ],
+   "to": [
+    10,
+    66,
+    134,
+    194
+   ],
+   "computational": [
+    11
+   ],
+   "resources,": [
+    12
+   ],
+   "yet": [
+    13
+   ],
+   "the": [
+    14,
+    31,
+    87,
+    109,
+    127,
+    152,
+    186,
+    216
+   ],
+   "hardware-level": [
+    15,
+    45,
+    160,
+    221
+   ],
+   "mechanisms": [
+    16,
+    110,
+    170
+   ],
+   "invoked": [
+    17
+   ],
+   "by": [
+    18,
+    39,
+    49
+   ],
+   "policy": [
+    19
+   ],
+   "proposals": [
+    20
+   ],
+   "remain": [
+    21
+   ],
+   "largely": [
+    22
+   ],
+   "unexamined": [
+    23
+   ],
+   "from": [
+    24,
+    63
+   ],
+   "an": [
+    25,
+    80,
+    175
+   ],
+   "engineering": [
+    26,
+    38
+   ],
+   "perspective.": [
+    27
+   ],
+   "This": [
+    28
+   ],
+   "paper": [
+    29
+   ],
+   "bridges": [
+    30
+   ],
+   "gap": [
+    32
+   ],
+   "between": [
+    33
+   ],
+   "and": [
+    36,
+    54,
+    79,
+    100,
+    122,
+    144,
+    182,
+    205,
+    214
+   ],
+   "computer": [
+    37
+   ],
+   "proposing": [
+    40
+   ],
+   "a": [
+    41,
+    60,
+    73,
+    76,
+    106,
+    149,
+    209
+   ],
+   "taxonomy": [
+    42,
+    88
+   ],
+   "20": [
+    44
+   ],
+   "mechanisms,": [
+    47
+   ],
+   "organised": [
+    48
+   ],
+   "function": [
+    50
+   ],
+   "(monitoring,": [
+    51
+   ],
+   "verification,": [
+    52,
+    99,
+    115
+   ],
+   "enforcement)": [
+    53
+   ],
+   "assessed": [
+    55
+   ],
+   "for": [
+    56,
+    113,
+    168,
+    212
+   ],
+   "technical": [
+    57,
+    74,
+    210
+   ],
+   "feasibility": [
+    58,
+    77,
+    203
+   ],
+   "four-point": [
+    61
+   ],
+   "scale": [
+    62
+   ],
+   "currently": [
+    64
+   ],
+   "deployable": [
+    65
+   ],
+   "speculative.": [
+    67
+   ],
+   "For": [
+    68
+   ],
+   "each": [
+    69
+   ],
+   "mechanism,": [
+    70
+   ],
+   "we": [
+    71
+   ],
+   "provide": [
+    72,
+    208
+   ],
+   "description,": [
+    75
+   ],
+   "rating,": [
+    78
+   ],
+   "identification": [
+    81
+   ],
+   "adversarial": [
+    83
+   ],
+   "vulnerabilities.": [
+    84
+   ],
+   "We": [
+    85,
+    130,
+    147,
+    173
+   ],
+   "map": [
+    86
+   ],
+   "onto": [
+    89
+   ],
+   "four": [
+    90
+   ],
+   "scenarios:": [
+    92
+   ],
+   "domestic": [
+    93
+   ],
+   "regulation,": [
+    94
+   ],
+   "bilateral": [
+    95
+   ],
+   "agreements,": [
+    96
+   ],
+   "multilateral": [
+    97
+   ],
+   "treaty": [
+    98,
+    114
+   ],
+   "industry": [
+    101
+   ],
+   "self-regulation.": [
+    102
+   ],
+   "Our": [
+    103
+   ],
+   "analysis": [
+    104,
+    178
+   ],
+   "reveals": [
+    105
+   ],
+   "structural": [
+    107
+   ],
+   "mismatch:": [
+    108
+   ],
+   "most": [
+    111
+   ],
+   "needed": [
+    112
+   ],
+   "including": [
+    116,
+    137
+   ],
+   "on-chip": [
+    117
+   ],
+   "compute": [
+    118
+   ],
+   "metering,": [
+    119
+   ],
+   "cryptographic": [
+    120
+   ],
+   "proof-of-training,": [
+    121
+   ],
+   "hardware-embedded": [
+    123
+   ],
+   "enforcement,": [
+    124
+   ],
+   "are": [
+    125
+   ],
+   "also": [
+    126
+   ],
+   "least": [
+    128
+   ],
+   "mature.": [
+    129
+   ],
+   "assess": [
+    131
+   ],
+   "principal": [
+    132
+   ],
+   "threats": [
+    133
+   ],
+   "compute-based": [
+    135
+   ],
+   "governance,": [
+    136
+   ],
+   "algorithmic": [
+    138
+   ],
+   "efficiency": [
+    139
+   ],
+   "gains,": [
+    140
+   ],
+   "distributed": [
+    141
+   ],
+   "training": [
+    142
+   ],
+   "methods,": [
+    143
+   ],
+   "sovereignty": [
+    145
+   ],
+   "concerns.": [
+    146
+   ],
+   "identify": [
+    148,
+    215
+   ],
+   "temporal": [
+    150
+   ],
+   "constraint:": [
+    151
+   ],
+   "window": [
+    153
+   ],
+   "during": [
+    154
+   ],
+   "which": [
+    155
+   ],
+   "semiconductor": [
+    156
+   ],
+   "manufacturing": [
+    157
+   ],
+   "concentration": [
+    158
+   ],
+   "makes": [
+    159
+   ],
+   "implementable": [
+    162
+   ],
+   "is": [
+    163,
+    190
+   ],
+   "narrowing,": [
+    164
+   ],
+   "while": [
+    165
+   ],
+   "R&D": [
+    166,
+    217
+   ],
+   "timelines": [
+    167
+   ],
+   "critical": [
+    169
+   ],
+   "span": [
+    171
+   ],
+   "years.": [
+    172
+   ],
+   "present": [
+    174
+   ],
+   "adversary-tiered": [
+    176
+   ],
+   "threat": [
+    177
+   ],
+   "distinguishing": [
+    179
+   ],
+   "commercial,": [
+    180
+   ],
+   "non-state,": [
+    181
+   ],
+   "nation-state": [
+    183
+   ],
+   "actors,": [
+    184
+   ],
+   "arguing": [
+    185
+   ],
+   "appropriate": [
+    187
+   ],
+   "security": [
+    188
+   ],
+   "standard": [
+    189
+   ],
+   "tamper-evident": [
+    191
+   ],
+   "assurance": [
+    192
+   ],
+   "analogous": [
+    193
+   ],
+   "IAEA": [
+    195
+   ],
+   "verification": [
+    196
+   ],
+   "rather": [
+    197
+   ],
+   "than": [
+    198
+   ],
+   "absolute": [
+    199
+   ],
+   "tamper-proofing.": [
+    200
+   ],
+   "taxonomy,": [
+    202
+   ],
+   "classification,": [
+    204
+   ],
+   "mechanism-to-scenario": [
+    206
+   ],
+   "mapping": [
+    207
+   ],
+   "foundation": [
+    211
+   ],
+   "policymakers": [
+    213
+   ],
+   "investments": [
+    218
+   ],
+   "required": [
+    219
+   ],
+   "before": [
+    220
+   ],
+   "can": [
+    223
+   ],
+   "support": [
+    224
+   ],
+   "verifiable": [
+    225
+   ],
+   "international": [
+    226
+   ],
+   "agreements.": [
+    227
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4406072501",
+  "doi": "https://doi.org/10.48550/arxiv.2407.14981",
+  "title": "Open Problems in Technical AI Governance",
+  "display_name": "Open Problems in Technical AI Governance",
+  "publication_year": 2025,
+  "publication_date": "2025-04-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5059838123",
+     "display_name": "Anka Reuel",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7913-9296",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7913-9296"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I97018004",
+      "display_name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Reuel, Anka",
+    "raw_affiliation_strings": [
+     "Stanford University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stanford University",
+      "institution_ids": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5031843276",
+     "display_name": "Ben Bucknall",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-5552-2961",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-5552-2961"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bucknall, Ben",
+    "raw_affiliation_strings": [
+     "Oxford Martin AI Governance Initiative",
+     "University of Oxford"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Oxford Martin AI Governance Initiative",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "University of Oxford",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5099024522",
+     "display_name": "Stephen Casper",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0084-1937",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0084-1937"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4405258931",
+      "display_name": "MIT Computer Science and Artificial Intelligence Laboratory",
+      "ror": "https://ror.org/01e85r662",
+      "country_code": "US",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4405258931",
+       "https://openalex.org/I63966007"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I63966007",
+      "display_name": "Massachusetts Institute of Technology",
+      "ror": "https://ror.org/042nb2s44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Casper, Stephen",
+    "raw_affiliation_strings": [
+     "MIT CSAIL"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "MIT CSAIL",
+      "institution_ids": [
+       "https://openalex.org/I4405258931",
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5092442116",
+     "display_name": "Tim Fist",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2800860796",
+      "display_name": "Center for a New American Security",
+      "ror": "https://ror.org/0168qf015",
+      "country_code": "US",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I2800860796"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fist, Tim",
+    "raw_affiliation_strings": [
+     "Center for a New American Security",
+     "Institute for Progress"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Center for a New American Security",
+      "institution_ids": [
+       "https://openalex.org/I2800860796"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Institute for Progress",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5113057238",
+     "display_name": "Lisa Soder",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0001-6972-4491",
+     "observed_orcids": [
+      "https://orcid.org/0009-0001-6972-4491"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Soder, Lisa",
+    "raw_affiliation_strings": [
+     "interface -Tech Analysis and Policy Ideas for Europe e"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "interface -Tech Analysis and Policy Ideas for Europe e",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5115771813",
+     "display_name": "Onni Aarne",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Aarne, Onni",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5044707806",
+     "display_name": "Lewis Hammond",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1695-0871",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1695-0871"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hammond, Lewis",
+    "raw_affiliation_strings": [
+     "University of Oxford"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Oxford",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5088109643",
+     "display_name": "Lujain Ibrahim",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0395-784X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0395-784X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ibrahim, Lujain",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5038590380",
+     "display_name": "Alan Chan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7547-3951",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7547-3951"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chan, Alan",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Wills, Peter",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wills, Peter",
+    "raw_affiliation_strings": [
+     "University of Oxford"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Oxford",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5005250335",
+     "display_name": "Markus Anderljung",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-8766-9582",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-8766-9582"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Anderljung, Markus",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5079846844",
+     "display_name": "Ben Garfinkel",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3292-805X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3292-805X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Garfinkel, Ben",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5035147412",
+     "display_name": "Lennart Heim",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2593-266X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2593-266X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Heim, Lennart",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5112521305",
+     "display_name": "Andrew Trask",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-6710-5357",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-6710-5357"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Trask, Andrew",
+    "raw_affiliation_strings": [
+     "University of Oxford"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Oxford",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5074164083",
+     "display_name": "Gabriel Mukobi",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-7715-0717",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-7715-0717"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I97018004",
+      "display_name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mukobi, Gabriel",
+    "raw_affiliation_strings": [
+     "Stanford University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stanford University",
+      "institution_ids": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5058188131",
+     "display_name": "Rylan Schaeffer",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4298-7216",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4298-7216"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I97018004",
+      "display_name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Schaeffer, Rylan",
+    "raw_affiliation_strings": [
+     "Stanford University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stanford University",
+      "institution_ids": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Baker, Mauricio",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Baker, Mauricio",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5078850040",
+     "display_name": "Sara Hooker",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0190-6459",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0190-6459"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hooker, Sara",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5041785132",
+     "display_name": "Irene Solaiman",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-5845-1938",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-5845-1938"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Solaiman, Irene",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5091714241",
+     "display_name": "Alexandra Sasha Luccioni",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6238-7050",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6238-7050"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Luccioni, Alexandra Sasha",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5076814527",
+     "display_name": "Nitarshan Rajkumar",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8991-0881",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8991-0881"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I241749",
+      "display_name": "University of Cambridge",
+      "ror": "https://ror.org/013meh722",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Rajkumar, Nitarshan",
+    "raw_affiliation_strings": [
+     "University of Cambridge"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Cambridge",
+      "institution_ids": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5115771810",
+     "display_name": "Nicolas Mo\u00ebs",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mo\u00ebs, Nicolas",
+    "raw_affiliation_strings": [
+     "The Future Society"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "The Future Society",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5051962352",
+     "display_name": "Jeffrey Ladish",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ladish, Jeffrey",
+    "raw_affiliation_strings": [
+     "Palisade Research"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Palisade Research",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5033305045",
+     "display_name": "David Bau",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1744-6765",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1744-6765"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I12912129",
+      "display_name": "Northeastern University",
+      "ror": "https://ror.org/04t5xt781",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I12912129"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bau, David",
+    "raw_affiliation_strings": [
+     "Northeastern University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Northeastern University",
+      "institution_ids": [
+       "https://openalex.org/I12912129"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Bricman, Paul",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bricman, Paul",
+    "raw_affiliation_strings": [
+     "Noema Research"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Noema Research",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5068178240",
+     "display_name": "Neel Guha",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-5120-1726",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-5120-1726"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I97018004",
+      "display_name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Guha, Neel",
+    "raw_affiliation_strings": [
+     "Stanford University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stanford University",
+      "institution_ids": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Newman, Jessica",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I95457486",
+      "display_name": "University of California, Berkeley",
+      "ror": "https://ror.org/01an7q238",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Newman, Jessica",
+    "raw_affiliation_strings": [
+     "University of California , Berkeley"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of California , Berkeley",
+      "institution_ids": [
+       "https://openalex.org/I95457486"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5086198262",
+     "display_name": "Yoshua Bengio",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9322-3515",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9322-3515"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I70931966",
+      "display_name": "Universit\u00e9 de Montr\u00e9al",
+      "ror": "https://ror.org/0161xgx34",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I70931966"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bengio, Yoshua",
+    "raw_affiliation_strings": [
+     "University of Montreal"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Montreal",
+      "institution_ids": [
+       "https://openalex.org/I70931966"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5027450101",
+     "display_name": "Tobin South",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2740-9829",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2740-9829"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I63966007",
+      "display_name": "Massachusetts Institute of Technology",
+      "ror": "https://ror.org/042nb2s44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "South, Tobin",
+    "raw_affiliation_strings": [
+     "MIT"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "MIT",
+      "institution_ids": [
+       "https://openalex.org/I63966007"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5007176508",
+     "display_name": "Alex Pentland",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8053-9983",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8053-9983"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I97018004",
+      "display_name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Pentland, Alex",
+    "raw_affiliation_strings": [
+     "Stanford HAI 25 Virtue AI"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stanford HAI 25 Virtue AI",
+      "institution_ids": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5091266570",
+     "display_name": "Sanmi Koyejo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4023-419X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4023-419X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I97018004",
+      "display_name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Koyejo, Sanmi",
+    "raw_affiliation_strings": [
+     "Stanford University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stanford University",
+      "institution_ids": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5068326377",
+     "display_name": "Mykel J. Kochenderfer",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7238-9663",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7238-9663"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I97018004",
+      "display_name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kochenderfer, Mykel J.",
+    "raw_affiliation_strings": [
+     "Stanford University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stanford University",
+      "institution_ids": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5053047897",
+     "display_name": "Robert Trager",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6201-2811",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6201-2811"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Trager, Robert",
+    "raw_affiliation_strings": [
+     "Oxford Martin AI Governance Initiative",
+     "University of Oxford"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Oxford Martin AI Governance Initiative",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "University of Oxford",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:jmlr.org:tmlr/1nO4qFMiS0",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://openreview.net/forum?id=1nO4qFMiS0",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4393919742",
+    "display_name": "Transactions on machine learning research",
+    "issn_l": "2835-8856",
+    "issn": [
+     "2835-8856"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": false,
+    "listed_in": [
+     "doaj",
+     "jufo-1",
+     "norway-1",
+     "oarl",
+     "vabb-shw"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Transactions on Machine Learning Research",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  "abstract_inverted_index": {
+   "AI": [
+    0,
+    35,
+    96,
+    131
+   ],
+   "progress": [
+    1
+   ],
+   "is": [
+    2,
+    13,
+    64,
+    101,
+    116
+   ],
+   "creating": [
+    3
+   ],
+   "a": [
+    4,
+    105,
+    119
+   ],
+   "growing": [
+    5
+   ],
+   "range": [
+    6
+   ],
+   "of": [
+    7,
+    48,
+    72,
+    110
+   ],
+   "risks": [
+    8
+   ],
+   "and": [
+    9,
+    26,
+    41,
+    68,
+    76,
+    103,
+    107
+   ],
+   "opportunities,": [
+    10
+   ],
+   "but": [
+    11
+   ],
+   "it": [
+    12,
+    100
+   ],
+   "often": [
+    14
+   ],
+   "unclear": [
+    15
+   ],
+   "how": [
+    16
+   ],
+   "they": [
+    17
+   ],
+   "should": [
+    18
+   ],
+   "be": [
+    19
+   ],
+   "navigated.": [
+    20
+   ],
+   "In": [
+    21,
+    89
+   ],
+   "many": [
+    22
+   ],
+   "cases,": [
+    23
+   ],
+   "the": [
+    24,
+    45,
+    70
+   ],
+   "barriers": [
+    25
+   ],
+   "uncertainties": [
+    27
+   ],
+   "faced": [
+    28
+   ],
+   "are": [
+    29
+   ],
+   "at": [
+    30
+   ],
+   "least": [
+    31
+   ],
+   "partly": [
+    32
+   ],
+   "technical.": [
+    33
+   ],
+   "Technical": [
+    34
+   ],
+   "governance,": [
+    36
+   ],
+   "referring": [
+    37
+   ],
+   "to": [
+    38,
+    51,
+    58,
+    128,
+    130
+   ],
+   "technical": [
+    39,
+    95,
+    122
+   ],
+   "analysis": [
+    40
+   ],
+   "tools": [
+    42
+   ],
+   "for": [
+    43,
+    84,
+    121
+   ],
+   "supporting": [
+    44
+   ],
+   "effective": [
+    46
+   ],
+   "governance": [
+    47,
+    74,
+    79,
+    97
+   ],
+   "AI,": [
+    49
+   ],
+   "seeks": [
+    50
+   ],
+   "address": [
+    52
+   ],
+   "such": [
+    53
+   ],
+   "challenges.": [
+    54
+   ],
+   "It": [
+    55
+   ],
+   "can": [
+    56
+   ],
+   "help": [
+    57
+   ],
+   "(a)": [
+    59
+   ],
+   "identify": [
+    60,
+    67
+   ],
+   "areas": [
+    61
+   ],
+   "where": [
+    62
+   ],
+   "intervention": [
+    63
+   ],
+   "needed,": [
+    65
+   ],
+   "(b)": [
+    66
+   ],
+   "assess": [
+    69
+   ],
+   "efficacy": [
+    71
+   ],
+   "potential": [
+    73
+   ],
+   "actions,": [
+    75
+   ],
+   "(c)": [
+    77
+   ],
+   "enhance": [
+    78
+   ],
+   "options": [
+    80
+   ],
+   "by": [
+    81
+   ],
+   "designing": [
+    82
+   ],
+   "mechanisms": [
+    83
+   ],
+   "enforcement,": [
+    85
+   ],
+   "incentivization,": [
+    86
+   ],
+   "or": [
+    87,
+    124
+   ],
+   "compliance.": [
+    88
+   ],
+   "this": [
+    90
+   ],
+   "paper,": [
+    91
+   ],
+   "we": [
+    92
+   ],
+   "explain": [
+    93
+   ],
+   "what": [
+    94
+   ],
+   "is,": [
+    98
+   ],
+   "why": [
+    99
+   ],
+   "important,": [
+    102
+   ],
+   "present": [
+    104
+   ],
+   "taxonomy": [
+    106
+   ],
+   "incomplete": [
+    108
+   ],
+   "catalog": [
+    109
+   ],
+   "its": [
+    111
+   ],
+   "open": [
+    112
+   ],
+   "problems.": [
+    113
+   ],
+   "This": [
+    114
+   ],
+   "paper": [
+    115
+   ],
+   "intended": [
+    117
+   ],
+   "as": [
+    118
+   ],
+   "resource": [
+    120
+   ],
+   "researchers": [
+    123
+   ],
+   "research": [
+    125
+   ],
+   "funders": [
+    126
+   ],
+   "looking": [
+    127
+   ],
+   "contribute": [
+    129
+   ],
+   "governance.": [
+    132
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7127636854",
+  "doi": "https://doi.org/10.70393/6a69656173.333733",
+  "title": "AI Chips and the Economics of Computer",
+  "display_name": "AI Chips and the Economics of Computer",
+  "publication_year": 2026,
+  "publication_date": "2026-02-05",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5125017127",
+     "display_name": "Wenqiang Lu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I141103825",
+      "display_name": "Jiangxi University of Water Resources and Electric Power",
+      "ror": "https://ror.org/00avfj807",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I141103825"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405280530",
+      "display_name": "Nanchang Institute of Technology",
+      "ror": "https://ror.org/032fjc702",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4405280530"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Wenqiang Lu",
+    "raw_affiliation_strings": [
+     "Nanchang Institute of Technology"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Nanchang Institute of Technology",
+      "institution_ids": [
+       "https://openalex.org/I141103825",
+       "https://openalex.org/I4405280530"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.70393/6a69656173.333733",
+   "doi": "https://doi.org/10.70393/6a69656173.333733",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.70393/6a69656173.333733",
+   "pdf_url": "https://www.suaspress.org/ojs/index.php/JIEAS/article/download/v4n1a03/v4n1a03",
+   "source": {
+    "id": "https://openalex.org/S5407043013",
+    "display_name": "Journal of Industrial Engineering and Applied Science",
+    "issn_l": "3005-6071",
+    "issn": [
+     "3005-6071",
+     "3005-608X"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4405254196",
+    "host_organization_name": "Southern United Academy of Sciences Limited",
+    "host_organization_lineage": [
+     "https://openalex.org/I4405254196"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Industrial Engineering and Applied Science",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Because": [
+    0
+   ],
+   "chips": [
+    1
+   ],
+   "exhibit": [
+    2
+   ],
+   "large": [
+    3
+   ],
+   "differences": [
+    4
+   ],
+   "in": [
+    5,
+    91,
+    102
+   ],
+   "speed,": [
+    6
+   ],
+   "power": [
+    7
+   ],
+   "consumption,": [
+    8
+   ],
+   "and": [
+    9,
+    16,
+    62,
+    65,
+    75,
+    97,
+    106,
+    120
+   ],
+   "cost": [
+    10,
+    58
+   ],
+   "across": [
+    11
+   ],
+   "tasks,": [
+    12
+   ],
+   "performance,": [
+    13
+   ],
+   "energy": [
+    14
+   ],
+   "use,": [
+    15
+   ],
+   "time": [
+    17
+   ],
+   "often": [
+    18
+   ],
+   "involve": [
+    19
+   ],
+   "intricate": [
+    20
+   ],
+   "trade-offs": [
+    21
+   ],
+   "under": [
+    22
+   ],
+   "heterogeneous": [
+    23
+   ],
+   "workloads.": [
+    24
+   ],
+   "As": [
+    25
+   ],
+   "frontier": [
+    26
+   ],
+   "models": [
+    27
+   ],
+   "continue": [
+    28
+   ],
+   "to": [
+    29,
+    57,
+    89,
+    110,
+    127
+   ],
+   "scale,": [
+    30
+   ],
+   "compute": [
+    31,
+    87
+   ],
+   "is": [
+    32,
+    84
+   ],
+   "increasingly": [
+    33
+   ],
+   "becoming": [
+    34
+   ],
+   "a": [
+    35,
+    92
+   ],
+   "binding": [
+    36
+   ],
+   "constraint,": [
+    37
+   ],
+   "yet": [
+    38
+   ],
+   "the": [
+    39,
+    68,
+    103,
+    108,
+    128
+   ],
+   "economic": [
+    40
+   ],
+   "meaning": [
+    41
+   ],
+   "of": [
+    42,
+    46,
+    71,
+    95,
+    130
+   ],
+   "\u201cone": [
+    43
+   ],
+   "additional": [
+    44
+   ],
+   "unit": [
+    45
+   ],
+   "compute\u201d": [
+    47
+   ],
+   "remains": [
+    48
+   ],
+   "insufficiently": [
+    49
+   ],
+   "well": [
+    50
+   ],
+   "defined.": [
+    51
+   ],
+   "This": [
+    52
+   ],
+   "paper": [
+    53
+   ],
+   "links": [
+    54
+   ],
+   "chip": [
+    55
+   ],
+   "specialization": [
+    56
+   ],
+   "functions,": [
+    59
+   ],
+   "market": [
+    60
+   ],
+   "structure,": [
+    61
+   ],
+   "industrial": [
+    63,
+    112
+   ],
+   "policy,": [
+    64
+   ],
+   "explicitly": [
+    66
+   ],
+   "incorporates": [
+    67
+   ],
+   "system-level": [
+    69
+   ],
+   "division": [
+    70
+   ],
+   "labor": [
+    72
+   ],
+   "between": [
+    73
+   ],
+   "training": [
+    74
+   ],
+   "inference.": [
+    76
+   ],
+   "It": [
+    77
+   ],
+   "further": [
+    78
+   ],
+   "emphasizes": [
+    79
+   ],
+   "that": [
+    80
+   ],
+   "leading-edge": [
+    81
+   ],
+   "process": [
+    82
+   ],
+   "capacity": [
+    83
+   ],
+   "scarce,": [
+    85
+   ],
+   "so": [
+    86
+   ],
+   "tends": [
+    88
+   ],
+   "concentrate": [
+    90
+   ],
+   "small": [
+    93
+   ],
+   "number": [
+    94
+   ],
+   "firms": [
+    96
+   ],
+   "countries,": [
+    98
+   ],
+   "raising": [
+    99
+   ],
+   "entry": [
+    100
+   ],
+   "barriers": [
+    101
+   ],
+   "compute\u2013chip": [
+    104
+   ],
+   "ecosystem": [
+    105
+   ],
+   "strengthening": [
+    107
+   ],
+   "extent": [
+    109
+   ],
+   "which": [
+    111
+   ],
+   "policy": [
+    113
+   ],
+   "instruments": [
+    114
+   ],
+   "such": [
+    115
+   ],
+   "as": [
+    116
+   ],
+   "subsidies,": [
+    117
+   ],
+   "tax": [
+    118
+   ],
+   "incentives,": [
+    119
+   ],
+   "export": [
+    121
+   ],
+   "controls": [
+    122
+   ],
+   "can": [
+    123
+   ],
+   "generate": [
+    124
+   ],
+   "salient": [
+    125
+   ],
+   "shocks": [
+    126
+   ],
+   "supply": [
+    129
+   ],
+   "compute.": [
+    131
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7162796946",
+  "doi": "https://doi.org/10.48550/arxiv.2605.29359",
+  "title": "Does Distributed Training Undermine Compute Governance?",
+  "display_name": "Does Distributed Training Undermine Compute Governance?",
+  "publication_year": 2026,
+  "publication_date": "2026-05-28",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5137842624",
+     "display_name": "Robi Rahman",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Rahman, Robi",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2605.29359",
+   "doi": "https://doi.org/10.48550/arxiv.2605.29359",
+   "is_oa": true,
+   "landing_page_url": "https://arxiv.org/abs/2605.29359",
+   "pdf_url": "https://arxiv.org/pdf/2605.29359",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "Compute": [
+    0
+   ],
+   "governance": [
+    1
+   ],
+   "proposals": [
+    2
+   ],
+   "often": [
+    3
+   ],
+   "rely": [
+    4
+   ],
+   "on": [
+    5,
+    31
+   ],
+   "the": [
+    6,
+    60,
+    85
+   ],
+   "assumption": [
+    7
+   ],
+   "that": [
+    8,
+    58
+   ],
+   "frontier": [
+    9
+   ],
+   "AI": [
+    10
+   ],
+   "training": [
+    11,
+    22,
+    30,
+    80
+   ],
+   "requires": [
+    12
+   ],
+   "large,": [
+    13
+   ],
+   "detectable": [
+    14
+   ],
+   "computing": [
+    15
+   ],
+   "clusters.": [
+    16,
+    106
+   ],
+   "However,": [
+    17
+   ],
+   "recent": [
+    18
+   ],
+   "advances": [
+    19
+   ],
+   "in": [
+    20,
+    55
+   ],
+   "distributed": [
+    21,
+    32,
+    79
+   ],
+   "algorithms": [
+    23
+   ],
+   "could": [
+    24
+   ],
+   "allow": [
+    25
+   ],
+   "developers": [
+    26
+   ],
+   "to": [
+    27,
+    46,
+    74
+   ],
+   "conduct": [
+    28
+   ],
+   "frontier-scale": [
+    29
+   ],
+   "agglomerations": [
+    33
+   ],
+   "of": [
+    34,
+    87
+   ],
+   "hardware,": [
+    35
+   ],
+   "rather": [
+    36
+   ],
+   "than": [
+    37
+   ],
+   "needing": [
+    38
+   ],
+   "large": [
+    39
+   ],
+   "datacenter": [
+    40
+   ],
+   "facilities.": [
+    41
+   ],
+   "Developers": [
+    42
+   ],
+   "who": [
+    43
+   ],
+   "prefer": [
+    44
+   ],
+   "not": [
+    45
+   ],
+   "be": [
+    47,
+    72
+   ],
+   "constrained": [
+    48
+   ],
+   "by": [
+    49
+   ],
+   "regulations": [
+    50,
+    70
+   ],
+   "may": [
+    51
+   ],
+   "structure": [
+    52
+   ],
+   "their": [
+    53
+   ],
+   "hardware": [
+    54
+   ],
+   "a": [
+    56
+   ],
+   "manner": [
+    57
+   ],
+   "evades": [
+    59
+   ],
+   "registration": [
+    61
+   ],
+   "and": [
+    62,
+    76,
+    90,
+    100,
+    102
+   ],
+   "monitoring": [
+    63
+   ],
+   "requirements": [
+    64
+   ],
+   "associated": [
+    65
+   ],
+   "with": [
+    66
+   ],
+   "compute": [
+    67,
+    103
+   ],
+   "governance.": [
+    68
+   ],
+   "Therefore,": [
+    69
+   ],
+   "must": [
+    71
+   ],
+   "designed": [
+    73
+   ],
+   "detect": [
+    75
+   ],
+   "prevent": [
+    77
+   ],
+   "illicit": [
+    78
+   ],
+   "operations.": [
+    81
+   ],
+   "This": [
+    82
+   ],
+   "paper": [
+    83
+   ],
+   "evaluates": [
+    84
+   ],
+   "feasibility": [
+    86
+   ],
+   "such": [
+    88
+   ],
+   "evasion": [
+    89
+   ],
+   "outlines": [
+    91
+   ],
+   "recommended": [
+    92
+   ],
+   "countermeasures,": [
+    93
+   ],
+   "including": [
+    94
+   ],
+   "whistleblowing,": [
+    95
+   ],
+   "chip": [
+    96
+   ],
+   "tracking,": [
+    97
+   ],
+   "forensic": [
+    98
+   ],
+   "accounting,": [
+    99
+   ],
+   "memory": [
+    101
+   ],
+   "thresholds": [
+    104
+   ],
+   "for": [
+    105
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7128635815",
+  "doi": "https://doi.org/10.48550/arxiv.2602.09369",
+  "title": "Timing and Memory Telemetry on GPUs for AI Governance",
+  "display_name": "Timing and Memory Telemetry on GPUs for AI Governance",
+  "publication_year": 2026,
+  "publication_date": "2026-02-10",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5021442954",
+     "display_name": "Saleh Khalaj Monfared",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5369-5270",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5369-5270"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I107077323",
+      "display_name": "Worcester Polytechnic Institute",
+      "ror": "https://ror.org/05ejpqr48",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I107077323"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Monfared, Saleh K.",
+    "raw_affiliation_strings": [
+     "Worcester Polytechnic Institute USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Worcester Polytechnic Institute USA",
+      "institution_ids": [
+       "https://openalex.org/I107077323"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5017195195",
+     "display_name": "Fatemeh Ganji",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0151-1307",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0151-1307"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I107077323",
+      "display_name": "Worcester Polytechnic Institute",
+      "ror": "https://ror.org/05ejpqr48",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I107077323"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ganji, Fatemeh",
+    "raw_affiliation_strings": [
+     "Worcester Polytechnic Institute USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Worcester Polytechnic Institute USA",
+      "institution_ids": [
+       "https://openalex.org/I107077323"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5075494874",
+     "display_name": "Dan Holcomb",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24603500",
+      "display_name": "University of Massachusetts Amherst",
+      "ror": "https://ror.org/0072zz521",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24603500"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Holcomb, Dan",
+    "raw_affiliation_strings": [
+     "University of Massachusetts Amherst , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Massachusetts Amherst , USA",
+      "institution_ids": [
+       "https://openalex.org/I24603500"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5002624062",
+     "display_name": "Shahin Tajik",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3752-2358",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3752-2358"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I107077323",
+      "display_name": "Worcester Polytechnic Institute",
+      "ror": "https://ror.org/05ejpqr48",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I107077323"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tajik, Shahin",
+    "raw_affiliation_strings": [
+     "Worcester Polytechnic Institute USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Worcester Polytechnic Institute USA",
+      "institution_ids": [
+       "https://openalex.org/I107077323"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2602.09369",
+   "doi": "https://doi.org/10.48550/arxiv.2602.09369",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2602.09369",
+   "pdf_url": "https://arxiv.org/pdf/2602.09369",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "rapid": [
+    1
+   ],
+   "expansion": [
+    2
+   ],
+   "of": [
+    3,
+    75,
+    92,
+    176
+   ],
+   "GPU-accelerated": [
+    4
+   ],
+   "computing": [
+    5
+   ],
+   "has": [
+    6
+   ],
+   "enabled": [
+    7
+   ],
+   "major": [
+    8
+   ],
+   "advances": [
+    9
+   ],
+   "in": [
+    10
+   ],
+   "large-scale": [
+    11,
+    33
+   ],
+   "artificial": [
+    12
+   ],
+   "intelligence": [
+    13
+   ],
+   "(AI),": [
+    14
+   ],
+   "while": [
+    15
+   ],
+   "heightening": [
+    16
+   ],
+   "concerns": [
+    17
+   ],
+   "about": [
+    18
+   ],
+   "how": [
+    19
+   ],
+   "accelerators": [
+    20
+   ],
+   "are": [
+    21,
+    81
+   ],
+   "observed": [
+    22
+   ],
+   "or": [
+    23,
+    46,
+    62,
+    187
+   ],
+   "governed": [
+    24
+   ],
+   "once": [
+    25
+   ],
+   "deployed.": [
+    26
+   ],
+   "Governance": [
+    27
+   ],
+   "is": [
+    28,
+    36
+   ],
+   "essential": [
+    29
+   ],
+   "to": [
+    30,
+    95,
+    122,
+    136,
+    194,
+    230
+   ],
+   "ensure": [
+    31
+   ],
+   "that": [
+    32,
+    88,
+    101,
+    148,
+    158,
+    179,
+    204
+   ],
+   "compute": [
+    34,
+    104
+   ],
+   "infrastructure": [
+    35
+   ],
+   "not": [
+    37
+   ],
+   "silently": [
+    38
+   ],
+   "repurposed": [
+    39
+   ],
+   "for": [
+    40
+   ],
+   "training": [
+    41
+   ],
+   "models,": [
+    42
+   ],
+   "circumventing": [
+    43
+   ],
+   "usage": [
+    44
+   ],
+   "policies,": [
+    45
+   ],
+   "operating": [
+    47
+   ],
+   "outside": [
+    48
+   ],
+   "legal": [
+    49
+   ],
+   "oversight.": [
+    50
+   ],
+   "Because": [
+    51
+   ],
+   "current": [
+    52
+   ],
+   "GPUs": [
+    53,
+    94
+   ],
+   "expose": [
+    54,
+    123
+   ],
+   "limited": [
+    55
+   ],
+   "trusted": [
+    56,
+    184
+   ],
+   "telemetry": [
+    57,
+    219
+   ],
+   "and": [
+    58,
+    79,
+    98,
+    153,
+    173,
+    200,
+    207
+   ],
+   "can": [
+    59,
+    71,
+    220
+   ],
+   "be": [
+    60
+   ],
+   "modified": [
+    61
+   ],
+   "virtualized": [
+    63
+   ],
+   "by": [
+    64,
+    119,
+    225
+   ],
+   "adversaries,": [
+    65
+   ],
+   "we": [
+    66
+   ],
+   "explore": [
+    67
+   ],
+   "whether": [
+    68
+   ],
+   "compute-based": [
+    69,
+    218
+   ],
+   "measurements": [
+    70,
+    147
+   ],
+   "provide": [
+    72,
+    171
+   ],
+   "actionable": [
+    73
+   ],
+   "signals": [
+    74,
+    228
+   ],
+   "utilization": [
+    76,
+    212
+   ],
+   "when": [
+    77
+   ],
+   "host": [
+    78
+   ],
+   "device": [
+    80
+   ],
+   "untrusted.": [
+    82
+   ],
+   "We": [
+    83,
+    190
+   ],
+   "introduce": [
+    84
+   ],
+   "a": [
+    85,
+    114,
+    155
+   ],
+   "measurement": [
+    86
+   ],
+   "framework": [
+    87
+   ],
+   "leverages": [
+    89
+   ],
+   "architectural": [
+    90,
+    196,
+    227
+   ],
+   "characteristics": [
+    91
+   ],
+   "modern": [
+    93
+   ],
+   "generate": [
+    96
+   ],
+   "timing-": [
+    97
+   ],
+   "memory-based": [
+    99
+   ],
+   "observables": [
+    100
+   ],
+   "correlate": [
+    102
+   ],
+   "with": [
+    103
+   ],
+   "activity.": [
+    105
+   ],
+   "Our": [
+    106,
+    214
+   ],
+   "design": [
+    107
+   ],
+   "draws": [
+    108
+   ],
+   "on": [
+    109
+   ],
+   "four": [
+    110
+   ],
+   "complementary": [
+    111
+   ],
+   "primitives:": [
+    112
+   ],
+   "(1)": [
+    113
+   ],
+   "probabilistic,": [
+    115
+   ],
+   "workload-driven": [
+    116
+   ],
+   "mechanism": [
+    117
+   ],
+   "inspired": [
+    118
+   ],
+   "Proof-of-Work": [
+    120
+   ],
+   "(PoW)": [
+    121
+   ],
+   "parallel": [
+    124
+   ],
+   "effort,": [
+    125
+   ],
+   "(2)": [
+    126
+   ],
+   "sequential,": [
+    127
+   ],
+   "latency-sensitive": [
+    128
+   ],
+   "workloads": [
+    129
+   ],
+   "derived": [
+    130
+   ],
+   "via": [
+    131
+   ],
+   "Verifiable": [
+    132
+   ],
+   "Delay": [
+    133
+   ],
+   "Functions": [
+    134
+   ],
+   "(VDFs)": [
+    135
+   ],
+   "characterize": [
+    137
+   ],
+   "scalar": [
+    138
+   ],
+   "execution": [
+    139
+   ],
+   "pressure,": [
+    140,
+    199
+   ],
+   "(3)": [
+    141
+   ],
+   "General": [
+    142
+   ],
+   "Matrix": [
+    143
+   ],
+   "Multiplication": [
+    144
+   ],
+   "(GEMM)-based": [
+    145
+   ],
+   "tensor-core": [
+    146
+   ],
+   "reflect": [
+    149
+   ],
+   "dense": [
+    150
+   ],
+   "linear-algebra": [
+    151
+   ],
+   "throughput,": [
+    152
+   ],
+   "(4)": [
+    154
+   ],
+   "VRAM-residency": [
+    156
+   ],
+   "test": [
+    157
+   ],
+   "distinguishes": [
+    159
+   ],
+   "on-device": [
+    160
+   ],
+   "memory": [
+    161,
+    198
+   ],
+   "locality": [
+    162
+   ],
+   "from": [
+    163
+   ],
+   "off-chip": [
+    164
+   ],
+   "access": [
+    165
+   ],
+   "through": [
+    166
+   ],
+   "bandwidth-dependent": [
+    167
+   ],
+   "hashing.": [
+    168
+   ],
+   "These": [
+    169
+   ],
+   "primitives": [
+    170
+   ],
+   "statistical": [
+    172
+   ],
+   "behavioral": [
+    174
+   ],
+   "indicators": [
+    175
+   ],
+   "GPU": [
+    177,
+    232
+   ],
+   "engagement": [
+    178
+   ],
+   "remain": [
+    180
+   ],
+   "observable": [
+    181
+   ],
+   "even": [
+    182
+   ],
+   "without": [
+    183
+   ],
+   "firmware,": [
+    185
+   ],
+   "enclaves,": [
+    186
+   ],
+   "vendor-controlled": [
+    188
+   ],
+   "counters.": [
+    189
+   ],
+   "evaluate": [
+    191
+   ],
+   "their": [
+    192
+   ],
+   "responses": [
+    193
+   ],
+   "contention,": [
+    195
+   ],
+   "alignment,": [
+    197
+   ],
+   "power": [
+    201
+   ],
+   "overhead,": [
+    202
+   ],
+   "showing": [
+    203
+   ],
+   "timing": [
+    205
+   ],
+   "shifts": [
+    206
+   ],
+   "residency": [
+    208
+   ],
+   "latencies": [
+    209
+   ],
+   "reveal": [
+    210
+   ],
+   "meaningful": [
+    211
+   ],
+   "patterns.": [
+    213
+   ],
+   "results": [
+    215
+   ],
+   "illustrate": [
+    216
+   ],
+   "why": [
+    217
+   ],
+   "complement": [
+    221
+   ],
+   "future": [
+    222
+   ],
+   "accountability": [
+    223
+   ],
+   "mechanisms": [
+    224
+   ],
+   "exposing": [
+    226
+   ],
+   "relevant": [
+    229
+   ],
+   "post-deployment": [
+    231
+   ],
+   "governance.": [
+    233
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4414989867",
+  "doi": "https://doi.org/10.48550/arxiv.2506.20530",
+  "title": "Toward a Global Regime for Compute Governance: Building the Pause Button",
+  "display_name": "Toward a Global Regime for Compute Governance: Building the Pause Button",
+  "publication_year": 2025,
+  "publication_date": "2025-06-25",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5119918666",
+     "display_name": "Ananthi Al Ramiah",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ramiah, Ananthi Al",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5052695225",
+     "display_name": "Raymond Koopmanschap",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Koopmanschap, Raymond",
+    "raw_affiliation_strings": [
+     "Think Safe AI"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Think Safe AI",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5119918668",
+     "display_name": "Josh Thorsteinson",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Thorsteinson, Josh",
+    "raw_affiliation_strings": [
+     "Think Safe AI"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Think Safe AI",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Khan, Sadruddin",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Khan, Sadruddin",
+    "raw_affiliation_strings": [
+     "Think Safe AI"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Think Safe AI",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Zhou, Jim",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhou, Jim",
+    "raw_affiliation_strings": [
+     "Think Safe AI"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Think Safe AI",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5119918669",
+     "display_name": "Shafira Noh",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Noh, Shafira",
+    "raw_affiliation_strings": [
+     "Think Safe AI"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Think Safe AI",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5119918670",
+     "display_name": "Joep Meindertsma",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Meindertsma, Joep",
+    "raw_affiliation_strings": [
+     "Think Safe AI"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Think Safe AI",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5119918671",
+     "display_name": "Farhan Shafiq",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shafiq, Farhan",
+    "raw_affiliation_strings": [
+     "Think Safe AI"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Think Safe AI",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2506.20530",
+   "doi": "https://doi.org/10.48550/arxiv.2506.20530",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2506.20530",
+   "pdf_url": "https://arxiv.org/pdf/2506.20530",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "As": [
+    0
+   ],
+   "AI": [
+    1,
+    47,
+    137
+   ],
+   "capabilities": [
+    2
+   ],
+   "rapidly": [
+    3
+   ],
+   "advance,": [
+    4
+   ],
+   "the": [
+    5,
+    17,
+    110,
+    132,
+    178,
+    187
+   ],
+   "risk": [
+    6
+   ],
+   "of": [
+    7,
+    135
+   ],
+   "catastrophic": [
+    8
+   ],
+   "harm": [
+    9
+   ],
+   "from": [
+    10,
+    49,
+    140,
+    143
+   ],
+   "large-scale": [
+    11
+   ],
+   "training": [
+    12
+   ],
+   "runs": [
+    13
+   ],
+   "is": [
+    14,
+    88,
+    184
+   ],
+   "growing.": [
+    15
+   ],
+   "Yet": [
+    16
+   ],
+   "compute": [
+    18,
+    111,
+    153
+   ],
+   "infrastructure": [
+    19
+   ],
+   "that": [
+    20,
+    171,
+    177
+   ],
+   "enables": [
+    21
+   ],
+   "such": [
+    22
+   ],
+   "development": [
+    23
+   ],
+   "remains": [
+    24
+   ],
+   "largely": [
+    25
+   ],
+   "unregulated.": [
+    26
+   ],
+   "This": [
+    27
+   ],
+   "paper": [
+    28
+   ],
+   "proposes": [
+    29
+   ],
+   "a": [
+    30,
+    34,
+    39,
+    74,
+    157
+   ],
+   "concrete": [
+    31
+   ],
+   "framework": [
+    32,
+    77
+   ],
+   "for": [
+    33,
+    160,
+    189
+   ],
+   "global": [
+    35,
+    161
+   ],
+   "\"Compute": [
+    36
+   ],
+   "Pause": [
+    37
+   ],
+   "Button\":": [
+    38
+   ],
+   "governance": [
+    40
+   ],
+   "system": [
+    41
+   ],
+   "designed": [
+    42
+   ],
+   "to": [
+    43,
+    55,
+    78,
+    146,
+    180
+   ],
+   "prevent": [
+    44
+   ],
+   "dangerously": [
+    45
+   ],
+   "powerful": [
+    46
+   ],
+   "systems": [
+    48
+   ],
+   "being": [
+    50
+   ],
+   "trained": [
+    51
+   ],
+   "by": [
+    52
+   ],
+   "restricting": [
+    53
+   ],
+   "access": [
+    54
+   ],
+   "computational": [
+    56
+   ],
+   "resources.": [
+    57
+   ],
+   "We": [
+    58
+   ],
+   "identify": [
+    59
+   ],
+   "three": [
+    60
+   ],
+   "key": [
+    61
+   ],
+   "intervention": [
+    62,
+    191
+   ],
+   "points": [
+    63
+   ],
+   "--": [
+    64,
+    69
+   ],
+   "technical,": [
+    65
+   ],
+   "traceability,": [
+    66
+   ],
+   "and": [
+    67,
+    70,
+    86,
+    99,
+    107,
+    123,
+    165,
+    176
+   ],
+   "regulatory": [
+    68
+   ],
+   "organize": [
+    71
+   ],
+   "them": [
+    72
+   ],
+   "within": [
+    73
+   ],
+   "Governance--Enforcement--Verification": [
+    75
+   ],
+   "(GEV)": [
+    76
+   ],
+   "ensure": [
+    79
+   ],
+   "rules": [
+    80
+   ],
+   "are": [
+    81,
+    84
+   ],
+   "clear,": [
+    82
+   ],
+   "violations": [
+    83
+   ],
+   "detectable,": [
+    85
+   ],
+   "compliance": [
+    87
+   ],
+   "independently": [
+    89
+   ],
+   "verifiable.": [
+    90
+   ],
+   "Technical": [
+    91
+   ],
+   "mechanisms": [
+    92,
+    115,
+    173
+   ],
+   "include": [
+    93
+   ],
+   "tamper-proof": [
+    94
+   ],
+   "FLOP": [
+    95
+   ],
+   "caps,": [
+    96,
+    122
+   ],
+   "model": [
+    97
+   ],
+   "locking,": [
+    98
+   ],
+   "offline": [
+    100
+   ],
+   "licensing.": [
+    101
+   ],
+   "Traceability": [
+    102
+   ],
+   "tools": [
+    103
+   ],
+   "track": [
+    104
+   ],
+   "chips,": [
+    105
+   ],
+   "components,": [
+    106
+   ],
+   "users": [
+    108
+   ],
+   "across": [
+    109
+   ],
+   "supply": [
+    112
+   ],
+   "chain.": [
+    113
+   ],
+   "Regulatory": [
+    114
+   ],
+   "establish": [
+    116
+   ],
+   "constraints": [
+    117
+   ],
+   "through": [
+    118
+   ],
+   "export": [
+    119
+   ],
+   "controls,": [
+    120
+   ],
+   "production": [
+    121
+   ],
+   "licensing": [
+    124
+   ],
+   "schemes.": [
+    125
+   ],
+   "Unlike": [
+    126
+   ],
+   "post-deployment": [
+    127
+   ],
+   "oversight,": [
+    128
+   ],
+   "this": [
+    129,
+    182
+   ],
+   "approach": [
+    130
+   ],
+   "targets": [
+    131
+   ],
+   "material": [
+    133
+   ],
+   "foundations": [
+    134
+   ],
+   "advanced": [
+    136
+   ],
+   "development.": [
+    138
+   ],
+   "Drawing": [
+    139
+   ],
+   "analogues": [
+    141
+   ],
+   "ranging": [
+    142
+   ],
+   "nuclear": [
+    144
+   ],
+   "non-proliferation": [
+    145
+   ],
+   "pandemic-era": [
+    147
+   ],
+   "vaccine": [
+    148
+   ],
+   "coordination,": [
+    149
+   ],
+   "we": [
+    150,
+    169
+   ],
+   "demonstrate": [
+    151
+   ],
+   "how": [
+    152
+   ],
+   "can": [
+    154
+   ],
+   "serve": [
+    155
+   ],
+   "as": [
+    156
+   ],
+   "practical": [
+    158
+   ],
+   "lever": [
+    159
+   ],
+   "cooperation.": [
+    162
+   ],
+   "While": [
+    163
+   ],
+   "technical": [
+    164
+   ],
+   "political": [
+    166
+   ],
+   "challenges": [
+    167
+   ],
+   "remain,": [
+    168
+   ],
+   "argue": [
+    170
+   ],
+   "credible": [
+    172
+   ],
+   "already": [
+    174
+   ],
+   "exist,": [
+    175
+   ],
+   "time": [
+    179
+   ],
+   "build": [
+    181
+   ],
+   "architecture": [
+    183
+   ],
+   "now,": [
+    185
+   ],
+   "before": [
+    186
+   ],
+   "window": [
+    188
+   ],
+   "effective": [
+    190
+   ],
+   "closes.": [
+    192
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7218076995",
+  "doi": null,
+  "title": "Optimizing DFT Test Coverage for AI Accelerators and Compute Chips",
+  "display_name": "Optimizing DFT Test Coverage for AI Accelerators and Compute Chips",
+  "publication_year": 2025,
+  "publication_date": "2025-02-13",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5126279543",
+     "display_name": "Vikas Nagaraj",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Vikas Nagaraj",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:ojs2.esrgroups.org:article/9204",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://journal.esrgroups.org/jes/article/view/9204",
+   "pdf_url": "https://journal.esrgroups.org/jes/article/download/9204/6079",
+   "source": {
+    "id": "https://openalex.org/S5406946370",
+    "display_name": "Journal of Electrical Systems",
+    "issn_l": "1112-5209",
+    "issn": [
+     "1112-5209"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-3"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "1112-5209",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "number": [
+    1
+   ],
+   "of": [
+    2,
+    33,
+    47,
+    56,
+    122,
+    151,
+    204,
+    219
+   ],
+   "transistors,": [
+    3
+   ],
+   "heterogeneous": [
+    4,
+    179
+   ],
+   "cores,": [
+    5
+   ],
+   "and": [
+    6,
+    13,
+    22,
+    30,
+    49,
+    61,
+    78,
+    96,
+    114,
+    117,
+    147,
+    156,
+    161,
+    181,
+    192,
+    194,
+    216
+   ],
+   "chiplet-based": [
+    7
+   ],
+   "integrations": [
+    8
+   ],
+   "packed": [
+    9
+   ],
+   "into": [
+    10,
+    101
+   ],
+   "AI": [
+    11,
+    82,
+    221
+   ],
+   "accelerators": [
+    12
+   ],
+   "compute": [
+    14
+   ],
+   "chips": [
+    15
+   ],
+   "at": [
+    16,
+    164
+   ],
+   "advanced": [
+    17
+   ],
+   "nodes": [
+    18
+   ],
+   "has": [
+    19
+   ],
+   "steep": [
+    20
+   ],
+   "test": [
+    21,
+    157
+   ],
+   "reliability": [
+    23
+   ],
+   "requirements.": [
+    24
+   ],
+   "This": [
+    25,
+    207
+   ],
+   "paper": [
+    26
+   ],
+   "provides": [
+    27
+   ],
+   "a": [
+    28,
+    210
+   ],
+   "practical": [
+    29,
+    211
+   ],
+   "straightforward": [
+    31
+   ],
+   "design": [
+    32
+   ],
+   "Design": [
+    34
+   ],
+   "for": [
+    35,
+    130,
+    178,
+    213
+   ],
+   "Test": [
+    36
+   ],
+   "(DFT)": [
+    37
+   ],
+   "coverage": [
+    38,
+    132,
+    145
+   ],
+   "optimisation": [
+    39
+   ],
+   "when": [
+    40
+   ],
+   "available": [
+    41
+   ],
+   "resources": [
+    42
+   ],
+   "are": [
+    43,
+    99,
+    167
+   ],
+   "limited": [
+    44
+   ],
+   "in": [
+    45,
+    153,
+    159
+   ],
+   "terms": [
+    46
+   ],
+   "cost": [
+    48
+   ],
+   "time.": [
+    50
+   ],
+   "It": [
+    51,
+    66
+   ],
+   "begins": [
+    52
+   ],
+   "with": [
+    53,
+    106
+   ],
+   "the": [
+    54,
+    123,
+    127,
+    154,
+    170
+   ],
+   "principles": [
+    55
+   ],
+   "scan,": [
+    57
+   ],
+   "traditional": [
+    58
+   ],
+   "fault": [
+    59,
+    136
+   ],
+   "models,": [
+    60
+   ],
+   "access": [
+    62,
+    173
+   ],
+   "standards": [
+    63
+   ],
+   "(IEEE": [
+    64
+   ],
+   "1149.1/1500/1687).": [
+    65
+   ],
+   "proceeds": [
+    67
+   ],
+   "to": [
+    68,
+    188,
+    209
+   ],
+   "current": [
+    69
+   ],
+   "developments,": [
+    70
+   ],
+   "including": [
+    71
+   ],
+   "hierarchical": [
+    72,
+    140
+   ],
+   "DFT,": [
+    73
+   ],
+   "pattern": [
+    74,
+    196
+   ],
+   "compression,": [
+    75
+   ],
+   "cell-sensitive": [
+    76
+   ],
+   "faults,": [
+    77
+   ],
+   "power/thermal-sensitive": [
+    79
+   ],
+   "testing.": [
+    80
+   ],
+   "Specific": [
+    81
+   ],
+   "silicon": [
+    83
+   ],
+   "issues,": [
+    84
+   ],
+   "such": [
+    85
+   ],
+   "as": [
+    86
+   ],
+   "massive": [
+    87
+   ],
+   "parallel": [
+    88
+   ],
+   "operation,": [
+    89
+   ],
+   "large": [
+    90
+   ],
+   "memory": [
+    91
+   ],
+   "hierarchies,": [
+    92
+   ],
+   "multiple": [
+    93
+   ],
+   "clock/power": [
+    94
+   ],
+   "domains,": [
+    95
+   ],
+   "3D": [
+    97
+   ],
+   "packaging,": [
+    98
+   ],
+   "converted": [
+    100
+   ],
+   "actual": [
+    102
+   ],
+   "techniques:": [
+    103
+   ],
+   "full/partial": [
+    104
+   ],
+   "scan": [
+    105,
+    111
+   ],
+   "at-speed": [
+    107
+   ],
+   "capture,": [
+    108
+   ],
+   "MBIST/LBIST,": [
+    109
+   ],
+   "boundary": [
+    110
+   ],
+   "reuse,": [
+    112
+   ],
+   "TSV": [
+    113
+   ],
+   "micro-bump": [
+    115
+   ],
+   "testing,": [
+    116
+   ],
+   "stress-controlled": [
+    118
+   ],
+   "scheduling.": [
+    119
+   ],
+   "An": [
+    120
+   ],
+   "overview": [
+    121
+   ],
+   "key": [
+    124
+   ],
+   "steps": [
+    125
+   ],
+   "includes": [
+    126
+   ],
+   "initial": [
+    128
+   ],
+   "plans": [
+    129
+   ],
+   "RTL/floorplan,": [
+    131
+   ],
+   "target": [
+    133
+   ],
+   "(Example.": [
+    134
+   ],
+   "DPPM),": [
+    135
+   ],
+   "model,": [
+    137
+   ],
+   "ML-assisted": [
+    138
+   ],
+   "ATPG,": [
+    139
+   ],
+   "IP": [
+    141
+   ],
+   "wrappers,": [
+    142
+   ],
+   "chiplet/3D": [
+    143
+   ],
+   "integration,": [
+    144
+   ],
+   "grading,": [
+    146
+   ],
+   "production": [
+    148
+   ],
+   "correlation.": [
+    149
+   ],
+   "Cases": [
+    150
+   ],
+   "improvements": [
+    152
+   ],
+   "yield": [
+    155
+   ],
+   "time": [
+    158
+   ],
+   "accelerator": [
+    160
+   ],
+   "chiplet": [
+    162
+   ],
+   "processors": [
+    163
+   ],
+   "high": [
+    165
+   ],
+   "volume": [
+    166
+   ],
+   "seen.": [
+    168
+   ],
+   "In": [
+    169
+   ],
+   "future,": [
+    171
+   ],
+   "multi-stage": [
+    172
+   ],
+   "networks": [
+    174
+   ],
+   "will": [
+    175,
+    186,
+    198
+   ],
+   "be": [
+    176
+   ],
+   "necessary": [
+    177
+   ],
+   "integration": [
+    180
+   ],
+   "wafer-to-wafer": [
+    182
+   ],
+   "stacking.": [
+    183
+   ],
+   "In-field/online": [
+    184
+   ],
+   "DFT": [
+    185
+   ],
+   "transition": [
+    187
+   ],
+   "continuous": [
+    189
+   ],
+   "health": [
+    190
+   ],
+   "monitoring": [
+    191
+   ],
+   "self-repair,": [
+    193
+   ],
+   "adaptive": [
+    195
+   ],
+   "generation": [
+    197
+   ],
+   "become": [
+    199
+   ],
+   "possible": [
+    200
+   ],
+   "through": [
+    201
+   ],
+   "AI-based": [
+    202
+   ],
+   "automation": [
+    203
+   ],
+   "defect": [
+    205
+   ],
+   "analytics.": [
+    206
+   ],
+   "leads": [
+    208
+   ],
+   "roadmap": [
+    212
+   ],
+   "high-yield,": [
+    214
+   ],
+   "reliable,": [
+    215
+   ],
+   "cost-effective": [
+    217
+   ],
+   "testing": [
+    218
+   ],
+   "next-generation": [
+    220
+   ],
+   "computing.": [
+    222
+   ]
+  }
+ }
+]

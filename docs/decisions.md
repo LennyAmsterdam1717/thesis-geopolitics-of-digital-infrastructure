@@ -25,3 +25,11 @@ Append new entries at the bottom; do not overwrite earlier ones.
 - **Exclusion codes (ordered):** E1 year → E2 publication type → E3 language → E4 hardware engineering → E5 multi-agent without coordination → E6 out of scope → E9 other. Year comes first because it is objective; language is a code (not just a flag) because Frank's rule excludes non-English papers.
 - **Config:** `screening_config.json`; Sonnet 5.5 for A, B, adjudicator and QC; batches of up to 50 records (larger than last time, to stay under the 20-call limit); seeds = Fabian's six papers with DOIs (the FEPS report has no DOI → background).
 - **No human calibration pilot:** Frank chose this because of the 2 Dec deadline. If the pilot gate blocks the run, the sr-screener `--pilot-override` is used with a recorded reason, and the methods draft discloses it.
+
+## 2026-11-26 – Search rounds 1–5 done; review form; seeds via other methods
+
+- **Review form (ARS review-form note):** not asked again. Frank's brief says to copy the process-mining set-up, where he chose an integrative review (lit-review mode, scoping purpose). ARS has no scoping-review mode, so PRISMA-ScR is not followed; PRISMA 2020 counts are still logged.
+- **Search sources:** OpenAlex API and arXiv API as the main engines (reproducible, with raw JSON saved), Crossref for missing abstracts, 4 extended web searches as a coverage check. Semantic Scholar returned HTTP 429 and was not used. Top-N per query (OpenAlex 10, arXiv 8) and the engine year filters were fixed before any record was read, to keep the screening set within Frank's reviewer-call budget.
+- **Seeds:** 3 of the 6 DOI seeds were not returned by the searches → added via PRISMA "other methods" and screened like the others (search gap, logged in the search log).
+- **Result:** 435 records identified → 29 duplicates → **406 unique records** (23 without abstract).
+- **Grey literature seen in web search** (CSIS, Bruegel, CNAS and others) is not screened; the relevant reports go to `literature/background.md` after a URL check.

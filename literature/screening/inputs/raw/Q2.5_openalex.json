@@ -1,0 +1,5091 @@
+[
+ {
+  "id": "https://openalex.org/W4413738452",
+  "doi": "https://doi.org/10.71404/2409-6415.137.21",
+  "title": "Technological Sovereignty as a Prerequisite for Strategic Autonomy of the State",
+  "display_name": "Technological Sovereignty as a Prerequisite for Strategic Autonomy of the State",
+  "publication_year": 2025,
+  "publication_date": "2025-08-25",
+  "type": "article",
+  "language": "uk",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5011902263",
+     "display_name": "Anatoly Revenko",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-5715-7375",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-5715-7375"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210159887",
+      "display_name": "Yaroslav Mudryi National Law University",
+      "ror": "https://ror.org/05grw1m33",
+      "country_code": "UA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210159887"
+      ]
+     }
+    ],
+    "countries": [
+     "UA"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "A. Revenko",
+    "raw_affiliation_strings": [
+     "PhD Student ,",
+     "the European Union Law Department , Yaroslav Mudryi National Law University ( 77 Hryhoriia Skovorody Street , 61024 Kharkiv"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0003-5715-7375",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "PhD Student ,",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "the European Union Law Department , Yaroslav Mudryi National Law University ( 77 Hryhoriia Skovorody Street , 61024 Kharkiv",
+      "institution_ids": [
+       "https://openalex.org/I4210159887"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.71404/2409-6415.137.21",
+   "doi": "https://doi.org/10.71404/2409-6415.137.21",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.71404/2409-6415.137.21",
+   "pdf_url": "https://doi.org/10.71404/2409-6415.137.21",
+   "source": {
+    "id": "https://openalex.org/S5406997683",
+    "display_name": "\u0416\u0443\u0440\u043d\u0430\u043b \u0441\u0445\u0456\u0434\u043d\u043e\u0454\u0432\u0440\u043e\u043f\u0435\u0439\u0441\u044c\u043a\u043e\u0433\u043e \u043f\u0440\u0430\u0432\u0430",
+    "issn_l": "2409-6415",
+    "issn": [
+     "2409-6415"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "\u0416\u0443\u0440\u043d\u0430\u043b \u0441\u0445\u0456\u0434\u043d\u043e\u0454\u0432\u0440\u043e\u043f\u0435\u0439\u0441\u044c\u043a\u043e\u0433\u043e \u043f\u0440\u0430\u0432\u0430",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "EU,": [
+    0
+   ],
+   "NATO,": [
+    1
+   ],
+   "and": [
+    2,
+    7,
+    17,
+    23,
+    35
+   ],
+   "other": [
+    3
+   ],
+   "technologically": [
+    4
+   ],
+   "advanced": [
+    5
+   ],
+   "countries;": [
+    6
+   ],
+   "increasing": [
+    8
+   ],
+   "cyber": [
+    9,
+    24
+   ],
+   "resilience": [
+    10
+   ],
+   "through": [
+    11
+   ],
+   "the": [
+    12,
+    18,
+    30,
+    39,
+    42,
+    66
+   ],
+   "integration": [
+    13,
+    64
+   ],
+   "of": [
+    14,
+    20,
+    32,
+    41,
+    46,
+    56
+   ],
+   "NATO": [
+    15
+   ],
+   "standards": [
+    16
+   ],
+   "creation": [
+    19
+   ],
+   "national": [
+    21,
+    33
+   ],
+   "response": [
+    22
+   ],
+   "intelligence": [
+    25
+   ],
+   "protocols.Technological": [
+    26
+   ],
+   "sovereignty": [
+    27
+   ],
+   "is": [
+    28,
+    51
+   ],
+   "considered": [
+    29
+   ],
+   "foundation": [
+    31
+   ],
+   "security": [
+    34
+   ],
+   "a": [
+    36,
+    54,
+    60
+   ],
+   "prerequisite": [
+    37
+   ],
+   "for": [
+    38
+   ],
+   "survival": [
+    40
+   ],
+   "state": [
+    43
+   ],
+   "in": [
+    44
+   ],
+   "conditions": [
+    45
+   ],
+   "hybrid": [
+    47
+   ],
+   "warfare.For": [
+    48
+   ],
+   "Ukraine,": [
+    49
+   ],
+   "this": [
+    50
+   ],
+   "not": [
+    52
+   ],
+   "only": [
+    53
+   ],
+   "matter": [
+    55
+   ],
+   "defense,": [
+    57
+   ],
+   "but": [
+    58
+   ],
+   "also": [
+    59
+   ],
+   "strategic": [
+    61
+   ],
+   "step": [
+    62
+   ],
+   "toward": [
+    63
+   ],
+   "into": [
+    65
+   ],
+   "European": [
+    67
+   ],
+   "digital": [
+    68
+   ],
+   "space.": [
+    69
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4387972264",
+  "doi": "https://doi.org/10.1177/17816858231204745",
+  "title": "Technological sovereignty? Delivering a complete European digital single market",
+  "display_name": "Technological sovereignty? Delivering a complete European digital single market",
+  "publication_year": 2023,
+  "publication_date": "2023-10-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5001485140",
+     "display_name": "Dimitar Lilkov",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Dimitar Lilkov",
+    "raw_affiliation_strings": [
+     "Wilfried Martens Centre for European Studies, Brussels, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Wilfried Martens Centre for European Studies, Brussels, Belgium",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1177/17816858231204745",
+   "doi": "https://doi.org/10.1177/17816858231204745",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1177/17816858231204745",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S65959453",
+    "display_name": "European View",
+    "issn_l": "1781-6858",
+    "issn": [
+     "1781-6858",
+     "1865-5831"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [
+     "anvur-scientific",
+     "norway-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320017",
+    "host_organization_name": "SAGE Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320017"
+    ],
+    "host_organization_lineage_names": [
+     "SAGE Publishing"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "European View",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    57,
+    111
+   ],
+   "EU": [
+    1,
+    25,
+    112
+   ],
+   "does": [
+    2
+   ],
+   "not": [
+    3
+   ],
+   "suffer": [
+    4
+   ],
+   "from": [
+    5
+   ],
+   "a": [
+    6,
+    27,
+    70,
+    106,
+    142,
+    152
+   ],
+   "lack": [
+    7
+   ],
+   "of": [
+    8,
+    46,
+    82,
+    98,
+    154,
+    165
+   ],
+   "ambition": [
+    9
+   ],
+   "on": [
+    10,
+    30,
+    66
+   ],
+   "digital": [
+    11,
+    37,
+    85,
+    138,
+    161
+   ],
+   "policy.": [
+    12
+   ],
+   "From": [
+    13
+   ],
+   "\u2018strategic": [
+    14
+   ],
+   "autonomy\u2019": [
+    15
+   ],
+   "to": [
+    16,
+    22,
+    41,
+    44,
+    61,
+    78,
+    93,
+    105,
+    133,
+    135
+   ],
+   "\u2018technological": [
+    17
+   ],
+   "sovereignty\u2019,": [
+    18
+   ],
+   "European": [
+    19,
+    36,
+    59,
+    84,
+    88,
+    108,
+    160,
+    171
+   ],
+   "leaders": [
+    20
+   ],
+   "like": [
+    21
+   ],
+   "portray": [
+    23
+   ],
+   "the": [
+    24,
+    35,
+    47,
+    63,
+    80,
+    83,
+    137,
+    159,
+    166
+   ],
+   "as": [
+    26,
+    163
+   ],
+   "geopolitical": [
+    28
+   ],
+   "heavyweight": [
+    29
+   ],
+   "digital.": [
+    31
+   ],
+   "In": [
+    32
+   ],
+   "practice,": [
+    33
+   ],
+   "however,": [
+    34
+   ],
+   "single": [
+    38,
+    139
+   ],
+   "market": [
+    39,
+    140
+   ],
+   "continues": [
+    40
+   ],
+   "be": [
+    42
+   ],
+   "exposed": [
+    43
+   ],
+   "many": [
+    45
+   ],
+   "fundamental": [
+    48
+   ],
+   "challenges": [
+    49
+   ],
+   "that": [
+    50
+   ],
+   "have": [
+    51
+   ],
+   "plagued": [
+    52
+   ],
+   "it": [
+    53
+   ],
+   "since": [
+    54
+   ],
+   "its": [
+    55
+   ],
+   "inception.": [
+    56
+   ],
+   "ongoing": [
+    58
+   ],
+   "effort": [
+    60
+   ],
+   "draft": [
+    62
+   ],
+   "global": [
+    64,
+    146,
+    176
+   ],
+   "rulebook": [
+    65
+   ],
+   "tech": [
+    67,
+    89,
+    143
+   ],
+   "regulation": [
+    68
+   ],
+   "remains": [
+    69
+   ],
+   "laudable": [
+    71
+   ],
+   "endeavour,": [
+    72
+   ],
+   "but": [
+    73
+   ],
+   "this": [
+    74
+   ],
+   "has": [
+    75
+   ],
+   "contributed": [
+    76
+   ],
+   "little": [
+    77
+   ],
+   "boosting": [
+    79
+   ],
+   "competitiveness": [
+    81
+   ],
+   "sector.": [
+    86
+   ],
+   "Many": [
+    87
+   ],
+   "companies": [
+    90
+   ],
+   "still": [
+    91
+   ],
+   "struggle": [
+    92
+   ],
+   "offer": [
+    94
+   ],
+   "their": [
+    95,
+    103
+   ],
+   "services": [
+    96
+   ],
+   "outside": [
+    97
+   ],
+   "national": [
+    99
+   ],
+   "borders": [
+    100
+   ],
+   "and": [
+    101,
+    122,
+    174
+   ],
+   "expand": [
+    102
+   ],
+   "reach": [
+    104
+   ],
+   "genuinely": [
+    107
+   ],
+   "customer": [
+    109
+   ],
+   "base.": [
+    110
+   ],
+   "must": [
+    113
+   ],
+   "tackle": [
+    114
+   ],
+   "inconsistent": [
+    115
+   ],
+   "regulations,": [
+    116
+   ],
+   "close": [
+    117
+   ],
+   "infrastructure": [
+    118
+   ],
+   "gaps,": [
+    119
+   ],
+   "promote": [
+    120
+   ],
+   "investment,": [
+    121
+   ],
+   "facilitate": [
+    123
+   ],
+   "secure,": [
+    124
+   ],
+   "yet": [
+    125
+   ],
+   "speedy": [
+    126
+   ],
+   "data": [
+    127
+   ],
+   "flows.": [
+    128
+   ],
+   "These": [
+    129
+   ],
+   "issues": [
+    130
+   ],
+   "are": [
+    131
+   ],
+   "integral": [
+    132
+   ],
+   "helping": [
+    134
+   ],
+   "turn": [
+    136
+   ],
+   "into": [
+    141
+   ],
+   "hub": [
+    144
+   ],
+   "for": [
+    145,
+    157,
+    169
+   ],
+   "business.": [
+    147
+   ],
+   "This": [
+    148
+   ],
+   "article": [
+    149
+   ],
+   "puts": [
+    150
+   ],
+   "forward": [
+    151
+   ],
+   "number": [
+    153
+   ],
+   "policy": [
+    155
+   ],
+   "proposals": [
+    156
+   ],
+   "upgrading": [
+    158
+   ],
+   "agenda": [
+    162
+   ],
+   "one": [
+    164
+   ],
+   "main": [
+    167
+   ],
+   "conduits": [
+    168
+   ],
+   "ensuring": [
+    170
+   ],
+   "economic": [
+    172
+   ],
+   "growth": [
+    173
+   ],
+   "improved": [
+    175
+   ],
+   "standing.": [
+    177
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4322744791",
+  "doi": "https://doi.org/10.1111/jcms.13462",
+  "title": "In Search of Digital Sovereignty and Strategic Autonomy: Normative Power Europe to the Test of Its Geopolitical Ambitions",
+  "display_name": "In Search of Digital Sovereignty and Strategic Autonomy: Normative Power Europe to the Test of Its Geopolitical Ambitions",
+  "publication_year": 2023,
+  "publication_date": "2023-02-28",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5059361701",
+     "display_name": "Dennis Broeders",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8827-2814",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8827-2814"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121797337",
+      "display_name": "Leiden University",
+      "ror": "https://ror.org/027bh9e22",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Dennis Broeders",
+    "raw_affiliation_strings": [
+     "Institute of Security and Global Affairs (ISGA), Leiden University, The Hague"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-8827-2814",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Security and Global Affairs (ISGA), Leiden University, The Hague",
+      "institution_ids": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5044312875",
+     "display_name": "F\u00e1bio Cristiano",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0951-9648",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0951-9648",
+      "https://orcid.org/0009-0009-5769-1133"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I193662353",
+      "display_name": "Utrecht University",
+      "ror": "https://ror.org/04pp8hn57",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I193662353"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fabio Cristiano",
+    "raw_affiliation_strings": [
+     "Department of History and Art History, Utrecht University, Utrecht"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0951-9648",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of History and Art History, Utrecht University, Utrecht",
+      "institution_ids": [
+       "https://openalex.org/I193662353"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5108757606",
+     "display_name": "Monica Kaminska",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6729-5235",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6729-5235"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121797337",
+      "display_name": "Leiden University",
+      "ror": "https://ror.org/027bh9e22",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Monica Kaminska",
+    "raw_affiliation_strings": [
+     "Institute of Security and Global Affairs (ISGA), Leiden University, The Hague"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-6729-5235",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Security and Global Affairs (ISGA), Leiden University, The Hague",
+      "institution_ids": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1111/jcms.13462",
+   "doi": "https://doi.org/10.1111/jcms.13462",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1111/jcms.13462",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S122406424",
+    "display_name": "JCMS Journal of Common Market Studies",
+    "issn_l": "0021-9886",
+    "issn": [
+     "0021-9886",
+     "1468-5965"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-b",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "JCMS: Journal of Common Market Studies",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "article": [
+    1,
+    61
+   ],
+   "analyses": [
+    2
+   ],
+   "the": [
+    3,
+    38,
+    41,
+    64,
+    67,
+    84,
+    87,
+    94,
+    107,
+    139
+   ],
+   "recent": [
+    4
+   ],
+   "use": [
+    5,
+    96
+   ],
+   "of": [
+    6,
+    11,
+    24,
+    66,
+    69,
+    86,
+    97,
+    109
+   ],
+   "European": [
+    7
+   ],
+   "Union": [
+    8
+   ],
+   "(EU)": [
+    9
+   ],
+   "terminology": [
+    10
+   ],
+   "digital": [
+    12,
+    49,
+    70,
+    91,
+    120,
+    133,
+    144
+   ],
+   "sovereignty": [
+    13,
+    71,
+    134
+   ],
+   "and": [
+    14,
+    30,
+    45,
+    51,
+    55,
+    72,
+    116,
+    129,
+    146
+   ],
+   "strategic": [
+    15,
+    73,
+    152
+   ],
+   "autonomy,": [
+    16
+   ],
+   "aiming": [
+    17
+   ],
+   "to": [
+    18,
+    102
+   ],
+   "identify": [
+    19
+   ],
+   "tensions": [
+    20,
+    34,
+    137
+   ],
+   "between": [
+    21,
+    40
+   ],
+   "policy": [
+    22,
+    111
+   ],
+   "considerations": [
+    23
+   ],
+   "fundamental": [
+    25,
+    127
+   ],
+   "rights,": [
+    26
+   ],
+   "free": [
+    27
+   ],
+   "market": [
+    28,
+    100,
+    125
+   ],
+   "principles": [
+    29
+   ],
+   "geopolitical": [
+    31,
+    104,
+    130
+   ],
+   "concerns.": [
+    32,
+    131
+   ],
+   "These": [
+    33
+   ],
+   "are": [
+    35
+   ],
+   "rooted": [
+    36
+   ],
+   "in": [
+    37,
+    48,
+    57,
+    83,
+    143,
+    150
+   ],
+   "disparity": [
+    39
+   ],
+   "EU's": [
+    42,
+    140
+   ],
+   "considerable": [
+    43
+   ],
+   "economic": [
+    44
+   ],
+   "regulatory": [
+    46
+   ],
+   "power": [
+    47,
+    142
+   ],
+   "matters": [
+    50
+   ],
+   "its": [
+    52
+   ],
+   "limited": [
+    53
+   ],
+   "mandate": [
+    54
+   ],
+   "capabilities": [
+    56
+   ],
+   "foreign": [
+    58,
+    110
+   ],
+   "policy.": [
+    59,
+    77
+   ],
+   "The": [
+    60
+   ],
+   "also": [
+    62,
+    148
+   ],
+   "explores": [
+    63
+   ],
+   "translation": [
+    65
+   ],
+   "notions": [
+    68
+   ],
+   "autonomy": [
+    74
+   ],
+   "into": [
+    75
+   ],
+   "EU": [
+    76,
+    88
+   ],
+   "It": [
+    78
+   ],
+   "identifies": [
+    79
+   ],
+   "three": [
+    80
+   ],
+   "important": [
+    81
+   ],
+   "trends": [
+    82
+   ],
+   "geopoliticisation": [
+    85
+   ],
+   "agenda": [
+    89
+   ],
+   "on": [
+    90,
+    113
+   ],
+   "technologies:": [
+    92
+   ],
+   "(1)": [
+    93
+   ],
+   "instrumental": [
+    95
+   ],
+   "\u2018classic\u2019": [
+    98
+   ],
+   "internal": [
+    99,
+    124
+   ],
+   "policies": [
+    101,
+    121
+   ],
+   "exert": [
+    103
+   ],
+   "influence;": [
+    105
+   ],
+   "(2)": [
+    106
+   ],
+   "imposition": [
+    108
+   ],
+   "imperatives": [
+    112
+   ],
+   "national": [
+    114
+   ],
+   "markets;": [
+    115
+   ],
+   "(3)": [
+    117
+   ],
+   "new": [
+    118
+   ],
+   "\u2018hybrid\u2019": [
+    119
+   ],
+   "that": [
+    122
+   ],
+   "combine": [
+    123
+   ],
+   "concerns,": [
+    126
+   ],
+   "rights": [
+    128
+   ],
+   "Ultimately,": [
+    132
+   ],
+   "has": [
+    135
+   ],
+   "inherent": [
+    136
+   ],
+   "with": [
+    138
+   ],
+   "normative": [
+    141
+   ],
+   "issues": [
+    145
+   ],
+   "may": [
+    147
+   ],
+   "result": [
+    149
+   ],
+   "a": [
+    151
+   ],
+   "cacophony.": [
+    153
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7214096087",
+  "doi": "https://doi.org/10.5281/zenodo.22922096",
+  "title": "EL-RAKHAWI VISION OF DIGITAL SOVEREIGNTY IN THE EUROPEAN UNION A COMPREHENSIVE ACADEMIC REFERENCE ON STRATEGIC AUTONOMY, REGULATORY FRAMEWORKS, AND TECHNOLOGICAL GOVERNANCE",
+  "display_name": "EL-RAKHAWI VISION OF DIGITAL SOVEREIGNTY IN THE EUROPEAN UNION A COMPREHENSIVE ACADEMIC REFERENCE ON STRATEGIC AUTONOMY, REGULATORY FRAMEWORKS, AND TECHNOLOGICAL GOVERNANCE",
+  "publication_year": 2026,
+  "publication_date": "2026-09-23",
+  "type": "book",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5141056277",
+     "display_name": "m el-rakhawi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "el-rakhawi, mohamed kamal arafa",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.5281/zenodo.22922096",
+   "doi": "https://doi.org/10.5281/zenodo.22922096",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.5281/zenodo.22922096",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400562",
+    "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I67311998",
+    "host_organization_name": "European Organization for Nuclear Research",
+    "host_organization_lineage": [
+     "https://openalex.org/I67311998"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Book"
+  },
+  "abstract_inverted_index": {
+   "El-rakhawi": [
+    0
+   ],
+   "Vision": [
+    1
+   ],
+   "of": [
+    2,
+    5,
+    38,
+    49,
+    77,
+    260
+   ],
+   "Digital": [
+    3,
+    134,
+    137,
+    155,
+    211,
+    278,
+    597
+   ],
+   "Sovereignty": [
+    4,
+    156,
+    212
+   ],
+   "the": [
+    6,
+    32,
+    36,
+    59,
+    89,
+    102,
+    127,
+    132,
+    208,
+    238
+   ],
+   "European": [
+    7,
+    33,
+    78,
+    128,
+    154,
+    210,
+    280,
+    599
+   ],
+   "Union:": [
+    8
+   ],
+   "A": [
+    9
+   ],
+   "Comprehensive": [
+    10
+   ],
+   "Academic": [
+    11
+   ],
+   "Reference": [
+    12
+   ],
+   "on": [
+    13,
+    28
+   ],
+   "Strategic": [
+    14,
+    282,
+    601
+   ],
+   "Autonomy,": [
+    15,
+    283,
+    602
+   ],
+   "Regulatory": [
+    16,
+    294
+   ],
+   "Frameworks,": [
+    17
+   ],
+   "and": [
+    18,
+    43,
+    52,
+    68,
+    85,
+    105,
+    121,
+    147,
+    170,
+    185,
+    204,
+    206,
+    226,
+    273
+   ],
+   "Technological": [
+    19,
+    284
+   ],
+   "Governance": [
+    20,
+    143
+   ],
+   "This": [
+    21
+   ],
+   "reference": [
+    22,
+    230
+   ],
+   "provides": [
+    23,
+    190
+   ],
+   "a": [
+    24,
+    74,
+    153,
+    215,
+    232,
+    246,
+    263
+   ],
+   "comprehensive": [
+    25
+   ],
+   "academic": [
+    26
+   ],
+   "framework": [
+    27,
+    219
+   ],
+   "digital": [
+    29,
+    112
+   ],
+   "sovereignty": [
+    30,
+    96
+   ],
+   "in": [
+    31,
+    46
+   ],
+   "Union,": [
+    34,
+    281,
+    600
+   ],
+   "examining": [
+    35
+   ],
+   "intersection": [
+    37
+   ],
+   "strategic": [
+    39,
+    177
+   ],
+   "autonomy,": [
+    40,
+    272
+   ],
+   "regulatory": [
+    41,
+    268
+   ],
+   "frameworks,": [
+    42
+   ],
+   "technological": [
+    44,
+    79
+   ],
+   "governance": [
+    45
+   ],
+   "an": [
+    47
+   ],
+   "era": [
+    48
+   ],
+   "geopolitical": [
+    50
+   ],
+   "competition": [
+    51
+   ],
+   "democratic": [
+    53
+   ],
+   "contestation.": [
+    54
+   ],
+   "Structured": [
+    55
+   ],
+   "across": [
+    56,
+    114,
+    181,
+    195,
+    223
+   ],
+   "six": [
+    57,
+    196
+   ],
+   "volumes,": [
+    58
+   ],
+   "work": [
+    60
+   ],
+   "integrates": [
+    61
+   ],
+   "historical": [
+    62,
+    86
+   ],
+   "analysis,": [
+    63
+   ],
+   "doctrinal": [
+    64
+   ],
+   "examination,": [
+    65
+   ],
+   "comparative": [
+    66,
+    193
+   ],
+   "perspective,": [
+    67
+   ],
+   "prospective": [
+    69
+   ],
+   "reform": [
+    70
+   ],
+   "proposals": [
+    71
+   ],
+   "to": [
+    72,
+    94,
+    245
+   ],
+   "establish": [
+    73
+   ],
+   "unified": [
+    75
+   ],
+   "understanding": [
+    76
+   ],
+   "autonomy.": [
+    80
+   ],
+   "Volume": [
+    81,
+    109,
+    124,
+    150,
+    174,
+    188
+   ],
+   "I": [
+    82
+   ],
+   "establishes": [
+    83
+   ],
+   "conceptual": [
+    84
+   ],
+   "foundations,": [
+    87,
+    163
+   ],
+   "tracing": [
+    88
+   ],
+   "evolution": [
+    90
+   ],
+   "from": [
+    91
+   ],
+   "market": [
+    92
+   ],
+   "harmonization": [
+    93
+   ],
+   "proactive": [
+    95
+   ],
+   "building": [
+    97
+   ],
+   "following": [
+    98
+   ],
+   "catalytic": [
+    99
+   ],
+   "crises": [
+    100
+   ],
+   "including": [
+    101,
+    131
+   ],
+   "Snowden": [
+    103
+   ],
+   "revelations": [
+    104
+   ],
+   "Cambridge": [
+    106
+   ],
+   "Analytica": [
+    107
+   ],
+   "scandal.": [
+    108
+   ],
+   "II": [
+    110
+   ],
+   "examines": [
+    111
+   ],
+   "infrastructure": [
+    113
+   ],
+   "communications": [
+    115
+   ],
+   "networks,": [
+    116
+   ],
+   "cloud": [
+    117
+   ],
+   "computing,": [
+    118
+   ],
+   "space-based": [
+    119
+   ],
+   "systems,": [
+    120
+   ],
+   "cybersecurity": [
+    122
+   ],
+   "architecture.": [
+    123
+   ],
+   "III": [
+    125
+   ],
+   "analyzes": [
+    126
+   ],
+   "legal": [
+    129
+   ],
+   "framework,": [
+    130,
+    269
+   ],
+   "GDPR,": [
+    133,
+    288
+   ],
+   "Services": [
+    135
+   ],
+   "Act,": [
+    136,
+    139,
+    141,
+    144,
+    146,
+    287
+   ],
+   "Markets": [
+    138
+   ],
+   "AI": [
+    140,
+    286
+   ],
+   "Data": [
+    142,
+    145,
+    292
+   ],
+   "NIS2": [
+    148
+   ],
+   "Directive.": [
+    149
+   ],
+   "IV": [
+    151
+   ],
+   "proposes": [
+    152
+   ],
+   "Treaty": [
+    157
+   ],
+   "comprising": [
+    158
+   ],
+   "twenty-four": [
+    159
+   ],
+   "articles": [
+    160
+   ],
+   "establishing": [
+    161
+   ],
+   "constitutional": [
+    162
+   ],
+   "institutional": [
+    164
+   ],
+   "architecture,": [
+    165
+   ],
+   "operational": [
+    166
+   ],
+   "provisions,": [
+    167
+   ],
+   "security": [
+    168
+   ],
+   "protocols,": [
+    169
+   ],
+   "external": [
+    171
+   ],
+   "relations": [
+    172
+   ],
+   "mechanisms.": [
+    173
+   ],
+   "V": [
+    175
+   ],
+   "outlines": [
+    176
+   ],
+   "implementation": [
+    178
+   ],
+   "for": [
+    179
+   ],
+   "2026-2040": [
+    180,
+    482
+   ],
+   "infrastructure,": [
+    182
+   ],
+   "talent,": [
+    183
+   ],
+   "innovation,": [
+    184
+   ],
+   "trust": [
+    186
+   ],
+   "pillars.": [
+    187
+   ],
+   "VI": [
+    189
+   ],
+   "methodological": [
+    191
+   ],
+   "guidance,": [
+    192
+   ],
+   "analysis": [
+    194
+   ],
+   "global": [
+    197,
+    239
+   ],
+   "models": [
+    198
+   ],
+   "(European,": [
+    199
+   ],
+   "American,": [
+    200
+   ],
+   "Chinese,": [
+    201
+   ],
+   "British,": [
+    202
+   ],
+   "Japanese,": [
+    203
+   ],
+   "Korean),": [
+    205
+   ],
+   "introduces": [
+    207,
+    231
+   ],
+   "Elrakhawi": [
+    209,
+    290
+   ],
+   "Index": [
+    213
+   ],
+   "(EEDSI),": [
+    214
+   ],
+   "novel": [
+    216
+   ],
+   "composite": [
+    217
+   ],
+   "measurement": [
+    218
+   ],
+   "operationalizing": [
+    220
+   ],
+   "sovereign": [
+    221
+   ],
+   "capacity": [
+    222
+   ],
+   "five": [
+    224
+   ],
+   "pillars": [
+    225
+   ],
+   "twenty": [
+    227
+   ],
+   "indicators.": [
+    228
+   ],
+   "The": [
+    229,
+    255
+   ],
+   "trilingual": [
+    233
+   ],
+   "parallel": [
+    234
+   ],
+   "glossary": [
+    235
+   ],
+   "(English-Arabic-French)": [
+    236
+   ],
+   "serving": [
+    237
+   ],
+   "scholarly": [
+    240
+   ],
+   "community.": [
+    241
+   ],
+   "All": [
+    242
+   ],
+   "sources": [
+    243
+   ],
+   "adhere": [
+    244
+   ],
+   "four-tier": [
+    247
+   ],
+   "verification": [
+    248
+   ],
+   "hierarchy": [
+    249
+   ],
+   "with": [
+    250,
+    266
+   ],
+   "explicit": [
+    251
+   ],
+   "scientific": [
+    252
+   ],
+   "integrity": [
+    253
+   ],
+   "commitments.": [
+    254
+   ],
+   "2026": [
+    256,
+    555
+   ],
+   "baseline": [
+    257
+   ],
+   "EEDSI": [
+    258
+   ],
+   "score": [
+    259
+   ],
+   "58.4": [
+    261,
+    557
+   ],
+   "indicates": [
+    262
+   ],
+   "consolidating": [
+    264
+   ],
+   "phase": [
+    265
+   ],
+   "strong": [
+    267
+   ],
+   "moderate": [
+    270
+   ],
+   "infrastructural": [
+    271
+   ],
+   "emerging": [
+    274
+   ],
+   "industrial": [
+    275
+   ],
+   "base.": [
+    276
+   ],
+   "Keywords:": [
+    277
+   ],
+   "Sovereignty,": [
+    279,
+    598
+   ],
+   "Governance,": [
+    285,
+    293
+   ],
+   "Cybersecurity,": [
+    289
+   ],
+   "Index,": [
+    291
+   ],
+   "Framework,": [
+    295
+   ],
+   "\u0627\u0644\u0633\u064a\u0627\u062f\u0629": [
+    296,
+    340,
+    394,
+    574
+   ],
+   "\u0627\u0644\u0631\u0642\u0645\u064a\u0629,": [
+    297
+   ],
+   "\u0627\u0644\u0627\u062a\u062d\u0627\u062f": [
+    298,
+    321,
+    343,
+    576
+   ],
+   "\u0627\u0644\u0623\u0648\u0631\u0648\u0628\u064a,": [
+    299
+   ],
+   "Souverainet\u00e9": [
+    300,
+    603
+   ],
+   "num\u00e9rique,": [
+    301,
+    604
+   ],
+   "Digitale": [
+    302,
+    605
+   ],
+   "Souver\u00e4nit\u00e4t,": [
+    303,
+    606
+   ],
+   "\u6570\u5b57\u4e3b\u6743,": [
+    304,
+    607
+   ],
+   "\u0426\u0438\u0444\u0440\u043e\u0432\u043e\u0439": [
+    305,
+    608
+   ],
+   "\u0441\u0443\u0432\u0435\u0440\u0435\u043d\u0438\u0442\u0435\u0442,": [
+    306,
+    609
+   ],
+   "Soberan\u00eda": [
+    307,
+    610
+   ],
+   "digital,": [
+    308,
+    611
+   ],
+   "Sovranit\u00e0": [
+    309,
+    612
+   ],
+   "digitale,": [
+    310,
+    613
+   ],
+   "\u30c7\u30b8\u30bf\u30eb\u4e3b\u6a29,": [
+    311
+   ],
+   "Uni\u00e3o": [
+    312
+   ],
+   "Europeia.": [
+    313
+   ],
+   "\u0627\u0644\u0645\u0644\u062e\u0635": [
+    314
+   ],
+   "(Arabic)": [
+    315
+   ],
+   "\u0631\u0624\u064a\u0629": [
+    316
+   ],
+   "\u0627\u0644\u0631\u062e\u0627\u0648\u064a": [
+    317,
+    509
+   ],
+   "\u0644\u0644\u0633\u064a\u0627\u062f\u0629": [
+    318,
+    456,
+    510
+   ],
+   "\u0627\u0644\u0631\u0642\u0645\u064a\u0629": [
+    319,
+    341,
+    412,
+    457,
+    511
+   ],
+   "\u0641\u064a": [
+    320,
+    342,
+    353,
+    400
+   ],
+   "\u0627\u0644\u0623\u0648\u0631\u0648\u0628\u064a:": [
+    322
+   ],
+   "\u0645\u0631\u062c\u0639": [
+    323
+   ],
+   "\u0623\u0643\u0627\u062f\u064a\u0645\u064a": [
+    324
+   ],
+   "\u0634\u0627\u0645\u0644": [
+    325
+   ],
+   "\u062d\u0648\u0644": [
+    326,
+    339
+   ],
+   "\u0627\u0644\u0627\u0633\u062a\u0642\u0644\u0627\u0644": [
+    327,
+    347,
+    578
+   ],
+   "\u0627\u0644\u0627\u0633\u062a\u0631\u0627\u062a\u064a\u062c\u064a": [
+    328,
+    348
+   ],
+   "\u0648\u0627\u0644\u0623\u0637\u0631": [
+    329,
+    349
+   ],
+   "\u0627\u0644\u062a\u0646\u0638\u064a\u0645\u064a\u0629": [
+    330,
+    350
+   ],
+   "\u0648\u0627\u0644\u062d\u0648\u0643\u0645\u0629": [
+    331,
+    351
+   ],
+   "\u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0629": [
+    332,
+    352
+   ],
+   "\u064a\u064f\u0642\u062f\u0651\u0645": [
+    333,
+    527
+   ],
+   "\u0647\u0630\u0627": [
+    334
+   ],
+   "\u0627\u0644\u0645\u0631\u062c\u0639": [
+    335,
+    528
+   ],
+   "\u0625\u0637\u0627\u0631\u0627\u064b": [
+    336
+   ],
+   "\u0623\u0643\u0627\u062f\u064a\u0645\u064a\u0627\u064b": [
+    337
+   ],
+   "\u0634\u0627\u0645\u0644\u0627\u064b": [
+    338
+   ],
+   "\u0627\u0644\u0623\u0648\u0631\u0648\u0628\u064a\u060c": [
+    344,
+    428,
+    577
+   ],
+   "\u0648\u064a\u0641\u062d\u0635": [
+    345
+   ],
+   "\u062a\u0642\u0627\u0637\u0639": [
+    346
+   ],
+   "\u0639\u0635\u0631": [
+    354
+   ],
+   "\u0627\u0644\u0645\u0646\u0627\u0641\u0633\u0629": [
+    355
+   ],
+   "\u0627\u0644\u062c\u064a\u0648\u0633\u064a\u0627\u0633\u064a\u0629": [
+    356
+   ],
+   "\u0648\u0627\u0644\u062a\u062d\u062f\u064a\u0627\u062a": [
+    357
+   ],
+   "\u0627\u0644\u062f\u064a\u0645\u0642\u0631\u0627\u0637\u064a\u0629.": [
+    358
+   ],
+   "\u064a\u062a\u0648\u0632\u0639": [
+    359
+   ],
+   "\u0627\u0644\u0639\u0645\u0644": [
+    360
+   ],
+   "\u0639\u0644\u0649": [
+    361
+   ],
+   "\u0633\u062a\u0629": [
+    362,
+    498
+   ],
+   "\u0645\u062c\u0644\u062f\u0627\u062a\u060c": [
+    363
+   ],
+   "\u0648\u064a\u064f\u0645\u0632\u062c": [
+    364
+   ],
+   "\u0628\u064a\u0646": [
+    365
+   ],
+   "\u0627\u0644\u062a\u062d\u0644\u064a\u0644": [
+    366
+   ],
+   "\u0627\u0644\u062a\u0627\u0631\u064a\u062e\u064a\u060c": [
+    367
+   ],
+   "\u0648\u0627\u0644\u0641\u062d\u0635": [
+    368
+   ],
+   "\u0627\u0644\u0645\u0630\u0647\u0628\u064a\u060c": [
+    369
+   ],
+   "\u0648\u0627\u0644\u0645\u0646\u0638\u0648\u0631": [
+    370
+   ],
+   "\u0627\u0644\u0645\u0642\u0627\u0631\u0646\u060c": [
+    371
+   ],
+   "\u0648\u0645\u0642\u062a\u0631\u062d\u0627\u062a": [
+    372
+   ],
+   "\u0627\u0644\u0625\u0635\u0644\u0627\u062d": [
+    373
+   ],
+   "\u0627\u0644\u0627\u0633\u062a\u0634\u0631\u0627\u0641\u064a\u0629\u060c": [
+    374
+   ],
+   "\u0644\u062a\u0623\u0633\u064a\u0633": [
+    375
+   ],
+   "\u0641\u0647\u0645": [
+    376
+   ],
+   "\u0645\u0648\u062d\u062f": [
+    377
+   ],
+   "\u0644\u0644\u0627\u0633\u062a\u0642\u0644\u0627\u0644": [
+    378
+   ],
+   "\u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a": [
+    379
+   ],
+   "\u0627\u0644\u0623\u0648\u0631\u0648\u0628\u064a.": [
+    380
+   ],
+   "\u064a\u0624\u0633\u0633": [
+    381
+   ],
+   "\u0627\u0644\u0645\u062c\u0644\u062f": [
+    382,
+    408,
+    424,
+    452,
+    476,
+    491
+   ],
+   "\u0627\u0644\u0623\u0648\u0644": [
+    383
+   ],
+   "\u0644\u0644\u0623\u0633\u0633": [
+    384
+   ],
+   "\u0627\u0644\u0645\u0641\u0627\u0647\u064a\u0645\u064a\u0629": [
+    385
+   ],
+   "\u0648\u0627\u0644\u062a\u0627\u0631\u064a\u062e\u064a\u0629\u060c": [
+    386
+   ],
+   "\u0645\u062a\u062a\u0628\u0639\u0627\u064b": [
+    387
+   ],
+   "\u0627\u0644\u062a\u0637\u0648\u0631": [
+    388
+   ],
+   "\u0645\u0646": [
+    389,
+    459
+   ],
+   "\u0645\u0648\u0627\u0621\u0645\u0629": [
+    390
+   ],
+   "\u0627\u0644\u0633\u0648\u0642": [
+    391
+   ],
+   "\u0625\u0644\u0649": [
+    392,
+    558
+   ],
+   "\u0628\u0646\u0627\u0621": [
+    393
+   ],
+   "\u0627\u0644\u0627\u0633\u062a\u0628\u0627\u0642\u064a": [
+    395
+   ],
+   "\u0628\u0639\u062f": [
+    396
+   ],
+   "\u0627\u0644\u0623\u0632\u0645\u0627\u062a": [
+    397
+   ],
+   "\u0627\u0644\u0645\u062d\u0648\u0631\u064a\u0629\u060c": [
+    398
+   ],
+   "\u0628\u0645\u0627": [
+    399,
+    429
+   ],
+   "\u0630\u0644\u0643": [
+    401
+   ],
+   "\u0643\u0634\u0641": [
+    402
+   ],
+   "\u0633\u0646\u0648\u062f\u0646": [
+    403
+   ],
+   "\u0648\u0641\u0636\u064a\u062d\u0629": [
+    404
+   ],
+   "\u0643\u0627\u0645\u0628\u0631\u064a\u062f\u062c": [
+    405
+   ],
+   "\u0623\u0646\u0627\u0644\u064a\u062a\u064a\u0643\u0627.": [
+    406
+   ],
+   "\u0648\u064a\u062a\u0646\u0627\u0648\u0644": [
+    407
+   ],
+   "\u0627\u0644\u062b\u0627\u0646\u064a": [
+    409
+   ],
+   "\u0627\u0644\u0628\u0646\u064a\u0629": [
+    410,
+    485
+   ],
+   "\u0627\u0644\u062a\u062d\u062a\u064a\u0629": [
+    411
+   ],
+   "\u0639\u0628\u0631": [
+    413,
+    483,
+    497,
+    522
+   ],
+   "\u0634\u0628\u0643\u0627\u062a": [
+    414
+   ],
+   "\u0627\u0644\u0627\u062a\u0635\u0627\u0644\u0627\u062a\u060c": [
+    415
+   ],
+   "\u0648\u0627\u0644\u062d\u0648\u0633\u0628\u0629": [
+    416
+   ],
+   "\u0627\u0644\u0633\u062d\u0627\u0628\u064a\u0629\u060c": [
+    417
+   ],
+   "\u0648\u0627\u0644\u0623\u0646\u0638\u0645\u0629": [
+    418
+   ],
+   "\u0627\u0644\u0641\u0636\u0627\u0626\u064a\u0629\u060c": [
+    419
+   ],
+   "\u0648\u0647\u0646\u062f\u0633\u0629": [
+    420
+   ],
+   "\u0627\u0644\u0623\u0645\u0646": [
+    421,
+    589
+   ],
+   "\u0627\u0644\u0633\u064a\u0628\u0631\u0627\u0646\u064a.": [
+    422
+   ],
+   "\u0648\u064a\u062d\u0644\u0644": [
+    423
+   ],
+   "\u0627\u0644\u062b\u0627\u0644\u062b": [
+    425
+   ],
+   "\u0627\u0644\u0625\u0637\u0627\u0631": [
+    426,
+    595
+   ],
+   "\u0627\u0644\u0642\u0627\u0646\u0648\u0646\u064a": [
+    427
+   ],
+   "\u064a\u0634\u0645\u0644": [
+    430
+   ],
+   "\u0627\u0644\u0644\u0627\u0626\u062d\u0629": [
+    431,
+    585
+   ],
+   "\u0627\u0644\u0639\u0627\u0645\u0629": [
+    432,
+    586
+   ],
+   "\u0644\u062d\u0645\u0627\u064a\u0629": [
+    433,
+    587
+   ],
+   "\u0627\u0644\u0628\u064a\u0627\u0646\u0627\u062a\u060c": [
+    434,
+    446,
+    448,
+    588,
+    594
+   ],
+   "\u0648\u0642\u0627\u0646\u0648\u0646": [
+    435,
+    438,
+    441,
+    444,
+    447
+   ],
+   "\u0627\u0644\u062e\u062f\u0645\u0627\u062a": [
+    436
+   ],
+   "\u0627\u0644\u0631\u0642\u0645\u064a\u0629\u060c": [
+    437,
+    440,
+    575
+   ],
+   "\u0627\u0644\u0623\u0633\u0648\u0627\u0642": [
+    439
+   ],
+   "\u0627\u0644\u0630\u0643\u0627\u0621": [
+    442,
+    583
+   ],
+   "\u0627\u0644\u0627\u0635\u0637\u0646\u0627\u0639\u064a\u060c": [
+    443,
+    584
+   ],
+   "\u062d\u0648\u0643\u0645\u0629": [
+    445,
+    593
+   ],
+   "\u0648\u062a\u0648\u062c\u064a\u0647": [
+    449
+   ],
+   "NIS2.": [
+    450
+   ],
+   "\u0648\u064a\u0642\u062a\u0631\u062d": [
+    451
+   ],
+   "\u0627\u0644\u0631\u0627\u0628\u0639": [
+    453
+   ],
+   "\u0645\u0639\u0627\u0647\u062f\u0629": [
+    454
+   ],
+   "\u0623\u0648\u0631\u0648\u0628\u064a\u0629": [
+    455
+   ],
+   "\u062a\u062a\u0623\u0644\u0641": [
+    458
+   ],
+   "\u0623\u0631\u0628\u0639": [
+    460
+   ],
+   "\u0648\u0639\u0634\u0631\u064a\u0646": [
+    461,
+    525
+   ],
+   "\u0645\u0627\u062f\u0629": [
+    462
+   ],
+   "\u062a\u064f\u0631\u0633\u0651\u062e": [
+    463
+   ],
+   "\u0627\u0644\u0623\u0633\u0633": [
+    464
+   ],
+   "\u0627\u0644\u062f\u0633\u062a\u0648\u0631\u064a\u0629\u060c": [
+    465
+   ],
+   "\u0648\u0627\u0644\u0647\u0646\u062f\u0633\u0629": [
+    466
+   ],
+   "\u0627\u0644\u0645\u0624\u0633\u0633\u064a\u0629\u060c": [
+    467
+   ],
+   "\u0648\u0627\u0644\u0623\u062d\u0643\u0627\u0645": [
+    468
+   ],
+   "\u0627\u0644\u062a\u0634\u063a\u064a\u0644\u064a\u0629\u060c": [
+    469
+   ],
+   "\u0648\u0628\u0631\u0648\u062a\u0648\u0643\u0648\u0644\u0627\u062a": [
+    470
+   ],
+   "\u0627\u0644\u0623\u0645\u0646\u060c": [
+    471
+   ],
+   "\u0648\u0622\u0644\u064a\u0627\u062a": [
+    472
+   ],
+   "\u0627\u0644\u0639\u0644\u0627\u0642\u0627\u062a": [
+    473
+   ],
+   "\u0627\u0644\u062e\u0627\u0631\u062c\u064a\u0629.": [
+    474
+   ],
+   "\u0648\u064a\u0636\u0639": [
+    475
+   ],
+   "\u0627\u0644\u062e\u0627\u0645\u0633": [
+    477
+   ],
+   "\u062e\u0637\u0629": [
+    478
+   ],
+   "\u062a\u0646\u0641\u064a\u0630": [
+    479
+   ],
+   "\u0627\u0633\u062a\u0631\u0627\u062a\u064a\u062c\u064a\u0629": [
+    480
+   ],
+   "\u0644\u0644\u0641\u062a\u0631\u0629": [
+    481
+   ],
+   "\u0631\u0643\u0627\u0626\u0632": [
+    484
+   ],
+   "\u0627\u0644\u062a\u062d\u062a\u064a\u0629\u060c": [
+    486
+   ],
+   "\u0648\u0627\u0644\u0645\u0648\u0627\u0647\u0628\u060c": [
+    487
+   ],
+   "\u0648\u0627\u0644\u0627\u0628\u062a\u0643\u0627\u0631\u060c": [
+    488
+   ],
+   "\u0648\u0627\u0644\u062b\u0642\u0629.": [
+    489
+   ],
+   "\u0648\u064a\u064f\u0642\u062f\u0651\u0645": [
+    490
+   ],
+   "\u0627\u0644\u0633\u0627\u062f\u0633": [
+    492
+   ],
+   "\u0625\u0631\u0634\u0627\u062f\u0627\u062a": [
+    493
+   ],
+   "\u0645\u0646\u0647\u062c\u064a\u0629\u060c": [
+    494
+   ],
+   "\u0648\u062a\u062d\u0644\u064a\u0644\u0627\u064b": [
+    495
+   ],
+   "\u0645\u0642\u0627\u0631\u0646\u0627\u064b": [
+    496
+   ],
+   "\u0646\u0645\u0627\u0630\u062c": [
+    499
+   ],
+   "\u0639\u0627\u0644\u0645\u064a\u0629": [
+    500
+   ],
+   "(\u0627\u0644\u0623\u0648\u0631\u0648\u0628\u064a\u060c": [
+    501
+   ],
+   "\u0648\u0627\u0644\u0623\u0645\u0631\u064a\u0643\u064a\u060c": [
+    502
+   ],
+   "\u0648\u0627\u0644\u0635\u064a\u0646\u064a\u060c": [
+    503
+   ],
+   "\u0648\u0627\u0644\u0628\u0631\u064a\u0637\u0627\u0646\u064a\u060c": [
+    504
+   ],
+   "\u0648\u0627\u0644\u064a\u0627\u0628\u0627\u0646\u064a\u060c": [
+    505
+   ],
+   "\u0648\u0627\u0644\u0643\u0648\u0631\u064a)\u060c": [
+    506
+   ],
+   "\u0648\u064a\u064f\u0637\u0644\u0642": [
+    507
+   ],
+   "\u0645\u0624\u0634\u0631": [
+    508,
+    591
+   ],
+   "\u0627\u0644\u0623\u0648\u0631\u0648\u0628\u064a\u0629": [
+    512
+   ],
+   "(EEDSI)\u060c": [
+    513
+   ],
+   "\u0648\u0647\u0648": [
+    514
+   ],
+   "\u0625\u0637\u0627\u0631": [
+    515
+   ],
+   "\u0642\u064a\u0627\u0633": [
+    516
+   ],
+   "\u0645\u0631\u0643\u0651\u0628": [
+    517
+   ],
+   "\u0645\u0628\u062a\u0643\u0631": [
+    518
+   ],
+   "\u064a\u064f\u0641\u0639\u0651\u0644": [
+    519
+   ],
+   "\u0627\u0644\u0642\u062f\u0631\u0629": [
+    520
+   ],
+   "\u0627\u0644\u0633\u064a\u0627\u062f\u064a\u0629": [
+    521
+   ],
+   "\u062e\u0645\u0633\u0629": [
+    523
+   ],
+   "\u0645\u062d\u0627\u0648\u0631": [
+    524
+   ],
+   "\u0645\u0624\u0634\u0631\u0627\u064b.": [
+    526
+   ],
+   "\u0645\u0633\u0631\u062f\u0627\u064b": [
+    529
+   ],
+   "\u0645\u0648\u0627\u0632\u064a\u0627\u064b": [
+    530
+   ],
+   "\u062b\u0644\u0627\u062b\u064a": [
+    531
+   ],
+   "\u0627\u0644\u0644\u063a\u0627\u062a": [
+    532
+   ],
+   "(\u0627\u0644\u0625\u0646\u062c\u0644\u064a\u0632\u064a\u0629-\u0627\u0644\u0639\u0631\u0628\u064a\u0629-\u0627\u0644\u0641\u0631\u0646\u0633\u064a\u0629)": [
+    533
+   ],
+   "\u064a\u062e\u062f\u0645": [
+    534
+   ],
+   "\u0627\u0644\u0645\u062c\u062a\u0645\u0639": [
+    535
+   ],
+   "\u0627\u0644\u0623\u0643\u0627\u062f\u064a\u0645\u064a": [
+    536
+   ],
+   "\u0627\u0644\u0639\u0627\u0644\u0645\u064a.": [
+    537
+   ],
+   "\u062a\u0644\u062a\u0632\u0645": [
+    538
+   ],
+   "\u062c\u0645\u064a\u0639": [
+    539
+   ],
+   "\u0627\u0644\u0645\u0635\u0627\u062f\u0631": [
+    540
+   ],
+   "\u0628\u0647\u064a\u0631\u0627\u0631\u0643\u064a\u0629": [
+    541
+   ],
+   "\u062a\u062d\u0642\u0642": [
+    542
+   ],
+   "\u0631\u0628\u0627\u0639\u064a\u0629": [
+    543
+   ],
+   "\u0627\u0644\u0645\u0633\u062a\u0648\u064a\u0627\u062a": [
+    544
+   ],
+   "\u0645\u0639": [
+    545
+   ],
+   "\u0625\u0639\u0644\u0627\u0646\u0627\u062a": [
+    546
+   ],
+   "\u0635\u0631\u064a\u062d\u0629": [
+    547
+   ],
+   "\u0644\u0644\u0646\u0632\u0627\u0647\u0629": [
+    548
+   ],
+   "\u0627\u0644\u0639\u0644\u0645\u064a\u0629.": [
+    549
+   ],
+   "\u062a\u064f\u0634\u064a\u0631": [
+    550
+   ],
+   "\u0627\u0644\u0646\u062a\u064a\u062c\u0629": [
+    551
+   ],
+   "\u0627\u0644\u0623\u0648\u0644\u064a\u0629": [
+    552
+   ],
+   "\u0644\u0644\u0645\u0624\u0634\u0631": [
+    553
+   ],
+   "\u0644\u0639\u0627\u0645": [
+    554
+   ],
+   "\u0648\u0627\u0644\u0628\u0627\u0644\u063a\u0629": [
+    556
+   ],
+   "\u0645\u0631\u062d\u0644\u0629": [
+    559
+   ],
+   "\u062a\u0631\u0633\u064a\u062e": [
+    560
+   ],
+   "\u062a\u062a\u0645\u064a\u0632": [
+    561
+   ],
+   "\u0628\u0625\u0637\u0627\u0631": [
+    562
+   ],
+   "\u062a\u0646\u0638\u064a\u0645\u064a": [
+    563
+   ],
+   "\u0642\u0648\u064a\u060c": [
+    564
+   ],
+   "\u0648\u0627\u0633\u062a\u0642\u0644\u0627\u0644": [
+    565
+   ],
+   "\u0628\u0646\u0649": [
+    566
+   ],
+   "\u062a\u062d\u062a\u064a\u0629": [
+    567
+   ],
+   "\u0645\u0639\u062a\u062f\u0644\u060c": [
+    568
+   ],
+   "\u0648\u0642\u0627\u0639\u062f\u0629": [
+    569
+   ],
+   "\u0635\u0646\u0627\u0639\u064a\u0629": [
+    570
+   ],
+   "\u0646\u0627\u0634\u0626\u0629.": [
+    571
+   ],
+   "\u0627\u0644\u0643\u0644\u0645\u0627\u062a": [
+    572
+   ],
+   "\u0627\u0644\u0645\u0641\u062a\u0627\u062d\u064a\u0629:": [
+    573
+   ],
+   "\u0627\u0644\u0627\u0633\u062a\u0631\u0627\u062a\u064a\u062c\u064a\u060c": [
+    579
+   ],
+   "\u0627\u0644\u062d\u0648\u0643\u0645\u0629": [
+    580
+   ],
+   "\u0627\u0644\u062a\u0643\u0646\u0648\u0644\u0648\u062c\u064a\u0629\u060c": [
+    581
+   ],
+   "\u0642\u0627\u0646\u0648\u0646": [
+    582
+   ],
+   "\u0627\u0644\u0633\u064a\u0628\u0631\u0627\u0646\u064a\u060c": [
+    590
+   ],
+   "\u0627\u0644\u0631\u062e\u0627\u0648\u064a\u060c": [
+    592
+   ],
+   "\u0627\u0644\u062a\u0646\u0638\u064a\u0645\u064a\u060c": [
+    596
+   ],
+   "\u30c7\u30b8\u30bf\u30eb\u4e3b\u6a29.": [
+    614
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4413215561",
+  "doi": "https://doi.org/10.25253/99.2025272.9",
+  "title": "Reinforcing Strategic Autonomy through Technological Power: T\u00fcrkiye\u2019s Position in the Emerging Technopolar Order",
+  "display_name": "Reinforcing Strategic Autonomy through Technological Power: T\u00fcrkiye\u2019s Position in the Emerging Technopolar Order",
+  "publication_year": 2025,
+  "publication_date": "2025-07-25",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5052749800",
+     "display_name": "Erman Ak\u0131ll\u0131",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7782-0881",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7782-0881"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I3129222432",
+      "display_name": "Ankara Hac\u0131 Bayram Veli University",
+      "ror": "https://ror.org/05mskc574",
+      "country_code": "TR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I3129222432"
+      ]
+     }
+    ],
+    "countries": [
+     "TR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Erman Ak\u0131ll\u0131",
+    "raw_affiliation_strings": [
+     "Ankara Hac\u0131 Bayram Veli University, T\u00fcrkiye"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-7782-0881",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Ankara Hac\u0131 Bayram Veli University, T\u00fcrkiye",
+      "institution_ids": [
+       "https://openalex.org/I3129222432"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5016513485",
+     "display_name": "Gloria Shkurti \u00d6zdemir",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8626-9761",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8626-9761"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I113330528",
+      "display_name": "Khazar University",
+      "ror": "https://ror.org/014te7048",
+      "country_code": "AZ",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I113330528"
+      ]
+     }
+    ],
+    "countries": [
+     "AZ"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Gloria Shkurti \u00d6zdemir",
+    "raw_affiliation_strings": [
+     "ETAI Center, Khazar University, Azerbaijan"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8626-9761",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "ETAI Center, Khazar University, Azerbaijan",
+      "institution_ids": [
+       "https://openalex.org/I113330528"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.25253/99.2025272.9",
+   "doi": "https://doi.org/10.25253/99.2025272.9",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.25253/99.2025272.9",
+   "pdf_url": "https://www.insightturkey.com/article/file/1803/reinforcing-strategic-autonomy-through-technological-power-turkiyes-position-in-the-emerging-technopolar-order",
+   "source": {
+    "id": "https://openalex.org/S183683042",
+    "display_name": "Insight Turkey",
+    "issn_l": "1302-177X",
+    "issn": [
+     "1302-177X",
+     "2564-7717"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [
+     "anvur-scientific",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-2",
+     "tr-dizin",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320756",
+    "host_organization_name": "Foundation for Political, Economic and Social Research",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320756"
+    ],
+    "host_organization_lineage_names": [
+     "Foundation for Political, Economic and Social Research"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Insight Turkey",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "article": [
+    1,
+    120
+   ],
+   "examines": [
+    2
+   ],
+   "T\u00fcrkiye\u2019s": [
+    3,
+    23,
+    86,
+    123
+   ],
+   "strategic": [
+    4,
+    53,
+    73
+   ],
+   "transformation": [
+    5
+   ],
+   "into": [
+    6
+   ],
+   "an": [
+    7,
+    42
+   ],
+   "emerging": [
+    8,
+    142
+   ],
+   "digital": [
+    9,
+    34
+   ],
+   "power": [
+    10
+   ],
+   "within": [
+    11
+   ],
+   "the": [
+    12,
+    15,
+    76,
+    100,
+    103,
+    110,
+    138,
+    141
+   ],
+   "context": [
+    13
+   ],
+   "of": [
+    14,
+    25,
+    102,
+    140
+   ],
+   "evolving": [
+    16
+   ],
+   "technopolar": [
+    17
+   ],
+   "international": [
+    18
+   ],
+   "order.": [
+    19,
+    144
+   ],
+   "It": [
+    20
+   ],
+   "argues": [
+    21
+   ],
+   "that": [
+    22,
+    66,
+    122
+   ],
+   "pursuit": [
+    24
+   ],
+   "technological": [
+    26,
+    80,
+    112
+   ],
+   "sovereignty,": [
+    27
+   ],
+   "through": [
+    28
+   ],
+   "investments": [
+    29
+   ],
+   "in": [
+    30,
+    99
+   ],
+   "AI,": [
+    31
+   ],
+   "defense": [
+    32
+   ],
+   "innovation,": [
+    33
+   ],
+   "infrastructure,": [
+    35
+   ],
+   "and": [
+    36,
+    55,
+    72,
+    91,
+    114
+   ],
+   "indigenous": [
+    37
+   ],
+   "research,": [
+    38
+   ],
+   "is": [
+    39,
+    96
+   ],
+   "not": [
+    40
+   ],
+   "merely": [
+    41
+   ],
+   "economic": [
+    43
+   ],
+   "or": [
+    44
+   ],
+   "developmental": [
+    45
+   ],
+   "ambition": [
+    46
+   ],
+   "but": [
+    47
+   ],
+   "a": [
+    48,
+    63
+   ],
+   "deliberate": [
+    49
+   ],
+   "effort": [
+    50
+   ],
+   "to": [
+    51,
+    85,
+    134
+   ],
+   "enhance": [
+    52
+   ],
+   "autonomy": [
+    54,
+    74
+   ],
+   "recalibrate": [
+    56
+   ],
+   "its": [
+    57
+   ],
+   "foreign": [
+    58
+   ],
+   "policy": [
+    59
+   ],
+   "positioning.": [
+    60
+   ],
+   "Drawing": [
+    61
+   ],
+   "on": [
+    62
+   ],
+   "theoretical": [
+    64
+   ],
+   "framework": [
+    65
+   ],
+   "integrates": [
+    67
+   ],
+   "offensive": [
+    68
+   ],
+   "realism,": [
+    69
+   ],
+   "constructivist": [
+    70
+   ],
+   "insights,": [
+    71
+   ],
+   "theory,": [
+    75
+   ],
+   "study": [
+    77
+   ],
+   "explores": [
+    78
+   ],
+   "how": [
+    79,
+    126
+   ],
+   "capacity": [
+    81
+   ],
+   "has": [
+    82
+   ],
+   "become": [
+    83
+   ],
+   "central": [
+    84
+   ],
+   "identity": [
+    87
+   ],
+   "formation,": [
+    88
+   ],
+   "regional": [
+    89
+   ],
+   "influence,": [
+    90
+   ],
+   "global": [
+    92,
+    143
+   ],
+   "aspirations.": [
+    93
+   ],
+   "The": [
+    94,
+    119
+   ],
+   "analysis": [
+    95
+   ],
+   "empirically": [
+    97
+   ],
+   "grounded": [
+    98
+   ],
+   "findings": [
+    101
+   ],
+   "TechPulse": [
+    104
+   ],
+   "T\u00fcrkiye": [
+    105
+   ],
+   "2025": [
+    106
+   ],
+   "report,": [
+    107
+   ],
+   "which": [
+    108
+   ],
+   "captures": [
+    109
+   ],
+   "country\u2019s": [
+    111
+   ],
+   "advancements": [
+    113
+   ],
+   "their": [
+    115
+   ],
+   "broader": [
+    116
+   ],
+   "geopolitical": [
+    117
+   ],
+   "implications.": [
+    118
+   ],
+   "concludes": [
+    121
+   ],
+   "case": [
+    124
+   ],
+   "exemplifies": [
+    125
+   ],
+   "rising": [
+    127
+   ],
+   "powers": [
+    128
+   ],
+   "can": [
+    129
+   ],
+   "transition": [
+    130
+   ],
+   "from": [
+    131
+   ],
+   "technology": [
+    132
+   ],
+   "consumers": [
+    133
+   ],
+   "autonomous": [
+    135
+   ],
+   "actors": [
+    136
+   ],
+   "shaping": [
+    137
+   ],
+   "rules": [
+    139
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7204473501",
+  "doi": "https://doi.org/10.5281/zenodo.22131735",
+  "title": "To Measure Is to Exercise Sovereignty: The Impact of Metrology Infrastructure on Technological Sovereignty and the National Economy",
+  "display_name": "To Measure Is to Exercise Sovereignty: The Impact of Metrology Infrastructure on Technological Sovereignty and the National Economy",
+  "publication_year": 2026,
+  "publication_date": "2026-08-27",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5037946536",
+     "display_name": "H\u00fcseyin Okan Durmu\u015f",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0973-0643",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0973-0643"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I109297418",
+      "display_name": "Gebze Technical University",
+      "ror": "https://ror.org/01sdnnq10",
+      "country_code": "TR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I109297418"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I201799495",
+      "display_name": "Middle East Technical University",
+      "ror": "https://ror.org/014weej12",
+      "country_code": "TR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I201799495"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210124062",
+      "display_name": "T\u00fcbitak National Metrology Institute",
+      "ror": "https://ror.org/02zcjdk53",
+      "country_code": "TR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4210124062"
+      ]
+     }
+    ],
+    "countries": [
+     "TR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Durmu\u015f, H\u00fcseyin Okan",
+    "raw_affiliation_strings": [
+     "TUBITAK UME",
+     "T\u00fcbitak National Metrology Institute",
+     "Gebze Technical University",
+     "Middle East Technical University"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-0973-0643",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "TUBITAK UME",
+      "institution_ids": [
+       "https://openalex.org/I4210124062"
+      ]
+     },
+     {
+      "raw_affiliation_string": "T\u00fcbitak National Metrology Institute",
+      "institution_ids": [
+       "https://openalex.org/I4210124062"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Gebze Technical University",
+      "institution_ids": [
+       "https://openalex.org/I109297418"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Middle East Technical University",
+      "institution_ids": [
+       "https://openalex.org/I201799495"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.5281/zenodo.22131735",
+   "doi": "https://doi.org/10.5281/zenodo.22131735",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.5281/zenodo.22131735",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400562",
+    "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I67311998",
+    "host_organization_name": "European Organization for Nuclear Research",
+    "host_organization_lineage": [
+     "https://openalex.org/I67311998"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article-journal"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "study": [
+    1,
+    67
+   ],
+   "examines": [
+    2
+   ],
+   "the": [
+    3,
+    24,
+    66,
+    100,
+    107,
+    114,
+    150
+   ],
+   "strategic": [
+    4,
+    174
+   ],
+   "role": [
+    5
+   ],
+   "of": [
+    6,
+    103,
+    109,
+    116,
+    169
+   ],
+   "metrology": [
+    7,
+    130
+   ],
+   "infrastructure": [
+    8,
+    131
+   ],
+   "and": [
+    9,
+    18,
+    44,
+    49,
+    63,
+    77,
+    82,
+    87,
+    97,
+    113,
+    156,
+    176
+   ],
+   "national": [
+    10,
+    119,
+    151
+   ],
+   "measurement": [
+    11,
+    70,
+    105,
+    123
+   ],
+   "systems": [
+    12
+   ],
+   "in": [
+    13,
+    121,
+    144
+   ],
+   "technological": [
+    14,
+    46,
+    139,
+    177
+   ],
+   "sovereignty,": [
+    15
+   ],
+   "economic": [
+    16
+   ],
+   "development,": [
+    17,
+    83
+   ],
+   "social": [
+    19
+   ],
+   "welfare.": [
+    20
+   ],
+   "It": [
+    21
+   ],
+   "argues": [
+    22
+   ],
+   "that": [
+    23,
+    129
+   ],
+   "ability": [
+    25
+   ],
+   "to": [
+    26,
+    41,
+    137,
+    153
+   ],
+   "manufacture": [
+    27
+   ],
+   "advanced": [
+    28,
+    145
+   ],
+   "technologies": [
+    29,
+    146
+   ],
+   "is": [
+    30,
+    128,
+    132,
+    147
+   ],
+   "not": [
+    31
+   ],
+   "sufficient": [
+    32,
+    136
+   ],
+   "on": [
+    33,
+    52
+   ],
+   "its": [
+    34
+   ],
+   "own:": [
+    35
+   ],
+   "countries": [
+    36
+   ],
+   "must": [
+    37
+   ],
+   "also": [
+    38,
+    93
+   ],
+   "be": [
+    39
+   ],
+   "able": [
+    40
+   ],
+   "measure,": [
+    42,
+    154
+   ],
+   "verify,": [
+    43
+   ],
+   "demonstrate": [
+    45
+   ],
+   "performance": [
+    47
+   ],
+   "independently": [
+    48
+   ],
+   "reliably.": [
+    50
+   ],
+   "Drawing": [
+    51
+   ],
+   "examples": [
+    53
+   ],
+   "from": [
+    54
+   ],
+   "semiconductor": [
+    55
+   ],
+   "manufacturing,": [
+    56
+   ],
+   "healthcare": [
+    57
+   ],
+   "technologies,": [
+    58
+   ],
+   "energy,": [
+    59
+   ],
+   "defence,": [
+    60
+   ],
+   "environmental": [
+    61
+   ],
+   "monitoring,": [
+    62
+   ],
+   "digital": [
+    64
+   ],
+   "systems,": [
+    65
+   ],
+   "explores": [
+    68
+   ],
+   "how": [
+    69
+   ],
+   "traceability": [
+    71
+   ],
+   "supports": [
+    72
+   ],
+   "industrial": [
+    73,
+    172
+   ],
+   "productivity,": [
+    74
+   ],
+   "reduces": [
+    75
+   ],
+   "waste": [
+    76
+   ],
+   "production": [
+    78
+   ],
+   "errors,": [
+    79
+   ],
+   "accelerates": [
+    80
+   ],
+   "research": [
+    81
+   ],
+   "facilitates": [
+    84
+   ],
+   "international": [
+    85
+   ],
+   "trade,": [
+    86
+   ],
+   "strengthens": [
+    88
+   ],
+   "public": [
+    89
+   ],
+   "confidence.": [
+    90
+   ],
+   "The": [
+    91,
+    125
+   ],
+   "article": [
+    92
+   ],
+   "considers": [
+    94
+   ],
+   "important": [
+    95
+   ],
+   "limitations": [
+    96
+   ],
+   "counterarguments,": [
+    98
+   ],
+   "including": [
+    99
+   ],
+   "high": [
+    101
+   ],
+   "cost": [
+    102
+   ],
+   "specialised": [
+    104
+   ],
+   "infrastructure,": [
+    106
+   ],
+   "risks": [
+    108
+   ],
+   "underutilised": [
+    110
+   ],
+   "laboratory": [
+    111
+   ],
+   "investment,": [
+    112
+   ],
+   "impracticality": [
+    115
+   ],
+   "achieving": [
+    117
+   ],
+   "complete": [
+    118
+   ],
+   "self-sufficiency": [
+    120
+   ],
+   "every": [
+    122
+   ],
+   "field.": [
+    124
+   ],
+   "central": [
+    126
+   ],
+   "conclusion": [
+    127
+   ],
+   "not,": [
+    133
+   ],
+   "by": [
+    134
+   ],
+   "itself,": [
+    135
+   ],
+   "create": [
+    138
+   ],
+   "sovereignty.": [
+    140
+   ],
+   "Nevertheless,": [
+    141
+   ],
+   "sustained": [
+    142
+   ],
+   "leadership": [
+    143
+   ],
+   "unlikely": [
+    148
+   ],
+   "without": [
+    149
+   ],
+   "capacity": [
+    152
+   ],
+   "validate,": [
+    155
+   ],
+   "control": [
+    157
+   ],
+   "them.": [
+    158
+   ],
+   "Measurement": [
+    159
+   ],
+   "sovereignty": [
+    160
+   ],
+   "therefore": [
+    161
+   ],
+   "constitutes": [
+    162
+   ],
+   "a": [
+    163
+   ],
+   "largely": [
+    164
+   ],
+   "invisible": [
+    165
+   ],
+   "but": [
+    166
+   ],
+   "essential": [
+    167
+   ],
+   "foundation": [
+    168
+   ],
+   "scientific": [
+    170
+   ],
+   "credibility,": [
+    171
+   ],
+   "competitiveness,": [
+    173
+   ],
+   "resilience,": [
+    175
+   ],
+   "autonomy.": [
+    178
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7220837546",
+  "doi": "https://doi.org/10.2139/ssrn.7567081",
+  "title": "Portugal and Brazil in the South Atlantic: Digital Connectivity, Critical Infrastructure, and Strategic Autonomy",
+  "display_name": "Portugal and Brazil in the South Atlantic: Digital Connectivity, Critical Infrastructure, and Strategic Autonomy",
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5157806504",
+     "display_name": "Pedro Manuel Gon\u00e7alves Baptista",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-8008-053X",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-8008-053X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I879563668",
+      "display_name": "Universidade Estadual Paulista (Unesp)",
+      "ror": "https://ror.org/00987cb86",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I879563668"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I98466806",
+      "display_name": "Pontif\u00edcia Universidade Cat\u00f3lica de S\u00e3o Paulo",
+      "ror": "https://ror.org/00sfmx060",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98466806"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Pedro Manuel Gon\u00e7alves Baptista",
+    "raw_affiliation_strings": [
+     "S\u00e3o Paulo State University (UNESP) - Programa de P\u00f3s-Gradua\u00e7\u00e3o em Rela\u00e7\u00f5es Internacionais San Tiago Dantas (UNESP/UNICAMP/PUC-SP), Pra\u00e7a da S\u00e9, 108, 4\u00ba andar, S\u00e3o Paulo, S\u00e3o Paulo 01001001, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0003-8008-053X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "S\u00e3o Paulo State University (UNESP) - Programa de P\u00f3s-Gradua\u00e7\u00e3o em Rela\u00e7\u00f5es Internacionais San Tiago Dantas (UNESP/UNICAMP/PUC-SP), Pra\u00e7a da S\u00e9, 108, 4\u00ba andar, S\u00e3o Paulo, S\u00e3o Paulo 01001001, Brazil",
+      "institution_ids": [
+       "https://openalex.org/I879563668",
+       "https://openalex.org/I98466806"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2139/ssrn.7567081",
+   "doi": "https://doi.org/10.2139/ssrn.7567081",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.7567081",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4391555869",
+  "doi": "https://doi.org/10.15166/2499-8249/663",
+  "title": "Special Focus on EU Strategic Autonomy and Technological Sovereignty: An Introduction",
+  "display_name": "Special Focus on EU Strategic Autonomy and Technological Sovereignty: An Introduction",
+  "publication_year": 2023,
+  "publication_date": "2023-07-27",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5051693465",
+     "display_name": "Charlotte Beaucillon",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1385-9159",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1385-9159"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2279609970",
+      "display_name": "Universit\u00e9 de Lille",
+      "ror": "https://ror.org/02kzqn938",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I2279609970"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4387153790",
+      "display_name": "Centre de Recherche Droits et Perspectives du droit",
+      "ror": "https://ror.org/047y28a09",
+      "country_code": "FR",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2279609970",
+       "https://openalex.org/I4387153790"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Beaucillon, Charlotte",
+    "raw_affiliation_strings": [
+     "University of Lille",
+     "CRDP - Centre de recherche Droits et perspectives du droit - ULR 4487 (Universit\u00e9 de Lille - Campus Droit - Facult\u00e9 des sciences juridiques, politiques et sociales - 1 place D\u00e9liot  - BP 629 - 59024 Lille Cedex - France)"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Lille",
+      "institution_ids": [
+       "https://openalex.org/I2279609970"
+      ]
+     },
+     {
+      "raw_affiliation_string": "CRDP - Centre de recherche Droits et perspectives du droit - ULR 4487 (Universit\u00e9 de Lille - Campus Droit - Facult\u00e9 des sciences juridiques, politiques et sociales - 1 place D\u00e9liot  - BP 629 - 59024 Lille Cedex - France)",
+      "institution_ids": [
+       "https://openalex.org/I2279609970",
+       "https://openalex.org/I4387153790"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5010149918",
+     "display_name": "Sara Poli",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6414-8480",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6414-8480"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I108290504",
+      "display_name": "University of Pisa",
+      "ror": "https://ror.org/03ad39j10",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Poli, Sara",
+    "raw_affiliation_strings": [
+     "University of Pisa",
+     "UniPi - University of Pisa [Italy] = Universit\u00e0 di Pisa [Italia] = Universit\u00e9 de Pise [Italie] (Lungarno Pacinotti 43 \u2013 56126 Pisa \u2013 Italia - Italie)"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Pisa",
+      "institution_ids": [
+       "https://openalex.org/I108290504"
+      ]
+     },
+     {
+      "raw_affiliation_string": "UniPi - University of Pisa [Italy] = Universit\u00e0 di Pisa [Italia] = Universit\u00e9 de Pise [Italie] (Lungarno Pacinotti 43 \u2013 56126 Pisa \u2013 Italia - Italie)",
+      "institution_ids": [
+       "https://openalex.org/I108290504"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.15166/2499-8249/663",
+   "doi": "https://doi.org/10.15166/2499-8249/663",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.15166/2499-8249/663",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306510142",
+    "display_name": "European Papers - A Journal on Law and Integration",
+    "issn_l": "2499-8249",
+    "issn": [
+     "2499-8249"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": false,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "ddh",
+     "doaj",
+     "jufo-1",
+     "norway-2",
+     "poland-20",
+     "russia-white-list-3",
+     "vabb-shw"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article-journal"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "Special": [
+    1
+   ],
+   "Focus": [
+    2
+   ],
+   "aims": [
+    3
+   ],
+   "at": [
+    4
+   ],
+   "reflecting": [
+    5
+   ],
+   "on": [
+    6,
+    32
+   ],
+   "the": [
+    7,
+    25,
+    38
+   ],
+   "concepts": [
+    8
+   ],
+   "of": [
+    9,
+    27,
+    30
+   ],
+   "European": [
+    10,
+    15
+   ],
+   "technological": [
+    11
+   ],
+   "sovereignty": [
+    12
+   ],
+   "(ETS)": [
+    13
+   ],
+   "and": [
+    14,
+    43
+   ],
+   "strategic": [
+    16,
+    40
+   ],
+   "autonomy": [
+    17
+   ],
+   "(ESA).": [
+    18
+   ],
+   "Taking": [
+    19
+   ],
+   "a": [
+    20,
+    28
+   ],
+   "legal": [
+    21
+   ],
+   "perspective,": [
+    22
+   ],
+   "it": [
+    23
+   ],
+   "gathers": [
+    24
+   ],
+   "Insights": [
+    26
+   ],
+   "group": [
+    29
+   ],
+   "scholars": [
+    31
+   ],
+   "highly": [
+    33
+   ],
+   "debated": [
+    34
+   ],
+   "issues": [
+    35
+   ],
+   "such": [
+    36
+   ],
+   "as": [
+    37
+   ],
+   "EU\u2019s": [
+    39
+   ],
+   "autonomy,": [
+    41
+   ],
+   "technical": [
+    42
+   ],
+   "digital": [
+    44
+   ],
+   "sovereignty.": [
+    45
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7151616435",
+  "doi": "https://doi.org/10.5281/zenodo.19449172",
+  "title": "THE GEOPOLITICS OF MIDDLE POWERS IN THE DIGITAL ECONOMY: STRATEGIC AUTONOMY AND MULTI-VECTOR DIPLOMACY",
+  "display_name": "THE GEOPOLITICS OF MIDDLE POWERS IN THE DIGITAL ECONOMY: STRATEGIC AUTONOMY AND MULTI-VECTOR DIPLOMACY",
+  "publication_year": 2026,
+  "publication_date": "2026-04-07",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5133088880",
+     "display_name": "Ilhomjon Umirzakov",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Umirzakov, Ilhomjon",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.5281/zenodo.19449172",
+   "doi": "https://doi.org/10.5281/zenodo.19449172",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.5281/zenodo.19449172",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400562",
+    "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I67311998",
+    "host_organization_name": "European Organization for Nuclear Research",
+    "host_organization_lineage": [
+     "https://openalex.org/I67311998"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article-journal"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "research": [
+    1
+   ],
+   "explores": [
+    2
+   ],
+   "the": [
+    3,
+    10,
+    30,
+    74,
+    115
+   ],
+   "evolving": [
+    4
+   ],
+   "role": [
+    5
+   ],
+   "of": [
+    6,
+    54,
+    76,
+    117
+   ],
+   "middle": [
+    7,
+    36,
+    84
+   ],
+   "powers": [
+    8,
+    37,
+    85
+   ],
+   "in": [
+    9
+   ],
+   "global": [
+    11
+   ],
+   "political": [
+    12
+   ],
+   "arena,": [
+    13
+   ],
+   "specifically": [
+    14
+   ],
+   "focusing": [
+    15
+   ],
+   "on": [
+    16
+   ],
+   "how": [
+    17,
+    60
+   ],
+   "digital": [
+    18,
+    40,
+    64,
+    105
+   ],
+   "economic": [
+    19,
+    106
+   ],
+   "integration": [
+    20
+   ],
+   "influences": [
+    21
+   ],
+   "their": [
+    22
+   ],
+   "geopolitical": [
+    23
+   ],
+   "maneuvering.": [
+    24
+   ],
+   "In": [
+    25
+   ],
+   "an": [
+    26
+   ],
+   "era": [
+    27
+   ],
+   "dominated": [
+    28
+   ],
+   "by": [
+    29
+   ],
+   "systemic": [
+    31
+   ],
+   "rivalry": [
+    32
+   ],
+   "between": [
+    33
+   ],
+   "major": [
+    34
+   ],
+   "powers,": [
+    35
+   ],
+   "increasingly": [
+    38
+   ],
+   "utilize": [
+    39
+   ],
+   "infrastructure": [
+    41
+   ],
+   "and": [
+    42,
+    78
+   ],
+   "technological": [
+    43
+   ],
+   "sovereignty": [
+    44
+   ],
+   "as": [
+    45
+   ],
+   "tools": [
+    46
+   ],
+   "for": [
+    47,
+    83,
+    100,
+    113
+   ],
+   "multi-vector": [
+    48
+   ],
+   "diplomacy.": [
+    49
+   ],
+   "Through": [
+    50
+   ],
+   "a": [
+    51,
+    118
+   ],
+   "qualitative": [
+    52
+   ],
+   "analysis": [
+    53
+   ],
+   "strategic": [
+    55,
+    68
+   ],
+   "frameworks,": [
+    56
+   ],
+   "this": [
+    57
+   ],
+   "paper": [
+    58
+   ],
+   "examines": [
+    59
+   ],
+   "emerging": [
+    61
+   ],
+   "economies": [
+    62
+   ],
+   "leverage": [
+    63
+   ],
+   "platforms": [
+    65
+   ],
+   "to": [
+    66,
+    86
+   ],
+   "maintain": [
+    67
+   ],
+   "autonomy.": [
+    69
+   ],
+   "The": [
+    70,
+    96
+   ],
+   "findings": [
+    71
+   ],
+   "suggest": [
+    72
+   ],
+   "that": [
+    73,
+    99
+   ],
+   "intersection": [
+    75
+   ],
+   "technology": [
+    77
+   ],
+   "politics": [
+    79
+   ],
+   "creates": [
+    80
+   ],
+   "new": [
+    81
+   ],
+   "avenues": [
+    82
+   ],
+   "exert": [
+    87
+   ],
+   "influence": [
+    88
+   ],
+   "without": [
+    89
+   ],
+   "formal": [
+    90
+   ],
+   "alignment": [
+    91
+   ],
+   "with": [
+    92,
+    108
+   ],
+   "traditional": [
+    93
+   ],
+   "power": [
+    94
+   ],
+   "blocs.": [
+    95
+   ],
+   "study": [
+    97
+   ],
+   "concludes": [
+    98
+   ],
+   "states": [
+    101
+   ],
+   "like": [
+    102
+   ],
+   "Uzbekistan,": [
+    103
+   ],
+   "integrating": [
+    104
+   ],
+   "policy": [
+    107
+   ],
+   "foreign": [
+    109
+   ],
+   "strategy": [
+    110
+   ],
+   "is": [
+    111
+   ],
+   "essential": [
+    112
+   ],
+   "navigating": [
+    114
+   ],
+   "complexities": [
+    116
+   ],
+   "multipolar": [
+    119
+   ],
+   "world.": [
+    120
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7167086659",
+  "doi": "https://doi.org/10.4018/979-8-2600-2845-2.ch007",
+  "title": "Digital Governance Models and Technological Sovereignty in the Face of Emerging Threats",
+  "display_name": "Digital Governance Models and Technological Sovereignty in the Face of Emerging Threats",
+  "publication_year": 2026,
+  "publication_date": "2026-07-02",
+  "type": "book-chapter",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5089128766",
+     "display_name": "Eugenio C\u00e9sar Vel\u00e1zquez Santana",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7683-7224",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7683-7224"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4403386583",
+      "display_name": "Instituto Tecnol\u00f3gico de Zacatepec",
+      "ror": "https://ror.org/02mgmvf72",
+      "country_code": "MX",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1302736544",
+       "https://openalex.org/I4210090124",
+       "https://openalex.org/I4403386583",
+       "https://openalex.org/I4405258672"
+      ]
+     }
+    ],
+    "countries": [
+     "MX"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Eugenio C\u00e9sar Vel\u00e1zquez Santana",
+    "raw_affiliation_strings": [
+     "Instituto Tecnol\u00f3gico de Zacatepec, Mexico"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-7683-7224",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Instituto Tecnol\u00f3gico de Zacatepec, Mexico",
+      "institution_ids": [
+       "https://openalex.org/I4403386583"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5021025671",
+     "display_name": "Luis Mu\u00f1iz-Rascado",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2941-2482",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2941-2482"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4403386583",
+      "display_name": "Instituto Tecnol\u00f3gico de Zacatepec",
+      "ror": "https://ror.org/02mgmvf72",
+      "country_code": "MX",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1302736544",
+       "https://openalex.org/I4210090124",
+       "https://openalex.org/I4403386583",
+       "https://openalex.org/I4405258672"
+      ]
+     }
+    ],
+    "countries": [
+     "MX"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Luis Jose Mu\u00f1iz Rascado",
+    "raw_affiliation_strings": [
+     "Instituto Tecnologico de Zacatepec, Mexico"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-2941-2482",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Instituto Tecnologico de Zacatepec, Mexico",
+      "institution_ids": [
+       "https://openalex.org/I4403386583"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5092240736",
+     "display_name": "Jes\u00fas Jonathan Mart\u00ednez-Ocampo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5781-8725",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5781-8725"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I884181516",
+      "display_name": "Universidad Aut\u00f3noma del Estado de Morelos",
+      "ror": "https://ror.org/03rzb4f20",
+      "country_code": "MX",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I884181516"
+      ]
+     }
+    ],
+    "countries": [
+     "MX"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jesus Jonathan Martinez Ocampo",
+    "raw_affiliation_strings": [
+     "Universidad Aut\u00f3noma del Estado de Morelos, Mexico"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-5781-8725",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universidad Aut\u00f3noma del Estado de Morelos, Mexico",
+      "institution_ids": [
+       "https://openalex.org/I884181516"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.4018/979-8-2600-2845-2.ch007",
+   "doi": "https://doi.org/10.4018/979-8-2600-2845-2.ch007",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.4018/979-8-2600-2845-2.ch007",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306463409",
+    "display_name": "IGI Global eBooks",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310320424",
+    "host_organization_name": "IGI Global",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320424"
+    ],
+    "host_organization_lineage_names": [
+     "IGI Global"
+    ],
+    "type": "ebook platform"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Secure Digital Infrastructure and Cyber Resilience in Smart Government Systems",
+   "raw_type": "book-chapter"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0
+   ],
+   "a": [
+    1,
+    36
+   ],
+   "digital": [
+    2,
+    11,
+    84
+   ],
+   "world": [
+    3
+   ],
+   "where": [
+    4
+   ],
+   "threats": [
+    5
+   ],
+   "are": [
+    6
+   ],
+   "increasingly": [
+    7
+   ],
+   "complex": [
+    8
+   ],
+   "and": [
+    9,
+    24,
+    41,
+    55,
+    64,
+    73,
+    79
+   ],
+   "geopoliticized,": [
+    10
+   ],
+   "governance": [
+    12
+   ],
+   "models": [
+    13
+   ],
+   "must": [
+    14
+   ],
+   "evolve": [
+    15
+   ],
+   "toward": [
+    16
+   ],
+   "frameworks": [
+    17
+   ],
+   "that": [
+    18
+   ],
+   "prioritize": [
+    19
+   ],
+   "coordination,": [
+    20
+   ],
+   "public": [
+    21
+   ],
+   "value-driven": [
+    22
+   ],
+   "architecture,": [
+    23
+   ],
+   "interoperability.": [
+    25
+   ],
+   "Simultaneously,": [
+    26
+   ],
+   "technological": [
+    27
+   ],
+   "sovereignty": [
+    28
+   ],
+   "is": [
+    29,
+    58
+   ],
+   "no": [
+    30
+   ],
+   "longer": [
+    31
+   ],
+   "an": [
+    32
+   ],
+   "abstract": [
+    33
+   ],
+   "aspiration": [
+    34
+   ],
+   "but": [
+    35
+   ],
+   "strategic": [
+    37
+   ],
+   "necessity": [
+    38
+   ],
+   "for": [
+    39,
+    62,
+    77
+   ],
+   "security": [
+    40
+   ],
+   "autonomy.": [
+    42
+   ],
+   "The": [
+    43
+   ],
+   "combination": [
+    44
+   ],
+   "of": [
+    45
+   ],
+   "strong": [
+    46
+   ],
+   "leadership": [
+    47
+   ],
+   "(governance)": [
+    48
+   ],
+   "with": [
+    49
+   ],
+   "the": [
+    50,
+    59,
+    82
+   ],
+   "capacity": [
+    51,
+    76
+   ],
+   "to": [
+    52,
+    66
+   ],
+   "control": [
+    53
+   ],
+   "data": [
+    54
+   ],
+   "infrastructure": [
+    56
+   ],
+   "(sovereignty)": [
+    57
+   ],
+   "essential": [
+    60
+   ],
+   "formula": [
+    61
+   ],
+   "states": [
+    63
+   ],
+   "organizations": [
+    65
+   ],
+   "navigate": [
+    67
+   ],
+   "emerging": [
+    68
+   ],
+   "threats,": [
+    69
+   ],
+   "protect": [
+    70
+   ],
+   "their": [
+    71,
+    75
+   ],
+   "citizens,": [
+    72
+   ],
+   "maintain": [
+    74
+   ],
+   "innovation": [
+    78
+   ],
+   "decision-making": [
+    80
+   ],
+   "in": [
+    81
+   ],
+   "new": [
+    83
+   ],
+   "order.": [
+    85
+   ]
+  }
+ }
+]

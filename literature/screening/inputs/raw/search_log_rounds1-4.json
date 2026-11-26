@@ -1,0 +1,362 @@
+[
+ {
+  "round": 1,
+  "qid": "Q1.1",
+  "source": "OpenAlex",
+  "string": "semiconductor export controls China geopolitics",
+  "filter_from": "2019-01-01",
+  "engine_total": 2221,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=semiconductor+export+controls+China+geopolitics&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 1,
+  "qid": "Q1.2",
+  "source": "OpenAlex",
+  "string": "weaponized interdependence digital technology chokepoints",
+  "filter_from": "2019-01-01",
+  "engine_total": 516,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=weaponized+interdependence+digital+technology+chokepoints&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 1,
+  "qid": "Q1.3",
+  "source": "OpenAlex",
+  "string": "semiconductor supply chain geopolitics ASML TSMC",
+  "filter_from": "2019-01-01",
+  "engine_total": 168,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=semiconductor+supply+chain+geopolitics+ASML+TSMC&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 1,
+  "qid": "Q1.4",
+  "source": "OpenAlex",
+  "string": "CHIPS Act European Chips Act semiconductor industrial policy",
+  "filter_from": "2019-01-01",
+  "engine_total": 4452,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=CHIPS+Act+European+Chips+Act+semiconductor+industrial+policy&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 1,
+  "qid": "Q1.5",
+  "source": "OpenAlex",
+  "string": "extraterritorial export control law technology US China tech war",
+  "filter_from": "2019-01-01",
+  "engine_total": 778,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=extraterritorial+export+control+law+technology+US+China+tech+war&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 1,
+  "qid": "Q1.6",
+  "source": "OpenAlex",
+  "string": "semiconductor global value chain power dependence",
+  "filter_from": "2019-01-01",
+  "engine_total": 16072,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=semiconductor+global+value+chain+power+dependence&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 2,
+  "qid": "Q2.1",
+  "source": "OpenAlex",
+  "string": "cloud infrastructure dependence artificial intelligence big tech",
+  "filter_from": "2019-01-01",
+  "engine_total": 12214,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=cloud+infrastructure+dependence+artificial+intelligence+big+tech&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 2,
+  "qid": "Q2.2",
+  "source": "OpenAlex",
+  "string": "compute governance AI chips",
+  "filter_from": "2019-01-01",
+  "engine_total": 9219,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=compute+governance+AI+chips&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 2,
+  "qid": "Q2.3",
+  "source": "OpenAlex",
+  "string": "public AI infrastructure supercomputers public compute",
+  "filter_from": "2019-01-01",
+  "engine_total": 4452,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=public+AI+infrastructure+supercomputers+public+compute&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 2,
+  "qid": "Q2.4",
+  "source": "OpenAlex",
+  "string": "digital sovereignty European Union cloud",
+  "filter_from": "2019-01-01",
+  "engine_total": 10553,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=digital+sovereignty+European+Union+cloud&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 2,
+  "qid": "Q2.5",
+  "source": "OpenAlex",
+  "string": "technological sovereignty strategic autonomy digital infrastructure",
+  "filter_from": "2019-01-01",
+  "engine_total": 13666,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=technological+sovereignty+strategic+autonomy+digital+infrastructure&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 2,
+  "qid": "Q2.6",
+  "source": "OpenAlex",
+  "string": "data centers political economy AI infrastructure",
+  "filter_from": "2019-01-01",
+  "engine_total": 61809,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=data+centers+political+economy+AI+infrastructure&filter=from_publication_date%3A2019-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 3,
+  "qid": "Q3.1",
+  "source": "OpenAlex",
+  "string": "LLM multi-agent orchestration architecture",
+  "filter_from": "2024-01-01",
+  "engine_total": 20267,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=LLM+multi-agent+orchestration+architecture&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 3,
+  "qid": "Q3.1",
+  "source": "arXiv API",
+  "string": "abs:\"multi-agent\" AND abs:orchestration AND abs:LLM",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "518",
+  "kept": 8,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22multi-agent%22+AND+abs%3Aorchestration+AND+abs%3ALLM&start=0&max_results=30&sortBy=relevance"
+ },
+ {
+  "round": 3,
+  "qid": "Q3.2",
+  "source": "OpenAlex",
+  "string": "multi-agent LLM systems failure coordination",
+  "filter_from": "2024-01-01",
+  "engine_total": 14030,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=multi-agent+LLM+systems+failure+coordination&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 3,
+  "qid": "Q3.2",
+  "source": "arXiv API",
+  "string": "abs:\"multi-agent\" AND abs:LLM AND abs:failure AND abs:coordination",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "133",
+  "kept": 8,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22multi-agent%22+AND+abs%3ALLM+AND+abs%3Afailure+AND+abs%3Acoordination&start=0&max_results=30&sortBy=relevance"
+ },
+ {
+  "round": 3,
+  "qid": "Q3.3",
+  "source": "OpenAlex",
+  "string": "benchmark evaluation multi-agent LLM collaboration",
+  "filter_from": "2024-01-01",
+  "engine_total": 22853,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=benchmark+evaluation+multi-agent+LLM+collaboration&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 3,
+  "qid": "Q3.3",
+  "source": "arXiv API",
+  "string": "abs:\"multi-agent\" AND abs:LLM AND abs:benchmark AND abs:collaboration",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "421",
+  "kept": 8,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22multi-agent%22+AND+abs%3ALLM+AND+abs%3Abenchmark+AND+abs%3Acollaboration&start=0&max_results=30&sortBy=relevance"
+ },
+ {
+  "round": 3,
+  "qid": "Q3.4",
+  "source": "OpenAlex",
+  "string": "hierarchical supervisor multi-agent large language model planning",
+  "filter_from": "2024-01-01",
+  "engine_total": 34433,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=hierarchical+supervisor+multi-agent+large+language+model+planning&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 3,
+  "qid": "Q3.4",
+  "source": "arXiv API",
+  "string": "abs:\"multi-agent\" AND abs:hierarchical AND abs:\"large language model\"",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "231",
+  "kept": 8,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22multi-agent%22+AND+abs%3Ahierarchical+AND+abs%3A%22large+language+model%22&start=0&max_results=30&sortBy=relevance"
+ },
+ {
+  "round": 3,
+  "qid": "Q3.5",
+  "source": "OpenAlex",
+  "string": "survey LLM-based multi-agent systems",
+  "filter_from": "2024-01-01",
+  "engine_total": 60933,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=survey+LLM-based+multi-agent+systems&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 3,
+  "qid": "Q3.5",
+  "source": "arXiv API",
+  "string": "ti:survey AND ti:\"multi-agent\" AND abs:LLM",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "19",
+  "kept": 8,
+  "url": "https://export.arxiv.org/api/query?search_query=ti%3Asurvey+AND+ti%3A%22multi-agent%22+AND+abs%3ALLM&start=0&max_results=30&sortBy=relevance"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.1",
+  "source": "OpenAlex",
+  "string": "large language model agents wargame simulation",
+  "filter_from": "2024-01-01",
+  "engine_total": 291,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=large+language+model+agents+wargame+simulation&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.1",
+  "source": "arXiv API",
+  "string": "abs:wargame AND abs:\"language model\"",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "13",
+  "kept": 8,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3Awargame+AND+abs%3A%22language+model%22&start=0&max_results=30&sortBy=relevance"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.2",
+  "source": "OpenAlex",
+  "string": "LLM agents simulation international relations diplomacy",
+  "filter_from": "2024-01-01",
+  "engine_total": 194,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=LLM+agents+simulation+international+relations+diplomacy&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.2",
+  "source": "arXiv API",
+  "string": "abs:\"international relations\" AND abs:\"language model\" AND abs:agents",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "4",
+  "kept": 4,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22international+relations%22+AND+abs%3A%22language+model%22+AND+abs%3Aagents&start=0&max_results=30&sortBy=relevance"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.3",
+  "source": "OpenAlex",
+  "string": "large language models geopolitical forecasting",
+  "filter_from": "2024-01-01",
+  "engine_total": 12314,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=large+language+models+geopolitical+forecasting&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.3",
+  "source": "arXiv API",
+  "string": "abs:geopolitical AND abs:forecasting AND abs:\"language model\"",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "10",
+  "kept": 8,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3Ageopolitical+AND+abs%3Aforecasting+AND+abs%3A%22language+model%22&start=0&max_results=30&sortBy=relevance"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.4",
+  "source": "OpenAlex",
+  "string": "large language model export control regulatory compliance",
+  "filter_from": "2024-01-01",
+  "engine_total": 16622,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=large+language+model+export+control+regulatory+compliance&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.4",
+  "source": "arXiv API",
+  "string": "abs:\"export control\" AND abs:\"language model\"",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "4",
+  "kept": 4,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22export+control%22+AND+abs%3A%22language+model%22&start=0&max_results=30&sortBy=relevance"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.5",
+  "source": "OpenAlex",
+  "string": "large language model supply chain risk",
+  "filter_from": "2024-01-01",
+  "engine_total": 120550,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=large+language+model+supply+chain+risk&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.5",
+  "source": "arXiv API",
+  "string": "abs:\"supply chain\" AND abs:risk AND abs:\"language model\" AND abs:agent",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "28",
+  "kept": 8,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22supply+chain%22+AND+abs%3Arisk+AND+abs%3A%22language+model%22+AND+abs%3Aagent&start=0&max_results=30&sortBy=relevance"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.6",
+  "source": "OpenAlex",
+  "string": "LLM agents public policy analysis",
+  "filter_from": "2024-01-01",
+  "engine_total": 41458,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=LLM+agents+public+policy+analysis&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.6",
+  "source": "arXiv API",
+  "string": "abs:\"public policy\" AND abs:\"language model\" AND abs:agents",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "11",
+  "kept": 8,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3A%22public+policy%22+AND+abs%3A%22language+model%22+AND+abs%3Aagents&start=0&max_results=30&sortBy=relevance"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.7",
+  "source": "OpenAlex",
+  "string": "agentic AI compute demand inference infrastructure",
+  "filter_from": "2024-01-01",
+  "engine_total": 24966,
+  "kept": 10,
+  "url": "https://api.openalex.org/works?search=agentic+AI+compute+demand+inference+infrastructure&filter=from_publication_date%3A2024-01-01%2Cto_publication_date%3A2026-12-31%2Ctype%3Aarticle%7Cbook-chapter%7Cbook%7Cpreprint%7Creview&per-page=10&sort=relevance_score%3Adesc&select=id%2Cdoi%2Ctitle%2Cdisplay_name%2Cpublication_year%2Cpublication_date%2Ctype%2Clanguage%2Cauthorships%2Cprimary_location%2Cabstract_inverted_index"
+ },
+ {
+  "round": 4,
+  "qid": "Q4.7",
+  "source": "arXiv API",
+  "string": "abs:agentic AND abs:compute AND abs:infrastructure AND abs:inference",
+  "filter_from": "2024-01-01 (applied after retrieval)",
+  "engine_total": "58",
+  "kept": 8,
+  "url": "https://export.arxiv.org/api/query?search_query=abs%3Aagentic+AND+abs%3Acompute+AND+abs%3Ainfrastructure+AND+abs%3Ainference&start=0&max_results=30&sortBy=relevance"
+ }
+]

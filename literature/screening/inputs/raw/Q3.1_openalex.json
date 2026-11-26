@@ -1,0 +1,5278 @@
+[
+ {
+  "id": "https://openalex.org/W7214361333",
+  "doi": "https://doi.org/10.5281/zenodo.22957164",
+  "title": "Do Multi-Agent LLM Systems Actually Help? A Controlled Evaluation of Single-Agent, LLM-Orchestrated, and Deterministically Orchestrated Architectures",
+  "display_name": "Do Multi-Agent LLM Systems Actually Help? A Controlled Evaluation of Single-Agent, LLM-Orchestrated, and Deterministically Orchestrated Architectures",
+  "publication_year": 2026,
+  "publication_date": "2026-09-25",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "Malik, Aman",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Malik, Aman",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5152799084",
+     "display_name": "Muhammad Ayesh Qureshi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Qureshi, Muhammad Ayesh",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.5281/zenodo.22957164",
+   "doi": "https://doi.org/10.5281/zenodo.22957164",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.5281/zenodo.22957164",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400562",
+    "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I67311998",
+    "host_organization_name": "European Organization for Nuclear Research",
+    "host_organization_lineage": [
+     "https://openalex.org/I67311998"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "Preprint"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "preprint": [
+    1
+   ],
+   "presents": [
+    2
+   ],
+   "a": [
+    3,
+    13,
+    23
+   ],
+   "controlled": [
+    4,
+    172
+   ],
+   "evaluation": [
+    5
+   ],
+   "of": [
+    6,
+    117,
+    129,
+    163,
+    181
+   ],
+   "the": [
+    7,
+    32,
+    61,
+    65,
+    72,
+    79,
+    105,
+    145,
+    161
+   ],
+   "three": [
+    8,
+    29,
+    52
+   ],
+   "LLM-based": [
+    9
+   ],
+   "transactional": [
+    10,
+    49,
+    173
+   ],
+   "agent": [
+    11,
+    16
+   ],
+   "architectures:": [
+    12
+   ],
+   "single": [
+    14
+   ],
+   "general-purpose": [
+    15
+   ],
+   "agent,": [
+    17
+   ],
+   "an": [
+    18
+   ],
+   "LLM-orchestrated": [
+    19,
+    73,
+    87,
+    106
+   ],
+   "multi-agent": [
+    20,
+    26,
+    74,
+    82,
+    189
+   ],
+   "system,": [
+    21,
+    55
+   ],
+   "and": [
+    22,
+    42,
+    78,
+    96,
+    136,
+    178
+   ],
+   "deterministically": [
+    24,
+    80
+   ],
+   "orchestrated": [
+    25,
+    81
+   ],
+   "system.": [
+    27
+   ],
+   "All": [
+    28
+   ],
+   "systems": [
+    30
+   ],
+   "used": [
+    31
+   ],
+   "same": [
+    33
+   ],
+   "models,": [
+    34
+   ],
+   "tools,": [
+    35
+   ],
+   "business": [
+    36
+   ],
+   "rules,": [
+    37
+   ],
+   "synthetic": [
+    38
+   ],
+   "data,": [
+    39
+   ],
+   "benchmark": [
+    40
+   ],
+   "tasks,": [
+    41
+   ],
+   "scoring": [
+    43
+   ],
+   "procedure.": [
+    44
+   ],
+   "The": [
+    45,
+    86,
+    156
+   ],
+   "study": [
+    46
+   ],
+   "evaluated": [
+    47
+   ],
+   "30": [
+    48
+   ],
+   "tasks": [
+    50
+   ],
+   "across": [
+    51
+   ],
+   "repetitions": [
+    53
+   ],
+   "per": [
+    54
+   ],
+   "producing": [
+    56
+   ],
+   "270": [
+    57
+   ],
+   "measured": [
+    58
+   ],
+   "runs.": [
+    59
+   ],
+   "Under": [
+    60
+   ],
+   "frozen": [
+    62
+   ],
+   "trace-based": [
+    63
+   ],
+   "scorer,": [
+    64
+   ],
+   "single-agent": [
+    66
+   ],
+   "system": [
+    67,
+    75,
+    83,
+    107
+   ],
+   "achieved": [
+    68,
+    76,
+    84
+   ],
+   "94.44%": [
+    69
+   ],
+   "task": [
+    70
+   ],
+   "success,": [
+    71
+   ],
+   "74.44%,": [
+    77
+   ],
+   "93.33%.": [
+    85
+   ],
+   "architecture": [
+    88,
+    147
+   ],
+   "also": [
+    89,
+    148
+   ],
+   "required": [
+    90
+   ],
+   "substantially": [
+    91
+   ],
+   "more": [
+    92,
+    186
+   ],
+   "model": [
+    93
+   ],
+   "calls,": [
+    94
+   ],
+   "tokens,": [
+    95
+   ],
+   "latency.": [
+    97
+   ],
+   "Trace-level": [
+    98
+   ],
+   "analysis": [
+    99
+   ],
+   "showed": [
+    100,
+    149
+   ],
+   "that": [
+    101,
+    159
+   ],
+   "several": [
+    102
+   ],
+   "failures": [
+    103
+   ],
+   "in": [
+    104
+   ],
+   "resulted": [
+    108
+   ],
+   "from": [
+    109
+   ],
+   "inter-agent": [
+    110
+   ],
+   "coordination": [
+    111
+   ],
+   "problems,": [
+    112
+   ],
+   "including": [
+    113
+   ],
+   "loss": [
+    114
+   ],
+   "or": [
+    115
+   ],
+   "corruption": [
+    116
+   ],
+   "critical": [
+    118,
+    141,
+    182
+   ],
+   "state": [
+    119,
+    176
+   ],
+   "such": [
+    120
+   ],
+   "as": [
+    121
+   ],
+   "authoritative": [
+    122
+   ],
+   "quote": [
+    123
+   ],
+   "identifiers.": [
+    124
+   ],
+   "Deterministic": [
+    125
+   ],
+   "orchestration": [
+    126
+   ],
+   "recovered": [
+    127
+   ],
+   "most": [
+    128
+   ],
+   "this": [
+    130,
+    171
+   ],
+   "lost": [
+    131
+   ],
+   "reliability": [
+    132
+   ],
+   "by": [
+    133
+   ],
+   "valdiating": [
+    134
+   ],
+   "prerequisites": [
+    135
+   ],
+   "retrieving": [
+    137
+   ],
+   "tool": [
+    138
+   ],
+   "outputs": [
+    139
+   ],
+   "before": [
+    140
+   ],
+   "state-changing": [
+    142
+   ],
+   "actions.": [
+    143
+   ],
+   "However,": [
+    144
+   ],
+   "deterministic": [
+    146,
+    179
+   ],
+   "reduced": [
+    150
+   ],
+   "flexibility": [
+    151
+   ],
+   "on": [
+    152
+   ],
+   "some": [
+    153
+   ],
+   "conditional": [
+    154
+   ],
+   "instructions.": [
+    155
+   ],
+   "results": [
+    157
+   ],
+   "suggest": [
+    158
+   ],
+   "increasing": [
+    160
+   ],
+   "number": [
+    162
+   ],
+   "agents": [
+    164
+   ],
+   "does": [
+    165
+   ],
+   "not": [
+    166
+   ],
+   "inherently": [
+    167
+   ],
+   "improve": [
+    168
+   ],
+   "reliability.": [
+    169
+   ],
+   "In": [
+    170
+   ],
+   "setting,": [
+    174
+   ],
+   "explicit": [
+    175
+   ],
+   "management": [
+    177
+   ],
+   "control": [
+    180
+   ],
+   "workflow": [
+    183
+   ],
+   "transitions": [
+    184
+   ],
+   "were": [
+    185
+   ],
+   "important": [
+    187
+   ],
+   "than": [
+    188
+   ],
+   "decomposition": [
+    190
+   ],
+   "alone.": [
+    191
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7233739021",
+  "doi": "https://doi.org/10.5753/sbes.2026.25808",
+  "title": "Orchestration, Interoperability, and Architecture in LLM-Based Multi-Agent Systems: A Systematic Mapping Study",
+  "display_name": "Orchestration, Interoperability, and Architecture in LLM-Based Multi-Agent Systems: A Systematic Mapping Study",
+  "publication_year": 2026,
+  "publication_date": "2026-09-08",
+  "type": "article",
+  "language": "pt",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5162415814",
+     "display_name": "Juci\u00ea Xavier da Silva",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Silva, Juci\u00ea Xavier da",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5022311934",
+     "display_name": "Guilherme Amaral Avelino",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8203-0638",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8203-0638"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I3121799822",
+      "display_name": "Universidade Federal do Piau\u00ed",
+      "ror": "https://ror.org/00kwnx126",
+      "country_code": "BR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I3121799822"
+      ]
+     }
+    ],
+    "countries": [
+     "BR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Avelino, Guilherme Amaral",
+    "raw_affiliation_strings": [
+     "UFPI"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "UFPI",
+      "institution_ids": [
+       "https://openalex.org/I3121799822"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:sol.sbc.org.br:article/47161",
+   "doi": "https://doi.org/10.5753/sbes.2026.25808",
+   "is_oa": true,
+   "landing_page_url": "https://sol.sbc.org.br/index.php/sbes/article/view/47161",
+   "pdf_url": "https://sol.sbc.org.br/index.php/sbes/article/download/47161/46917",
+   "source": {
+    "id": "https://openalex.org/S7407075264",
+    "display_name": "Anais do Simp\u00f3sio Brasileiro de Engenharia de Software (SBES)",
+    "issn_l": "2472-470X",
+    "issn": [
+     "2472-470X",
+     "2833-0633"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310312150",
+    "host_organization_name": "Brazilian Computer Society",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310312150"
+    ],
+    "host_organization_lineage_names": [
+     "Brazilian Computer Society"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "10.5753/sbes.2026",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  "abstract_inverted_index": {
+   "A": [
+    0
+   ],
+   "integra\u00e7\u00e3o": [
+    1
+   ],
+   "entre": [
+    2,
+    37,
+    117,
+    137
+   ],
+   "Sistemas": [
+    3
+   ],
+   "Multiagentes": [
+    4
+   ],
+   "(Multi-Agent": [
+    5
+   ],
+   "Systems": [
+    6
+   ],
+   "\u2013": [
+    7,
+    19
+   ],
+   "MAS)": [
+    8
+   ],
+   "e": [
+    9,
+    34,
+    64,
+    81,
+    109,
+    119,
+    139,
+    145,
+    166,
+    187,
+    204
+   ],
+   "Modelos": [
+    10
+   ],
+   "de": [
+    11,
+    13,
+    25,
+    32,
+    51,
+    58,
+    61,
+    79,
+    95,
+    121,
+    129,
+    131,
+    135,
+    141,
+    158,
+    162,
+    179,
+    182,
+    189
+   ],
+   "Linguagem": [
+    12
+   ],
+   "Grande": [
+    14
+   ],
+   "Escala": [
+    15
+   ],
+   "(Large": [
+    16
+   ],
+   "Language": [
+    17
+   ],
+   "Models": [
+    18
+   ],
+   "LLMs)": [
+    20
+   ],
+   "tem": [
+    21
+   ],
+   "impulsionado": [
+    22
+   ],
+   "o": [
+    23,
+    77
+   ],
+   "desenvolvimento": [
+    24
+   ],
+   "sistemas": [
+    26,
+    90,
+    200
+   ],
+   "inteligentes": [
+    27
+   ],
+   "ao": [
+    28
+   ],
+   "permitir": [
+    29
+   ],
+   "racioc\u00ednio,": [
+    30
+   ],
+   "uso": [
+    31
+   ],
+   "ferramentas": [
+    33
+   ],
+   "colabora\u00e7\u00e3o": [
+    35
+   ],
+   "aut\u00f4noma": [
+    36
+   ],
+   "agentes": [
+    38,
+    138
+   ],
+   "especializados.": [
+    39
+   ],
+   "No": [
+    40
+   ],
+   "entanto,": [
+    41
+   ],
+   "a": [
+    42,
+    84
+   ],
+   "r\u00e1pida": [
+    43
+   ],
+   "expans\u00e3o": [
+    44
+   ],
+   "da": [
+    45,
+    73
+   ],
+   "\u00e1rea": [
+    46
+   ],
+   "resultou": [
+    47
+   ],
+   "em": [
+    48,
+    89,
+    147
+   ],
+   "um": [
+    49,
+    70,
+    126
+   ],
+   "cen\u00e1rio": [
+    50
+   ],
+   "pesquisa": [
+    52
+   ],
+   "ainda": [
+    53
+   ],
+   "fragmentado": [
+    54
+   ],
+   "quanto": [
+    55
+   ],
+   "aos": [
+    56
+   ],
+   "mecanismos": [
+    57,
+    133,
+    178
+   ],
+   "orquestra\u00e7\u00e3o,": [
+    59,
+    132,
+    180
+   ],
+   "estrat\u00e9gias": [
+    60,
+    181
+   ],
+   "comunica\u00e7\u00e3o,": [
+    62
+   ],
+   "interoperabilidade": [
+    63
+   ],
+   "organiza\u00e7\u00e3o": [
+    65
+   ],
+   "arquitetural.": [
+    66
+   ],
+   "Este": [
+    67
+   ],
+   "artigo": [
+    68
+   ],
+   "apresenta": [
+    69
+   ],
+   "Mapeamento": [
+    71
+   ],
+   "Sistem\u00e1tico": [
+    72
+   ],
+   "Literatura": [
+    74
+   ],
+   "(MSL)": [
+    75
+   ],
+   "com": [
+    76,
+    113
+   ],
+   "objetivo": [
+    78
+   ],
+   "identificar": [
+    80
+   ],
+   "organizar": [
+    82
+   ],
+   "como": [
+    83
+   ],
+   "literatura": [
+    85
+   ],
+   "aborda": [
+    86
+   ],
+   "essas": [
+    87
+   ],
+   "dimens\u00f5es": [
+    88
+   ],
+   "MAS\u2013LLM.": [
+    91
+   ],
+   "Seguindo": [
+    92
+   ],
+   "as": [
+    93
+   ],
+   "diretrizes": [
+    94
+   ],
+   "Kitchenham,": [
+    96
+   ],
+   "foram": [
+    97
+   ],
+   "analisados": [
+    98
+   ],
+   "166": [
+    99
+   ],
+   "estudos": [
+    100
+   ],
+   "recuperados": [
+    101
+   ],
+   "nas": [
+    102
+   ],
+   "bases": [
+    103
+   ],
+   "IEEE": [
+    104
+   ],
+   "Xplore,": [
+    105
+   ],
+   "ACM": [
+    106
+   ],
+   "Digital": [
+    107
+   ],
+   "Library": [
+    108
+   ],
+   "Web": [
+    110
+   ],
+   "of": [
+    111
+   ],
+   "Science,": [
+    112
+   ],
+   "buscas": [
+    114
+   ],
+   "finais": [
+    115
+   ],
+   "conduzidas": [
+    116
+   ],
+   "janeiro": [
+    118
+   ],
+   "fevereiro": [
+    120
+   ],
+   "2026.": [
+    122
+   ],
+   "Os": [
+    123
+   ],
+   "resultados": [
+    124
+   ],
+   "revelam": [
+    125
+   ],
+   "ecossistema": [
+    127
+   ],
+   "emergente": [
+    128
+   ],
+   "frameworks": [
+    130
+   ],
+   "estruturados": [
+    134
+   ],
+   "comunica\u00e7\u00e3o": [
+    136
+   ],
+   "predomin\u00e2ncia": [
+    140
+   ],
+   "arquiteturas": [
+    142
+   ],
+   "hier\u00e1rquicas,": [
+    143
+   ],
+   "h\u00edbridas": [
+    144
+   ],
+   "baseadas": [
+    146
+   ],
+   "grafos.": [
+    148
+   ],
+   "O": [
+    149
+   ],
+   "estudo": [
+    150
+   ],
+   "tamb\u00e9m": [
+    151
+   ],
+   "identifica": [
+    152
+   ],
+   "lacunas": [
+    153,
+    188
+   ],
+   "cr\u00edticas": [
+    154
+   ],
+   "relacionadas": [
+    155
+   ],
+   "\u00e0": [
+    156
+   ],
+   "padroniza\u00e7\u00e3o": [
+    157
+   ],
+   "protocolos,": [
+    159
+   ],
+   "m\u00e9todos": [
+    160
+   ],
+   "robustos": [
+    161,
+    203
+   ],
+   "avalia\u00e7\u00e3o,": [
+    163
+   ],
+   "escalabilidade,": [
+    164
+   ],
+   "seguran\u00e7a": [
+    165
+   ],
+   "reprodutibilidade.": [
+    167
+   ],
+   "Como": [
+    168
+   ],
+   "principal": [
+    169
+   ],
+   "contribui\u00e7\u00e3o,": [
+    170
+   ],
+   "este": [
+    171
+   ],
+   "trabalho": [
+    172
+   ],
+   "organiza": [
+    173
+   ],
+   "conhecimentos": [
+    174
+   ],
+   "dispersos": [
+    175
+   ],
+   "sobre": [
+    176,
+    199
+   ],
+   "ferramentas,": [
+    177
+   ],
+   "interoperabilidade,": [
+    183
+   ],
+   "abordagens": [
+    184
+   ],
+   "arquiteturais,": [
+    185
+   ],
+   "aplica\u00e7\u00f5es": [
+    186
+   ],
+   "pesquisa,": [
+    190
+   ],
+   "oferecendo": [
+    191
+   ],
+   "uma": [
+    192
+   ],
+   "vis\u00e3o": [
+    193
+   ],
+   "estruturada": [
+    194
+   ],
+   "para": [
+    195
+   ],
+   "orientar": [
+    196
+   ],
+   "pesquisas": [
+    197
+   ],
+   "futuras": [
+    198
+   ],
+   "MAS\u2013LLM": [
+    201
+   ],
+   "confi\u00e1veis,": [
+    202
+   ],
+   "interoper\u00e1veis.": [
+    205
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7167481723",
+  "doi": "https://doi.org/10.3389/frobt.2026.1877762",
+  "title": "OpenAI single-agent LLM architecture reduces computational overhead relative to multi-agent orchestration in a simulated mars rover decision-support benchmark",
+  "display_name": "OpenAI single-agent LLM architecture reduces computational overhead relative to multi-agent orchestration in a simulated mars rover decision-support benchmark",
+  "publication_year": 2026,
+  "publication_date": "2026-07-06",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5140147263",
+     "display_name": "Dan Sanabria",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Dan Sanabria",
+    "raw_affiliation_strings": [
+     "Type 3 Innovations, LLC, Alexandria, VA, United States"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Type 3 Innovations, LLC, Alexandria, VA, United States",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3389/frobt.2026.1877762",
+   "doi": "https://doi.org/10.3389/frobt.2026.1877762",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3389/frobt.2026.1877762",
+   "pdf_url": "https://www.frontiersin.org/journals/robotics-and-ai/articles/10.3389/frobt.2026.1877762/pdf",
+   "source": {
+    "id": "https://openalex.org/S2595095599",
+    "display_name": "Frontiers in Robotics and AI",
+    "issn_l": "2296-9144",
+    "issn": [
+     "2296-9144"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320527",
+    "host_organization_name": "Frontiers Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320527"
+    ],
+    "host_organization_lineage_names": [
+     "Frontiers Media"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Frontiers in Robotics and AI",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Mars": [
+    0,
+    29
+   ],
+   "rover": [
+    1,
+    30,
+    45
+   ],
+   "missions": [
+    2
+   ],
+   "require": [
+    3
+   ],
+   "decision-support": [
+    4,
+    208
+   ],
+   "systems": [
+    5
+   ],
+   "that": [
+    6,
+    71
+   ],
+   "can": [
+    7
+   ],
+   "interpret": [
+    8
+   ],
+   "terrain,": [
+    9
+   ],
+   "telemetry,": [
+    10
+   ],
+   "environmental": [
+    11
+   ],
+   "conditions,": [
+    12
+   ],
+   "and": [
+    13,
+    52,
+    60,
+    74,
+    88,
+    103,
+    121,
+    170
+   ],
+   "mission": [
+    14
+   ],
+   "objectives": [
+    15
+   ],
+   "under": [
+    16,
+    132
+   ],
+   "delayed": [
+    17
+   ],
+   "communication": [
+    18
+   ],
+   "with": [
+    19,
+    34,
+    54,
+    136
+   ],
+   "Earth.": [
+    20
+   ],
+   "This": [
+    21
+   ],
+   "study": [
+    22,
+    236
+   ],
+   "evaluates": [
+    23
+   ],
+   "whether": [
+    24
+   ],
+   "multi-agent": [
+    25,
+    176,
+    220
+   ],
+   "orchestration": [
+    26,
+    177,
+    180,
+    221,
+    246
+   ],
+   "improves": [
+    27
+   ],
+   "simulated": [
+    28
+   ],
+   "decision": [
+    31,
+    85,
+    119,
+    195
+   ],
+   "support": [
+    32
+   ],
+   "compared": [
+    33
+   ],
+   "a": [
+    35,
+    217,
+    226,
+    238
+   ],
+   "single-agent": [
+    36,
+    113,
+    164
+   ],
+   "baseline.": [
+    37
+   ],
+   "A": [
+    38
+   ],
+   "controlled": [
+    39
+   ],
+   "benchmark": [
+    40,
+    241
+   ],
+   "of": [
+    41
+   ],
+   "100": [
+    42
+   ],
+   "synthetic": [
+    43
+   ],
+   "mission-inspired": [
+    44,
+    253
+   ],
+   "scenarios": [
+    46
+   ],
+   "was": [
+    47,
+    82,
+    145,
+    160
+   ],
+   "evaluated": [
+    48
+   ],
+   "using": [
+    49,
+    84
+   ],
+   "OpenAI": [
+    50,
+    110
+   ],
+   "GPT-4o": [
+    51,
+    104
+   ],
+   "GPT-5.5,": [
+    53
+   ],
+   "five": [
+    55
+   ],
+   "repeated": [
+    56
+   ],
+   "runs": [
+    57
+   ],
+   "per": [
+    58
+   ],
+   "scenario": [
+    59,
+    63
+   ],
+   "architecture.": [
+    61,
+    178
+   ],
+   "Model-facing": [
+    62
+   ],
+   "inputs": [
+    64
+   ],
+   "were": [
+    65,
+    76,
+    128,
+    153
+   ],
+   "separated": [
+    66
+   ],
+   "from": [
+    67
+   ],
+   "evaluator-side": [
+    68
+   ],
+   "labels": [
+    69
+   ],
+   "so": [
+    70
+   ],
+   "expected": [
+    72
+   ],
+   "actions": [
+    73
+   ],
+   "hazards": [
+    75
+   ],
+   "reserved": [
+    77
+   ],
+   "for": [
+    78,
+    204,
+    242
+   ],
+   "scoring": [
+    79
+   ],
+   "only.": [
+    80
+   ],
+   "Performance": [
+    81
+   ],
+   "measured": [
+    83
+   ],
+   "accuracy,": [
+    86
+   ],
+   "exact": [
+    87,
+    147
+   ],
+   "substring-based": [
+    89
+   ],
+   "semantic": [
+    90
+   ],
+   "hazard": [
+    91,
+    93,
+    148,
+    183,
+    198
+   ],
+   "F1,": [
+    92,
+    149
+   ],
+   "error": [
+    94
+   ],
+   "counts,": [
+    95
+   ],
+   "latency,": [
+    96
+   ],
+   "token": [
+    97,
+    171
+   ],
+   "usage,": [
+    98
+   ],
+   "scenario-level": [
+    99,
+    133
+   ],
+   "paired": [
+    100
+   ],
+   "statistical": [
+    101,
+    134
+   ],
+   "comparisons,": [
+    102
+   ],
+   "specialist-agent": [
+    105
+   ],
+   "ablations.": [
+    106
+   ],
+   "Across": [
+    107
+   ],
+   "the": [
+    108,
+    112,
+    163,
+    174
+   ],
+   "tested": [
+    109
+   ],
+   "configurations,": [
+    111
+   ],
+   "architecture": [
+    114,
+    165
+   ],
+   "showed": [
+    115
+   ],
+   "numerical": [
+    116
+   ],
+   "advantages": [
+    117
+   ],
+   "in": [
+    118,
+    216,
+    252
+   ],
+   "accuracy": [
+    120,
+    196
+   ],
+   "hazard-label": [
+    122
+   ],
+   "alignment,": [
+    123
+   ],
+   "but": [
+    124,
+    189
+   ],
+   "these": [
+    125
+   ],
+   "decision-quality": [
+    126,
+    141
+   ],
+   "differences": [
+    127
+   ],
+   "not": [
+    129,
+    191
+   ],
+   "consistently": [
+    130
+   ],
+   "significant": [
+    131,
+    144
+   ],
+   "analysis": [
+    135
+   ],
+   "Holm-Bonferroni": [
+    137
+   ],
+   "adjustment.": [
+    138
+   ],
+   "The": [
+    139,
+    156,
+    235
+   ],
+   "only": [
+    140
+   ],
+   "metric": [
+    142
+   ],
+   "remaining": [
+    143
+   ],
+   "GPT-5.5": [
+    146
+   ],
+   "although": [
+    150
+   ],
+   "absolute": [
+    151
+   ],
+   "values": [
+    152
+   ],
+   "very": [
+    154
+   ],
+   "low.": [
+    155
+   ],
+   "most": [
+    157
+   ],
+   "reliable": [
+    158
+   ],
+   "difference": [
+    159
+   ],
+   "computational": [
+    161
+   ],
+   "efficiency:": [
+    162
+   ],
+   "required": [
+    166
+   ],
+   "substantially": [
+    167
+   ],
+   "lower": [
+    168
+   ],
+   "latency": [
+    169
+   ],
+   "usage": [
+    172
+   ],
+   "than": [
+    173,
+    231
+   ],
+   "prompt-defined": [
+    175
+   ],
+   "Multi-agent": [
+    179
+   ],
+   "generated": [
+    181
+   ],
+   "broader": [
+    182
+   ],
+   "lists,": [
+    184
+   ],
+   "including": [
+    185
+   ],
+   "plausible": [
+    186
+   ],
+   "non-canonical": [
+    187
+   ],
+   "observations,": [
+    188
+   ],
+   "did": [
+    190
+   ],
+   "reliably": [
+    192
+   ],
+   "improve": [
+    193
+   ],
+   "aggregate": [
+    194
+   ],
+   "or": [
+    197
+   ],
+   "F1.": [
+    199
+   ],
+   "These": [
+    200
+   ],
+   "findings": [
+    201
+   ],
+   "suggest": [
+    202
+   ],
+   "that,": [
+    203
+   ],
+   "short-context,": [
+    205
+   ],
+   "tool-less,": [
+    206
+   ],
+   "static": [
+    207
+   ],
+   "tasks": [
+    209
+   ],
+   "where": [
+    210
+   ],
+   "all": [
+    211
+   ],
+   "relevant": [
+    212
+   ],
+   "context": [
+    213
+   ],
+   "is": [
+    214,
+    247
+   ],
+   "available": [
+    215
+   ],
+   "single": [
+    218
+   ],
+   "input,": [
+    219
+   ],
+   "should": [
+    222
+   ],
+   "be": [
+    223
+   ],
+   "treated": [
+    224
+   ],
+   "as": [
+    225
+   ],
+   "cost-bearing": [
+    227
+   ],
+   "design": [
+    228
+   ],
+   "choice": [
+    229
+   ],
+   "rather": [
+    230
+   ],
+   "an": [
+    232
+   ],
+   "assumed": [
+    233
+   ],
+   "improvement.": [
+    234
+   ],
+   "contributes": [
+    237
+   ],
+   "reproducible": [
+    239
+   ],
+   "architecture-level": [
+    240
+   ],
+   "evaluating": [
+    243
+   ],
+   "when": [
+    244
+   ],
+   "LLM-based": [
+    245
+   ],
+   "worth": [
+    248
+   ],
+   "its": [
+    249
+   ],
+   "operational": [
+    250
+   ],
+   "cost": [
+    251
+   ],
+   "workflows.": [
+    254
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7140319843",
+  "doi": "https://doi.org/10.48550/arxiv.2603.22651",
+  "title": "Benchmarking Multi-Agent LLM Architectures for Financial Document Processing: A Comparative Study of Orchestration Patterns, Cost-Accuracy Tradeoffs and Production Scaling Strategies",
+  "display_name": "Benchmarking Multi-Agent LLM Architectures for Financial Document Processing: A Comparative Study of Orchestration Patterns, Cost-Accuracy Tradeoffs and Production Scaling Strategies",
+  "publication_year": 2026,
+  "publication_date": "2026-03-24",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5067133032",
+     "display_name": "Siddhant Vijay Kulkarni",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9100-4565",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9100-4565"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I57206974",
+      "display_name": "New York University",
+      "ror": "https://ror.org/0190ak572",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I57206974"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kulkarni, Siddhant",
+    "raw_affiliation_strings": [
+     "Department of Computer Science and Engineering New York University New York , NY 10012"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Computer Science and Engineering New York University New York , NY 10012",
+      "institution_ids": [
+       "https://openalex.org/I57206974"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5041690621",
+     "display_name": "Yukta Kulkarni",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I57206974",
+      "display_name": "New York University",
+      "ror": "https://ror.org/0190ak572",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I57206974"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kulkarni, Yukta",
+    "raw_affiliation_strings": [
+     "Department of Computer Science and Engineering New York University New York , NY 10012"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Computer Science and Engineering New York University New York , NY 10012",
+      "institution_ids": [
+       "https://openalex.org/I57206974"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2603.22651",
+   "doi": "https://doi.org/10.48550/arxiv.2603.22651",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2603.22651",
+   "pdf_url": "https://arxiv.org/pdf/2603.22651",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "adoption": [
+    1
+   ],
+   "of": [
+    2,
+    62,
+    118,
+    160
+   ],
+   "large": [
+    3
+   ],
+   "language": [
+    4
+   ],
+   "models": [
+    5
+   ],
+   "(LLMs)": [
+    6
+   ],
+   "for": [
+    7,
+    195
+   ],
+   "structured": [
+    8
+   ],
+   "information": [
+    9
+   ],
+   "extraction": [
+    10,
+    75
+   ],
+   "from": [
+    11,
+    174
+   ],
+   "financial": [
+    12,
+    84,
+    203
+   ],
+   "documents": [
+    13,
+    178
+   ],
+   "has": [
+    14
+   ],
+   "accelerated": [
+    15
+   ],
+   "rapidly,": [
+    16
+   ],
+   "yet": [
+    17
+   ],
+   "production": [
+    18
+   ],
+   "deployments": [
+    19
+   ],
+   "face": [
+    20
+   ],
+   "fundamental": [
+    21
+   ],
+   "architectural": [
+    22
+   ],
+   "decisions": [
+    23
+   ],
+   "with": [
+    24,
+    42
+   ],
+   "limited": [
+    25
+   ],
+   "empirical": [
+    26
+   ],
+   "guidance.": [
+    27
+   ],
+   "We": [
+    28,
+    102,
+    139
+   ],
+   "present": [
+    29,
+    141
+   ],
+   "a": [
+    30,
+    60
+   ],
+   "systematic": [
+    31
+   ],
+   "benchmark": [
+    32
+   ],
+   "comparing": [
+    33
+   ],
+   "four": [
+    34
+   ],
+   "multi-agent": [
+    35,
+    198
+   ],
+   "orchestration": [
+    36
+   ],
+   "architectures:": [
+    37
+   ],
+   "sequential": [
+    38,
+    119
+   ],
+   "pipeline,": [
+    39
+   ],
+   "parallel": [
+    40
+   ],
+   "fan-out": [
+    41
+   ],
+   "merge,": [
+    43
+   ],
+   "hierarchical": [
+    44,
+    122
+   ],
+   "supervisor-worker": [
+    45
+   ],
+   "and": [
+    46,
+    56,
+    68,
+    83,
+    99,
+    149
+   ],
+   "reflexive": [
+    47,
+    105,
+    162
+   ],
+   "self-correcting": [
+    48
+   ],
+   "loop.": [
+    49
+   ],
+   "These": [
+    50,
+    190
+   ],
+   "are": [
+    51
+   ],
+   "evaluated": [
+    52
+   ],
+   "across": [
+    53
+   ],
+   "five": [
+    54,
+    88
+   ],
+   "frontier": [
+    55,
+    133
+   ],
+   "open-weight": [
+    57
+   ],
+   "LLMs": [
+    58
+   ],
+   "on": [
+    59,
+    129,
+    144
+   ],
+   "corpus": [
+    61
+   ],
+   "10,000": [
+    63
+   ],
+   "SEC": [
+    64
+   ],
+   "filings": [
+    65
+   ],
+   "(10-K,": [
+    66
+   ],
+   "10-Q": [
+    67
+   ],
+   "8-K": [
+    69
+   ],
+   "forms).": [
+    70
+   ],
+   "Our": [
+    71,
+    171
+   ],
+   "evaluation": [
+    72
+   ],
+   "spans": [
+    73
+   ],
+   "25": [
+    74
+   ],
+   "field": [
+    76
+   ],
+   "types": [
+    77
+   ],
+   "covering": [
+    78
+   ],
+   "governance": [
+    79
+   ],
+   "structures,": [
+    80
+   ],
+   "executive": [
+    81
+   ],
+   "compensation": [
+    82
+   ],
+   "metrics,": [
+    85
+   ],
+   "measured": [
+    86
+   ],
+   "along": [
+    87
+   ],
+   "axes:": [
+    89
+   ],
+   "field-level": [
+    90,
+    110
+   ],
+   "F1,": [
+    91
+   ],
+   "document-level": [
+    92
+   ],
+   "accuracy,": [
+    93
+   ],
+   "end-to-end": [
+    94
+   ],
+   "latency,": [
+    95
+   ],
+   "cost": [
+    96,
+    117
+   ],
+   "per": [
+    97,
+    179
+   ],
+   "document": [
+    98
+   ],
+   "token": [
+    100
+   ],
+   "efficiency.": [
+    101
+   ],
+   "find": [
+    103
+   ],
+   "that": [
+    104,
+    154,
+    186
+   ],
+   "architectures": [
+    106,
+    123
+   ],
+   "achieve": [
+    107
+   ],
+   "the": [
+    108,
+    116,
+    125,
+    130,
+    161
+   ],
+   "highest": [
+    109
+   ],
+   "F1": [
+    111
+   ],
+   "(0.943)": [
+    112
+   ],
+   "but": [
+    113
+   ],
+   "at": [
+    114,
+    136,
+    166
+   ],
+   "2.3x": [
+    115
+   ],
+   "baselines,": [
+    120
+   ],
+   "while": [
+    121
+   ],
+   "occupy": [
+    124
+   ],
+   "most": [
+    126
+   ],
+   "favorable": [
+    127
+   ],
+   "position": [
+    128
+   ],
+   "cost-accuracy": [
+    131
+   ],
+   "Pareto": [
+    132
+   ],
+   "(F1": [
+    134
+   ],
+   "0.921": [
+    135
+   ],
+   "1.4x": [
+    137
+   ],
+   "cost).": [
+    138
+   ],
+   "further": [
+    140
+   ],
+   "ablation": [
+    142
+   ],
+   "studies": [
+    143
+   ],
+   "semantic": [
+    145
+   ],
+   "caching,": [
+    146
+   ],
+   "model": [
+    147
+   ],
+   "routing": [
+    148
+   ],
+   "adaptive": [
+    150
+   ],
+   "retry": [
+    151
+   ],
+   "strategies,": [
+    152
+   ],
+   "demonstrating": [
+    153
+   ],
+   "hybrid": [
+    155
+   ],
+   "configurations": [
+    156
+   ],
+   "can": [
+    157
+   ],
+   "recover": [
+    158
+   ],
+   "89\\%": [
+    159
+   ],
+   "architecture's": [
+    163
+   ],
+   "accuracy": [
+    164
+   ],
+   "gains": [
+    165
+   ],
+   "only": [
+    167
+   ],
+   "1.15x": [
+    168
+   ],
+   "baseline": [
+    169
+   ],
+   "cost.": [
+    170
+   ],
+   "scaling": [
+    172
+   ],
+   "analysis": [
+    173
+   ],
+   "1K": [
+    175
+   ],
+   "to": [
+    176
+   ],
+   "100K": [
+    177
+   ],
+   "day": [
+    180
+   ],
+   "reveals": [
+    181
+   ],
+   "non-obvious": [
+    182
+   ],
+   "throughput-accuracy": [
+    183
+   ],
+   "degradation": [
+    184
+   ],
+   "curves": [
+    185
+   ],
+   "inform": [
+    187
+   ],
+   "capacity": [
+    188
+   ],
+   "planning.": [
+    189
+   ],
+   "findings": [
+    191
+   ],
+   "provide": [
+    192
+   ],
+   "actionable": [
+    193
+   ],
+   "guidance": [
+    194
+   ],
+   "practitioners": [
+    196
+   ],
+   "deploying": [
+    197
+   ],
+   "LLM": [
+    199
+   ],
+   "systems": [
+    200
+   ],
+   "in": [
+    201
+   ],
+   "regulated": [
+    202
+   ],
+   "environments.": [
+    204
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7161028153",
+  "doi": "https://doi.org/10.52710/cfs.1067",
+  "title": "Autonomous Evaluation Architectures: Multi-Agent LLM Pipelines, Browser-Grounded Testing: Programmatic Alignment via DSPy, and Adversarial Robustness in Production Orchestration Systems",
+  "display_name": "Autonomous Evaluation Architectures: Multi-Agent LLM Pipelines, Browser-Grounded Testing: Programmatic Alignment via DSPy, and Adversarial Robustness in Production Orchestration Systems",
+  "publication_year": 2026,
+  "publication_date": "2026-05-12",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5119590500",
+     "display_name": "Venkata Chandra Sekhar Sastry Chilkuri",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Venkata Chandra Sekhar Sastry Chilkuri",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.52710/cfs.1067",
+   "doi": "https://doi.org/10.52710/cfs.1067",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.52710/cfs.1067",
+   "pdf_url": "https://computerfraudsecurity.com/index.php/journal/article/download/1067/768",
+   "source": {
+    "id": "https://openalex.org/S158429083",
+    "display_name": "Computer Fraud & Security",
+    "issn_l": "1361-3723",
+    "issn": [
+     "1361-3723",
+     "1873-7056"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Computer Fraud and Security",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W7204201758",
+  "doi": "https://doi.org/10.65923/cr7cd998",
+  "title": "LangChain & LangGraph in Production: Architectures for Multi-Agent LLM Systems",
+  "display_name": "LangChain & LangGraph in Production: Architectures for Multi-Agent LLM Systems",
+  "publication_year": 2025,
+  "publication_date": "2025-07-11",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5148144471",
+     "display_name": "Karthik Pelluru",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Karthik Pelluru",
+    "raw_affiliation_strings": [
+     "FCI Technologies Limited"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "FCI Technologies Limited",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.65923/cr7cd998",
+   "doi": "https://doi.org/10.65923/cr7cd998",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.65923/cr7cd998",
+   "pdf_url": "https://datalensjourna.com/index.php/JDDI/article/download/35/41",
+   "source": null,
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Data and Digital Innovation",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "As": [
+    0
+   ],
+   "large": [
+    1
+   ],
+   "language": [
+    2
+   ],
+   "models": [
+    3
+   ],
+   "(LLMs)": [
+    4
+   ],
+   "transition": [
+    5
+   ],
+   "from": [
+    6
+   ],
+   "research": [
+    7
+   ],
+   "labs": [
+    8
+   ],
+   "into": [
+    9
+   ],
+   "production": [
+    10
+   ],
+   "environments,": [
+    11
+   ],
+   "the": [
+    12,
+    46,
+    57,
+    77
+   ],
+   "demand": [
+    13
+   ],
+   "for": [
+    14,
+    79,
+    126,
+    135
+   ],
+   "robust": [
+    15
+   ],
+   "orchestration": [
+    16
+   ],
+   "frameworks": [
+    17,
+    32,
+    75
+   ],
+   "that": [
+    18
+   ],
+   "manage": [
+    19
+   ],
+   "multiple": [
+    20
+   ],
+   "interacting": [
+    21
+   ],
+   "agents": [
+    22
+   ],
+   "has": [
+    23
+   ],
+   "surged.": [
+    24
+   ],
+   "LangChain": [
+    25,
+    50,
+    109
+   ],
+   "and": [
+    26,
+    38,
+    51,
+    61,
+    90,
+    103,
+    106,
+    110,
+    118
+   ],
+   "LangGraph": [
+    27,
+    111
+   ],
+   "have": [
+    28
+   ],
+   "emerged": [
+    29
+   ],
+   "as": [
+    30,
+    83
+   ],
+   "pioneering": [
+    31
+   ],
+   "enabling": [
+    33
+   ],
+   "developers": [
+    34
+   ],
+   "to": [
+    35,
+    129
+   ],
+   "construct,": [
+    36
+   ],
+   "deploy,": [
+    37
+   ],
+   "scale": [
+    39
+   ],
+   "multi-agent": [
+    40
+   ],
+   "systems": [
+    41,
+    134
+   ],
+   "efficiently.": [
+    42
+   ],
+   "This": [
+    43,
+    120
+   ],
+   "paper": [
+    44
+   ],
+   "explores": [
+    45
+   ],
+   "architectural": [
+    47
+   ],
+   "underpinnings": [
+    48
+   ],
+   "of": [
+    49,
+    63
+   ],
+   "LangGraph,": [
+    52
+   ],
+   "examining": [
+    53
+   ],
+   "how": [
+    54,
+    108
+   ],
+   "they": [
+    55
+   ],
+   "facilitate": [
+    56
+   ],
+   "coordination,": [
+    58
+   ],
+   "memory": [
+    59
+   ],
+   "management,": [
+    60,
+    105
+   ],
+   "communication": [
+    62
+   ],
+   "autonomous": [
+    64,
+    84
+   ],
+   "LLM": [
+    65
+   ],
+   "agents.": [
+    66,
+    92
+   ],
+   "By": [
+    67
+   ],
+   "integrating": [
+    68
+   ],
+   "symbolic": [
+    69
+   ],
+   "reasoning": [
+    70
+   ],
+   "with": [
+    71
+   ],
+   "generative": [
+    72
+   ],
+   "capabilities,": [
+    73
+   ],
+   "these": [
+    74
+   ],
+   "pave": [
+    76
+   ],
+   "way": [
+    78
+   ],
+   "sophisticated": [
+    80
+   ],
+   "workflows": [
+    81
+   ],
+   "such": [
+    82
+   ],
+   "research,": [
+    85
+   ],
+   "document": [
+    86
+   ],
+   "parsing,": [
+    87
+   ],
+   "customer": [
+    88
+   ],
+   "support,": [
+    89
+   ],
+   "decision-making": [
+    91
+   ],
+   "We": [
+    93
+   ],
+   "critically": [
+    94
+   ],
+   "analyze": [
+    95
+   ],
+   "production-level": [
+    96
+   ],
+   "considerations,": [
+    97
+   ],
+   "including": [
+    98
+   ],
+   "scalability,": [
+    99
+   ],
+   "modularity,": [
+    100
+   ],
+   "fault": [
+    101
+   ],
+   "tolerance,": [
+    102
+   ],
+   "state": [
+    104
+   ],
+   "demonstrate": [
+    107
+   ],
+   "enable": [
+    112
+   ],
+   "rapid": [
+    113
+   ],
+   "iteration": [
+    114
+   ],
+   "while": [
+    115
+   ],
+   "ensuring": [
+    116
+   ],
+   "stability": [
+    117
+   ],
+   "transparency.": [
+    119
+   ],
+   "study": [
+    121
+   ],
+   "contributes": [
+    122
+   ],
+   "a": [
+    123
+   ],
+   "comprehensive": [
+    124
+   ],
+   "blueprint": [
+    125
+   ],
+   "engineers": [
+    127
+   ],
+   "aiming": [
+    128
+   ],
+   "build": [
+    130
+   ],
+   "intelligent,": [
+    131
+   ],
+   "agent-based": [
+    132
+   ],
+   "AI": [
+    133
+   ],
+   "real-world": [
+    136
+   ],
+   "applications.": [
+    137
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4416102257",
+  "doi": "https://doi.org/10.48550/arxiv.2507.06520",
+  "title": "Gradientsys: A Multi-Agent LLM Scheduler with ReAct Orchestration",
+  "display_name": "Gradientsys: A Multi-Agent LLM Scheduler with ReAct Orchestration",
+  "publication_year": 2025,
+  "publication_date": "2025-07-09",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "Song, Xinyuan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I150468666",
+      "display_name": "Emory University",
+      "ror": "https://ror.org/03czfpz43",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I150468666"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Song, Xinyuan",
+    "raw_affiliation_strings": [
+     "Emory University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Emory University",
+      "institution_ids": [
+       "https://openalex.org/I150468666"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100379683",
+     "display_name": "Zeyu Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7413-7665",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7413-7665",
+      "https://orcid.org/0009-0008-5738-1568"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wang, Zeyu",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5089497842",
+     "display_name": "S. David Wu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5949-3266",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5949-3266"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I189196454",
+      "display_name": "The University of Texas at Arlington",
+      "ror": "https://ror.org/019kgqr73",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I189196454"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wu, Siyi",
+    "raw_affiliation_strings": [
+     "University of Texas at Arlington"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Texas at Arlington",
+      "institution_ids": [
+       "https://openalex.org/I189196454"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101850471",
+     "display_name": "Tianyu Shi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4271-0871",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4271-0871"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I185261750",
+      "display_name": "University of Toronto",
+      "ror": "https://ror.org/03dbr7087",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I185261750"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shi, Tianyu",
+    "raw_affiliation_strings": [
+     "University of Toronto"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Toronto",
+      "institution_ids": [
+       "https://openalex.org/I185261750"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": null,
+     "display_name": "Ai, Lynn",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ai, Lynn",
+    "raw_affiliation_strings": [
+     "Gradient Network"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Gradient Network",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2507.06520",
+   "doi": "https://doi.org/10.48550/arxiv.2507.06520",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2507.06520",
+   "pdf_url": "https://arxiv.org/pdf/2507.06520",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "We": [
+    0,
+    98
+   ],
+   "present": [
+    1
+   ],
+   "Gradientsys,": [
+    2
+   ],
+   "a": [
+    3,
+    15,
+    21,
+    69,
+    143
+   ],
+   "next-generation": [
+    4
+   ],
+   "multi-agent": [
+    5,
+    152
+   ],
+   "scheduling": [
+    6,
+    113
+   ],
+   "framework": [
+    7,
+    58
+   ],
+   "that": [
+    8,
+    127
+   ],
+   "coordinates": [
+    9
+   ],
+   "diverse": [
+    10
+   ],
+   "specialized": [
+    11
+   ],
+   "AI": [
+    12
+   ],
+   "agents": [
+    13,
+    44
+   ],
+   "using": [
+    14
+   ],
+   "typed": [
+    16
+   ],
+   "Model-Context": [
+    17
+   ],
+   "Protocol": [
+    18
+   ],
+   "(MCP)": [
+    19
+   ],
+   "and": [
+    20,
+    54,
+    67,
+    80,
+    91,
+    103,
+    118,
+    137
+   ],
+   "ReAct-based": [
+    22
+   ],
+   "dynamic": [
+    23
+   ],
+   "planning": [
+    24
+   ],
+   "loop.": [
+    25
+   ],
+   "At": [
+    26
+   ],
+   "its": [
+    27,
+    150
+   ],
+   "core,": [
+    28
+   ],
+   "Gradientsys": [
+    29,
+    82,
+    105,
+    128
+   ],
+   "employs": [
+    30
+   ],
+   "an": [
+    31,
+    84,
+    100
+   ],
+   "LLM-powered": [
+    32
+   ],
+   "scheduler": [
+    33
+   ],
+   "for": [
+    34
+   ],
+   "intelligent": [
+    35
+   ],
+   "one-to-many": [
+    36
+   ],
+   "task": [
+    37,
+    131
+   ],
+   "dispatch,": [
+    38
+   ],
+   "enabling": [
+    39
+   ],
+   "parallel": [
+    40
+   ],
+   "execution": [
+    41
+   ],
+   "of": [
+    42,
+    111,
+    149
+   ],
+   "heterogeneous": [
+    43
+   ],
+   "such": [
+    45
+   ],
+   "as": [
+    46
+   ],
+   "PDF": [
+    47
+   ],
+   "parsers,": [
+    48
+   ],
+   "web": [
+    49,
+    55
+   ],
+   "search": [
+    50
+   ],
+   "modules,": [
+    51
+   ],
+   "GUI": [
+    52
+   ],
+   "controllers,": [
+    53
+   ],
+   "builders.": [
+    56
+   ],
+   "The": [
+    57
+   ],
+   "supports": [
+    59
+   ],
+   "hybrid": [
+    60
+   ],
+   "synchronous/asynchronous": [
+    61
+   ],
+   "execution,": [
+    62
+   ],
+   "respects": [
+    63
+   ],
+   "agent": [
+    64,
+    89
+   ],
+   "capacity": [
+    65
+   ],
+   "constraints,": [
+    66
+   ],
+   "incorporates": [
+    68
+   ],
+   "robust": [
+    70
+   ],
+   "retry-and-replan": [
+    71
+   ],
+   "mechanism": [
+    72
+   ],
+   "to": [
+    73,
+    142
+   ],
+   "handle": [
+    74
+   ],
+   "failures": [
+    75
+   ],
+   "gracefully.": [
+    76
+   ],
+   "To": [
+    77
+   ],
+   "promote": [
+    78
+   ],
+   "transparency": [
+    79
+   ],
+   "trust,": [
+    81
+   ],
+   "includes": [
+    83
+   ],
+   "observability": [
+    85
+   ],
+   "layer": [
+    86
+   ],
+   "streaming": [
+    87
+   ],
+   "real-time": [
+    88
+   ],
+   "activity": [
+    90
+   ],
+   "intermediate": [
+    92
+   ],
+   "reasoning": [
+    93
+   ],
+   "via": [
+    94
+   ],
+   "Server-Sent": [
+    95
+   ],
+   "Events": [
+    96
+   ],
+   "(SSE).": [
+    97
+   ],
+   "offer": [
+    99
+   ],
+   "architectural": [
+    101
+   ],
+   "overview": [
+    102
+   ],
+   "evaluate": [
+    104
+   ],
+   "against": [
+    106
+   ],
+   "existing": [
+    107
+   ],
+   "frameworks": [
+    108
+   ],
+   "in": [
+    109
+   ],
+   "terms": [
+    110
+   ],
+   "extensibility,": [
+    112
+   ],
+   "topology,": [
+    114
+   ],
+   "tool": [
+    115
+   ],
+   "reusability,": [
+    116
+   ],
+   "parallelism,": [
+    117
+   ],
+   "observability.": [
+    119
+   ],
+   "Experiments": [
+    120
+   ],
+   "on": [
+    121
+   ],
+   "the": [
+    122,
+    147
+   ],
+   "GAIA": [
+    123
+   ],
+   "general-assistant": [
+    124
+   ],
+   "benchmark": [
+    125
+   ],
+   "show": [
+    126
+   ],
+   "achieves": [
+    129
+   ],
+   "higher": [
+    130
+   ],
+   "success": [
+    132
+   ],
+   "rates": [
+    133
+   ],
+   "with": [
+    134
+   ],
+   "reduced": [
+    135
+   ],
+   "latency": [
+    136
+   ],
+   "lower": [
+    138
+   ],
+   "API": [
+    139
+   ],
+   "costs": [
+    140
+   ],
+   "compared": [
+    141
+   ],
+   "MinionS-style": [
+    144
+   ],
+   "baseline,": [
+    145
+   ],
+   "demonstrating": [
+    146
+   ],
+   "strength": [
+    148
+   ],
+   "LLM-driven": [
+    151
+   ],
+   "orchestration.": [
+    153
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7124438605",
+  "doi": "https://doi.org/10.63278/jicrcr.vi.3596",
+  "title": "Privacy-Preserving LLM Infrastructure With Multi-Agent Orchestration And RAG-Driven Retrieval",
+  "display_name": "Privacy-Preserving LLM Infrastructure With Multi-Agent Orchestration And RAG-Driven Retrieval",
+  "publication_year": 2026,
+  "publication_date": "2026-01-05",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5048724032",
+     "display_name": "Chirag Agarwal",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6354-7260",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6354-7260",
+      "https://orcid.org/0009-0007-0539-1978"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chirag Agarwal",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5116347350",
+     "display_name": "Naresh Erukulla",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210108934",
+      "display_name": "Macy's (United States)",
+      "ror": "https://ror.org/01wff4j64",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I4210108934"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Naresh Erukulla",
+    "raw_affiliation_strings": [
+     ". Lead Data Engineer at Macy's , Buford , Georgia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": ". Lead Data Engineer at Macy's , Buford , Georgia",
+      "institution_ids": [
+       "https://openalex.org/I4210108934"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5123198650",
+     "display_name": "Rachit Gupta",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210112795",
+      "display_name": "IADE Superior de Marketing e Publicidade",
+      "ror": "https://ror.org/02aea0q64",
+      "country_code": "PT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210112795"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210140762",
+      "display_name": "Agency for Medicinal Products and Medical Devices of Croatia",
+      "ror": "https://ror.org/042v5ej15",
+      "country_code": "HR",
+      "type": "other",
+      "lineage": [
+       "https://openalex.org/I4210140762"
+      ]
+     }
+    ],
+    "countries": [
+     "HR",
+     "PT"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Rachit Gupta",
+    "raw_affiliation_strings": [
+     ". Head of Marketing , Chalet Hotels Limited"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": ". Head of Marketing , Chalet Hotels Limited",
+      "institution_ids": [
+       "https://openalex.org/I4210112795",
+       "https://openalex.org/I4210140762"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.63278/jicrcr.vi.3596",
+   "doi": "https://doi.org/10.63278/jicrcr.vi.3596",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.63278/jicrcr.vi.3596",
+   "pdf_url": "https://jicrcr.com/index.php/jicrcr/article/download/3596/3045",
+   "source": {
+    "id": "https://openalex.org/S4210172555",
+    "display_name": "Journal of International Crisis and Risk Communication Research",
+    "issn_l": "2576-0017",
+    "issn": [
+     "2576-0017",
+     "2576-0025"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "vabb-shw"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of International Crisis and Risk Communication Research",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    47,
+    110
+   ],
+   "rapid": [
+    1
+   ],
+   "integration": [
+    2
+   ],
+   "of": [
+    3,
+    121
+   ],
+   "large": [
+    4
+   ],
+   "language": [
+    5
+   ],
+   "models": [
+    6
+   ],
+   "(LLMs)": [
+    7
+   ],
+   "into": [
+    8,
+    52
+   ],
+   "data-intensive": [
+    9
+   ],
+   "and": [
+    10,
+    20,
+    62,
+    89,
+    95,
+    106,
+    116,
+    125,
+    143,
+    150
+   ],
+   "regulated": [
+    11
+   ],
+   "environments": [
+    12
+   ],
+   "has": [
+    13
+   ],
+   "intensified": [
+    14
+   ],
+   "concerns": [
+    15
+   ],
+   "related": [
+    16
+   ],
+   "to": [
+    17,
+    39,
+    93
+   ],
+   "privacy,": [
+    18
+   ],
+   "governance,": [
+    19
+   ],
+   "reliable": [
+    21
+   ],
+   "knowledge": [
+    22,
+    74
+   ],
+   "use.": [
+    23
+   ],
+   "This": [
+    24
+   ],
+   "study": [
+    25,
+    131
+   ],
+   "proposes": [
+    26
+   ],
+   "a": [
+    27,
+    44
+   ],
+   "privacy-preserving": [
+    28
+   ],
+   "LLM": [
+    29,
+    145
+   ],
+   "infrastructure": [
+    30
+   ],
+   "that": [
+    31,
+    79,
+    133
+   ],
+   "integrates": [
+    32
+   ],
+   "multi-agent": [
+    33
+   ],
+   "orchestration": [
+    34
+   ],
+   "with": [
+    35
+   ],
+   "retrieval-augmented": [
+    36
+   ],
+   "generation": [
+    37
+   ],
+   "(RAG)": [
+    38
+   ],
+   "address": [
+    40
+   ],
+   "these": [
+    41
+   ],
+   "challenges": [
+    42
+   ],
+   "in": [
+    43
+   ],
+   "systematic": [
+    45
+   ],
+   "manner.": [
+    46
+   ],
+   "architecture": [
+    48
+   ],
+   "decomposes": [
+    49
+   ],
+   "system": [
+    50,
+    90
+   ],
+   "intelligence": [
+    51
+   ],
+   "specialized": [
+    53
+   ],
+   "agents": [
+    54
+   ],
+   "responsible": [
+    55
+   ],
+   "for": [
+    56,
+    148
+   ],
+   "retrieval,": [
+    57
+   ],
+   "reasoning,": [
+    58
+   ],
+   "privacy": [
+    59
+   ],
+   "enforcement,": [
+    60
+   ],
+   "validation,": [
+    61
+   ],
+   "orchestration,": [
+    63
+   ],
+   "while": [
+    64,
+    98
+   ],
+   "dynamically": [
+    65
+   ],
+   "grounding": [
+    66
+   ],
+   "model": [
+    67
+   ],
+   "outputs": [
+    68
+   ],
+   "through": [
+    69
+   ],
+   "policy-aware": [
+    70
+   ],
+   "retrieval": [
+    71
+   ],
+   "from": [
+    72
+   ],
+   "secure": [
+    73
+   ],
+   "bases.": [
+    75
+   ],
+   "Experimental": [
+    76
+   ],
+   "results": [
+    77
+   ],
+   "demonstrate": [
+    78
+   ],
+   "the": [
+    80,
+    138
+   ],
+   "proposed": [
+    81
+   ],
+   "approach": [
+    82
+   ],
+   "significantly": [
+    83
+   ],
+   "improves": [
+    84
+   ],
+   "task": [
+    85
+   ],
+   "accuracy,": [
+    86
+   ],
+   "contextual": [
+    87
+   ],
+   "relevance,": [
+    88
+   ],
+   "robustness": [
+    91
+   ],
+   "compared": [
+    92
+   ],
+   "single-agent": [
+    94
+   ],
+   "non-RAG": [
+    96
+   ],
+   "baselines,": [
+    97
+   ],
+   "substantially": [
+    99
+   ],
+   "reducing": [
+    100
+   ],
+   "hallucination": [
+    101
+   ],
+   "rates,": [
+    102
+   ],
+   "data": [
+    103
+   ],
+   "exposure": [
+    104
+   ],
+   "incidents,": [
+    105
+   ],
+   "access": [
+    107
+   ],
+   "policy": [
+    108
+   ],
+   "violations.": [
+    109
+   ],
+   "findings": [
+    111
+   ],
+   "further": [
+    112
+   ],
+   "highlight": [
+    113
+   ],
+   "enhanced": [
+    114
+   ],
+   "auditability": [
+    115
+   ],
+   "governance": [
+    117
+   ],
+   "as": [
+    118
+   ],
+   "direct": [
+    119
+   ],
+   "outcomes": [
+    120
+   ],
+   "role-based": [
+    122
+   ],
+   "agent": [
+    123
+   ],
+   "isolation": [
+    124
+   ],
+   "controlled": [
+    126
+   ],
+   "inter-agent": [
+    127
+   ],
+   "communication.": [
+    128
+   ],
+   "Overall,": [
+    129
+   ],
+   "this": [
+    130
+   ],
+   "establishes": [
+    132
+   ],
+   "privacy-by-design,": [
+    134
+   ],
+   "when": [
+    135
+   ],
+   "embedded": [
+    136
+   ],
+   "at": [
+    137
+   ],
+   "architectural": [
+    139
+   ],
+   "level,": [
+    140
+   ],
+   "enables": [
+    141
+   ],
+   "scalable": [
+    142
+   ],
+   "trustworthy": [
+    144
+   ],
+   "deployments": [
+    146
+   ],
+   "suitable": [
+    147
+   ],
+   "sensitive": [
+    149
+   ],
+   "enterprise-grade": [
+    151
+   ],
+   "applications.": [
+    152
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4415031992",
+  "doi": "https://doi.org/10.4018/979-8-3373-2008-3.ch001",
+  "title": "Orchestrating Multi-Agent Applications With Langflow and Large Language Models (LLMs)",
+  "display_name": "Orchestrating Multi-Agent Applications With Langflow and Large Language Models (LLMs)",
+  "publication_year": 2025,
+  "publication_date": "2025-10-10",
+  "type": "book-chapter",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5017124217",
+     "display_name": "Soly Mathew Biju",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1323-7480",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1323-7480"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I55990551",
+      "display_name": "University of Wollongong in Dubai",
+      "ror": "https://ror.org/0447ajy94",
+      "country_code": "AE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204824540",
+       "https://openalex.org/I55990551"
+      ]
+     }
+    ],
+    "countries": [
+     "AE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Soly Mathew Biju",
+    "raw_affiliation_strings": [
+     "University of Wollongong in Dubai, UAE"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-1323-7480",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Wollongong in Dubai, UAE",
+      "institution_ids": [
+       "https://openalex.org/I55990551"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5008787530",
+     "display_name": "Sara Majeed",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7016-8405",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7016-8405"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I55990551",
+      "display_name": "University of Wollongong in Dubai",
+      "ror": "https://ror.org/0447ajy94",
+      "country_code": "AE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204824540",
+       "https://openalex.org/I55990551"
+      ]
+     }
+    ],
+    "countries": [
+     "AE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sara Majeed",
+    "raw_affiliation_strings": [
+     "University of Wollongong in Dubai, UAE"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-7016-8405",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Wollongong in Dubai, UAE",
+      "institution_ids": [
+       "https://openalex.org/I55990551"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5119936972",
+     "display_name": "Pradnya Bhagwat",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8330-5544",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8330-5544"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I55990551",
+      "display_name": "University of Wollongong in Dubai",
+      "ror": "https://ror.org/0447ajy94",
+      "country_code": "AE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I204824540",
+       "https://openalex.org/I55990551"
+      ]
+     }
+    ],
+    "countries": [
+     "AE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Pradnya Bhagwat",
+    "raw_affiliation_strings": [
+     "University of Wollongong in Dubai, UAE"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8330-5544",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Wollongong in Dubai, UAE",
+      "institution_ids": [
+       "https://openalex.org/I55990551"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.4018/979-8-3373-2008-3.ch001",
+   "doi": "https://doi.org/10.4018/979-8-3373-2008-3.ch001",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.4018/979-8-3373-2008-3.ch001",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210180746",
+    "display_name": "Advances in computational intelligence and robotics book series",
+    "issn_l": "2327-042X",
+    "issn": [
+     "2327-042X",
+     "2327-0411"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4310320424",
+    "host_organization_name": "IGI Global",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320424"
+    ],
+    "host_organization_lineage_names": [
+     "IGI Global"
+    ],
+    "type": "book series"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advances in Computational Intelligence and Robotics",
+   "raw_type": "book-chapter"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "chapter": [
+    1
+   ],
+   "will": [
+    2,
+    36,
+    56
+   ],
+   "provide": [
+    3
+   ],
+   "a": [
+    4,
+    25,
+    64
+   ],
+   "comprehensive": [
+    5
+   ],
+   "overview": [
+    6
+   ],
+   "of": [
+    7,
+    14,
+    27,
+    40,
+    67
+   ],
+   "multi": [
+    8
+   ],
+   "agent": [
+    9,
+    68
+   ],
+   "systems,": [
+    10
+   ],
+   "their": [
+    11
+   ],
+   "architecture": [
+    12,
+    61
+   ],
+   "and": [
+    13,
+    23,
+    31,
+    51
+   ],
+   "how": [
+    15,
+    58
+   ],
+   "Langflow": [
+    16
+   ],
+   "can": [
+    17
+   ],
+   "be": [
+    18
+   ],
+   "employed": [
+    19
+   ],
+   "to": [
+    20,
+    75
+   ],
+   "create,": [
+    21
+   ],
+   "orchestrate,": [
+    22
+   ],
+   "manage": [
+    24
+   ],
+   "network": [
+    26
+   ],
+   "agents": [
+    28,
+    74
+   ],
+   "that": [
+    29
+   ],
+   "communicate": [
+    30
+   ],
+   "collaborate": [
+    32
+   ],
+   "using": [
+    33
+   ],
+   "LLMs.": [
+    34,
+    80
+   ],
+   "We": [
+    35
+   ],
+   "demonstrate": [
+    37
+   ],
+   "the": [
+    38
+   ],
+   "power": [
+    39
+   ],
+   "this": [
+    41
+   ],
+   "approach": [
+    42
+   ],
+   "in": [
+    43
+   ],
+   "scenarios": [
+    44
+   ],
+   "such": [
+    45
+   ],
+   "as": [
+    46
+   ],
+   "automated": [
+    47
+   ],
+   "decision-making,": [
+    48
+   ],
+   "knowledge": [
+    49
+   ],
+   "management,": [
+    50
+   ],
+   "intelligent": [
+    52
+   ],
+   "automation.": [
+    53
+   ],
+   "Moreover,": [
+    54
+   ],
+   "we": [
+    55
+   ],
+   "examine": [
+    57
+   ],
+   "Langflow's": [
+    59
+   ],
+   "flexible": [
+    60
+   ],
+   "allows": [
+    62
+   ],
+   "for": [
+    63
+   ],
+   "dynamic": [
+    65
+   ],
+   "combination": [
+    66
+   ],
+   "types,": [
+    69
+   ],
+   "ranging": [
+    70
+   ],
+   "from": [
+    71
+   ],
+   "simple": [
+    72
+   ],
+   "rule-based": [
+    73
+   ],
+   "advanced": [
+    76
+   ],
+   "models": [
+    77
+   ],
+   "powered": [
+    78
+   ],
+   "by": [
+    79
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4417151216",
+  "doi": "https://doi.org/10.12732/ijam.v38i12s.1392",
+  "title": "CLOUD-NATIVE ORCHESTRATION PATTERNS FOR MULTI-AGENT HEALTHCARE LLMS",
+  "display_name": "CLOUD-NATIVE ORCHESTRATION PATTERNS FOR MULTI-AGENT HEALTHCARE LLMS",
+  "publication_year": 2025,
+  "publication_date": "2025-12-03",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5119468963",
+     "display_name": "Vallikranth Ayyagari",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-9341-7727",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-9341-7727"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Vallikranth Ayyagari",
+    "raw_affiliation_strings": [
+     "DaVita Inc. , United States"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "DaVita Inc. , United States",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.12732/ijam.v38i12s.1392",
+   "doi": "https://doi.org/10.12732/ijam.v38i12s.1392",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.12732/ijam.v38i12s.1392",
+   "pdf_url": "https://ijamjournal.org/ijam/publication/index.php/ijam/article/download/1392/1266",
+   "source": {
+    "id": "https://openalex.org/S4210189830",
+    "display_name": "International Journal of Apllied Mathematics",
+    "issn_l": "1311-1728",
+    "issn": [
+     "1311-1728",
+     "1314-8060"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-3"
+    ],
+    "host_organization": "https://openalex.org/P4323293545",
+    "host_organization_name": "Academic Publications",
+    "host_organization_lineage": [
+     "https://openalex.org/P4323293545"
+    ],
+    "host_organization_lineage_names": [
+     "Academic Publications"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Applied Mathematics",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Healthcare": [
+    0
+   ],
+   "organizations": [
+    1,
+    166
+   ],
+   "increasingly": [
+    2
+   ],
+   "deploy": [
+    3
+   ],
+   "multi-agent": [
+    4,
+    46
+   ],
+   "large": [
+    5
+   ],
+   "language": [
+    6
+   ],
+   "models": [
+    7
+   ],
+   "(LLMs)": [
+    8
+   ],
+   "for": [
+    9,
+    113,
+    164
+   ],
+   "clinical": [
+    10,
+    52,
+    138
+   ],
+   "triage,": [
+    11
+   ],
+   "diagnostic": [
+    12,
+    97
+   ],
+   "support,": [
+    13
+   ],
+   "and": [
+    14,
+    30,
+    43,
+    65,
+    84,
+    158,
+    174,
+    186
+   ],
+   "documentation.": [
+    15
+   ],
+   "However,": [
+    16
+   ],
+   "deployment": [
+    17,
+    76
+   ],
+   "at": [
+    18
+   ],
+   "scale": [
+    19
+   ],
+   "requires": [
+    20,
+    140
+   ],
+   "coordination": [
+    21
+   ],
+   "across": [
+    22,
+    62,
+    90
+   ],
+   "distributed": [
+    23
+   ],
+   "cloud": [
+    24
+   ],
+   "infrastructure": [
+    25
+   ],
+   "while": [
+    26
+   ],
+   "satisfying": [
+    27
+   ],
+   "HIPAA,": [
+    28
+   ],
+   "GDPR,": [
+    29
+   ],
+   "HL7": [
+    31
+   ],
+   "FHIR": [
+    32
+   ],
+   "interoperability": [
+    33
+   ],
+   "requirements.": [
+    34
+   ],
+   "We": [
+    35,
+    143
+   ],
+   "evaluated": [
+    36
+   ],
+   "three": [
+    37,
+    121
+   ],
+   "orchestration": [
+    38,
+    49,
+    168
+   ],
+   "patterns\u2014Kubernetes-native": [
+    39
+   ],
+   "microservices,": [
+    40,
+    160
+   ],
+   "serverless": [
+    41
+   ],
+   "Knative,": [
+    42
+   ],
+   "hybrid": [
+    44
+   ],
+   "edge-cloud\u2014for": [
+    45
+   ],
+   "healthcare": [
+    47,
+    165
+   ],
+   "LLM": [
+    48,
+    191
+   ],
+   "using": [
+    50
+   ],
+   "synthetic": [
+    51,
+    132,
+    181
+   ],
+   "data": [
+    53
+   ],
+   "(10,000": [
+    54
+   ],
+   "patients,": [
+    55
+   ],
+   "45,000": [
+    56
+   ],
+   "encounters": [
+    57
+   ],
+   "via": [
+    58
+   ],
+   "Synthea).": [
+    59
+   ],
+   "Multi-cloud": [
+    60
+   ],
+   "experiments": [
+    61
+   ],
+   "AWS,": [
+    63
+   ],
+   "Azure,": [
+    64
+   ],
+   "GCP": [
+    66
+   ],
+   "(15": [
+    67
+   ],
+   "repetitions": [
+    68
+   ],
+   "per": [
+    69
+   ],
+   "pattern;": [
+    70
+   ],
+   "n=405": [
+    71
+   ],
+   "total)": [
+    72
+   ],
+   "demonstrate": [
+    73
+   ],
+   "that": [
+    74
+   ],
+   "edge-local": [
+    75
+   ],
+   "reduces": [
+    77
+   ],
+   "latency": [
+    78
+   ],
+   "45%": [
+    79
+   ],
+   "(triage:": [
+    80
+   ],
+   "2.08s": [
+    81
+   ],
+   "vs.": [
+    82
+   ],
+   "3.81s)": [
+    83
+   ],
+   "maintains": [
+    85
+   ],
+   "99.97%": [
+    86
+   ],
+   "compliance": [
+    87,
+    175
+   ],
+   "adherence": [
+    88
+   ],
+   "(\u00b10.03%)": [
+    89
+   ],
+   "1.2": [
+    91
+   ],
+   "million": [
+    92
+   ],
+   "policy-controlled": [
+    93
+   ],
+   "PHI": [
+    94
+   ],
+   "accesses.": [
+    95
+   ],
+   "Multi-agent": [
+    96
+   ],
+   "consensus": [
+    98
+   ],
+   "improved": [
+    99
+   ],
+   "accuracy": [
+    100
+   ],
+   "from": [
+    101
+   ],
+   "82.8%": [
+    102
+   ],
+   "(single-agent)": [
+    103
+   ],
+   "to": [
+    104,
+    136,
+    189
+   ],
+   "87.1%": [
+    105
+   ],
+   "(ANOVA:": [
+    106
+   ],
+   "F(2,403)=18.4,": [
+    107
+   ],
+   "p<0.001,": [
+    108
+   ],
+   "\u03b7\u00b2=0.20)": [
+    109
+   ],
+   "with": [
+    110
+   ],
+   "greatest": [
+    111
+   ],
+   "benefits": [
+    112
+   ],
+   "complex": [
+    114
+   ],
+   "multi-system": [
+    115
+   ],
+   "conditions.": [
+    116
+   ],
+   "Clinical": [
+    117
+   ],
+   "documentation": [
+    118
+   ],
+   "ratings": [
+    119
+   ],
+   "by": [
+    120
+   ],
+   "board-certified": [
+    122
+   ],
+   "physicians": [
+    123
+   ],
+   "(\u03ba=0.72": [
+    124
+   ],
+   "inter-rater": [
+    125
+   ],
+   "agreement)": [
+    126
+   ],
+   "achieved": [
+    127
+   ],
+   "4.15/5": [
+    128
+   ],
+   "mean": [
+    129
+   ],
+   "acceptability": [
+    130
+   ],
+   "on": [
+    131,
+    171,
+    180
+   ],
+   "cases,": [
+    133
+   ],
+   "though": [
+    134
+   ],
+   "generalization": [
+    135,
+    188
+   ],
+   "real": [
+    137
+   ],
+   "practice": [
+    139
+   ],
+   "prospective": [
+    141
+   ],
+   "validation.": [
+    142
+   ],
+   "propose": [
+    144
+   ],
+   "a": [
+    145
+   ],
+   "reference": [
+    146
+   ],
+   "architecture": [
+    147
+   ],
+   "integrating": [
+    148
+   ],
+   "Istio": [
+    149
+   ],
+   "service": [
+    150
+   ],
+   "mesh": [
+    151
+   ],
+   "(mTLS,": [
+    152
+   ],
+   "policy": [
+    153
+   ],
+   "enforcement),": [
+    154
+   ],
+   "Knative": [
+    155
+   ],
+   "event-driven": [
+    156
+   ],
+   "activation,": [
+    157
+   ],
+   "Kubernetes-native": [
+    159
+   ],
+   "establishing": [
+    161
+   ],
+   "design": [
+    162
+   ],
+   "guidelines": [
+    163
+   ],
+   "selecting": [
+    167
+   ],
+   "patterns": [
+    169
+   ],
+   "based": [
+    170
+   ],
+   "latency,": [
+    172
+   ],
+   "cost,": [
+    173
+   ],
+   "constraints.": [
+    176
+   ],
+   "Limitations": [
+    177
+   ],
+   "include": [
+    178
+   ],
+   "reliance": [
+    179
+   ],
+   "ground": [
+    182
+   ],
+   "truth,": [
+    183
+   ],
+   "single-timepoint": [
+    184
+   ],
+   "evaluation,": [
+    185
+   ],
+   "unknown": [
+    187
+   ],
+   "alternative": [
+    190
+   ],
+   "architectures.": [
+    192
+   ]
+  }
+ }
+]

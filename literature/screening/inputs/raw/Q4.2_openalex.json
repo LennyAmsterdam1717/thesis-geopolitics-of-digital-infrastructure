@@ -1,0 +1,10159 @@
+[
+ {
+  "id": "https://openalex.org/W4414942225",
+  "doi": "https://doi.org/10.48550/arxiv.2504.10157",
+  "title": "SocioVerse: A World Model for Social Simulation Powered by LLM Agents and A Pool of 10 Million Real-World Users",
+  "display_name": "SocioVerse: A World Model for Social Simulation Powered by LLM Agents and A Pool of 10 Million Real-World Users",
+  "publication_year": 2025,
+  "publication_date": "2025-04-14",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5067791439",
+     "display_name": "Xinnong Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0005-8791-3308",
+     "observed_orcids": [
+      "https://orcid.org/0009-0005-8791-3308"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhang, Xinnong",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5008333363",
+     "display_name": "Jiayu Lin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4759-0410",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4759-0410"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lin, Jiayu",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5047834423",
+     "display_name": "Xinyi Mou",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0000-9255-8164",
+     "observed_orcids": [
+      "https://orcid.org/0009-0000-9255-8164"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mou, Xinyi",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5110872546",
+     "display_name": "Shiyue Yang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yang, Shiyue",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5109905448",
+     "display_name": "Xiawei Liu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Liu, Xiawei",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5033147483",
+     "display_name": "Libo Sun",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7838-9410",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7838-9410"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sun, Libo",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5040900346",
+     "display_name": "Hanjia Lyu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3876-0094",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3876-0094"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I5388228",
+      "display_name": "University of Rochester",
+      "ror": "https://ror.org/022kthw22",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I5388228"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lyu, Hanjia",
+    "raw_affiliation_strings": [
+     "University of Rochester ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Rochester ,",
+      "institution_ids": [
+       "https://openalex.org/I5388228"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5120790493",
+     "display_name": "Yihang Yang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1534-1986",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1534-1986"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yang, Yihang",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5038364031",
+     "display_name": "Weihong Qi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3616-5398",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3616-5398"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I592451",
+      "display_name": "Indiana University",
+      "ror": "https://ror.org/01kg8sb98",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I592451"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Qi, Weihong",
+    "raw_affiliation_strings": [
+     "Indiana University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Indiana University ,",
+      "institution_ids": [
+       "https://openalex.org/I592451"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100454804",
+     "display_name": "Yue Chen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9649-5236",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9649-5236"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chen, Yue",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Li, Guanying",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Li, Guanying",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100984917",
+     "display_name": "Ling Yan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8407-4589",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8407-4589"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4401726856",
+      "display_name": "Xiaohongshu (Little Red Book) (China)",
+      "ror": "https://ror.org/02apw2076",
+      "country_code": "CN",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I4401726856"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yan, Ling",
+    "raw_affiliation_strings": [
+     "Xiaohongshu Inc"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Xiaohongshu Inc",
+      "institution_ids": [
+       "https://openalex.org/I4401726856"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5071794979",
+     "display_name": "Yao Hu",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-9632-7362",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-9632-7362"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4401726856",
+      "display_name": "Xiaohongshu (Little Red Book) (China)",
+      "ror": "https://ror.org/02apw2076",
+      "country_code": "CN",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I4401726856"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hu, Yao",
+    "raw_affiliation_strings": [
+     "Xiaohongshu Inc"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Xiaohongshu Inc",
+      "institution_ids": [
+       "https://openalex.org/I4401726856"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5109616081",
+     "display_name": "Siming Chen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2690-3588",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2690-3588",
+      "https://orcid.org/0009-0006-0040-8323"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chen, Siming",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Wang, Yu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wang, Yu",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5111113722",
+     "display_name": "Xuanjing Huang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Huang, Xuanjing",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5055469774",
+     "display_name": "Jiebo Luo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4516-9729",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4516-9729"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I5388228",
+      "display_name": "University of Rochester",
+      "ror": "https://ror.org/022kthw22",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I5388228"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Luo, Jiebo",
+    "raw_affiliation_strings": [
+     "University of Rochester ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Rochester ,",
+      "institution_ids": [
+       "https://openalex.org/I5388228"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5080241343",
+     "display_name": "Shiping Tang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2038-2598",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2038-2598"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tang, Shiping",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5059105656",
+     "display_name": "L. H. Wu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1965-9895",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1965-9895"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405279436",
+      "display_name": "Shanghai Innovation Institute",
+      "ror": "https://ror.org/01fatbw66",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4405279436"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wu, Libo",
+    "raw_affiliation_strings": [
+     "Fudan University ,",
+     "Shanghai Innovation Insititute ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Shanghai Innovation Insititute ,",
+      "institution_ids": [
+       "https://openalex.org/I4405279436"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Zhou, Baohua",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhou, Baohua",
+    "raw_affiliation_strings": [
+     "Fudan University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5011504177",
+     "display_name": "Zhongyu Wei",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3789-8507",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3789-8507"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405279436",
+      "display_name": "Shanghai Innovation Institute",
+      "ror": "https://ror.org/01fatbw66",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4405279436"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wei, Zhongyu",
+    "raw_affiliation_strings": [
+     "Fudan University ,",
+     "Shanghai Innovation Insititute ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University ,",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Shanghai Innovation Insititute ,",
+      "institution_ids": [
+       "https://openalex.org/I4405279436"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2504.10157",
+   "doi": "https://doi.org/10.48550/arxiv.2504.10157",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2504.10157",
+   "pdf_url": "https://arxiv.org/pdf/2504.10157",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "Social": [
+    0
+   ],
+   "simulation": [
+    1,
+    95
+   ],
+   "is": [
+    2
+   ],
+   "transforming": [
+    3
+   ],
+   "traditional": [
+    4
+   ],
+   "social": [
+    5,
+    70
+   ],
+   "science": [
+    6
+   ],
+   "research": [
+    7
+   ],
+   "by": [
+    8
+   ],
+   "modeling": [
+    9
+   ],
+   "human": [
+    10
+   ],
+   "behavior": [
+    11
+   ],
+   "through": [
+    12,
+    120
+   ],
+   "interactions": [
+    13
+   ],
+   "between": [
+    14
+   ],
+   "virtual": [
+    15
+   ],
+   "individuals": [
+    16
+   ],
+   "and": [
+    17,
+    38,
+    56,
+    79,
+    103,
+    118,
+    123
+   ],
+   "their": [
+    18
+   ],
+   "environments.": [
+    19
+   ],
+   "With": [
+    20
+   ],
+   "recent": [
+    21
+   ],
+   "advances": [
+    22
+   ],
+   "in": [
+    23,
+    34
+   ],
+   "large": [
+    24
+   ],
+   "language": [
+    25
+   ],
+   "models": [
+    26
+   ],
+   "(LLMs),": [
+    27
+   ],
+   "this": [
+    28,
+    60
+   ],
+   "approach": [
+    29
+   ],
+   "has": [
+    30
+   ],
+   "shown": [
+    31
+   ],
+   "growing": [
+    32
+   ],
+   "potential": [
+    33
+   ],
+   "capturing": [
+    35
+   ],
+   "individual": [
+    36
+   ],
+   "differences": [
+    37
+   ],
+   "predicting": [
+    39
+   ],
+   "group": [
+    40
+   ],
+   "behaviors.": [
+    41
+   ],
+   "However,": [
+    42
+   ],
+   "existing": [
+    43
+   ],
+   "methods": [
+    44
+   ],
+   "face": [
+    45
+   ],
+   "alignment": [
+    46,
+    77
+   ],
+   "challenges": [
+    47
+   ],
+   "related": [
+    48
+   ],
+   "to": [
+    49
+   ],
+   "the": [
+    50
+   ],
+   "environment,": [
+    51
+   ],
+   "target": [
+    52
+   ],
+   "users,": [
+    53
+   ],
+   "interaction": [
+    54
+   ],
+   "mechanisms,": [
+    55
+   ],
+   "behavioral": [
+    57
+   ],
+   "patterns.": [
+    58
+   ],
+   "To": [
+    59,
+    88
+   ],
+   "end,": [
+    61
+   ],
+   "we": [
+    62,
+    92
+   ],
+   "introduce": [
+    63
+   ],
+   "SocioVerse,": [
+    64
+   ],
+   "an": [
+    65
+   ],
+   "LLM-agent-driven": [
+    66
+   ],
+   "world": [
+    67
+   ],
+   "model": [
+    68
+   ],
+   "for": [
+    69
+   ],
+   "simulation.": [
+    71
+   ],
+   "Our": [
+    72
+   ],
+   "framework": [
+    73
+   ],
+   "features": [
+    74
+   ],
+   "four": [
+    75
+   ],
+   "powerful": [
+    76
+   ],
+   "components": [
+    78
+   ],
+   "a": [
+    80
+   ],
+   "user": [
+    81
+   ],
+   "pool": [
+    82
+   ],
+   "of": [
+    83
+   ],
+   "10": [
+    84
+   ],
+   "million": [
+    85
+   ],
+   "real": [
+    86
+   ],
+   "individuals.": [
+    87
+   ],
+   "validate": [
+    89
+   ],
+   "its": [
+    90
+   ],
+   "effectiveness,": [
+    91
+   ],
+   "conducted": [
+    93
+   ],
+   "large-scale": [
+    94,
+    111
+   ],
+   "experiments": [
+    96
+   ],
+   "across": [
+    97
+   ],
+   "three": [
+    98
+   ],
+   "distinct": [
+    99
+   ],
+   "domains:": [
+    100
+   ],
+   "politics,": [
+    101
+   ],
+   "news,": [
+    102
+   ],
+   "economics.": [
+    104
+   ],
+   "Results": [
+    105
+   ],
+   "demonstrate": [
+    106
+   ],
+   "that": [
+    107
+   ],
+   "SocioVerse": [
+    108
+   ],
+   "can": [
+    109
+   ],
+   "reflect": [
+    110
+   ],
+   "population": [
+    112
+   ],
+   "dynamics": [
+    113
+   ],
+   "while": [
+    114
+   ],
+   "ensuring": [
+    115
+   ],
+   "diversity,": [
+    116
+   ],
+   "credibility,": [
+    117
+   ],
+   "representativeness": [
+    119
+   ],
+   "standardized": [
+    121
+   ],
+   "procedures": [
+    122
+   ],
+   "minimal": [
+    124
+   ],
+   "manual": [
+    125
+   ],
+   "adjustments.": [
+    126
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7129069786",
+  "doi": "https://doi.org/10.33545/27076571.2026.v7.i2a.261",
+  "title": "AI multi-agent reinforcement learning (MARL) for conflict resolution and forecasting in international relations policy",
+  "display_name": "AI multi-agent reinforcement learning (MARL) for conflict resolution and forecasting in international relations policy",
+  "publication_year": 2026,
+  "publication_date": "2026-02-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5115606137",
+     "display_name": "Antony D. Miller",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Antony D Miller",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.33545/27076571.2026.v7.i2a.261",
+   "doi": "https://doi.org/10.33545/27076571.2026.v7.i2a.261",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.33545/27076571.2026.v7.i2a.261",
+   "pdf_url": "https://www.computersciencejournals.com/ijcai/archives/2026/vol7issue2/PartA/7-2-6-127.pdf",
+   "source": {
+    "id": "https://openalex.org/S4387286478",
+    "display_name": "International Journal of Computing and Artificial Intelligence",
+    "issn_l": "2707-6571",
+    "issn": [
+     "2707-6571",
+     "2707-658X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Computing and Artificial Intelligence",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    63,
+    113,
+    156,
+    201,
+    233
+   ],
+   "paper": [
+    1
+   ],
+   "explores": [
+    2
+   ],
+   "the": [
+    3,
+    19,
+    29,
+    40,
+    76,
+    98,
+    107,
+    116,
+    222,
+    238
+   ],
+   "synergetic": [
+    4
+   ],
+   "integration": [
+    5,
+    114
+   ],
+   "of": [
+    6,
+    21,
+    32,
+    44,
+    70,
+    78,
+    109,
+    118,
+    122,
+    161,
+    179,
+    204,
+    241
+   ],
+   "Multi-Agent": [
+    7
+   ],
+   "Reinforcement": [
+    8
+   ],
+   "Learning": [
+    9
+   ],
+   "and": [
+    10,
+    24,
+    39,
+    56,
+    86,
+    104,
+    132,
+    145,
+    171,
+    187,
+    194,
+    214,
+    225,
+    255
+   ],
+   "Large": [
+    11
+   ],
+   "Language": [
+    12
+   ],
+   "Models": [
+    13
+   ],
+   "-": [
+    14
+   ],
+   "an": [
+    15,
+    197
+   ],
+   "algorithm": [
+    16
+   ],
+   "to": [
+    17,
+    149
+   ],
+   "advance": [
+    18
+   ],
+   "fields": [
+    20
+   ],
+   "proactive": [
+    22
+   ],
+   "diplomacy": [
+    23
+   ],
+   "evidence-based": [
+    25
+   ],
+   "policymaking.": [
+    26
+   ],
+   "By": [
+    27
+   ],
+   "leveraging": [
+    28
+   ],
+   "predictive": [
+    30
+   ],
+   "capabilities": [
+    31
+   ],
+   "MARL": [
+    33
+   ],
+   "within": [
+    34
+   ],
+   "complex": [
+    35,
+    71
+   ],
+   "international": [
+    36,
+    72,
+    102,
+    199,
+    258
+   ],
+   "relations": [
+    37,
+    259
+   ],
+   "simulations": [
+    38
+   ],
+   "nuanced": [
+    41
+   ],
+   "interpretive": [
+    42
+   ],
+   "power": [
+    43
+   ],
+   "LLMs,": [
+    45
+   ],
+   "this": [
+    46
+   ],
+   "research": [
+    47
+   ],
+   "proposes": [
+    48
+   ],
+   "a": [
+    49,
+    66,
+    90,
+    165,
+    228
+   ],
+   "novel": [
+    50
+   ],
+   "framework": [
+    51,
+    157
+   ],
+   "for": [
+    52,
+    75,
+    96,
+    105,
+    220
+   ],
+   "analyzing": [
+    53
+   ],
+   "geopolitical": [
+    54,
+    189,
+    216,
+    242
+   ],
+   "dynamics": [
+    55
+   ],
+   "optimizing": [
+    57,
+    168
+   ],
+   "diplomatic": [
+    58,
+    169
+   ],
+   "strategies": [
+    59,
+    142
+   ],
+   "(Aoki,": [
+    60
+   ],
+   "2024)": [
+    61
+   ],
+   "[1].": [
+    62
+   ],
+   "approach": [
+    64,
+    234
+   ],
+   "facilitates": [
+    65,
+    158
+   ],
+   "more": [
+    67
+   ],
+   "comprehensive": [
+    68,
+    124
+   ],
+   "understanding": [
+    69
+   ],
+   "phenomena,": [
+    73
+   ],
+   "allowing": [
+    74
+   ],
+   "analysis": [
+    77
+   ],
+   "emergent": [
+    79
+   ],
+   "social": [
+    80,
+    133,
+    251
+   ],
+   "outcomes": [
+    81
+   ],
+   "from": [
+    82,
+    184
+   ],
+   "both": [
+    83
+   ],
+   "macro-level": [
+    84
+   ],
+   "trends": [
+    85
+   ],
+   "micro-level": [
+    87
+   ],
+   "interactions.": [
+    88
+   ],
+   "Such": [
+    89
+   ],
+   "dual": [
+    91
+   ],
+   "analytical": [
+    92
+   ],
+   "lens": [
+    93
+   ],
+   "is": [
+    94,
+    218
+   ],
+   "crucial": [
+    95,
+    219
+   ],
+   "illuminating": [
+    97
+   ],
+   "causal": [
+    99
+   ],
+   "mechanisms": [
+    100
+   ],
+   "underpinning": [
+    101
+   ],
+   "events": [
+    103,
+    186
+   ],
+   "predicting": [
+    106
+   ],
+   "ramifications": [
+    108
+   ],
+   "various": [
+    110
+   ],
+   "policy": [
+    111
+   ],
+   "interventions.": [
+    112
+   ],
+   "enables": [
+    115
+   ],
+   "development": [
+    117
+   ],
+   "human-like": [
+    119
+   ],
+   "agents": [
+    120,
+    138
+   ],
+   "capable": [
+    121
+   ],
+   "executing": [
+    123
+   ],
+   "multi-agent": [
+    125
+   ],
+   "missions,": [
+    126
+   ],
+   "encompassing": [
+    127
+   ],
+   "strategic": [
+    128,
+    162
+   ],
+   "planning,": [
+    129
+   ],
+   "goal-oriented": [
+    130
+   ],
+   "negotiation,": [
+    131
+   ],
+   "reasoning.": [
+    134
+   ],
+   "Furthermore,": [
+    135
+   ],
+   "these": [
+    136,
+    180
+   ],
+   "LLM-based": [
+    137
+   ],
+   "can": [
+    139
+   ],
+   "refine": [
+    140
+   ],
+   "their": [
+    141,
+    192
+   ],
+   "through": [
+    143
+   ],
+   "self-play": [
+    144
+   ],
+   "memory": [
+    146
+   ],
+   "augmentation,": [
+    147
+   ],
+   "leading": [
+    148
+   ],
+   "continuous": [
+    150,
+    177
+   ],
+   "evolution": [
+    151
+   ],
+   "without": [
+    152
+   ],
+   "direct": [
+    153
+   ],
+   "human": [
+    154
+   ],
+   "intervention.": [
+    155
+   ],
+   "rigorous": [
+    159
+   ],
+   "evaluation": [
+    160
+   ],
+   "decisions": [
+    163
+   ],
+   "in": [
+    164,
+    196,
+    227,
+    257
+   ],
+   "simulated": [
+    166
+   ],
+   "environment,": [
+    167
+   ],
+   "initiatives": [
+    170
+   ],
+   "mitigating": [
+    172
+   ],
+   "unforeseen": [
+    173
+   ],
+   "negative": [
+    174
+   ],
+   "consequences.": [
+    175
+   ],
+   "The": [
+    176
+   ],
+   "refinement": [
+    178
+   ],
+   "models,": [
+    181
+   ],
+   "incorporating": [
+    182
+   ],
+   "lessons": [
+    183
+   ],
+   "real-world": [
+    185
+   ],
+   "expert": [
+    188,
+    215
+   ],
+   "analysis,": [
+    190,
+    217
+   ],
+   "ensures": [
+    191
+   ],
+   "relevance": [
+    193,
+    224
+   ],
+   "accuracy": [
+    195,
+    226
+   ],
+   "ever-evolving": [
+    198
+   ],
+   "landscape.": [
+    200
+   ],
+   "iterative": [
+    202
+   ],
+   "process": [
+    203
+   ],
+   "model": [
+    205
+   ],
+   "refinement,": [
+    206
+   ],
+   "coupled": [
+    207
+   ],
+   "with": [
+    208
+   ],
+   "ongoing": [
+    209
+   ],
+   "validation": [
+    210
+   ],
+   "against": [
+    211
+   ],
+   "empirical": [
+    212
+   ],
+   "data": [
+    213
+   ],
+   "maintaining": [
+    221
+   ],
+   "models'": [
+    223
+   ],
+   "constantly": [
+    229
+   ],
+   "shifting": [
+    230
+   ],
+   "global": [
+    231
+   ],
+   "environment.": [
+    232
+   ],
+   "not": [
+    235
+   ],
+   "only": [
+    236
+   ],
+   "enhances": [
+    237
+   ],
+   "quantitative": [
+    239
+   ],
+   "assessment": [
+    240
+   ],
+   "factors": [
+    243
+   ],
+   "but": [
+    244
+   ],
+   "also": [
+    245
+   ],
+   "provides": [
+    246
+   ],
+   "qualitative": [
+    247
+   ],
+   "insights": [
+    248
+   ],
+   "into": [
+    249
+   ],
+   "individual-level": [
+    250
+   ],
+   "mechanisms,": [
+    252
+   ],
+   "bridging": [
+    253
+   ],
+   "interpretability": [
+    254
+   ],
+   "predictability": [
+    256
+   ],
+   "research,": [
+    260
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4392077867",
+  "doi": "https://doi.org/10.48550/arxiv.2402.13184",
+  "title": "What if LLMs Have Different World Views: Simulating Alien Civilizations with LLM-based Agents",
+  "display_name": "What if LLMs Have Different World Views: Simulating Alien Civilizations with LLM-based Agents",
+  "publication_year": 2024,
+  "publication_date": "2024-02-20",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100585057",
+     "display_name": "Zhaoqian Xue",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-5348-6154",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-5348-6154"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I184565670",
+      "display_name": "Georgetown University",
+      "ror": "https://ror.org/05vzafd60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I184565670"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xue, Zhaoqian",
+    "raw_affiliation_strings": [
+     "Georgetown University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Georgetown University ,",
+      "institution_ids": [
+       "https://openalex.org/I184565670"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5102943521",
+     "display_name": "Beichen Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-5213-5114",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-5213-5114"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I57206974",
+      "display_name": "New York University",
+      "ror": "https://ror.org/0190ak572",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I57206974"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wang, Beichen",
+    "raw_affiliation_strings": [
+     "New York University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "New York University ,",
+      "institution_ids": [
+       "https://openalex.org/I57206974"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Zhu, Suiyuan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I57206974",
+      "display_name": "New York University",
+      "ror": "https://ror.org/0190ak572",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I57206974"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhu, Suiyuan",
+    "raw_affiliation_strings": [
+     "New York University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "New York University ,",
+      "institution_ids": [
+       "https://openalex.org/I57206974"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100929110",
+     "display_name": "Kai Mei",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102322142",
+      "display_name": "Rutgers, The State University of New Jersey",
+      "ror": "https://ror.org/05vt9qd57",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102322142"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mei, Kai",
+    "raw_affiliation_strings": [
+     "Rutgers University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Rutgers University ,",
+      "institution_ids": [
+       "https://openalex.org/I102322142"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Tang, Hua",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tang, Hua",
+    "raw_affiliation_strings": [
+     "Independent Researcher ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Independent Researcher ,",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5042013742",
+     "display_name": "Wenyue Hua",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-2043-2704",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-2043-2704"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102322142",
+      "display_name": "Rutgers, The State University of New Jersey",
+      "ror": "https://ror.org/05vt9qd57",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102322142"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hua, Wenyue",
+    "raw_affiliation_strings": [
+     "Rutgers University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Rutgers University ,",
+      "institution_ids": [
+       "https://openalex.org/I102322142"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5072191151",
+     "display_name": "Mengnan Du",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1614-6069",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1614-6069",
+      "https://orcid.org/0009-0006-6120-5175"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I118118575",
+      "display_name": "New Jersey Institute of Technology",
+      "ror": "https://ror.org/05e74xb87",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I118118575"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Du, Mengnan",
+    "raw_affiliation_strings": [
+     "New Jersey Institute of Technology"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "New Jersey Institute of Technology",
+      "institution_ids": [
+       "https://openalex.org/I118118575"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5101340394",
+     "display_name": "Yongfeng Zhang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102322142",
+      "display_name": "Rutgers, The State University of New Jersey",
+      "ror": "https://ror.org/05vt9qd57",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102322142"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhang, Yongfeng",
+    "raw_affiliation_strings": [
+     "Rutgers University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Rutgers University ,",
+      "institution_ids": [
+       "https://openalex.org/I102322142"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2402.13184",
+   "doi": "https://doi.org/10.48550/arxiv.2402.13184",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2402.13184",
+   "pdf_url": "https://arxiv.org/pdf/2402.13184",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    24,
+    130
+   ],
+   "study": [
+    1,
+    53
+   ],
+   "introduces": [
+    2,
+    26,
+    135
+   ],
+   "\"CosmoAgent,\"": [
+    3
+   ],
+   "an": [
+    4
+   ],
+   "innovative": [
+    5,
+    131
+   ],
+   "artificial": [
+    6
+   ],
+   "intelligence": [
+    7
+   ],
+   "system": [
+    8
+   ],
+   "that": [
+    9
+   ],
+   "utilizes": [
+    10
+   ],
+   "Large": [
+    11
+   ],
+   "Language": [
+    12
+   ],
+   "Models": [
+    13
+   ],
+   "(LLMs)": [
+    14
+   ],
+   "to": [
+    15,
+    45,
+    156
+   ],
+   "simulate": [
+    16
+   ],
+   "complex": [
+    17
+   ],
+   "interactions": [
+    18,
+    123
+   ],
+   "between": [
+    19,
+    124
+   ],
+   "human": [
+    20
+   ],
+   "and": [
+    21,
+    37,
+    71,
+    94,
+    121,
+    160
+   ],
+   "extraterrestrial": [
+    22
+   ],
+   "civilizations.": [
+    23,
+    98
+   ],
+   "paper": [
+    25,
+    75
+   ],
+   "a": [
+    27,
+    40,
+    136
+   ],
+   "mathematical": [
+    28
+   ],
+   "model": [
+    29
+   ],
+   "for": [
+    30,
+    139
+   ],
+   "quantifying": [
+    31
+   ],
+   "the": [
+    32,
+    56,
+    77,
+    85,
+    100,
+    110
+   ],
+   "levels": [
+    33
+   ],
+   "of": [
+    34,
+    59,
+    69,
+    80,
+    113,
+    166
+   ],
+   "civilization": [
+    35
+   ],
+   "development": [
+    36
+   ],
+   "further": [
+    38
+   ],
+   "employs": [
+    39
+   ],
+   "state": [
+    41
+   ],
+   "transition": [
+    42
+   ],
+   "matrix": [
+    43
+   ],
+   "approach": [
+    44
+   ],
+   "evaluate": [
+    46
+   ],
+   "their": [
+    47
+   ],
+   "trajectories.": [
+    48
+   ],
+   "Through": [
+    49
+   ],
+   "this": [
+    50,
+    74
+   ],
+   "methodology,": [
+    51
+   ],
+   "our": [
+    52
+   ],
+   "quantitatively": [
+    54
+   ],
+   "analyzes": [
+    55
+   ],
+   "growth": [
+    57,
+    70
+   ],
+   "trajectories": [
+    58
+   ],
+   "civilizations,": [
+    60
+   ],
+   "providing": [
+    61
+   ],
+   "insights": [
+    62
+   ],
+   "into": [
+    63
+   ],
+   "future": [
+    64
+   ],
+   "decision-making": [
+    65
+   ],
+   "at": [
+    66,
+    174
+   ],
+   "critical": [
+    67
+   ],
+   "points": [
+    68
+   ],
+   "saturation.": [
+    72
+   ],
+   "Furthermore,": [
+    73
+   ],
+   "acknowledges": [
+    76
+   ],
+   "vast": [
+    78
+   ],
+   "diversity": [
+    79
+   ],
+   "potential": [
+    81,
+    141
+   ],
+   "living": [
+    82
+   ],
+   "conditions": [
+    83,
+    165
+   ],
+   "across": [
+    84
+   ],
+   "universe,": [
+    86
+   ],
+   "which": [
+    87
+   ],
+   "could": [
+    88
+   ],
+   "foster": [
+    89
+   ],
+   "unique": [
+    90
+   ],
+   "cosmologies,": [
+    91
+   ],
+   "ethical": [
+    92,
+    119
+   ],
+   "codes,": [
+    93
+   ],
+   "worldviews": [
+    95
+   ],
+   "among": [
+    96
+   ],
+   "different": [
+    97
+   ],
+   "Recognizing": [
+    99
+   ],
+   "Earth-centric": [
+    101
+   ],
+   "bias": [
+    102
+   ],
+   "inherent": [
+    103
+   ],
+   "in": [
+    104,
+    149,
+    162
+   ],
+   "current": [
+    105
+   ],
+   "LLM": [
+    106,
+    115
+   ],
+   "designs,": [
+    107
+   ],
+   "we": [
+    108
+   ],
+   "propose": [
+    109
+   ],
+   "novel": [
+    111,
+    137
+   ],
+   "concept": [
+    112
+   ],
+   "using": [
+    114
+   ],
+   "agents": [
+    116
+   ],
+   "with": [
+    117,
+    126,
+    152
+   ],
+   "diverse": [
+    118
+   ],
+   "paradigms": [
+    120
+   ],
+   "simulating": [
+    122
+   ],
+   "entities": [
+    125,
+    151
+   ],
+   "distinct": [
+    127
+   ],
+   "moral": [
+    128
+   ],
+   "principles.": [
+    129
+   ],
+   "research": [
+    132
+   ],
+   "not": [
+    133
+   ],
+   "only": [
+    134
+   ],
+   "method": [
+    138
+   ],
+   "comprehending": [
+    140
+   ],
+   "inter-civilizational": [
+    142
+   ],
+   "dynamics": [
+    143
+   ],
+   "but": [
+    144
+   ],
+   "also": [
+    145
+   ],
+   "holds": [
+    146
+   ],
+   "practical": [
+    147
+   ],
+   "value": [
+    148,
+    154
+   ],
+   "enabling": [
+    150
+   ],
+   "divergent": [
+    153
+   ],
+   "systems": [
+    155
+   ],
+   "strategize,": [
+    157
+   ],
+   "prevent": [
+    158
+   ],
+   "conflicts,": [
+    159
+   ],
+   "engage": [
+    161
+   ],
+   "games": [
+    163
+   ],
+   "under": [
+    164
+   ],
+   "asymmetric": [
+    167
+   ],
+   "information.": [
+    168
+   ],
+   "The": [
+    169
+   ],
+   "accompanying": [
+    170
+   ],
+   "code": [
+    171
+   ],
+   "is": [
+    172
+   ],
+   "available": [
+    173
+   ],
+   "https://github.com/MingyuJ666/Simulating-Alien-Civilizations-with-LLM-based-Agents.": [
+    175
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7160839392",
+  "doi": "https://doi.org/10.5281/zenodo.20116501",
+  "title": "THE ROLE OF ARTIFICIAL INTELLIGENCE IN INTERNATIONAL RELATIONS AND THE TRANSFORMATION OF DIGITAL DIPLOMACY",
+  "display_name": "THE ROLE OF ARTIFICIAL INTELLIGENCE IN INTERNATIONAL RELATIONS AND THE TRANSFORMATION OF DIGITAL DIPLOMACY",
+  "publication_year": 2026,
+  "publication_date": "2026-05-11",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5132731819",
+     "display_name": "Kenjabek Aliyev",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Aliyev Kenjabek Ali ugli",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5135900925",
+     "display_name": "Munirakhon Mukhitdinova Ravshanovna",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Munirakhon Mukhitdinova Ravshanovna",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:ojs2.ijmri.de:article/7421",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://ijmri.de/index.php/ijpse/article/view/7421/7050",
+   "pdf_url": "https://ijmri.de/index.php/ijpse/article/download/7421/7050/13725",
+   "source": {
+    "id": "https://openalex.org/S7407075251",
+    "display_name": "International Journal of Political Sciences and Economics",
+    "issn_l": "2751-9708",
+    "issn": [
+     "2751-9708"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2751-9708",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "article": [
+    1
+   ],
+   "provides": [
+    2
+   ],
+   "a": [
+    3
+   ],
+   "comprehensive": [
+    4
+   ],
+   "analysis": [
+    5
+   ],
+   "of": [
+    6,
+    9,
+    18,
+    29,
+    52,
+    68,
+    77,
+    86,
+    105,
+    123
+   ],
+   "the": [
+    7,
+    15,
+    27,
+    50,
+    66,
+    73,
+    80,
+    84,
+    87,
+    106,
+    116,
+    121,
+    124
+   ],
+   "integration": [
+    8
+   ],
+   "Artificial": [
+    10
+   ],
+   "Intelligence": [
+    11
+   ],
+   "(AI)": [
+    12
+   ],
+   "technologies": [
+    13
+   ],
+   "into": [
+    14
+   ],
+   "modern": [
+    16
+   ],
+   "system": [
+    17
+   ],
+   "international": [
+    19,
+    93
+   ],
+   "relations": [
+    20
+   ],
+   "and": [
+    21,
+    43,
+    98
+   ],
+   "diplomatic": [
+    22,
+    117
+   ],
+   "activities.": [
+    23
+   ],
+   "The": [
+    24,
+    47,
+    103
+   ],
+   "research": [
+    25,
+    107
+   ],
+   "highlights": [
+    26
+   ],
+   "capabilities": [
+    28
+   ],
+   "AI": [
+    30
+   ],
+   "algorithms": [
+    31
+   ],
+   "in": [
+    32,
+    38,
+    54,
+    72,
+    101
+   ],
+   "handling": [
+    33
+   ],
+   "Big": [
+    34
+   ],
+   "Data,": [
+    35
+   ],
+   "their": [
+    36
+   ],
+   "role": [
+    37
+   ],
+   "modeling": [
+    39
+   ],
+   "foreign": [
+    40
+   ],
+   "policy": [
+    41
+   ],
+   "strategies,": [
+    42
+   ],
+   "forecasting": [
+    44
+   ],
+   "geopolitical": [
+    45
+   ],
+   "crises.": [
+    46
+   ],
+   "study": [
+    48
+   ],
+   "examines": [
+    49
+   ],
+   "stages": [
+    51
+   ],
+   "transformation": [
+    53
+   ],
+   "digital": [
+    55,
+    113,
+    125
+   ],
+   "diplomacy": [
+    56
+   ],
+   "from": [
+    57
+   ],
+   "traditional": [
+    58
+   ],
+   "methods": [
+    59
+   ],
+   "to": [
+    60,
+    119
+   ],
+   "algorithmic": [
+    61
+   ],
+   "forms,": [
+    62
+   ],
+   "as": [
+    63,
+    65
+   ],
+   "well": [
+    64
+   ],
+   "effectiveness": [
+    67
+   ],
+   "using": [
+    69
+   ],
+   "neural": [
+    70
+   ],
+   "networks": [
+    71
+   ],
+   "\"Soft": [
+    74
+   ],
+   "Power\"": [
+    75
+   ],
+   "policies": [
+    76
+   ],
+   "states.": [
+    78
+   ],
+   "Furthermore,": [
+    79
+   ],
+   "paper": [
+    81
+   ],
+   "scientifically": [
+    82
+   ],
+   "evaluates": [
+    83
+   ],
+   "impact": [
+    85
+   ],
+   "struggle": [
+    88
+   ],
+   "for": [
+    89,
+    111
+   ],
+   "technological": [
+    90
+   ],
+   "supremacy": [
+    91
+   ],
+   "on": [
+    92
+   ],
+   "security,": [
+    94
+   ],
+   "data": [
+    95
+   ],
+   "manipulation": [
+    96
+   ],
+   "issues,": [
+    97
+   ],
+   "ethical": [
+    99
+   ],
+   "dilemmas": [
+    100
+   ],
+   "cyber-diplomacy.": [
+    102
+   ],
+   "findings": [
+    104
+   ],
+   "include": [
+    108
+   ],
+   "practical": [
+    109
+   ],
+   "recommendations": [
+    110
+   ],
+   "developing": [
+    112
+   ],
+   "competencies": [
+    114
+   ],
+   "within": [
+    115
+   ],
+   "field": [
+    118
+   ],
+   "navigate": [
+    120
+   ],
+   "complexities": [
+    122
+   ],
+   "age": [
+    126
+   ],
+   "effectively.": [
+    127
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7160408279",
+  "doi": "https://doi.org/10.48550/arxiv.2605.03604",
+  "title": "Multi-Agent Strategic Games with LLMs",
+  "display_name": "Multi-Agent Strategic Games with LLMs",
+  "publication_year": 2026,
+  "publication_date": "2026-05-05",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5120340019",
+     "display_name": "Maxim Chupilkin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8188-6880",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8188-6880"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Chupilkin, Maxim",
+    "raw_affiliation_strings": [
+     "University of Oxford , Department of Politics and International Relations"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Oxford , Department of Politics and International Relations",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2605.03604",
+   "doi": "https://doi.org/10.48550/arxiv.2605.03604",
+   "is_oa": true,
+   "landing_page_url": "https://arxiv.org/abs/2605.03604",
+   "pdf_url": "https://arxiv.org/pdf/2605.03604",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "paper": [
+    1
+   ],
+   "asks": [
+    2
+   ],
+   "whether": [
+    3,
+    33
+   ],
+   "large": [
+    4
+   ],
+   "language": [
+    5
+   ],
+   "models": [
+    6
+   ],
+   "(LLMs)": [
+    7
+   ],
+   "can": [
+    8
+   ],
+   "be": [
+    9,
+    112
+   ],
+   "used": [
+    10
+   ],
+   "to": [
+    11,
+    102,
+    111,
+    114,
+    140
+   ],
+   "study": [
+    12
+   ],
+   "the": [
+    13,
+    57,
+    64,
+    73,
+    98
+   ],
+   "strategic": [
+    14,
+    116
+   ],
+   "foundations": [
+    15
+   ],
+   "of": [
+    16,
+    59,
+    75
+   ],
+   "conflict": [
+    17,
+    89
+   ],
+   "and": [
+    18,
+    31,
+    56,
+    68,
+    86,
+    93,
+    106,
+    124,
+    137
+   ],
+   "cooperation.": [
+    19
+   ],
+   "I": [
+    20
+   ],
+   "introduce": [
+    21
+   ],
+   "LLMs": [
+    22
+   ],
+   "as": [
+    23,
+    119
+   ],
+   "experimental": [
+    24
+   ],
+   "subjects": [
+    25
+   ],
+   "in": [
+    26
+   ],
+   "a": [
+    27,
+    134
+   ],
+   "repeated": [
+    28
+   ],
+   "security": [
+    29
+   ],
+   "dilemma": [
+    30
+   ],
+   "evaluate": [
+    32
+   ],
+   "they": [
+    34
+   ],
+   "reproduce": [
+    35
+   ],
+   "canonical": [
+    36
+   ],
+   "mechanisms": [
+    37
+   ],
+   "from": [
+    38
+   ],
+   "international": [
+    39
+   ],
+   "relations": [
+    40
+   ],
+   "theory.": [
+    41
+   ],
+   "The": [
+    42,
+    126
+   ],
+   "baseline": [
+    43
+   ],
+   "game": [
+    44
+   ],
+   "is": [
+    45,
+    128
+   ],
+   "extended": [
+    46
+   ],
+   "along": [
+    47
+   ],
+   "three": [
+    48
+   ],
+   "theoretically": [
+    49
+   ],
+   "central": [
+    50
+   ],
+   "dimensions:": [
+    51
+   ],
+   "multipolarity,": [
+    52
+   ],
+   "finite": [
+    53,
+    77
+   ],
+   "time": [
+    54
+   ],
+   "horizons,": [
+    55
+   ],
+   "availability": [
+    58
+   ],
+   "communication.": [
+    60
+   ],
+   "Across": [
+    61
+   ],
+   "multiple": [
+    62
+   ],
+   "models,": [
+    63
+   ],
+   "results": [
+    65
+   ],
+   "exhibit": [
+    66
+   ],
+   "systematic": [
+    67
+   ],
+   "consistent": [
+    69,
+    82
+   ],
+   "patterns:": [
+    70
+   ],
+   "multipolarity": [
+    71
+   ],
+   "increases": [
+    72
+   ],
+   "likelihood": [
+    74
+   ],
+   "conflict,": [
+    76
+   ],
+   "horizons": [
+    78
+   ],
+   "induce": [
+    79
+   ],
+   "universal": [
+    80
+   ],
+   "unraveling": [
+    81
+   ],
+   "with": [
+    83
+   ],
+   "backward-induction": [
+    84
+   ],
+   "logic,": [
+    85
+   ],
+   "communication": [
+    87
+   ],
+   "reduces": [
+    88
+   ],
+   "by": [
+    90
+   ],
+   "enabling": [
+    91
+   ],
+   "signaling": [
+    92
+   ],
+   "reciprocity.": [
+    94
+   ],
+   "Beyond": [
+    95
+   ],
+   "observed": [
+    96
+   ],
+   "behavior,": [
+    97
+   ],
+   "design": [
+    99
+   ],
+   "provides": [
+    100
+   ],
+   "access": [
+    101
+   ],
+   "agents'": [
+    103
+   ],
+   "private": [
+    104
+   ],
+   "reasoning": [
+    105
+   ],
+   "public": [
+    107
+   ],
+   "messages,": [
+    108
+   ],
+   "allowing": [
+    109
+   ],
+   "choices": [
+    110
+   ],
+   "linked": [
+    113
+   ],
+   "underlying": [
+    115
+   ],
+   "logics": [
+    117
+   ],
+   "such": [
+    118
+   ],
+   "preemption,": [
+    120
+   ],
+   "cooperation": [
+    121
+   ],
+   "under": [
+    122
+   ],
+   "uncertainty,": [
+    123
+   ],
+   "trust-building.": [
+    125
+   ],
+   "contribution": [
+    127
+   ],
+   "primarily": [
+    129
+   ],
+   "methodological.": [
+    130
+   ],
+   "LLM-based": [
+    131
+   ],
+   "experiments": [
+    132
+   ],
+   "offer": [
+    133
+   ],
+   "scalable,": [
+    135
+   ],
+   "transparent,": [
+    136
+   ],
+   "replicable": [
+    138
+   ],
+   "approach": [
+    139
+   ],
+   "probing": [
+    141
+   ],
+   "theoretical": [
+    142
+   ],
+   "mechanisms.": [
+    143
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4409318329",
+  "doi": "https://doi.org/10.1613/jair.1.18675",
+  "title": "Agentic Large Language Models, a Survey",
+  "display_name": "Agentic Large Language Models, a Survey",
+  "publication_year": 2025,
+  "publication_date": "2025-12-30",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5085542421",
+     "display_name": "Aske Plaat",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7202-3322",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7202-3322"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121797337",
+      "display_name": "Leiden University",
+      "ror": "https://ror.org/027bh9e22",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Aske Plaat",
+    "raw_affiliation_strings": [
+     "a:1:{s:5:\"en_US\";s:17:\"Leiden University\";}"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-7202-3322",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "a:1:{s:5:\"en_US\";s:17:\"Leiden University\";}",
+      "institution_ids": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5023036036",
+     "display_name": "Max J. van Duijn",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0798-9598",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0798-9598"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121797337",
+      "display_name": "Leiden University",
+      "ror": "https://ror.org/027bh9e22",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Max Van Duijn",
+    "raw_affiliation_strings": [
+     "Leiden University"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-0798-9598",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Leiden University",
+      "institution_ids": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5003248571",
+     "display_name": "Bas van Stein",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0013-7969",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0013-7969"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121797337",
+      "display_name": "Leiden University",
+      "ror": "https://ror.org/027bh9e22",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Niki Van Stein",
+    "raw_affiliation_strings": [
+     "Leiden University"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0013-7969",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Leiden University",
+      "institution_ids": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5062774048",
+     "display_name": "Mike Preu\u00df",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4681-1346",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4681-1346"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121797337",
+      "display_name": "Leiden University",
+      "ror": "https://ror.org/027bh9e22",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mike Preuss",
+    "raw_affiliation_strings": [
+     "Leiden University"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4681-1346",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Leiden University",
+      "institution_ids": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5008035180",
+     "display_name": "Peter van der Putten",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6507-6896",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6507-6896"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121797337",
+      "display_name": "Leiden University",
+      "ror": "https://ror.org/027bh9e22",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Peter Van der Putten",
+    "raw_affiliation_strings": [
+     "Leiden University"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6507-6896",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Leiden University",
+      "institution_ids": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5071026235",
+     "display_name": "Kees Joost Batenburg",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3154-8576",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3154-8576"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121797337",
+      "display_name": "Leiden University",
+      "ror": "https://ror.org/027bh9e22",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kees Joost Batenburg",
+    "raw_affiliation_strings": [
+     "Leiden University"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-3154-8576",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Leiden University",
+      "institution_ids": [
+       "https://openalex.org/I121797337"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1613/jair.1.18675",
+   "doi": "https://doi.org/10.1613/jair.1.18675",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1613/jair.1.18675",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S139930977",
+    "display_name": "Journal of Artificial Intelligence Research",
+    "issn_l": "1076-9757",
+    "issn": [
+     "1076-9757",
+     "1943-5037"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "ccf-b",
+     "cwts-core",
+     "doaj",
+     "dongbi-b",
+     "erih-plus",
+     "jufo-3",
+     "norway-2",
+     "oarl",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315760",
+    "host_organization_name": "AI Access Foundation",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315760"
+    ],
+    "host_organization_lineage_names": [
+     "AI Access Foundation"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Artificial Intelligence Research",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Background:": [
+    0
+   ],
+   "There": [
+    1
+   ],
+   "is": [
+    2,
+    212
+   ],
+   "great": [
+    3
+   ],
+   "interest": [
+    4
+   ],
+   "in": [
+    5,
+    23,
+    56,
+    117,
+    150,
+    220
+   ],
+   "agentic": [
+    6,
+    138,
+    176,
+    230
+   ],
+   "LLMs,": [
+    7
+   ],
+   "large": [
+    8
+   ],
+   "language": [
+    9
+   ],
+   "models": [
+    10
+   ],
+   "that": [
+    11,
+    36,
+    84,
+    111,
+    198,
+    210
+   ],
+   "act": [
+    12,
+    85
+   ],
+   "as": [
+    13,
+    86
+   ],
+   "agents.": [
+    14
+   ],
+   "Objectives:": [
+    15
+   ],
+   "We": [
+    16,
+    44,
+    109,
+    134,
+    208
+   ],
+   "review": [
+    17
+   ],
+   "the": [
+    18,
+    46,
+    57,
+    71,
+    89,
+    169,
+    182,
+    221
+   ],
+   "growing": [
+    19
+   ],
+   "body": [
+    20
+   ],
+   "of": [
+    21,
+    137,
+    171,
+    184,
+    188
+   ],
+   "work": [
+    22
+   ],
+   "this": [
+    24
+   ],
+   "area": [
+    25
+   ],
+   "and": [
+    26,
+    41,
+    64,
+    79,
+    101,
+    128,
+    140,
+    154,
+    163,
+    225
+   ],
+   "provide": [
+    27,
+    141,
+    178
+   ],
+   "a": [
+    28,
+    179
+   ],
+   "research": [
+    29,
+    55,
+    173
+   ],
+   "agenda.": [
+    30
+   ],
+   "Methods:": [
+    31
+   ],
+   "Agentic": [
+    32
+   ],
+   "LLMs": [
+    33,
+    35,
+    139,
+    177,
+    185,
+    199,
+    231
+   ],
+   "are": [
+    34,
+    149,
+    227,
+    232
+   ],
+   "(1)": [
+    37
+   ],
+   "reason,": [
+    38
+   ],
+   "(2)": [
+    39
+   ],
+   "act,": [
+    40
+   ],
+   "(3)": [
+    42
+   ],
+   "interact.": [
+    43
+   ],
+   "organize": [
+    45
+   ],
+   "literature": [
+    47
+   ],
+   "according": [
+    48
+   ],
+   "to": [
+    49,
+    67,
+    104,
+    235
+   ],
+   "these": [
+    50
+   ],
+   "three": [
+    51
+   ],
+   "categories.": [
+    52,
+    132
+   ],
+   "Results:": [
+    53
+   ],
+   "The": [
+    54
+   ],
+   "first": [
+    58
+   ],
+   "category": [
+    59,
+    73,
+    91
+   ],
+   "focuses": [
+    60,
+    74,
+    92
+   ],
+   "on": [
+    61,
+    75,
+    93
+   ],
+   "reasoning,": [
+    62
+   ],
+   "reflection,": [
+    63
+   ],
+   "retrieval,": [
+    65
+   ],
+   "aiming": [
+    66,
+    81,
+    96
+   ],
+   "improve": [
+    68
+   ],
+   "decision": [
+    69
+   ],
+   "making;": [
+    70
+   ],
+   "second": [
+    72
+   ],
+   "action": [
+    76,
+    219
+   ],
+   "models,": [
+    77
+   ],
+   "robots,": [
+    78
+   ],
+   "tools,": [
+    80
+   ],
+   "for": [
+    82,
+    97,
+    144,
+    181
+   ],
+   "agents": [
+    83,
+    160
+   ],
+   "useful": [
+    87
+   ],
+   "assistants;": [
+    88
+   ],
+   "third": [
+    90
+   ],
+   "multi-agent": [
+    94,
+    126
+   ],
+   "systems,": [
+    95
+   ],
+   "collaborative": [
+    98
+   ],
+   "task": [
+    99
+   ],
+   "solving": [
+    100
+   ],
+   "simulating": [
+    102
+   ],
+   "interaction": [
+    103
+   ],
+   "study": [
+    105
+   ],
+   "emergent": [
+    106
+   ],
+   "social": [
+    107
+   ],
+   "behavior.": [
+    108
+   ],
+   "find": [
+    110
+   ],
+   "works": [
+    112
+   ],
+   "mutually": [
+    113
+   ],
+   "benefit": [
+    114,
+    236
+   ],
+   "from": [
+    115
+   ],
+   "results": [
+    116
+   ],
+   "other": [
+    118
+   ],
+   "categories:": [
+    119
+   ],
+   "retrieval": [
+    120
+   ],
+   "enables": [
+    121
+   ],
+   "tool": [
+    122
+   ],
+   "use,": [
+    123
+   ],
+   "reflection": [
+    124
+   ],
+   "improves": [
+    125
+   ],
+   "collaboration,": [
+    127
+   ],
+   "reasoning": [
+    129
+   ],
+   "benefits": [
+    130
+   ],
+   "all": [
+    131
+   ],
+   "Conclusions:": [
+    133
+   ],
+   "discuss": [
+    135
+   ],
+   "applications": [
+    136,
+    148
+   ],
+   "an": [
+    142
+   ],
+   "agenda": [
+    143
+   ],
+   "further": [
+    145
+   ],
+   "research.": [
+    146
+   ],
+   "Important": [
+    147
+   ],
+   "medical": [
+    151
+   ],
+   "diagnosis,": [
+    152
+   ],
+   "logistics": [
+    153
+   ],
+   "financial": [
+    155
+   ],
+   "market": [
+    156
+   ],
+   "analysis.": [
+    157
+   ],
+   "Meanwhile,": [
+    158
+   ],
+   "self-reflective": [
+    159
+   ],
+   "playing": [
+    161
+   ],
+   "roles": [
+    162
+   ],
+   "interacting": [
+    164
+   ],
+   "with": [
+    165,
+    215
+   ],
+   "one": [
+    166
+   ],
+   "another": [
+    167
+   ],
+   "augment": [
+    168
+   ],
+   "process": [
+    170
+   ],
+   "scientific": [
+    172
+   ],
+   "itself.": [
+    174
+   ],
+   "Further,": [
+    175
+   ],
+   "solution": [
+    180
+   ],
+   "problem": [
+    183
+   ],
+   "running": [
+    186
+   ],
+   "out": [
+    187
+   ],
+   "training": [
+    189,
+    195
+   ],
+   "data:": [
+    190
+   ],
+   "inference-time": [
+    191
+   ],
+   "behavior": [
+    192
+   ],
+   "generates": [
+    193
+   ],
+   "new": [
+    194
+   ],
+   "states,": [
+    196
+   ],
+   "such": [
+    197
+   ],
+   "can": [
+    200
+   ],
+   "keep": [
+    201
+   ],
+   "learning": [
+    202
+   ],
+   "without": [
+    203
+   ],
+   "needing": [
+    204
+   ],
+   "ever": [
+    205
+   ],
+   "larger": [
+    206
+   ],
+   "datasets.": [
+    207
+   ],
+   "note": [
+    209
+   ],
+   "there": [
+    211
+   ],
+   "risk": [
+    213
+   ],
+   "associated": [
+    214
+   ],
+   "LLM": [
+    216
+   ],
+   "assistants": [
+    217
+   ],
+   "taking": [
+    218
+   ],
+   "real": [
+    222
+   ],
+   "world\u2014safety,": [
+    223
+   ],
+   "liability": [
+    224
+   ],
+   "security": [
+    226
+   ],
+   "open": [
+    228
+   ],
+   "problems\u2014while": [
+    229
+   ],
+   "also": [
+    233
+   ],
+   "likely": [
+    234
+   ],
+   "society.": [
+    237
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7162786612",
+  "doi": "https://doi.org/10.48550/arxiv.2605.29512",
+  "title": "MINDGAMES: A Live Arena for Evaluating Social and Strategic Reasoning in Multi-Agent LLMs",
+  "display_name": "MINDGAMES: A Live Arena for Evaluating Social and Strategic Reasoning in Multi-Agent LLMs",
+  "publication_year": 2026,
+  "publication_date": "2026-05-28",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5128740091",
+     "display_name": "Kevin Wang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wang, Kevin",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137366497",
+     "display_name": "Anna Th\u00f6ni",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Th\u00f6ni, Anna",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5034878294",
+     "display_name": "Benjamin Kempinski",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kempinski, Benjamin",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5098821299",
+     "display_name": "Bobby Cheng",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Cheng, Bobby",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5053623485",
+     "display_name": "Jianzhu Yao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yao, Jianzhu",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5111288525",
+     "display_name": "Benjamin Finch",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Finch, Benjamin",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5098821296",
+     "display_name": "Leon Guertler",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Guertler, Leon",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5121130074",
+     "display_name": "Viraj Nadkarni",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Nadkarni, Viraj",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5030535555",
+     "display_name": "Yihan Jiang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-4335-8028",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-4335-8028",
+      "https://orcid.org/0009-0001-1765-7637",
+      "https://orcid.org/0000-0002-1399-7909"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jiang, Yihan",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5120589352",
+     "display_name": "Aliaksei Korshuk",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Korshuk, Aliaksei",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5015370903",
+     "display_name": "Alexander Buyantuev",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1670-0741",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1670-0741"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Buyantuev, Alexander",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5134514134",
+     "display_name": "Ilya Makarov",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Makarov, Ilya",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137386670",
+     "display_name": "Siyuan Wu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wu, Siyuan",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137353337",
+     "display_name": "Yu-Chi Cheng",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Cheng, Yu-Chi",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5111363132",
+     "display_name": "Yan-Ru Ju",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ju, Yan-Ru",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5027984982",
+     "display_name": "Ti-Rong Wu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7532-3176",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7532-3176"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wu, Ti-Rong",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137367245",
+     "display_name": "I-Hsuan Chu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chu, I-Hsuan",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5125695928",
+     "display_name": "Yu\u2010Yu Yang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yang, Yu-Yu",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5121589440",
+     "display_name": "I-Chen Wu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wu, I-Chen",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5128776798",
+     "display_name": "Yitian Huang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Huang, Yitian",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137346406",
+     "display_name": "Qinlu Cao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Cao, Qinlu",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137363253",
+     "display_name": "Yiheng Sun",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sun, Yiheng",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137376161",
+     "display_name": "Yuhong Dai",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dai, Yuhong",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137398643",
+     "display_name": "Hongkun Yao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yao, Hongkun",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137337047",
+     "display_name": "Jingxuan Fu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fu, Jingxuan",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137382915",
+     "display_name": "Jiwei Zhang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhang, Jiwei",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137366201",
+     "display_name": "Hao Liao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Liao, Hao",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137381465",
+     "display_name": "Mossimo Ebeling",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ebeling, Mossimo",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5064563091",
+     "display_name": "Govind Arun",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Arun, Govind",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5119589228",
+     "display_name": "Sadhvik Bathini",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-1011-3761",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-1011-3761"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bathini, Sadhvik",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137319182",
+     "display_name": "Mihir S Arya",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Arya, Mihir S",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137330688",
+     "display_name": "Avinash Anish",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Anish, Avinash",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5134300874",
+     "display_name": "Aditya Ranjan",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-6808-0093",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-6808-0093"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ranjan, Aditya",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5050623597",
+     "display_name": "Kirtana Sunil Phatnani",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9988-1167",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9988-1167"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Phatnani, Kirtana Sunil",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137364291",
+     "display_name": "Paval KS",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "KS, Paval",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137391866",
+     "display_name": "Vrushali Mehta",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mehta, Vrushali",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137328547",
+     "display_name": "Aravind S",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "S, Aravind",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137335693",
+     "display_name": "Nikhil Arora",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Arora, Nikhil",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137332974",
+     "display_name": "Tanya Upadhyay",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Upadhyay, Tanya",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137325715",
+     "display_name": "Amol Bandagale",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bandagale, Amol",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137374475",
+     "display_name": "Yuan Lu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lu, Yuan",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137397080",
+     "display_name": "ChunEn Hsiao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hsiao, ChunEn",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5056019969",
+     "display_name": "Yuting Lin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4712-5527",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4712-5527"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lin, YuTing",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137335061",
+     "display_name": "Arvin Chung",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chung, Arvin",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137344169",
+     "display_name": "Jerry John Thomas",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Thomas, Jerry John",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5027824441",
+     "display_name": "Mathieu Lauri\u00e8re",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4380-1399",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4380-1399"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lauri\u00e8re, Mathieu",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5040286212",
+     "display_name": "Leshem Choshen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0085-6496",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0085-6496"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Choshen, Leshem",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5062949033",
+     "display_name": "Yoram Bachrach",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4382-7636",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4382-7636"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bachrach, Yoram",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5053980484",
+     "display_name": "Pramod Viswanath",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3171-8667",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3171-8667"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Viswanath, Pramod",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5065622718",
+     "display_name": "Maria Polukarov",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7421-3012",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7421-3012"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Polukarov, Maria",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5073326796",
+     "display_name": "Cheston Tan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1248-4906",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1248-4906"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tan, Cheston",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5030772953",
+     "display_name": "Tal Kachman",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6065-9646",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6065-9646"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kachman, Tal",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5137388494",
+     "display_name": "Atlas Wang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wang, Atlas",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2605.29512",
+   "doi": "https://doi.org/10.48550/arxiv.2605.29512",
+   "is_oa": true,
+   "landing_page_url": "https://arxiv.org/abs/2605.29512",
+   "pdf_url": "https://arxiv.org/pdf/2605.29512",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "Large": [
+    0
+   ],
+   "language": [
+    1
+   ],
+   "models": [
+    2
+   ],
+   "(LLMs)": [
+    3
+   ],
+   "are": [
+    4
+   ],
+   "increasingly": [
+    5
+   ],
+   "deployed": [
+    6
+   ],
+   "as": [
+    7,
+    182,
+    184
+   ],
+   "interactive": [
+    8
+   ],
+   "agents,": [
+    9
+   ],
+   "yet": [
+    10
+   ],
+   "their": [
+    11
+   ],
+   "capacity": [
+    12
+   ],
+   "for": [
+    13,
+    54
+   ],
+   "social": [
+    14,
+    87
+   ],
+   "and": [
+    15,
+    51,
+    83,
+    100,
+    139,
+    147,
+    165,
+    210
+   ],
+   "strategic": [
+    16,
+    76,
+    185
+   ],
+   "reasoning": [
+    17,
+    39,
+    60
+   ],
+   "over": [
+    18
+   ],
+   "extended": [
+    19
+   ],
+   "interaction": [
+    20,
+    96
+   ],
+   "remains": [
+    21,
+    153
+   ],
+   "poorly": [
+    22
+   ],
+   "understood.": [
+    23
+   ],
+   "Existing": [
+    24
+   ],
+   "evaluations": [
+    25
+   ],
+   "rely": [
+    26,
+    160
+   ],
+   "on": [
+    27,
+    90,
+    161
+   ],
+   "static": [
+    28
+   ],
+   "vignettes": [
+    29
+   ],
+   "or": [
+    30
+   ],
+   "single-game": [
+    31
+   ],
+   "benchmarks": [
+    32
+   ],
+   "that": [
+    33,
+    40,
+    57,
+    220
+   ],
+   "cannot": [
+    34
+   ],
+   "capture": [
+    35
+   ],
+   "the": [
+    36,
+    235
+   ],
+   "sustained,": [
+    37
+   ],
+   "multi-faceted": [
+    38
+   ],
+   "real-world": [
+    41
+   ],
+   "multi-agent": [
+    42,
+    204
+   ],
+   "settings": [
+    43
+   ],
+   "demand.": [
+    44
+   ],
+   "We": [
+    45,
+    108,
+    198
+   ],
+   "introduce": [
+    46
+   ],
+   "Mindgames,": [
+    47
+   ],
+   "a": [
+    48,
+    94,
+    112,
+    118,
+    154,
+    191,
+    200,
+    215,
+    225
+   ],
+   "multi-game": [
+    49
+   ],
+   "arena": [
+    50
+   ],
+   "evaluation": [
+    52
+   ],
+   "platform": [
+    53
+   ],
+   "LLM": [
+    55
+   ],
+   "agents": [
+    56,
+    126,
+    223
+   ],
+   "operationalizes": [
+    58
+   ],
+   "complementary": [
+    59
+   ],
+   "demands": [
+    61
+   ],
+   "relevant": [
+    62
+   ],
+   "to": [
+    63,
+    179
+   ],
+   "``theory": [
+    64
+   ],
+   "of": [
+    65,
+    202,
+    229
+   ],
+   "mind'':": [
+    66
+   ],
+   "belief": [
+    67
+   ],
+   "attribution": [
+    68
+   ],
+   "under": [
+    69,
+    80,
+    234
+   ],
+   "hidden": [
+    70
+   ],
+   "information,": [
+    71
+   ],
+   "opponent": [
+    72,
+    180
+   ],
+   "modeling": [
+    73
+   ],
+   "through": [
+    74,
+    111
+   ],
+   "repeated": [
+    75
+   ],
+   "interaction,": [
+    77
+   ],
+   "cooperative": [
+    78
+   ],
+   "inference": [
+    79
+   ],
+   "knowledge": [
+    81
+   ],
+   "asymmetries,": [
+    82
+   ],
+   "sustained": [
+    84
+   ],
+   "deception": [
+    85
+   ],
+   "in": [
+    86,
+    195,
+    240
+   ],
+   "deduction.": [
+    88
+   ],
+   "Built": [
+    89
+   ],
+   "TextArena,": [
+    91
+   ],
+   "Mindgames": [
+    92,
+    110
+   ],
+   "provides": [
+    93
+   ],
+   "unified": [
+    95
+   ],
+   "interface,": [
+    97
+   ],
+   "TrueSkill-based": [
+    98
+   ],
+   "rating,": [
+    99
+   ],
+   "full": [
+    101
+   ],
+   "trajectory": [
+    102
+   ],
+   "logging": [
+    103
+   ],
+   "across": [
+    104,
+    130,
+    170
+   ],
+   "four": [
+    105,
+    131
+   ],
+   "game": [
+    106
+   ],
+   "environments.": [
+    107,
+    171
+   ],
+   "instantiate": [
+    109
+   ],
+   "2025": [
+    113
+   ],
+   "competition": [
+    114
+   ],
+   "cycle": [
+    115
+   ],
+   "hosted": [
+    116
+   ],
+   "at": [
+    117
+   ],
+   "major": [
+    119,
+    155
+   ],
+   "AI": [
+    120
+   ],
+   "conference,": [
+    121
+   ],
+   "which": [
+    122
+   ],
+   "assessed": [
+    123
+   ],
+   "944": [
+    124
+   ],
+   "submitted": [
+    125
+   ],
+   "from": [
+    127
+   ],
+   "76": [
+    128
+   ],
+   "teams": [
+    129
+   ],
+   "games:": [
+    132
+   ],
+   "Colonel": [
+    133
+   ],
+   "Blotto,": [
+    134
+   ],
+   "Iterated": [
+    135
+   ],
+   "Prisoner's": [
+    136
+   ],
+   "Dilemma,": [
+    137
+   ],
+   "Codenames,": [
+    138
+   ],
+   "Secret": [
+    140,
+    188
+   ],
+   "Mafia.": [
+    141
+   ],
+   "Our": [
+    142
+   ],
+   "analysis": [
+    143
+   ],
+   "surfaces": [
+    144
+   ],
+   "both": [
+    145
+   ],
+   "agent-level": [
+    146
+   ],
+   "evaluation-level": [
+    148
+   ],
+   "limitations:": [
+    149
+   ],
+   "brittle": [
+    150
+   ],
+   "rule": [
+    151
+   ],
+   "adherence": [
+    152
+   ],
+   "bottleneck,": [
+    156
+   ],
+   "top-performing": [
+    157
+   ],
+   "systems": [
+    158
+   ],
+   "repeatedly": [
+    159
+   ],
+   "explicit": [
+    162
+   ],
+   "structural": [
+    163
+   ],
+   "scaffolding,": [
+    164
+   ],
+   "leaderboard": [
+    166
+   ],
+   "validity": [
+    167
+   ],
+   "differs": [
+    168
+   ],
+   "sharply": [
+    169
+   ],
+   "In": [
+    172
+   ],
+   "particular,": [
+    173
+   ],
+   "failure-heavy": [
+    174
+   ],
+   "environments": [
+    175
+   ],
+   "can": [
+    176
+   ],
+   "reward": [
+    177
+   ],
+   "robustness": [
+    178
+   ],
+   "errors": [
+    181
+   ],
+   "much": [
+    183
+   ],
+   "ability,": [
+    186
+   ],
+   "with": [
+    187,
+    206,
+    213
+   ],
+   "Mafia": [
+    189
+   ],
+   "exhibiting": [
+    190
+   ],
+   "pronounced": [
+    192
+   ],
+   "error-survival": [
+    193
+   ],
+   "confound": [
+    194
+   ],
+   "this": [
+    196,
+    241
+   ],
+   "cycle.": [
+    197
+   ],
+   "release": [
+    199
+   ],
+   "dataset": [
+    201
+   ],
+   "29,571": [
+    203
+   ],
+   "games": [
+    205
+   ],
+   "turn-level": [
+    207
+   ],
+   "observations,": [
+    208
+   ],
+   "actions,": [
+    209
+   ],
+   "rewards,": [
+    211
+   ],
+   "together": [
+    212
+   ],
+   "MG-Ref,": [
+    214
+   ],
+   "deterministic": [
+    216
+   ],
+   "offline": [
+    217
+   ],
+   "tournament": [
+    218
+   ],
+   "protocol": [
+    219
+   ],
+   "scores": [
+    221
+   ],
+   "new": [
+    222
+   ],
+   "against": [
+    224
+   ],
+   "frozen": [
+    226
+   ],
+   "reference": [
+    227
+   ],
+   "pool": [
+    228
+   ],
+   "top-ranked,": [
+    230
+   ],
+   "low-error": [
+    231
+   ],
+   "Stage~II": [
+    232
+   ],
+   "submissions": [
+    233
+   ],
+   "same": [
+    236
+   ],
+   "error-attribution": [
+    237
+   ],
+   "lens": [
+    238
+   ],
+   "used": [
+    239
+   ],
+   "analysis.": [
+    242
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4412723734",
+  "doi": "https://doi.org/10.1201/9781003612308",
+  "title": "AI Use Cases for Diplomats: Applying Artificial Intelligence to Diplomacy",
+  "display_name": "AI Use Cases for Diplomats: Applying Artificial Intelligence to Diplomacy",
+  "publication_year": 2025,
+  "publication_date": "2025-07-29",
+  "type": "book",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5119102736",
+     "display_name": "Donald Kilburg",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Donald Kilburg",
+    "raw_affiliation_strings": [
+     "National Security Analyst Anchor , CNN Newsroom Former Chief of Staff , U.S. Embassy Beijing"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "National Security Analyst Anchor , CNN Newsroom Former Chief of Staff , U.S. Embassy Beijing",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1201/9781003612308",
+   "doi": "https://doi.org/10.1201/9781003612308",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1201/9781003612308",
+   "pdf_url": "https://api.taylorfrancis.com/content/books/mono/download?identifierName=doi&identifierValue=10.1201/9781003612308&type=googlepdf",
+   "source": {
+    "id": "https://openalex.org/S4306467597",
+    "display_name": "Chapman & Hall/CRC eBooks",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310320449",
+    "host_organization_name": "Informa",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320449"
+    ],
+    "host_organization_lineage_names": [
+     "Informa"
+    ],
+    "type": "ebook platform"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": null,
+   "raw_type": "monograph"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0
+   ],
+   "today\u2019s": [
+    1
+   ],
+   "rapidly": [
+    2
+   ],
+   "changing": [
+    3
+   ],
+   "world,": [
+    4
+   ],
+   "diplomacy": [
+    5,
+    45
+   ],
+   "is": [
+    6,
+    71
+   ],
+   "undergoing": [
+    7
+   ],
+   "a": [
+    8,
+    64,
+    91,
+    161,
+    164
+   ],
+   "revolutionary": [
+    9
+   ],
+   "transformation.": [
+    10
+   ],
+   "Imagine": [
+    11
+   ],
+   "ambassadors": [
+    12
+   ],
+   "using": [
+    13
+   ],
+   "artificial": [
+    14
+   ],
+   "intelligence": [
+    15
+   ],
+   "(AI)": [
+    16
+   ],
+   "to": [
+    17,
+    84,
+    97,
+    130,
+    192
+   ],
+   "analyze": [
+    18
+   ],
+   "millions": [
+    19
+   ],
+   "of": [
+    20,
+    55,
+    94,
+    101,
+    123,
+    154,
+    166
+   ],
+   "social": [
+    21
+   ],
+   "media": [
+    22
+   ],
+   "posts": [
+    23
+   ],
+   "in": [
+    24,
+    115
+   ],
+   "real": [
+    25
+   ],
+   "time,": [
+    26
+   ],
+   "crisis": [
+    27,
+    75
+   ],
+   "responses": [
+    28
+   ],
+   "guided": [
+    29
+   ],
+   "by": [
+    30,
+    37,
+    171
+   ],
+   "predictive": [
+    31
+   ],
+   "analytics,": [
+    32
+   ],
+   "and": [
+    33,
+    77,
+    127,
+    139,
+    148,
+    156,
+    189
+   ],
+   "complex": [
+    34
+   ],
+   "negotiations": [
+    35
+   ],
+   "enhanced": [
+    36
+   ],
+   "unprecedented": [
+    38
+   ],
+   "data\u2011driven": [
+    39
+   ],
+   "insights.": [
+    40
+   ],
+   "This": [
+    41
+   ],
+   "isn\u2019t": [
+    42
+   ],
+   "the": [
+    43,
+    99,
+    105,
+    121,
+    146,
+    152,
+    181
+   ],
+   "future\u2014it\u2019s": [
+    44
+   ],
+   "today,": [
+    46
+   ],
+   "reimagined": [
+    47
+   ],
+   "through": [
+    48
+   ],
+   "AI.": [
+    49
+   ],
+   "Drawing": [
+    50
+   ],
+   "on": [
+    51,
+    174
+   ],
+   "over": [
+    52
+   ],
+   "21": [
+    53
+   ],
+   "years": [
+    54
+   ],
+   "experience": [
+    56
+   ],
+   "integrating": [
+    57
+   ],
+   "technology": [
+    58,
+    155
+   ],
+   "into": [
+    59,
+    120
+   ],
+   "foreign": [
+    60
+   ],
+   "affairs,": [
+    61,
+    168
+   ],
+   "Donald": [
+    62
+   ],
+   "Kilburg,": [
+    63
+   ],
+   "retired": [
+    65
+   ],
+   "U.S.": [
+    66
+   ],
+   "diplomat,": [
+    67
+   ],
+   "reveals": [
+    68
+   ],
+   "how": [
+    69
+   ],
+   "AI": [
+    70,
+    114,
+    132,
+    190
+   ],
+   "revolutionizing": [
+    72
+   ],
+   "diplomatic": [
+    73,
+    102,
+    116,
+    162
+   ],
+   "engagement,": [
+    74
+   ],
+   "management,": [
+    76
+   ],
+   "public": [
+    78
+   ],
+   "diplomacy.": [
+    79
+   ],
+   "From": [
+    80
+   ],
+   "enhancing": [
+    81
+   ],
+   "communication": [
+    82
+   ],
+   "strategies": [
+    83,
+    111
+   ],
+   "optimizing": [
+    85
+   ],
+   "consular": [
+    86
+   ],
+   "services,": [
+    87
+   ],
+   "each": [
+    88
+   ],
+   "chapter": [
+    89
+   ],
+   "presents": [
+    90
+   ],
+   "vivid": [
+    92,
+    136
+   ],
+   "exploration": [
+    93
+   ],
+   "AI\u2019s": [
+    95
+   ],
+   "potential": [
+    96
+   ],
+   "amplify": [
+    98
+   ],
+   "effectiveness": [
+    100
+   ],
+   "missions": [
+    103
+   ],
+   "across": [
+    104
+   ],
+   "globe.": [
+    106
+   ],
+   "Readers": [
+    107
+   ],
+   "will": [
+    108
+   ],
+   "discover": [
+    109
+   ],
+   "practical": [
+    110
+   ],
+   "for": [
+    112,
+    183
+   ],
+   "implementing": [
+    113
+   ],
+   "operations,": [
+    117
+   ],
+   "gain": [
+    118
+   ],
+   "insights": [
+    119
+   ],
+   "future": [
+    122
+   ],
+   "AI\u2011driven": [
+    124
+   ],
+   "global": [
+    125,
+    175
+   ],
+   "governance,": [
+    126
+   ],
+   "learn": [
+    128
+   ],
+   "when\u2014crucially\u2014not": [
+    129
+   ],
+   "use": [
+    131
+   ],
+   "at": [
+    133,
+    151
+   ],
+   "all.": [
+    134
+   ],
+   "Through": [
+    135
+   ],
+   "case": [
+    137
+   ],
+   "studies": [
+    138
+   ],
+   "real\u2011world": [
+    140
+   ],
+   "examples,": [
+    141
+   ],
+   "this": [
+    142,
+    177
+   ],
+   "book": [
+    143
+   ],
+   "illuminates": [
+    144
+   ],
+   "both": [
+    145
+   ],
+   "opportunities": [
+    147
+   ],
+   "ethical": [
+    149
+   ],
+   "complexities": [
+    150
+   ],
+   "intersection": [
+    153
+   ],
+   "international": [
+    157,
+    167
+   ],
+   "relations.": [
+    158
+   ],
+   "Whether": [
+    159
+   ],
+   "you\u2019re": [
+    160
+   ],
+   "practitioner,": [
+    163
+   ],
+   "student": [
+    165
+   ],
+   "or": [
+    169
+   ],
+   "fascinated": [
+    170
+   ],
+   "technology\u2019s": [
+    172
+   ],
+   "impact": [
+    173
+   ],
+   "relationships,": [
+    176
+   ],
+   "groundbreaking": [
+    178
+   ],
+   "guide": [
+    179
+   ],
+   "charts": [
+    180
+   ],
+   "course": [
+    182
+   ],
+   "diplomacy\u2019s": [
+    184
+   ],
+   "next": [
+    185
+   ],
+   "evolution\u2014where": [
+    186
+   ],
+   "human": [
+    187
+   ],
+   "wisdom": [
+    188
+   ],
+   "converge": [
+    191
+   ],
+   "address": [
+    193
+   ],
+   "our": [
+    194
+   ],
+   "world\u2019s": [
+    195
+   ],
+   "most": [
+    196
+   ],
+   "pressing": [
+    197
+   ],
+   "challenges.": [
+    198
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4405254728",
+  "doi": "https://doi.org/10.48550/arxiv.2412.06864",
+  "title": "Political-LLM: Large Language Models in Political Science",
+  "display_name": "Political-LLM: Large Language Models in Political Science",
+  "publication_year": 2024,
+  "publication_date": "2024-12-09",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5005362290",
+     "display_name": "Lincan Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3797-4055",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3797-4055"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I103163165",
+      "display_name": "Florida State University",
+      "ror": "https://ror.org/05g3dte14",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I103163165"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Li, Lincan",
+    "raw_affiliation_strings": [
+     "Florida State University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Florida State University",
+      "institution_ids": [
+       "https://openalex.org/I103163165"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5115603089",
+     "display_name": "Jiaqi Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4211-9299",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4211-9299",
+      "https://orcid.org/0009-0003-0063-6439"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1174212",
+      "display_name": "University of Southern California",
+      "ror": "https://ror.org/03taz7m60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Li, Jiaqi",
+    "raw_affiliation_strings": [
+     "University of Southern California"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Southern California",
+      "institution_ids": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101975391",
+     "display_name": "Catherine Chen",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0009-8734-436X",
+     "observed_orcids": [
+      "https://orcid.org/0009-0009-8734-436X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121820613",
+      "display_name": "Louisiana State University",
+      "ror": "https://ror.org/05ect4e57",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121820613"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chen, Catherine",
+    "raw_affiliation_strings": [
+     "Louisiana State University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Louisiana State University",
+      "institution_ids": [
+       "https://openalex.org/I121820613"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5081431603",
+     "display_name": "Fred Gui",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3716-6974",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3716-6974"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121820613",
+      "display_name": "Louisiana State University",
+      "ror": "https://ror.org/05ect4e57",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121820613"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Gui, Fred",
+    "raw_affiliation_strings": [
+     "Louisiana State University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Louisiana State University",
+      "institution_ids": [
+       "https://openalex.org/I121820613"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101893004",
+     "display_name": "Hongjia Yang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6323-1055",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6323-1055"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I51556381",
+      "display_name": "University of Virginia",
+      "ror": "https://ror.org/0153tk833",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I51556381"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yang, Hongjia",
+    "raw_affiliation_strings": [
+     "University of Virginia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Virginia",
+      "institution_ids": [
+       "https://openalex.org/I51556381"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Yu, Chenxiao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1174212",
+      "display_name": "University of Southern California",
+      "ror": "https://ror.org/03taz7m60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yu, Chenxiao",
+    "raw_affiliation_strings": [
+     "University of Southern California"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Southern California",
+      "institution_ids": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5015093920",
+     "display_name": "Zhengguang Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4805-3668",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4805-3668"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I51556381",
+      "display_name": "University of Virginia",
+      "ror": "https://ror.org/0153tk833",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I51556381"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wang, Zhengguang",
+    "raw_affiliation_strings": [
+     "University of Virginia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Virginia",
+      "institution_ids": [
+       "https://openalex.org/I51556381"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5009197416",
+     "display_name": "Jianing Cai",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-6383-558X",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-6383-558X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79576946",
+      "display_name": "University of Pennsylvania",
+      "ror": "https://ror.org/00b30xv10",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79576946"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Cai, Jianing",
+    "raw_affiliation_strings": [
+     "University of Pennsylvania"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Pennsylvania",
+      "institution_ids": [
+       "https://openalex.org/I79576946"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5052450646",
+     "display_name": "Junlong Aaron Zhou",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4452-3981",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4452-3981"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I57206974",
+      "display_name": "New York University",
+      "ror": "https://ror.org/0190ak572",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I57206974"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhou, Junlong Aaron",
+    "raw_affiliation_strings": [
+     "New York University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "New York University",
+      "institution_ids": [
+       "https://openalex.org/I57206974"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5042752180",
+     "display_name": "Bolin Shen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6471-9183",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6471-9183"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I103163165",
+      "display_name": "Florida State University",
+      "ror": "https://ror.org/05g3dte14",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I103163165"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shen, Bolin",
+    "raw_affiliation_strings": [
+     "Florida State University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Florida State University",
+      "institution_ids": [
+       "https://openalex.org/I103163165"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Qian, Alex",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1174212",
+      "display_name": "University of Southern California",
+      "ror": "https://ror.org/03taz7m60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Qian, Alex",
+    "raw_affiliation_strings": [
+     "University of Southern California"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Southern California",
+      "institution_ids": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101635095",
+     "display_name": "Weixin Chen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7633-5489",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7633-5489"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1174212",
+      "display_name": "University of Southern California",
+      "ror": "https://ror.org/03taz7m60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chen, Weixin",
+    "raw_affiliation_strings": [
+     "University of Southern California"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Southern California",
+      "institution_ids": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Xue, Zhongkai",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I40120149",
+      "display_name": "University of Oxford",
+      "ror": "https://ror.org/052gg0110",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xue, Zhongkai",
+    "raw_affiliation_strings": [
+     "Oxford University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Oxford University",
+      "institution_ids": [
+       "https://openalex.org/I40120149"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5086995810",
+     "display_name": "Lichao Sun",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3621-5252",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3621-5252"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I186143895",
+      "display_name": "Lehigh University",
+      "ror": "https://ror.org/012afjb06",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I186143895"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sun, Lichao",
+    "raw_affiliation_strings": [
+     "Lehigh University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Lehigh University",
+      "institution_ids": [
+       "https://openalex.org/I186143895"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100929668",
+     "display_name": "HE Li-fang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I186143895",
+      "display_name": "Lehigh University",
+      "ror": "https://ror.org/012afjb06",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I186143895"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "He, Lifang",
+    "raw_affiliation_strings": [
+     "Lehigh University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Lehigh University",
+      "institution_ids": [
+       "https://openalex.org/I186143895"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5113307594",
+     "display_name": "Hanjie Chen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I74775410",
+      "display_name": "Rice University",
+      "ror": "https://ror.org/008zs3103",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I74775410"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chen, Hanjie",
+    "raw_affiliation_strings": [
+     "Rice University 10"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Rice University 10",
+      "institution_ids": [
+       "https://openalex.org/I74775410"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5044455276",
+     "display_name": "Kaize Ding",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6684-6752",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6684-6752"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121980950",
+      "display_name": "Utah State University",
+      "ror": "https://ror.org/00h6set76",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121980950"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ding, Kaize",
+    "raw_affiliation_strings": [
+     "Utah State University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Utah State University",
+      "institution_ids": [
+       "https://openalex.org/I121980950"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Du, Zijian",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I111979921",
+      "display_name": "Northwestern University",
+      "ror": "https://ror.org/000e0be47",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I111979921"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Du, Zijian",
+    "raw_affiliation_strings": [
+     "Northwestern University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Northwestern University",
+      "institution_ids": [
+       "https://openalex.org/I111979921"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5029753270",
+     "display_name": "Fangzhou Mu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5580-2404",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5580-2404"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I135310074",
+      "display_name": "University of Wisconsin\u2013Madison",
+      "ror": "https://ror.org/01y2jtd41",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I135310074"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mu, Fangzhou",
+    "raw_affiliation_strings": [
+     "University of Wisconsin-Madison"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Wisconsin-Madison",
+      "institution_ids": [
+       "https://openalex.org/I135310074"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5049055745",
+     "display_name": "Jiaxin Pei",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2123-0457",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2123-0457"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I97018004",
+      "display_name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Pei, Jiaxin",
+    "raw_affiliation_strings": [
+     "Stanford University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stanford University",
+      "institution_ids": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5105464125",
+     "display_name": "Jieyu Zhao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1174212",
+      "display_name": "University of Southern California",
+      "ror": "https://ror.org/03taz7m60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhao, Jieyu",
+    "raw_affiliation_strings": [
+     "University of Southern California"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Southern California",
+      "institution_ids": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5076880940",
+     "display_name": "Swabha Swayamdipta",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5851-8254",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5851-8254"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1174212",
+      "display_name": "University of Southern California",
+      "ror": "https://ror.org/03taz7m60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Swayamdipta, Swabha",
+    "raw_affiliation_strings": [
+     "University of Southern California"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Southern California",
+      "institution_ids": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5073310637",
+     "display_name": "Willie Neiswanger",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9619-5572",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9619-5572"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1174212",
+      "display_name": "University of Southern California",
+      "ror": "https://ror.org/03taz7m60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Neiswanger, Willie",
+    "raw_affiliation_strings": [
+     "University of Southern California"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Southern California",
+      "institution_ids": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Wei, Hua",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I55732556",
+      "display_name": "Arizona State University",
+      "ror": "https://ror.org/03efmqc40",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I55732556"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wei, Hua",
+    "raw_affiliation_strings": [
+     "Arizona State University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Arizona State University",
+      "institution_ids": [
+       "https://openalex.org/I55732556"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Hu, Xiyang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I55732556",
+      "display_name": "Arizona State University",
+      "ror": "https://ror.org/03efmqc40",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I55732556"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hu, Xiyang",
+    "raw_affiliation_strings": [
+     "Arizona State University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Arizona State University",
+      "institution_ids": [
+       "https://openalex.org/I55732556"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Zhu, Shixiang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I74973139",
+      "display_name": "Carnegie Mellon University",
+      "ror": "https://ror.org/05x2bcf33",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I74973139"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhu, Shixiang",
+    "raw_affiliation_strings": [
+     "Carnegie Mellon University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Carnegie Mellon University",
+      "institution_ids": [
+       "https://openalex.org/I74973139"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5103073431",
+     "display_name": "Tianlong Chen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7774-8197",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7774-8197"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I114027177",
+      "display_name": "University of North Carolina at Chapel Hill",
+      "ror": "https://ror.org/0130frc33",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I114027177"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chen, Tianlong",
+    "raw_affiliation_strings": [
+     "University of North Carolina at Chapel Hill 17"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of North Carolina at Chapel Hill 17",
+      "institution_ids": [
+       "https://openalex.org/I114027177"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5046890926",
+     "display_name": "Yingzhou Lu",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-7774-6018",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-7774-6018"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I97018004",
+      "display_name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lu, Yingzhou",
+    "raw_affiliation_strings": [
+     "Stanford University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stanford University",
+      "institution_ids": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Shi, Yang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I111979921",
+      "display_name": "Northwestern University",
+      "ror": "https://ror.org/000e0be47",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I111979921"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shi, Yang",
+    "raw_affiliation_strings": [
+     "Northwestern University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Northwestern University",
+      "institution_ids": [
+       "https://openalex.org/I111979921"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5090149660",
+     "display_name": "Lianhui Qin",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I36258959",
+      "display_name": "University of California San Diego",
+      "ror": "https://ror.org/0168r3w48",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I36258959"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Qin, Lianhui",
+    "raw_affiliation_strings": [
+     "University of California San Diego"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of California San Diego",
+      "institution_ids": [
+       "https://openalex.org/I36258959"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5003226543",
+     "display_name": "Tianfan Fu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5574-2541",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5574-2541"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I165799507",
+      "display_name": "Rensselaer Polytechnic Institute",
+      "ror": "https://ror.org/01rtyzb94",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I165799507"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fu, Tianfan",
+    "raw_affiliation_strings": [
+     "Rensselaer Polytechnic Institute"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Rensselaer Polytechnic Institute",
+      "institution_ids": [
+       "https://openalex.org/I165799507"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5015173810",
+     "display_name": "Zhengzhong Tu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7594-2292",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7594-2292"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I91045830",
+      "display_name": "Texas A&M University",
+      "ror": "https://ror.org/01f5ytq51",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I91045830"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tu, Zhengzhong",
+    "raw_affiliation_strings": [
+     "Texas A&M University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Texas A&M University",
+      "institution_ids": [
+       "https://openalex.org/I91045830"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101216596",
+     "display_name": "Yuzhe Yang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I161318765",
+      "display_name": "University of California, Los Angeles",
+      "ror": "https://ror.org/046rm7j60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I161318765"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yang, Yuzhe",
+    "raw_affiliation_strings": [
+     "University of California , Los Angeles"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of California , Los Angeles",
+      "institution_ids": [
+       "https://openalex.org/I161318765"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5036321139",
+     "display_name": "Jaemin Yoo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7237-5117",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7237-5117"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I157485424",
+      "display_name": "Korea Advanced Institute of Science and Technology",
+      "ror": "https://ror.org/05apxxy63",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I157485424"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yoo, Jaemin",
+    "raw_affiliation_strings": [
+     "Korea Advanced Institute of Science & Technology"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Korea Advanced Institute of Science & Technology",
+      "institution_ids": [
+       "https://openalex.org/I157485424"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5103017894",
+     "display_name": "Jiaheng Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8163-1706",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8163-1706"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I165932596",
+      "display_name": "National University of Singapore",
+      "ror": "https://ror.org/01tgyzw49",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I165932596"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhang, Jiaheng",
+    "raw_affiliation_strings": [
+     "National University of Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "National University of Singapore",
+      "institution_ids": [
+       "https://openalex.org/I165932596"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5009957887",
+     "display_name": "Ryan A. Rossi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9758-0635",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9758-0635"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1306409833",
+      "display_name": "Adobe Systems (United States)",
+      "ror": "https://ror.org/059tvcg64",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I1306409833"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Rossi, Ryan",
+    "raw_affiliation_strings": [
+     "Adobe Research"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Adobe Research",
+      "institution_ids": [
+       "https://openalex.org/I1306409833"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Zhan, Liang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I170201317",
+      "display_name": "University of Pittsburgh",
+      "ror": "https://ror.org/01an3r305",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I170201317"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhan, Liang",
+    "raw_affiliation_strings": [
+     "University of Pittsburgh"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Pittsburgh",
+      "institution_ids": [
+       "https://openalex.org/I170201317"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5048756500",
+     "display_name": "Liang Zhao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2648-9989",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2648-9989"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I150468666",
+      "display_name": "Emory University",
+      "ror": "https://ror.org/03czfpz43",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I150468666"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhao, Liang",
+    "raw_affiliation_strings": [
+     "Emory University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Emory University",
+      "institution_ids": [
+       "https://openalex.org/I150468666"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5078699564",
+     "display_name": "Emilio Ferrara",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1942-2831",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1942-2831"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1174212",
+      "display_name": "University of Southern California",
+      "ror": "https://ror.org/03taz7m60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ferrara, Emilio",
+    "raw_affiliation_strings": [
+     "University of Southern California"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Southern California",
+      "institution_ids": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100351175",
+     "display_name": "Yan Liu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7055-9518",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7055-9518"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1174212",
+      "display_name": "University of Southern California",
+      "ror": "https://ror.org/03taz7m60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Liu, Yan",
+    "raw_affiliation_strings": [
+     "University of Southern California"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Southern California",
+      "institution_ids": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5091135797",
+     "display_name": "Furong Huang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0009-0372-1202",
+     "observed_orcids": [
+      "https://orcid.org/0009-0009-0372-1202",
+      "https://orcid.org/0000-0001-8760-439X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I66946132",
+      "display_name": "University of Maryland, College Park",
+      "ror": "https://ror.org/047s2c258",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I66946132"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Huang, Furong",
+    "raw_affiliation_strings": [
+     "University of Maryland"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Maryland",
+      "institution_ids": [
+       "https://openalex.org/I66946132"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5000755750",
+     "display_name": "Xiangliang Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3574-5665",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3574-5665"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I107639228",
+      "display_name": "University of Notre Dame",
+      "ror": "https://ror.org/00mkhxb43",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I107639228"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhang, Xiangliang",
+    "raw_affiliation_strings": [
+     "University of Notre Dame"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Notre Dame",
+      "institution_ids": [
+       "https://openalex.org/I107639228"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5038144989",
+     "display_name": "Lawrence S. Rothenberg",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2788-5585",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2788-5585"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I5388228",
+      "display_name": "University of Rochester",
+      "ror": "https://ror.org/022kthw22",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I5388228"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Rothenberg, Lawrence",
+    "raw_affiliation_strings": [
+     "Manship School of Mass Communication and the",
+     "University of Rochester"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Manship School of Mass Communication and the",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "University of Rochester",
+      "institution_ids": [
+       "https://openalex.org/I5388228"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5052278550",
+     "display_name": "Shuiwang Ji",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4205-4563",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4205-4563"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121820613",
+      "display_name": "Louisiana State University",
+      "ror": "https://ror.org/05ect4e57",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121820613"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I91045830",
+      "display_name": "Texas A&M University",
+      "ror": "https://ror.org/01f5ytq51",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I91045830"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ji, Shuiwang",
+    "raw_affiliation_strings": [
+     "Department of Political Science , Louisiana State University ;",
+     "Texas A&M University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Political Science , Louisiana State University ;",
+      "institution_ids": [
+       "https://openalex.org/I121820613"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Texas A&M University",
+      "institution_ids": [
+       "https://openalex.org/I91045830"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5036357902",
+     "display_name": "Philip S. Yu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3491-5968",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3491-5968"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I39422238",
+      "display_name": "University of Illinois Chicago",
+      "ror": "https://ror.org/02mpq6x41",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I39422238"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yu, Philip S.",
+    "raw_affiliation_strings": [
+     "University of Illinons at Chicago"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Illinons at Chicago",
+      "institution_ids": [
+       "https://openalex.org/I39422238"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5108956725",
+     "display_name": "Yue Zhao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7831-5721",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7831-5721"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhao, Yue",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5047581320",
+     "display_name": "Yushun Dong",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7504-6159",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7504-6159"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I103163165",
+      "display_name": "Florida State University",
+      "ror": "https://ror.org/05g3dte14",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I103163165"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dong, Yushun",
+    "raw_affiliation_strings": [
+     "Department of Computer Science , Florida State University ;",
+     "Florida State University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Computer Science , Florida State University ;",
+      "institution_ids": [
+       "https://openalex.org/I103163165"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Florida State University",
+      "institution_ids": [
+       "https://openalex.org/I103163165"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2412.06864",
+   "doi": "https://doi.org/10.48550/arxiv.2412.06864",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2412.06864",
+   "pdf_url": "https://arxiv.org/pdf/2412.06864",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0,
+    43,
+    94
+   ],
+   "recent": [
+    1
+   ],
+   "years,": [
+    2
+   ],
+   "large": [
+    3
+   ],
+   "language": [
+    4
+   ],
+   "models": [
+    5
+   ],
+   "(LLMs)": [
+    6
+   ],
+   "have": [
+    7
+   ],
+   "been": [
+    8
+   ],
+   "widely": [
+    9
+   ],
+   "adopted": [
+    10
+   ],
+   "in": [
+    11,
+    107,
+    132,
+    203
+   ],
+   "political": [
+    12,
+    55,
+    73,
+    89,
+    98,
+    145,
+    181,
+    204
+   ],
+   "science": [
+    13,
+    53,
+    90,
+    99
+   ],
+   "tasks": [
+    14
+   ],
+   "such": [
+    15
+   ],
+   "as": [
+    16,
+    187
+   ],
+   "election": [
+    17
+   ],
+   "prediction,": [
+    18
+   ],
+   "sentiment": [
+    19
+   ],
+   "analysis,": [
+    20
+   ],
+   "policy": [
+    21
+   ],
+   "impact": [
+    22
+   ],
+   "assessment,": [
+    23
+   ],
+   "and": [
+    24,
+    54,
+    91,
+    110,
+    116,
+    136,
+    151,
+    164,
+    169,
+    197
+   ],
+   "misinformation": [
+    25
+   ],
+   "detection.": [
+    26
+   ],
+   "Meanwhile,": [
+    27
+   ],
+   "the": [
+    28,
+    38,
+    57,
+    65,
+    83,
+    97,
+    103,
+    155,
+    176
+   ],
+   "need": [
+    29
+   ],
+   "to": [
+    30,
+    63,
+    144,
+    173,
+    185,
+    192
+   ],
+   "systematically": [
+    31
+   ],
+   "understand": [
+    32
+   ],
+   "how": [
+    33
+   ],
+   "LLMs": [
+    34,
+    70,
+    106,
+    140
+   ],
+   "can": [
+    35
+   ],
+   "further": [
+    36
+   ],
+   "revolutionize": [
+    37
+   ],
+   "field": [
+    39
+   ],
+   "also": [
+    40
+   ],
+   "becomes": [
+    41
+   ],
+   "urgent.": [
+    42
+   ],
+   "this": [
+    44
+   ],
+   "work,": [
+    45
+   ],
+   "we--a": [
+    46
+   ],
+   "multidisciplinary": [
+    47
+   ],
+   "team": [
+    48
+   ],
+   "of": [
+    49,
+    68,
+    105,
+    157,
+    162,
+    179,
+    200
+   ],
+   "researchers": [
+    50,
+    191
+   ],
+   "spanning": [
+    51
+   ],
+   "computer": [
+    52
+   ],
+   "science--present": [
+    56
+   ],
+   "first": [
+    58,
+    77
+   ],
+   "principled": [
+    59
+   ],
+   "framework": [
+    60
+   ],
+   "termed": [
+    61
+   ],
+   "Political-LLM": [
+    62,
+    183
+   ],
+   "advance": [
+    64
+   ],
+   "comprehensive": [
+    66
+   ],
+   "understanding": [
+    67
+   ],
+   "integrating": [
+    69
+   ],
+   "into": [
+    71,
+    86
+   ],
+   "computational": [
+    72,
+    92,
+    127,
+    180
+   ],
+   "science.": [
+    74,
+    182,
+    205
+   ],
+   "Specifically,": [
+    75
+   ],
+   "we": [
+    76,
+    101,
+    129
+   ],
+   "introduce": [
+    78,
+    130
+   ],
+   "a": [
+    79,
+    126,
+    188
+   ],
+   "fundamental": [
+    80
+   ],
+   "taxonomy": [
+    81
+   ],
+   "classifying": [
+    82
+   ],
+   "existing": [
+    84
+   ],
+   "explorations": [
+    85
+   ],
+   "two": [
+    87
+   ],
+   "perspectives:": [
+    88
+   ],
+   "methodologies.": [
+    93
+   ],
+   "particular,": [
+    95
+   ],
+   "from": [
+    96,
+    125
+   ],
+   "perspective,": [
+    100,
+    128
+   ],
+   "highlight": [
+    102
+   ],
+   "role": [
+    104
+   ],
+   "automating": [
+    108
+   ],
+   "predictive": [
+    109
+   ],
+   "generative": [
+    111
+   ],
+   "tasks,": [
+    112
+   ],
+   "simulating": [
+    113
+   ],
+   "behavior": [
+    114
+   ],
+   "dynamics,": [
+    115
+   ],
+   "improving": [
+    117
+   ],
+   "causal": [
+    118
+   ],
+   "inference": [
+    119
+   ],
+   "through": [
+    120
+   ],
+   "tools": [
+    121
+   ],
+   "like": [
+    122
+   ],
+   "counterfactual": [
+    123
+   ],
+   "generation;": [
+    124
+   ],
+   "advancements": [
+    131
+   ],
+   "data": [
+    133
+   ],
+   "preparation,": [
+    134
+   ],
+   "fine-tuning,": [
+    135
+   ],
+   "evaluation": [
+    137,
+    171
+   ],
+   "methods": [
+    138
+   ],
+   "for": [
+    139,
+    190
+   ],
+   "that": [
+    141
+   ],
+   "are": [
+    142
+   ],
+   "tailored": [
+    143
+   ],
+   "contexts.": [
+    146
+   ],
+   "We": [
+    147
+   ],
+   "identify": [
+    148
+   ],
+   "key": [
+    149
+   ],
+   "challenges": [
+    150
+   ],
+   "future": [
+    152
+   ],
+   "directions,": [
+    153
+   ],
+   "emphasizing": [
+    154
+   ],
+   "development": [
+    156
+   ],
+   "domain-specific": [
+    158
+   ],
+   "datasets,": [
+    159
+   ],
+   "addressing": [
+    160
+   ],
+   "issues": [
+    161
+   ],
+   "bias": [
+    163
+   ],
+   "fairness,": [
+    165
+   ],
+   "incorporating": [
+    166
+   ],
+   "human": [
+    167
+   ],
+   "expertise,": [
+    168
+   ],
+   "redefining": [
+    170
+   ],
+   "criteria": [
+    172
+   ],
+   "align": [
+    174
+   ],
+   "with": [
+    175
+   ],
+   "unique": [
+    177
+   ],
+   "requirements": [
+    178
+   ],
+   "seeks": [
+    184
+   ],
+   "serve": [
+    186
+   ],
+   "guidebook": [
+    189
+   ],
+   "foster": [
+    193
+   ],
+   "an": [
+    194
+   ],
+   "informed,": [
+    195
+   ],
+   "ethical,": [
+    196
+   ],
+   "impactful": [
+    198
+   ],
+   "use": [
+    199
+   ],
+   "Artificial": [
+    201
+   ],
+   "Intelligence": [
+    202
+   ],
+   "Our": [
+    206
+   ],
+   "online": [
+    207
+   ],
+   "resource": [
+    208
+   ],
+   "is": [
+    209
+   ],
+   "available": [
+    210
+   ],
+   "at:": [
+    211
+   ],
+   "http://political-llm.org/.": [
+    212
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7161112572",
+  "doi": "https://doi.org/10.48550/arxiv.2605.12507",
+  "title": "Can LLM Agents Simulate Dynamic Networks? A Case Study on Email Networks with Phishing Synthesis",
+  "display_name": "Can LLM Agents Simulate Dynamic Networks? A Case Study on Email Networks with Phishing Synthesis",
+  "publication_year": 2026,
+  "publication_date": "2026-03-20",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5052694295",
+     "display_name": "Siqi Miao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Miao, Siqi",
+    "raw_affiliation_strings": [
+     "Georgia Institute of Technology ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Georgia Institute of Technology ,",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100324482",
+     "display_name": "Ziyang Chen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1714-0304",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1714-0304",
+      "https://orcid.org/0009-0003-9526-9706"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I66946132",
+      "display_name": "University of Maryland, College Park",
+      "ror": "https://ror.org/047s2c258",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I66946132"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chen, Ziyang",
+    "raw_affiliation_strings": [
+     "University of Maryland , College Park ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Maryland , College Park ,",
+      "institution_ids": [
+       "https://openalex.org/I66946132"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5136143272",
+     "display_name": "Yuhong Luo",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I102322142",
+      "display_name": "Rutgers, The State University of New Jersey",
+      "ror": "https://ror.org/05vt9qd57",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I102322142"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Luo, Yuhong",
+    "raw_affiliation_strings": [
+     "Rutgers University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Rutgers University",
+      "institution_ids": [
+       "https://openalex.org/I102322142"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5059924951",
+     "display_name": "Hans Hao-Hsun Hsu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hsu, Hans Hao-Hsun",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5128954696",
+     "display_name": "Mufei Li",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Li, Mufei",
+    "raw_affiliation_strings": [
+     "Georgia Institute of Technology ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Georgia Institute of Technology ,",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5047410441",
+     "display_name": "Kaiqing Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7446-7581",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7446-7581"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I66946132",
+      "display_name": "University of Maryland, College Park",
+      "ror": "https://ror.org/047s2c258",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I66946132"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhang, Kaiqing",
+    "raw_affiliation_strings": [
+     "University of Maryland , College Park ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Maryland , College Park ,",
+      "institution_ids": [
+       "https://openalex.org/I66946132"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5129189956",
+     "display_name": "Pan Li",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Li, Pan",
+    "raw_affiliation_strings": [
+     "Georgia Institute of Technology ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Georgia Institute of Technology ,",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2605.12507",
+   "doi": "https://doi.org/10.48550/arxiv.2605.12507",
+   "is_oa": true,
+   "landing_page_url": "https://arxiv.org/abs/2605.12507",
+   "pdf_url": "https://arxiv.org/pdf/2605.12507",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "While": [
+    0
+   ],
+   "Large": [
+    1
+   ],
+   "Language": [
+    2
+   ],
+   "Model": [
+    3
+   ],
+   "(LLM)": [
+    4
+   ],
+   "multi-agent": [
+    5
+   ],
+   "systems": [
+    6
+   ],
+   "(MAS)": [
+    7
+   ],
+   "offer": [
+    8
+   ],
+   "a": [
+    9,
+    34
+   ],
+   "transformative": [
+    10
+   ],
+   "approach": [
+    11,
+    120
+   ],
+   "to": [
+    12,
+    52,
+    85,
+    88,
+    103,
+    113,
+    124
+   ],
+   "simulating": [
+    13
+   ],
+   "human": [
+    14
+   ],
+   "behavior": [
+    15
+   ],
+   "in": [
+    16,
+    141
+   ],
+   "complex": [
+    17
+   ],
+   "systems,": [
+    18
+   ],
+   "it": [
+    19
+   ],
+   "remains": [
+    20
+   ],
+   "largely": [
+    21
+   ],
+   "unexplored": [
+    22
+   ],
+   "whether": [
+    23
+   ],
+   "these": [
+    24
+   ],
+   "simulations": [
+    25
+   ],
+   "can": [
+    26
+   ],
+   "replicate": [
+    27
+   ],
+   "realistic": [
+    28,
+    64,
+    143
+   ],
+   "structural": [
+    29,
+    156
+   ],
+   "and": [
+    30,
+    72,
+    108,
+    130
+   ],
+   "temporal": [
+    31,
+    116
+   ],
+   "dynamics": [
+    32
+   ],
+   "from": [
+    33
+   ],
+   "dynamic": [
+    35
+   ],
+   "network": [
+    36,
+    65,
+    93
+   ],
+   "perspective.": [
+    37
+   ],
+   "Our": [
+    38,
+    119,
+    168
+   ],
+   "evaluation": [
+    39
+   ],
+   "indicates": [
+    40
+   ],
+   "that": [
+    41,
+    61
+   ],
+   "existing": [
+    42
+   ],
+   "frameworks": [
+    43,
+    87
+   ],
+   "excel": [
+    44
+   ],
+   "at": [
+    45,
+    172
+   ],
+   "generating": [
+    46
+   ],
+   "plausible": [
+    47,
+    127
+   ],
+   "micro-level": [
+    48,
+    128
+   ],
+   "interactions": [
+    49
+   ],
+   "but": [
+    50
+   ],
+   "fail": [
+    51
+   ],
+   "capture": [
+    53,
+    125
+   ],
+   "the": [
+    54,
+    136,
+    159
+   ],
+   "emergent,": [
+    55
+   ],
+   "macroscopic": [
+    56,
+    92,
+    131
+   ],
+   "topologies": [
+    57
+   ],
+   "necessary": [
+    58
+   ],
+   "for": [
+    59,
+    164
+   ],
+   "domains": [
+    60
+   ],
+   "rely": [
+    62
+   ],
+   "on": [
+    63
+   ],
+   "dynamics,": [
+    66
+   ],
+   "such": [
+    67
+   ],
+   "as": [
+    68
+   ],
+   "modeling": [
+    69
+   ],
+   "information": [
+    70
+   ],
+   "propagation": [
+    71
+   ],
+   "cybersecurity": [
+    73
+   ],
+   "threats.": [
+    74
+   ],
+   "To": [
+    75
+   ],
+   "bridge": [
+    76
+   ],
+   "this": [
+    77,
+    139
+   ],
+   "gap,": [
+    78
+   ],
+   "we": [
+    79
+   ],
+   "introduce": [
+    80
+   ],
+   "two": [
+    81
+   ],
+   "easily": [
+    82
+   ],
+   "integrable": [
+    83
+   ],
+   "extensions": [
+    84
+   ],
+   "simulation": [
+    86
+   ],
+   "ensure": [
+    89
+   ],
+   "they": [
+    90
+   ],
+   "preserve": [
+    91
+   ],
+   "fidelity:": [
+    94
+   ],
+   "1)": [
+    95
+   ],
+   "augmenting": [
+    96
+   ],
+   "LLM": [
+    97,
+    122
+   ],
+   "agents": [
+    98
+   ],
+   "with": [
+    99
+   ],
+   "data-driven": [
+    100
+   ],
+   "event": [
+    101
+   ],
+   "triggers": [
+    102
+   ],
+   "organically": [
+    104
+   ],
+   "sustain": [
+    105
+   ],
+   "long-horizon": [
+    106
+   ],
+   "interactions,": [
+    107
+   ],
+   "2)": [
+    109
+   ],
+   "integrating": [
+    110
+   ],
+   "Hawkes": [
+    111
+   ],
+   "processes": [
+    112
+   ],
+   "accurately": [
+    114
+   ],
+   "model": [
+    115
+   ],
+   "activation": [
+    117
+   ],
+   "dynamics.": [
+    118
+   ],
+   "allows": [
+    121
+   ],
+   "MAS": [
+    123
+   ],
+   "both": [
+    126
+   ],
+   "patterns": [
+    129
+   ],
+   "topologies.": [
+    132
+   ],
+   "We": [
+    133
+   ],
+   "further": [
+    134
+   ],
+   "demonstrate": [
+    135
+   ],
+   "utility": [
+    137
+   ],
+   "of": [
+    138,
+    161
+   ],
+   "framework": [
+    140,
+    163
+   ],
+   "synthesizing": [
+    142
+   ],
+   "phishing": [
+    144
+   ],
+   "campaigns": [
+    145
+   ],
+   "within": [
+    146
+   ],
+   "evolving": [
+    147
+   ],
+   "communication": [
+    148
+   ],
+   "networks.": [
+    149
+   ],
+   "The": [
+    150
+   ],
+   "study": [
+    151
+   ],
+   "reveals": [
+    152
+   ],
+   "how": [
+    153
+   ],
+   "threats": [
+    154
+   ],
+   "exploit": [
+    155
+   ],
+   "vulnerabilities,": [
+    157
+   ],
+   "highlighting": [
+    158
+   ],
+   "potential": [
+    160
+   ],
+   "our": [
+    162
+   ],
+   "developing": [
+    165
+   ],
+   "next-generation": [
+    166
+   ],
+   "defenses.": [
+    167
+   ],
+   "code": [
+    169
+   ],
+   "is": [
+    170
+   ],
+   "available": [
+    171
+   ],
+   "https://github.com/Graph-COM/NSL.": [
+    173
+   ]
+  }
+ }
+]

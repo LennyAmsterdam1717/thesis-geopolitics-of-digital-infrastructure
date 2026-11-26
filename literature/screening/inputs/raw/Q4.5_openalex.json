@@ -1,0 +1,4750 @@
+[
+ {
+  "id": "https://openalex.org/W4410089205",
+  "doi": "https://doi.org/10.1016/j.pacfin.2025.102799",
+  "title": "Digital innovation and supply chain risk: A large language model-based analysis",
+  "display_name": "Digital innovation and supply chain risk: A large language model-based analysis",
+  "publication_year": 2025,
+  "publication_date": "2025-05-05",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5040405684",
+     "display_name": "Siyu Fan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0498-9114",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0498-9114"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I168719708",
+      "display_name": "City University of Hong Kong",
+      "ror": "https://ror.org/03q8dnn23",
+      "country_code": "HK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I168719708"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I881766915",
+      "display_name": "Nanjing University",
+      "ror": "https://ror.org/01rxvg760",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ],
+    "countries": [
+     "CN",
+     "HK"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Siyu Fan",
+    "raw_affiliation_strings": [
+     "College of Business, City University of Hong Kong, Hong Kong, China",
+     "School of Management and Engineering, Nanjing University, Nanjing, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Business, City University of Hong Kong, Hong Kong, China",
+      "institution_ids": [
+       "https://openalex.org/I168719708"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Management and Engineering, Nanjing University, Nanjing, China",
+      "institution_ids": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5056520084",
+     "display_name": "Dongmin Kong",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5981-0452",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5981-0452",
+      "https://orcid.org/0000-0003-4280-1562"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I47720641",
+      "display_name": "Huazhong University of Science and Technology",
+      "ror": "https://ror.org/00p991c53",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I47720641"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dongmin Kong",
+    "raw_affiliation_strings": [
+     "School of Economics, Huazhong University of Science and Technology, Wuhan, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Economics, Huazhong University of Science and Technology, Wuhan, China",
+      "institution_ids": [
+       "https://openalex.org/I47720641"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100638144",
+     "display_name": "Yifei Wu",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-4280-8901",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-4280-8901"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I881766915",
+      "display_name": "Nanjing University",
+      "ror": "https://ror.org/01rxvg760",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yifei Wu",
+    "raw_affiliation_strings": [
+     "School of Management and Engineering, Nanjing University, Nanjing, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Management and Engineering, Nanjing University, Nanjing, China",
+      "institution_ids": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5102061043",
+     "display_name": "Honghai Yu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I881766915",
+      "display_name": "Nanjing University",
+      "ror": "https://ror.org/01rxvg760",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Honghai Yu",
+    "raw_affiliation_strings": [
+     "School of Management and Engineering, Nanjing University, Nanjing, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Management and Engineering, Nanjing University, Nanjing, China",
+      "institution_ids": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.pacfin.2025.102799",
+   "doi": "https://doi.org/10.1016/j.pacfin.2025.102799",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.pacfin.2025.102799",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S29049940",
+    "display_name": "Pacific-Basin Finance Journal",
+    "issn_l": "0927-538X",
+    "issn": [
+     "0927-538X",
+     "1879-0585"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "fnege-3",
+     "jufo-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Pacific-Basin Finance Journal",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4415233028",
+  "doi": "https://doi.org/10.48550/arxiv.2507.18105",
+  "title": "Understanding the Supply Chain and Risks of Large Language Model Applications",
+  "display_name": "Understanding the Supply Chain and Risks of Large Language Model Applications",
+  "publication_year": 2025,
+  "publication_date": "2025-07-24",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100585021",
+     "display_name": "Yujie Ma",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2386-1482",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2386-1482"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162868743",
+      "display_name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ma, Yujie",
+    "raw_affiliation_strings": [
+     "Tianjin University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tianjin University ,",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5113199390",
+     "display_name": "Lili Quan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2757-5627",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2757-5627"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162868743",
+      "display_name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Quan, Lili",
+    "raw_affiliation_strings": [
+     "Tianjin University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tianjin University ,",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5084396416",
+     "display_name": "Xiaofei Xie",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1288-6502",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1288-6502"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79891267",
+      "display_name": "Singapore Management University",
+      "ror": "https://ror.org/050qmg959",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79891267"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xie, Xiaofei",
+    "raw_affiliation_strings": [
+     "Singapore Management University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Singapore Management University ,",
+      "institution_ids": [
+       "https://openalex.org/I79891267"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5070193548",
+     "display_name": "Qiang Hu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4758-8625",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4758-8625"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162868743",
+      "display_name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hu, Qiang",
+    "raw_affiliation_strings": [
+     "Tianjin University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tianjin University ,",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Yu, Jiongchi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79891267",
+      "display_name": "Singapore Management University",
+      "ror": "https://ror.org/050qmg959",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79891267"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yu, Jiongchi",
+    "raw_affiliation_strings": [
+     "Singapore Management University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Singapore Management University ,",
+      "institution_ids": [
+       "https://openalex.org/I79891267"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100446992",
+     "display_name": "Yao Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7672-0165",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7672-0165"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162868743",
+      "display_name": "Tianjin University",
+      "ror": "https://ror.org/012tb2g32",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhang, Yao",
+    "raw_affiliation_strings": [
+     "Tianjin University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tianjin University ,",
+      "institution_ids": [
+       "https://openalex.org/I162868743"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5040142424",
+     "display_name": "Sen Chen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5592-7917",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5592-7917"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I205237279",
+      "display_name": "Nankai University",
+      "ror": "https://ror.org/01y1kjr75",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I205237279"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chen, Sen",
+    "raw_affiliation_strings": [
+     "Nankai University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Nankai University",
+      "institution_ids": [
+       "https://openalex.org/I205237279"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2507.18105",
+   "doi": "https://doi.org/10.48550/arxiv.2507.18105",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2507.18105",
+   "pdf_url": "https://arxiv.org/pdf/2507.18105",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "rise": [
+    1
+   ],
+   "of": [
+    2,
+    13,
+    86
+   ],
+   "Large": [
+    3
+   ],
+   "Language": [
+    4
+   ],
+   "Models": [
+    5
+   ],
+   "(LLMs)": [
+    6
+   ],
+   "has": [
+    7
+   ],
+   "led": [
+    8
+   ],
+   "to": [
+    9,
+    76,
+    203
+   ],
+   "the": [
+    10,
+    24,
+    97,
+    138,
+    188,
+    192
+   ],
+   "widespread": [
+    11
+   ],
+   "deployment": [
+    12
+   ],
+   "LLM-based": [
+    14,
+    35
+   ],
+   "systems": [
+    15,
+    21,
+    36
+   ],
+   "across": [
+    16,
+    187
+   ],
+   "diverse": [
+    17
+   ],
+   "domains.": [
+    18
+   ],
+   "As": [
+    19
+   ],
+   "these": [
+    20
+   ],
+   "proliferate,": [
+    22
+   ],
+   "understanding": [
+    23
+   ],
+   "risks": [
+    25
+   ],
+   "associated": [
+    26
+   ],
+   "with": [
+    27,
+    200
+   ],
+   "their": [
+    28
+   ],
+   "complex": [
+    29
+   ],
+   "supply": [
+    30,
+    45,
+    68,
+    79,
+    106,
+    189
+   ],
+   "chains": [
+    31,
+    46
+   ],
+   "is": [
+    32
+   ],
+   "increasingly": [
+    33
+   ],
+   "important.": [
+    34
+   ],
+   "are": [
+    37
+   ],
+   "not": [
+    38
+   ],
+   "standalone": [
+    39
+   ],
+   "as": [
+    40
+   ],
+   "they": [
+    41
+   ],
+   "rely": [
+    42
+   ],
+   "on": [
+    43,
+    61
+   ],
+   "interconnected": [
+    44
+   ],
+   "involving": [
+    47
+   ],
+   "pretrained": [
+    48
+   ],
+   "models,": [
+    49,
+    121,
+    153
+   ],
+   "third-party": [
+    50
+   ],
+   "libraries,": [
+    51
+   ],
+   "datasets,": [
+    52,
+    123,
+    156
+   ],
+   "and": [
+    53,
+    103,
+    115,
+    124,
+    134,
+    157,
+    173,
+    184,
+    206
+   ],
+   "infrastructure.": [
+    54
+   ],
+   "Yet,": [
+    55
+   ],
+   "most": [
+    56
+   ],
+   "risk": [
+    57
+   ],
+   "assessments": [
+    58
+   ],
+   "narrowly": [
+    59
+   ],
+   "focus": [
+    60
+   ],
+   "model": [
+    62,
+    129
+   ],
+   "or": [
+    63
+   ],
+   "data": [
+    64
+   ],
+   "level,": [
+    65
+   ],
+   "overlooking": [
+    66
+   ],
+   "broader": [
+    67
+   ],
+   "chain": [
+    69,
+    80,
+    107
+   ],
+   "vulnerabilities.": [
+    70
+   ],
+   "While": [
+    71
+   ],
+   "recent": [
+    72
+   ],
+   "studies": [
+    73
+   ],
+   "have": [
+    74
+   ],
+   "begun": [
+    75
+   ],
+   "address": [
+    77,
+    92
+   ],
+   "LLM": [
+    78,
+    105,
+    113,
+    182
+   ],
+   "risks,": [
+    81
+   ],
+   "there": [
+    82
+   ],
+   "remains": [
+    83
+   ],
+   "a": [
+    84
+   ],
+   "lack": [
+    85
+   ],
+   "benchmarks": [
+    87
+   ],
+   "for": [
+    88,
+    101,
+    149,
+    152,
+    155,
+    159,
+    194
+   ],
+   "systematic": [
+    89
+   ],
+   "research.": [
+    90
+   ],
+   "To": [
+    91,
+    141
+   ],
+   "this": [
+    93,
+    166
+   ],
+   "gap,": [
+    94
+   ],
+   "we": [
+    95,
+    144,
+    168
+   ],
+   "introduce": [
+    96
+   ],
+   "first": [
+    98
+   ],
+   "comprehensive": [
+    99,
+    195
+   ],
+   "dataset": [
+    100,
+    132
+   ],
+   "analyzing": [
+    102
+   ],
+   "benchmarking": [
+    104
+   ],
+   "security.": [
+    108
+   ],
+   "We": [
+    109,
+    127,
+    198
+   ],
+   "collect": [
+    110
+   ],
+   "3,859": [
+    111
+   ],
+   "real-world": [
+    112
+   ],
+   "applications": [
+    114,
+    183
+   ],
+   "perform": [
+    116
+   ],
+   "interdependency": [
+    117
+   ],
+   "analysis,": [
+    118
+   ],
+   "identifying": [
+    119
+   ],
+   "109,211": [
+    120
+   ],
+   "2,474": [
+    122
+   ],
+   "9,862": [
+    125
+   ],
+   "libraries.": [
+    126
+   ],
+   "extract": [
+    128
+   ],
+   "fine-tuning": [
+    130
+   ],
+   "paths,": [
+    131
+   ],
+   "reuse,": [
+    133
+   ],
+   "library": [
+    135
+   ],
+   "reliance,": [
+    136
+   ],
+   "mapping": [
+    137
+   ],
+   "ecosystem's": [
+    139
+   ],
+   "structure.": [
+    140
+   ],
+   "evaluate": [
+    142
+   ],
+   "security,": [
+    143
+   ],
+   "gather": [
+    145
+   ],
+   "1,555": [
+    146
+   ],
+   "risk-related": [
+    147
+   ],
+   "issues-50": [
+    148
+   ],
+   "applications,": [
+    150
+   ],
+   "325": [
+    151
+   ],
+   "18": [
+    154
+   ],
+   "1,229": [
+    158
+   ],
+   "libraries": [
+    160
+   ],
+   "from": [
+    161
+   ],
+   "public": [
+    162
+   ],
+   "vulnerability": [
+    163
+   ],
+   "databases.": [
+    164
+   ],
+   "Using": [
+    165
+   ],
+   "dataset,": [
+    167
+   ],
+   "empirically": [
+    169
+   ],
+   "analyze": [
+    170
+   ],
+   "component": [
+    171
+   ],
+   "dependencies": [
+    172,
+    180
+   ],
+   "risks.": [
+    174
+   ],
+   "Our": [
+    175
+   ],
+   "findings": [
+    176
+   ],
+   "reveal": [
+    177
+   ],
+   "deeply": [
+    178
+   ],
+   "nested": [
+    179
+   ],
+   "in": [
+    181
+   ],
+   "significant": [
+    185
+   ],
+   "vulnerabilities": [
+    186
+   ],
+   "chain,": [
+    190
+   ],
+   "underscoring": [
+    191
+   ],
+   "need": [
+    193
+   ],
+   "security": [
+    196
+   ],
+   "analysis.": [
+    197
+   ],
+   "conclude": [
+    199
+   ],
+   "practical": [
+    201
+   ],
+   "recommendations": [
+    202
+   ],
+   "guide": [
+    204
+   ],
+   "researchers": [
+    205
+   ],
+   "developers": [
+    207
+   ],
+   "toward": [
+    208
+   ],
+   "safer,": [
+    209
+   ],
+   "more": [
+    210
+   ],
+   "trustworthy": [
+    211
+   ],
+   "LLM-enabled": [
+    212
+   ],
+   "systems.": [
+    213
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7168413414",
+  "doi": "https://doi.org/10.1145/3830903",
+  "title": "Lifting the Veil on Composition, Risks, and Mitigations of the Large Language Model Supply Chain",
+  "display_name": "Lifting the Veil on Composition, Risks, and Mitigations of the Large Language Model Supply Chain",
+  "publication_year": 2026,
+  "publication_date": "2026-07-15",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5140804215",
+     "display_name": "Kaifeng Huang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0000-1513-8254",
+     "observed_orcids": [
+      "https://orcid.org/0009-0000-1513-8254"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I116953780",
+      "display_name": "Tongji University",
+      "ror": "https://ror.org/03rc6as71",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I116953780"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kaifeng Huang",
+    "raw_affiliation_strings": [
+     "Tongji University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0000-1513-8254",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tongji University, China",
+      "institution_ids": [
+       "https://openalex.org/I116953780"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5059253116",
+     "display_name": "Bihuan Chen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7238-7492",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7238-7492",
+      "https://orcid.org/0000-0002-6362-2582"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bihuan Chen",
+    "raw_affiliation_strings": [
+     "Fudan University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6362-2582",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University, China",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5140871697",
+     "display_name": "You Lu",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-1634-9721",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-1634-9721"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "You Lu",
+    "raw_affiliation_strings": [
+     "Fudan University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0008-1634-9721",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University, China",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5073610803",
+     "display_name": "Susheng Wu",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0005-2169-7032",
+     "observed_orcids": [
+      "https://orcid.org/0009-0005-2169-7032",
+      "https://orcid.org/0009-0000-1112-0700"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Susheng Wu",
+    "raw_affiliation_strings": [
+     "Fudan University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0000-1112-0700",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University, China",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5139414688",
+     "display_name": "Dingji Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-3093-7344",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-3093-7344"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dingji Wang",
+    "raw_affiliation_strings": [
+     "Fudan University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0004-3093-7344",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University, China",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5073898228",
+     "display_name": "Yiheng Huang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-4722-3658",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-4722-3658"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yiheng Huang",
+    "raw_affiliation_strings": [
+     "Fudan University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0003-4722-3658",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University, China",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5140852298",
+     "display_name": "Haowen Jiang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0000-1923-3398",
+     "observed_orcids": [
+      "https://orcid.org/0009-0000-1923-3398"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Haowen Jiang",
+    "raw_affiliation_strings": [
+     "Fudan University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0000-1923-3398",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University, China",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5109404532",
+     "display_name": "Zhuotong Zhou",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0006-7819-9656",
+     "observed_orcids": [
+      "https://orcid.org/0009-0006-7819-9656"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhuotong Zhou",
+    "raw_affiliation_strings": [
+     "Fudan University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0006-7819-9656",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University, China",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5140781260",
+     "display_name": "Junming Cao",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-4118-7376",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-4118-7376"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Junming Cao",
+    "raw_affiliation_strings": [
+     "Fudan University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0007-4118-7376",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University, China",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5101854992",
+     "display_name": "Xin Peng",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3376-2581",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3376-2581"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24943067",
+      "display_name": "Fudan University",
+      "ror": "https://ror.org/013q1eq08",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xin Peng",
+    "raw_affiliation_strings": [
+     "Fudan University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3376-2581",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fudan University, China",
+      "institution_ids": [
+       "https://openalex.org/I24943067"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1145/3830903",
+   "doi": "https://doi.org/10.1145/3830903",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1145/3830903",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S142627899",
+    "display_name": "ACM Transactions on Software Engineering and Methodology",
+    "issn_l": "1049-331X",
+    "issn": [
+     "1049-331X",
+     "1557-7392"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "ccf-a",
+     "cwts-core",
+     "dongbi-a",
+     "jufo-3",
+     "norway-2",
+     "poland-100",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310319798",
+    "host_organization_name": "Association for Computing Machinery",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319798"
+    ],
+    "host_organization_lineage_names": [
+     "Association for Computing Machinery"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "ACM Transactions on Software Engineering and Methodology",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Large": [
+    0
+   ],
+   "language": [
+    1
+   ],
+   "models": [
+    2
+   ],
+   "(LLMs)": [
+    3
+   ],
+   "have": [
+    4,
+    17
+   ],
+   "sparked": [
+    5
+   ],
+   "significant": [
+    6
+   ],
+   "impact": [
+    7
+   ],
+   "with": [
+    8,
+    116,
+    176
+   ],
+   "regard": [
+    9
+   ],
+   "to": [
+    10,
+    23,
+    47,
+    189,
+    200
+   ],
+   "both": [
+    11
+   ],
+   "intelligence": [
+    12
+   ],
+   "and": [
+    13,
+    88,
+    136,
+    151,
+    157,
+    180,
+    193,
+    195,
+    204
+   ],
+   "productivity.": [
+    14
+   ],
+   "Numerous": [
+    15
+   ],
+   "enterprises": [
+    16
+   ],
+   "integrated": [
+    18
+   ],
+   "LLMs": [
+    19,
+    31
+   ],
+   "into": [
+    20,
+    32
+   ],
+   "their": [
+    21,
+    25
+   ],
+   "applications": [
+    22
+   ],
+   "solve": [
+    24
+   ],
+   "own": [
+    26
+   ],
+   "domain-specific": [
+    27
+   ],
+   "tasks.": [
+    28
+   ],
+   "However,": [
+    29
+   ],
+   "integrating": [
+    30
+   ],
+   "specific": [
+    33
+   ],
+   "scenarios": [
+    34
+   ],
+   "is": [
+    35,
+    69,
+    99
+   ],
+   "a": [
+    36,
+    96,
+    120,
+    143,
+    166
+   ],
+   "systematic": [
+    37
+   ],
+   "process": [
+    38
+   ],
+   "that": [
+    39,
+    165
+   ],
+   "involves": [
+    40
+   ],
+   "substantial": [
+    41
+   ],
+   "components,": [
+    42,
+    68,
+    93
+   ],
+   "which": [
+    43
+   ],
+   "are": [
+    44
+   ],
+   "collectively": [
+    45
+   ],
+   "referred": [
+    46
+   ],
+   "as": [
+    48,
+    61,
+    63
+   ],
+   "the": [
+    49,
+    64,
+    89,
+    126,
+    131,
+    160,
+    170
+   ],
+   "LLM": [
+    50,
+    57,
+    84,
+    127,
+    171
+   ],
+   "supply": [
+    51,
+    58,
+    85,
+    128,
+    161,
+    172
+   ],
+   "chain.": [
+    52,
+    162
+   ],
+   "A": [
+    53,
+    80
+   ],
+   "comprehensive": [
+    54,
+    81
+   ],
+   "understanding": [
+    55,
+    82
+   ],
+   "of": [
+    56,
+    83,
+    105,
+    134,
+    159,
+    169,
+    208
+   ],
+   "chain": [
+    59,
+    86,
+    129,
+    173
+   ],
+   "composition,": [
+    60,
+    174
+   ],
+   "well": [
+    62
+   ],
+   "relationships": [
+    65,
+    90
+   ],
+   "among": [
+    66,
+    91
+   ],
+   "its": [
+    67,
+    92,
+    177
+   ],
+   "crucial": [
+    70,
+    100
+   ],
+   "for": [
+    71,
+    76,
+    101,
+    186,
+    197
+   ],
+   "enabling": [
+    72,
+    102
+   ],
+   "effective": [
+    73,
+    103
+   ],
+   "mitigation": [
+    74,
+    104,
+    181
+   ],
+   "measures": [
+    75
+   ],
+   "different": [
+    77,
+    155
+   ],
+   "related": [
+    78
+   ],
+   "risks.": [
+    79,
+    107
+   ],
+   "composition": [
+    87
+   ],
+   "particularly": [
+    94
+   ],
+   "from": [
+    95,
+    130
+   ],
+   "security": [
+    97
+   ],
+   "perspective,": [
+    98
+   ],
+   "associated": [
+    106,
+    115
+   ],
+   "While": [
+    108
+   ],
+   "existing": [
+    109,
+    202
+   ],
+   "literature": [
+    110
+   ],
+   "has": [
+    111
+   ],
+   "explored": [
+    112
+   ],
+   "various": [
+    113
+   ],
+   "risks": [
+    114,
+    179
+   ],
+   "LLMs,": [
+    117
+   ],
+   "there": [
+    118
+   ],
+   "remains": [
+    119
+   ],
+   "notable": [
+    121
+   ],
+   "gap": [
+    122
+   ],
+   "in": [
+    123
+   ],
+   "systematically": [
+    124
+   ],
+   "characterizing": [
+    125
+   ],
+   "dual": [
+    132
+   ],
+   "perspectives": [
+    133
+   ],
+   "contributors": [
+    135
+   ],
+   "consumers.": [
+    137
+   ],
+   "In": [
+    138
+   ],
+   "this": [
+    139
+   ],
+   "work,": [
+    140
+   ],
+   "we": [
+    141
+   ],
+   "develop": [
+    142
+   ],
+   "structured": [
+    144
+   ],
+   "taxonomy": [
+    145
+   ],
+   "encompassing": [
+    146
+   ],
+   "risk": [
+    147
+   ],
+   "types,": [
+    148
+   ],
+   "risky": [
+    149
+   ],
+   "actions,": [
+    150
+   ],
+   "corresponding": [
+    152
+   ],
+   "mitigations": [
+    153
+   ],
+   "across": [
+    154
+   ],
+   "stakeholders": [
+    156
+   ],
+   "components": [
+    158
+   ],
+   "We": [
+    163
+   ],
+   "believe": [
+    164
+   ],
+   "thorough": [
+    167
+   ],
+   "review": [
+    168
+   ],
+   "along": [
+    175
+   ],
+   "inherent": [
+    178
+   ],
+   "measures,": [
+    182
+   ],
+   "would": [
+    183
+   ],
+   "be": [
+    184
+   ],
+   "valuable": [
+    185
+   ],
+   "industry": [
+    187
+   ],
+   "practitioners": [
+    188
+   ],
+   "avoid": [
+    190
+   ],
+   "potential": [
+    191
+   ],
+   "damages": [
+    192
+   ],
+   "losses,": [
+    194
+   ],
+   "enlightening": [
+    196
+   ],
+   "academic": [
+    198
+   ],
+   "researchers": [
+    199
+   ],
+   "rethink": [
+    201
+   ],
+   "approaches": [
+    203
+   ],
+   "explore": [
+    205
+   ],
+   "new": [
+    206
+   ],
+   "avenues": [
+    207
+   ],
+   "research.": [
+    209
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4407996265",
+  "doi": "https://doi.org/10.1016/j.frl.2025.107111",
+  "title": "Measuring firm-level supply chain risk using a generative large language model",
+  "display_name": "Measuring firm-level supply chain risk using a generative large language model",
+  "publication_year": 2025,
+  "publication_date": "2025-02-27",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5040405684",
+     "display_name": "Siyu Fan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0498-9114",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0498-9114"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I168719708",
+      "display_name": "City University of Hong Kong",
+      "ror": "https://ror.org/03q8dnn23",
+      "country_code": "HK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I168719708"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I881766915",
+      "display_name": "Nanjing University",
+      "ror": "https://ror.org/01rxvg760",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ],
+    "countries": [
+     "CN",
+     "HK"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Siyu Fan",
+    "raw_affiliation_strings": [
+     "Department of Accountancy, College of Business, City University of Hong Kong, China",
+     "School of Management and Engineering, Nanjing University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0498-9114",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Accountancy, College of Business, City University of Hong Kong, China",
+      "institution_ids": [
+       "https://openalex.org/I168719708"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Management and Engineering, Nanjing University, China",
+      "institution_ids": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100638144",
+     "display_name": "Yifei Wu",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-4280-8901",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-4280-8901"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I881766915",
+      "display_name": "Nanjing University",
+      "ror": "https://ror.org/01rxvg760",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yifei Wu",
+    "raw_affiliation_strings": [
+     "School of Management and Engineering, Nanjing University, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Management and Engineering, Nanjing University, China",
+      "institution_ids": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": null,
+     "display_name": "Ruochen Yang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-3640-1615",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-3640-1615"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I881766915",
+      "display_name": "Nanjing University",
+      "ror": "https://ror.org/01rxvg760",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ruochen Yang",
+    "raw_affiliation_strings": [
+     "School of Management and Engineering, Nanjing University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0003-3640-1615",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Management and Engineering, Nanjing University, China",
+      "institution_ids": [
+       "https://openalex.org/I881766915"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.frl.2025.107111",
+   "doi": "https://doi.org/10.1016/j.frl.2025.107111",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.frl.2025.107111",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S88577320",
+    "display_name": "Finance research letters",
+    "issn_l": "1544-6131",
+    "issn": [
+     "1544-6131",
+     "1544-6123"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "fnege-3",
+     "jufo-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Finance Research Letters",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4409870023",
+  "doi": "https://doi.org/10.54097/9wszed25",
+  "title": "Supply Chain Optimization Based on Large Language Models (LLMs): Global Supply Chain Risk Assessment",
+  "display_name": "Supply Chain Optimization Based on Large Language Models (LLMs): Global Supply Chain Risk Assessment",
+  "publication_year": 2025,
+  "publication_date": "2025-04-27",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "Xuezhi Wu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I171589843",
+      "display_name": "Blue Yonder (United States)",
+      "ror": "https://ror.org/04s6h1250",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I171589843"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xuezhi Wu",
+    "raw_affiliation_strings": [
+     "Blue Yonder, Inc. Dallas , TX , 75082 , United States"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Blue Yonder, Inc. Dallas , TX , 75082 , United States",
+      "institution_ids": [
+       "https://openalex.org/I171589843"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5095821364",
+     "display_name": "Wenqing Bao",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-4905-8042",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-4905-8042"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2799939184",
+      "display_name": "Home Depot (United States)",
+      "ror": "https://ror.org/031603425",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I2799939184"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wenqing Bao",
+    "raw_affiliation_strings": [
+     "Home Depot U.S.A., Inc. Atlanta , GA , 30319 , United States"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Home Depot U.S.A., Inc. Atlanta , GA , 30319 , United States",
+      "institution_ids": [
+       "https://openalex.org/I2799939184"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.54097/9wszed25",
+   "doi": "https://doi.org/10.54097/9wszed25",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.54097/9wszed25",
+   "pdf_url": "https://jocsai.com/index.php/jcsai/article/download/59/58",
+   "source": {
+    "id": "https://openalex.org/S5407049135",
+    "display_name": "Journal of Computer Science and Artificial Intelligence",
+    "issn_l": "3078-2309",
+    "issn": [
+     "3078-2309",
+     "3078-8242"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Computer Science and Artificial Intelligence",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0,
+    20
+   ],
+   "recent": [
+    1
+   ],
+   "years,": [
+    2
+   ],
+   "the": [
+    3,
+    84,
+    108,
+    114,
+    131,
+    169,
+    174,
+    178,
+    186
+   ],
+   "rapid": [
+    4
+   ],
+   "development": [
+    5
+   ],
+   "of": [
+    6,
+    50,
+    78,
+    119,
+    124,
+    173,
+    189
+   ],
+   "Large": [
+    7
+   ],
+   "language": [
+    8
+   ],
+   "models": [
+    9
+   ],
+   "(LLMs)": [
+    10
+   ],
+   "provides": [
+    11
+   ],
+   "a": [
+    12,
+    23,
+    47,
+    57
+   ],
+   "new": [
+    13
+   ],
+   "idea": [
+    14
+   ],
+   "for": [
+    15,
+    135
+   ],
+   "supply": [
+    16,
+    25,
+    51,
+    80,
+    190
+   ],
+   "chain": [
+    17,
+    26,
+    52,
+    81,
+    191
+   ],
+   "risk": [
+    18,
+    27,
+    53,
+    58,
+    125,
+    192
+   ],
+   "assessment.": [
+    19
+   ],
+   "this": [
+    21,
+    156
+   ],
+   "paper,": [
+    22
+   ],
+   "global": [
+    24,
+    79
+   ],
+   "assessment": [
+    28,
+    59,
+    74,
+    193
+   ],
+   "method": [
+    29
+   ],
+   "based": [
+    30,
+    195
+   ],
+   "on": [
+    31,
+    196
+   ],
+   "LLMs": [
+    32,
+    95,
+    138
+   ],
+   "is": [
+    33,
+    54,
+    61,
+    96,
+    110
+   ],
+   "proposed.": [
+    34
+   ],
+   "By": [
+    35
+   ],
+   "using": [
+    36
+   ],
+   "named": [
+    37
+   ],
+   "entity": [
+    38
+   ],
+   "identification,": [
+    39
+   ],
+   "relationship": [
+    40
+   ],
+   "extraction,": [
+    41
+   ],
+   "text": [
+    42
+   ],
+   "classification": [
+    43
+   ],
+   "and": [
+    44,
+    56,
+    75,
+    101,
+    122,
+    127,
+    146,
+    150,
+    152,
+    171,
+    176
+   ],
+   "sentiment": [
+    45
+   ],
+   "analysis,": [
+    46
+   ],
+   "knowledge": [
+    48
+   ],
+   "map": [
+    49
+   ],
+   "constructed,": [
+    55
+   ],
+   "model": [
+    60,
+    109,
+    148
+   ],
+   "constructed": [
+    62
+   ],
+   "by": [
+    63
+   ],
+   "combining": [
+    64
+   ],
+   "machine": [
+    65
+   ],
+   "learning": [
+    66,
+    69
+   ],
+   "or": [
+    67
+   ],
+   "deep": [
+    68
+   ],
+   "algorithm": [
+    70
+   ],
+   "to": [
+    71,
+    98,
+    113,
+    184
+   ],
+   "achieve": [
+    72
+   ],
+   "accurate": [
+    73
+   ],
+   "early": [
+    76
+   ],
+   "warning": [
+    77
+   ],
+   "risks.": [
+    82,
+    103
+   ],
+   "Taking": [
+    83
+   ],
+   "\"Ever": [
+    85
+   ],
+   "Given\"": [
+    86
+   ],
+   "Suez": [
+    87
+   ],
+   "Canal": [
+    88
+   ],
+   "stranded": [
+    89
+   ],
+   "in": [
+    90,
+    117,
+    143,
+    182
+   ],
+   "2021": [
+    91
+   ],
+   "as": [
+    92,
+    163
+   ],
+   "an": [
+    93
+   ],
+   "example,": [
+    94
+   ],
+   "used": [
+    97
+   ],
+   "extract": [
+    99
+   ],
+   "features": [
+    100
+   ],
+   "assess": [
+    102
+   ],
+   "The": [
+    104
+   ],
+   "results": [
+    105
+   ],
+   "show": [
+    106
+   ],
+   "that": [
+    107
+   ],
+   "significantly": [
+    111
+   ],
+   "superior": [
+    112
+   ],
+   "traditional": [
+    115
+   ],
+   "methods": [
+    116,
+    194
+   ],
+   "terms": [
+    118
+   ],
+   "comprehensiveness,": [
+    120
+   ],
+   "timeliness": [
+    121
+   ],
+   "accuracy": [
+    123
+   ],
+   "assessment,": [
+    126
+   ],
+   "it": [
+    128
+   ],
+   "has": [
+    129
+   ],
+   "won": [
+    130
+   ],
+   "emergency": [
+    132
+   ],
+   "response": [
+    133
+   ],
+   "time": [
+    134
+   ],
+   "enterprises.": [
+    136
+   ],
+   "However,": [
+    137
+   ],
+   "still": [
+    139
+   ],
+   "faces": [
+    140
+   ],
+   "many": [
+    141
+   ],
+   "challenges": [
+    142
+   ],
+   "data": [
+    144,
+    165
+   ],
+   "quality": [
+    145,
+    166
+   ],
+   "diversity,": [
+    147
+   ],
+   "interpretability": [
+    149,
+    170
+   ],
+   "robustness,": [
+    151
+   ],
+   "practical": [
+    153,
+    179
+   ],
+   "application.": [
+    154
+   ],
+   "Therefore,": [
+    155
+   ],
+   "paper": [
+    157
+   ],
+   "puts": [
+    158
+   ],
+   "forward": [
+    159
+   ],
+   "some": [
+    160
+   ],
+   "countermeasures,": [
+    161
+   ],
+   "such": [
+    162
+   ],
+   "strengthening": [
+    164
+   ],
+   "management,": [
+    167
+   ],
+   "improving": [
+    168
+   ],
+   "robustness": [
+    172
+   ],
+   "model,": [
+    175
+   ],
+   "optimizing": [
+    177
+   ],
+   "application": [
+    180,
+    188
+   ],
+   "effect,": [
+    181
+   ],
+   "order": [
+    183
+   ],
+   "promote": [
+    185
+   ],
+   "wide": [
+    187
+   ],
+   "LLMs.": [
+    197
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4416373582",
+  "doi": "https://doi.org/10.1016/j.ijpe.2025.109858",
+  "title": "Uncovering the risks of digital supply chains: A large language model framework for semantic identification and validation",
+  "display_name": "Uncovering the risks of digital supply chains: A large language model framework for semantic identification and validation",
+  "publication_year": 2025,
+  "publication_date": "2025-11-19",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5039690101",
+     "display_name": "Jiaqi Fang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2764-2858",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2764-2858"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I146620803",
+      "display_name": "Wenzhou University",
+      "ror": "https://ror.org/020hxh324",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I146620803"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jiaqi Fang",
+    "raw_affiliation_strings": [
+     "School of Business, Wenzhou University, Wenzhou, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Business, Wenzhou University, Wenzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I146620803"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Bixiang Su",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I146620803",
+      "display_name": "Wenzhou University",
+      "ror": "https://ror.org/020hxh324",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I146620803"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bixiang Su",
+    "raw_affiliation_strings": [
+     "School of Business, Wenzhou University, Wenzhou, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Business, Wenzhou University, Wenzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I146620803"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5074494657",
+     "display_name": "Shuzhen Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3869-2463",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3869-2463"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I146620803",
+      "display_name": "Wenzhou University",
+      "ror": "https://ror.org/020hxh324",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I146620803"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shuzhen Wang",
+    "raw_affiliation_strings": [
+     "School of Business, Wenzhou University, Wenzhou, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Business, Wenzhou University, Wenzhou, China",
+      "institution_ids": [
+       "https://openalex.org/I146620803"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5062578433",
+     "display_name": "Bill Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3504-8683",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3504-8683"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210153668",
+      "display_name": "Wenzhou-Kean University",
+      "ror": "https://ror.org/05609xa16",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210153668"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Bin Wang",
+    "raw_affiliation_strings": [
+     "Institute of Innovation & Supply Chain Development, College of Business & Public Management, Wenzhou Kean University, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-3504-8683",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Innovation & Supply Chain Development, College of Business & Public Management, Wenzhou Kean University, China",
+      "institution_ids": [
+       "https://openalex.org/I4210153668"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.ijpe.2025.109858",
+   "doi": "https://doi.org/10.1016/j.ijpe.2025.109858",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.ijpe.2025.109858",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S184816971",
+    "display_name": "International Journal of Production Economics",
+    "issn_l": "0925-5273",
+    "issn": [
+     "0925-5273",
+     "1873-7579"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "fnege-2",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Production Economics",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W7128165364",
+  "doi": "https://doi.org/10.1016/j.eiar.2026.108378",
+  "title": "Large language model-driven analysis of supply risk dynamics in global electric vehicle supply chain",
+  "display_name": "Large language model-driven analysis of supply risk dynamics in global electric vehicle supply chain",
+  "publication_year": 2026,
+  "publication_date": "2026-02-06",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5125274347",
+     "display_name": "Lanxin Zhang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99065089",
+      "display_name": "Tsinghua University",
+      "ror": "https://ror.org/03cve4549",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99065089"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lanxin Zhang",
+    "raw_affiliation_strings": [
+     "State Key Laboratory of Iron and Steel Industry Environmental Protection, School of Environment, Tsinghua University, Beijing, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "State Key Laboratory of Iron and Steel Industry Environmental Protection, School of Environment, Tsinghua University, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I99065089"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5125265570",
+     "display_name": "Xin Sun",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I169381384",
+      "display_name": "University of Groningen",
+      "ror": "https://ror.org/012p63287",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I169381384"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xin Sun",
+    "raw_affiliation_strings": [
+     "Integrated Research on Energy, Environment and Society (IREES), Energy and Sustainability Research Institute Groningen (ESRIG), University of Groningen, Groningen, the Netherlands"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Integrated Research on Energy, Environment and Society (IREES), Energy and Sustainability Research Institute Groningen (ESRIG), University of Groningen, Groningen, the Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I169381384"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5077353532",
+     "display_name": "Mao Xu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3455-7731",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3455-7731"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99065089",
+      "display_name": "Tsinghua University",
+      "ror": "https://ror.org/03cve4549",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99065089"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mao Xu",
+    "raw_affiliation_strings": [
+     "State Key Laboratory of Iron and Steel Industry Environmental Protection, School of Environment, Tsinghua University, Beijing, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "State Key Laboratory of Iron and Steel Industry Environmental Protection, School of Environment, Tsinghua University, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I99065089"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5125282615",
+     "display_name": "Yuyao Yang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I19820366",
+      "display_name": "Chinese Academy of Sciences",
+      "ror": "https://ror.org/034t30j35",
+      "country_code": "CN",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I19820366"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210119653",
+      "display_name": "Institute of Urban Environment",
+      "ror": "https://ror.org/025gq5q04",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210119653"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yuyao Yang",
+    "raw_affiliation_strings": [
+     "Institute of Urban Environment, Chinese Academy of Sciences, Xiamen, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Urban Environment, Chinese Academy of Sciences, Xiamen, China",
+      "institution_ids": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210119653"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100329657",
+     "display_name": "Tingting Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3679-5127",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3679-5127"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I167027274",
+      "display_name": "Nanjing Forestry University",
+      "ror": "https://ror.org/03m96p165",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I167027274"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tingting Zhang",
+    "raw_affiliation_strings": [
+     "College of Economics and Management, Nanjing Forestry University, Nanjing, Jiangsu, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Economics and Management, Nanjing Forestry University, Nanjing, Jiangsu, China",
+      "institution_ids": [
+       "https://openalex.org/I167027274"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5072721152",
+     "display_name": "Zongguo Wen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2670-0112",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2670-0112"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I99065089",
+      "display_name": "Tsinghua University",
+      "ror": "https://ror.org/03cve4549",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I99065089"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Zongguo Wen",
+    "raw_affiliation_strings": [
+     "State Key Laboratory of Iron and Steel Industry Environmental Protection, School of Environment, Tsinghua University, Beijing, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "State Key Laboratory of Iron and Steel Industry Environmental Protection, School of Environment, Tsinghua University, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I99065089"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.eiar.2026.108378",
+   "doi": "https://doi.org/10.1016/j.eiar.2026.108378",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.eiar.2026.108378",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S167829764",
+    "display_name": "Environmental Impact Assessment Review",
+    "issn_l": "0195-9255",
+    "issn": [
+     "0195-9255",
+     "1873-6432"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-b",
+     "jufo-2",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Environmental Impact Assessment Review",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W7235761947",
+  "doi": "https://doi.org/10.3233/atde261408",
+  "title": "Interactive Causal Inference with Large Language Models for Supply Chain Risk Management",
+  "display_name": "Interactive Causal Inference with Large Language Models for Supply Chain Risk Management",
+  "publication_year": 2026,
+  "publication_date": "2026-11-16",
+  "type": "book-chapter",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5016308873",
+     "display_name": "Soichiro Kuribayashi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2252096349",
+      "display_name": "Fujitsu (Japan)",
+      "ror": "https://ror.org/038e2g226",
+      "country_code": "JP",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I2252096349"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Soichiro Kuribayashi",
+    "raw_affiliation_strings": [
+     "Fujitsu Limited"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fujitsu Limited",
+      "institution_ids": [
+       "https://openalex.org/I2252096349"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5029904903",
+     "display_name": "Kazuho Maeda",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2252096349",
+      "display_name": "Fujitsu (Japan)",
+      "ror": "https://ror.org/038e2g226",
+      "country_code": "JP",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I2252096349"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kazuho Maeda",
+    "raw_affiliation_strings": [
+     "Fujitsu Limited"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fujitsu Limited",
+      "institution_ids": [
+       "https://openalex.org/I2252096349"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5162516213",
+     "display_name": "Susumu Endo",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2252096349",
+      "display_name": "Fujitsu (Japan)",
+      "ror": "https://ror.org/038e2g226",
+      "country_code": "JP",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I2252096349"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Susumu Endo",
+    "raw_affiliation_strings": [
+     "Fujitsu Limited"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fujitsu Limited",
+      "institution_ids": [
+       "https://openalex.org/I2252096349"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5112896559",
+     "display_name": "Hiroshi Otsuka",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8459-4568",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8459-4568"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2252096349",
+      "display_name": "Fujitsu (Japan)",
+      "ror": "https://ror.org/038e2g226",
+      "country_code": "JP",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I2252096349"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hiroshi Otsuka",
+    "raw_affiliation_strings": [
+     "Fujitsu Limited"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Fujitsu Limited",
+      "institution_ids": [
+       "https://openalex.org/I2252096349"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3233/atde261408",
+   "doi": "https://doi.org/10.3233/atde261408",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3233/atde261408",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210187496",
+    "display_name": "Advances in transdisciplinary engineering",
+    "issn_l": "2352-751X",
+    "issn": [
+     "2352-751X",
+     "2352-7528"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4310318577",
+    "host_organization_name": "IOS Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310318577",
+     "https://openalex.org/P4310320017"
+    ],
+    "host_organization_lineage_names": [
+     "IOS Press",
+     "SAGE Publishing"
+    ],
+    "type": "book series"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advances in Transdisciplinary Engineering",
+   "raw_type": "book-chapter"
+  },
+  "abstract_inverted_index": {
+   "Mid-": [
+    0
+   ],
+   "to": [
+    1,
+    150
+   ],
+   "long-term": [
+    2
+   ],
+   "supply": [
+    3,
+    95
+   ],
+   "chain": [
+    4,
+    96
+   ],
+   "risk": [
+    5,
+    113
+   ],
+   "management": [
+    6
+   ],
+   "requires": [
+    7
+   ],
+   "proactively": [
+    8
+   ],
+   "identifying": [
+    9
+   ],
+   "how": [
+    10,
+    70
+   ],
+   "disruptions": [
+    11
+   ],
+   "such": [
+    12,
+    30
+   ],
+   "as": [
+    13
+   ],
+   "natural": [
+    14
+   ],
+   "disasters": [
+    15
+   ],
+   "and": [
+    16,
+    23,
+    37,
+    39,
+    66,
+    83,
+    90,
+    119,
+    146,
+    153,
+    164,
+    181,
+    186
+   ],
+   "geopolitical": [
+    17
+   ],
+   "risks": [
+    18
+   ],
+   "may": [
+    19
+   ],
+   "affect": [
+    20
+   ],
+   "the": [
+    21,
+    124,
+    158,
+    177
+   ],
+   "network": [
+    22
+   ],
+   "preparing": [
+    24
+   ],
+   "countermeasures": [
+    25
+   ],
+   "in": [
+    26,
+    93
+   ],
+   "advance.": [
+    27
+   ],
+   "In": [
+    28
+   ],
+   "practice,": [
+    29
+   ],
+   "planning": [
+    31
+   ],
+   "integrates": [
+    32
+   ],
+   "knowledge": [
+    33,
+    132
+   ],
+   "from": [
+    34,
+    133
+   ],
+   "multiple": [
+    35
+   ],
+   "disciplines": [
+    36
+   ],
+   "stakeholders": [
+    38
+   ],
+   "evolves": [
+    40
+   ],
+   "through": [
+    41
+   ],
+   "iterative": [
+    42
+   ],
+   "scenario": [
+    43
+   ],
+   "exploration": [
+    44
+   ],
+   "rather": [
+    45
+   ],
+   "than": [
+    46
+   ],
+   "one-shot": [
+    47
+   ],
+   "analysis.": [
+    48,
+    114
+   ],
+   "While": [
+    49
+   ],
+   "recent": [
+    50
+   ],
+   "work": [
+    51
+   ],
+   "shows": [
+    52
+   ],
+   "that": [
+    53,
+    110,
+    176
+   ],
+   "large": [
+    54
+   ],
+   "language": [
+    55
+   ],
+   "models": [
+    56
+   ],
+   "(LLMs)": [
+    57
+   ],
+   "can": [
+    58
+   ],
+   "detect": [
+    59
+   ],
+   "causal": [
+    60,
+    106,
+    126,
+    139,
+    169
+   ],
+   "relations,": [
+    61
+   ],
+   "most": [
+    62
+   ],
+   "approaches": [
+    63
+   ],
+   "are": [
+    64
+   ],
+   "noninteractive": [
+    65
+   ],
+   "do": [
+    67
+   ],
+   "not": [
+    68
+   ],
+   "reflect": [
+    69
+   ],
+   "users": [
+    71
+   ],
+   "iteratively": [
+    72
+   ],
+   "introduce": [
+    73
+   ],
+   "novel": [
+    74
+   ],
+   "factors": [
+    75,
+    118
+   ],
+   "during": [
+    76
+   ],
+   "planning.": [
+    77
+   ],
+   "This": [
+    78,
+    98
+   ],
+   "limits": [
+    79
+   ],
+   "practical": [
+    80,
+    192
+   ],
+   "exploratory": [
+    81
+   ],
+   "analysis": [
+    82
+   ],
+   "hinders": [
+    84
+   ],
+   "alignment": [
+    85
+   ],
+   "between": [
+    86
+   ],
+   "diverse": [
+    87
+   ],
+   "domain": [
+    88
+   ],
+   "expertise": [
+    89
+   ],
+   "model": [
+    91,
+    188
+   ],
+   "structure": [
+    92
+   ],
+   "dynamic": [
+    94
+   ],
+   "contexts.": [
+    97
+   ],
+   "study": [
+    99
+   ],
+   "introduces": [
+    100
+   ],
+   "an": [
+    101
+   ],
+   "interactive": [
+    102
+   ],
+   "decision-support": [
+    103
+   ],
+   "framework": [
+    104,
+    137,
+    159,
+    178
+   ],
+   "for": [
+    105,
+    194
+   ],
+   "inference": [
+    107
+   ],
+   "using": [
+    108
+   ],
+   "LLMs": [
+    109
+   ],
+   "supports": [
+    111,
+    147
+   ],
+   "transdisciplinary": [
+    112,
+    195
+   ],
+   "Users": [
+    115
+   ],
+   "propose": [
+    116
+   ],
+   "new": [
+    117
+   ],
+   "specify": [
+    120
+   ],
+   "their": [
+    121
+   ],
+   "placement": [
+    122
+   ],
+   "within": [
+    123
+   ],
+   "current": [
+    125
+   ],
+   "narrative,": [
+    127
+   ],
+   "enabling": [
+    128,
+    184
+   ],
+   "incremental": [
+    129
+   ],
+   "incorporation": [
+    130
+   ],
+   "of": [
+    131
+   ],
+   "different": [
+    134
+   ],
+   "domains.": [
+    135
+   ],
+   "The": [
+    136
+   ],
+   "updates": [
+    138
+   ],
+   "relationships": [
+    140,
+    152
+   ],
+   "while": [
+    141,
+    183
+   ],
+   "enforcing": [
+    142
+   ],
+   "structural": [
+    143
+   ],
+   "consistency": [
+    144
+   ],
+   "constraints": [
+    145
+   ],
+   "repeated": [
+    148
+   ],
+   "edits": [
+    149
+   ],
+   "explore": [
+    151
+   ],
+   "compare": [
+    154
+   ],
+   "scenarios.": [
+    155
+   ],
+   "We": [
+    156
+   ],
+   "demonstrate": [
+    157
+   ],
+   "on": [
+    160,
+    167
+   ],
+   "a": [
+    161,
+    191
+   ],
+   "supply-chain-motivated": [
+    162
+   ],
+   "case": [
+    163
+   ],
+   "evaluate": [
+    165
+   ],
+   "it": [
+    166
+   ],
+   "benchmark": [
+    168
+   ],
+   "datasets": [
+    170
+   ],
+   "against": [
+    171
+   ],
+   "representative": [
+    172
+   ],
+   "baselines.": [
+    173
+   ],
+   "Results": [
+    174
+   ],
+   "indicate": [
+    175
+   ],
+   "preserves": [
+    179
+   ],
+   "coherence": [
+    180
+   ],
+   "interpretability": [
+    182
+   ],
+   "transparent": [
+    185
+   ],
+   "repeatable": [
+    187
+   ],
+   "updates,": [
+    189
+   ],
+   "providing": [
+    190
+   ],
+   "foundation": [
+    193
+   ],
+   "engineering": [
+    196
+   ],
+   "decision-making": [
+    197
+   ],
+   "under": [
+    198
+   ],
+   "uncertainty.": [
+    199
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7131363335",
+  "doi": "https://doi.org/10.1007/s10696-026-09655-8",
+  "title": "Leveraging large language models for enhanced risk management in green supply chains",
+  "display_name": "Leveraging large language models for enhanced risk management in green supply chains",
+  "publication_year": 2026,
+  "publication_date": "2026-02-25",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5126758781",
+     "display_name": "Yan Liu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yan Liu",
+    "raw_affiliation_strings": [
+     "School of Finance and Economics, Shenzhen University of Information Technology, Shenzhen, 518172, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Finance and Economics, Shenzhen University of Information Technology, Shenzhen, 518172, China",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5102463884",
+     "display_name": "Susheng Wang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I3045169105",
+      "display_name": "Southern University of Science and Technology",
+      "ror": "https://ror.org/049tv2d57",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I3045169105"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Susheng Wang",
+    "raw_affiliation_strings": [
+     "School of Business, Southern University of Science and Technology, Shenzhen, 518055, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Business, Southern University of Science and Technology, Shenzhen, 518055, China",
+      "institution_ids": [
+       "https://openalex.org/I3045169105"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5126747261",
+     "display_name": "Peng Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3509-6191",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3509-6191"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4405259746",
+      "display_name": "Guangdong Mechanical & Electrical Polytechnic",
+      "ror": "https://ror.org/02ngap550",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4405259746"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I49835588",
+      "display_name": "Macao Polytechnic University",
+      "ror": "https://ror.org/02sf5td35",
+      "country_code": "MO",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I49835588"
+      ]
+     }
+    ],
+    "countries": [
+     "CN",
+     "MO"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Peng Zhang",
+    "raw_affiliation_strings": [
+     "Faculty of Humanities and Social Sciences, Macao Polytechnic University, Macau, 999078, China",
+     "Ministry of Science and Technology, Guangdong Mechanical and Electrical Polytechnic, Guangzhou, 510515, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Humanities and Social Sciences, Macao Polytechnic University, Macau, 999078, China",
+      "institution_ids": [
+       "https://openalex.org/I49835588"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Ministry of Science and Technology, Guangdong Mechanical and Electrical Polytechnic, Guangzhou, 510515, China",
+      "institution_ids": [
+       "https://openalex.org/I4405259746"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/s10696-026-09655-8",
+   "doi": "https://doi.org/10.1007/s10696-026-09655-8",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1007/s10696-026-09655-8",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S124739764",
+    "display_name": "Flexible Services and Manufacturing Journal",
+    "issn_l": "1936-6582",
+    "issn": [
+     "1936-6582",
+     "1936-6590"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-c",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "fnege-4",
+     "jufo-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Flexible Services and Manufacturing Journal",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W7162694253",
+  "doi": "https://doi.org/10.62517/jbdc.202601126",
+  "title": "Risk Analysis of Software Supply Chain in the Communication Industry Under Large Language Models",
+  "display_name": "Risk Analysis of Software Supply Chain in the Communication Industry Under Large Language Models",
+  "publication_year": 2026,
+  "publication_date": "2026-03-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5137302398",
+     "display_name": "Chang Xing",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chang Xing",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137241407",
+     "display_name": "Longbin Zhou",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Longbin Zhou",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5137280849",
+     "display_name": "Xiuqing Li",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xiuqing Li",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.62517/jbdc.202601126",
+   "doi": "https://doi.org/10.62517/jbdc.202601126",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.62517/jbdc.202601126",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4404663890",
+    "display_name": "Journal of big data and computing.",
+    "issn_l": "2959-0590",
+    "issn": [
+     "2959-0590"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4404680683",
+    "host_organization_name": "STEMM Institute Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4404680683"
+    ],
+    "host_organization_lineage_names": [
+     "STEMM Institute Press"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Big Data and Computing",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "software": [
+    1,
+    42,
+    53
+   ],
+   "supply": [
+    2,
+    43,
+    54
+   ],
+   "chain": [
+    3
+   ],
+   "of": [
+    4,
+    45,
+    89,
+    95,
+    104
+   ],
+   "the": [
+    5,
+    41,
+    87,
+    102
+   ],
+   "communication": [
+    6
+   ],
+   "industry": [
+    7
+   ],
+   "under": [
+    8
+   ],
+   "large": [
+    9,
+    33
+   ],
+   "language": [
+    10,
+    34
+   ],
+   "models": [
+    11,
+    35
+   ],
+   "involves": [
+    12
+   ],
+   "multiple": [
+    13
+   ],
+   "aspects,": [
+    14
+   ],
+   "including": [
+    15
+   ],
+   "product": [
+    16
+   ],
+   "development,": [
+    17
+   ],
+   "testing,": [
+    18
+   ],
+   "and": [
+    19,
+    21,
+    66,
+    75,
+    82,
+    91
+   ],
+   "operation": [
+    20
+   ],
+   "maintenance": [
+    22
+   ],
+   "management,": [
+    23
+   ],
+   "which": [
+    24
+   ],
+   "is": [
+    25
+   ],
+   "a": [
+    26,
+    93
+   ],
+   "full-lifecycle": [
+    27
+   ],
+   "activity.": [
+    28
+   ],
+   "As": [
+    29
+   ],
+   "an": [
+    30
+   ],
+   "emerging": [
+    31
+   ],
+   "technology,": [
+    32
+   ],
+   "have": [
+    36
+   ],
+   "been": [
+    37
+   ],
+   "widely": [
+    38
+   ],
+   "applied": [
+    39
+   ],
+   "in": [
+    40,
+    48
+   ],
+   "chains": [
+    44
+   ],
+   "various": [
+    46
+   ],
+   "industries": [
+    47
+   ],
+   "recent": [
+    49
+   ],
+   "years.": [
+    50
+   ],
+   "For": [
+    51
+   ],
+   "traditional": [
+    52
+   ],
+   "chains,": [
+    55
+   ],
+   "they": [
+    56
+   ],
+   "pose": [
+    57
+   ],
+   "relatively": [
+    58
+   ],
+   "significant": [
+    59
+   ],
+   "data": [
+    60,
+    76,
+    113
+   ],
+   "security": [
+    61
+   ],
+   "risks": [
+    62,
+    77,
+    90,
+    110
+   ],
+   "to": [
+    63,
+    79,
+    84
+   ],
+   "both": [
+    64,
+    73
+   ],
+   "upstream": [
+    65
+   ],
+   "downstream": [
+    67
+   ],
+   "sectors.": [
+    68
+   ],
+   "Research": [
+    69
+   ],
+   "has": [
+    70
+   ],
+   "shown": [
+    71
+   ],
+   "that": [
+    72
+   ],
+   "environmental": [
+    74
+   ],
+   "need": [
+    78
+   ],
+   "be": [
+    80
+   ],
+   "analyzed": [
+    81
+   ],
+   "addressed": [
+    83
+   ],
+   "effectively": [
+    85
+   ],
+   "reduce": [
+    86
+   ],
+   "frequency": [
+    88
+   ],
+   "resolve": [
+    92
+   ],
+   "series": [
+    94
+   ],
+   "existing": [
+    96
+   ],
+   "issues.": [
+    97
+   ],
+   "This": [
+    98
+   ],
+   "not": [
+    99
+   ],
+   "only": [
+    100
+   ],
+   "enhances": [
+    101
+   ],
+   "convenience": [
+    103
+   ],
+   "people's": [
+    105
+   ],
+   "lives": [
+    106
+   ],
+   "but": [
+    107
+   ],
+   "also": [
+    108
+   ],
+   "mitigates": [
+    109
+   ],
+   "caused": [
+    111
+   ],
+   "by": [
+    112
+   ],
+   "leakage.": [
+    114
+   ]
+  }
+ }
+]

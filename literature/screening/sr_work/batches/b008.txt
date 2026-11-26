@@ -1,0 +1,616 @@
+BATCH b008 -- 50 records: R00351 .. R00400
+
+### R00351 | 2025 | article | Lang: en
+TI: State, platform capitalism and infrastructural power: Microsoft's data centres in Greece 2.0
+AB: This article examines the under-explored role of the state in enabling platform capitalism by analysing Microsoft's infrastructural investment in
+    Greece, as part of the country's post-pandemic ‘National Recovery and Resilience Plan: Greece 2.0’. While much of the critical literature
+    emphasises platform companies’ control over infrastructure and data, we argue that state facilitation is a crucial component of platform capital
+    accumulation. Through a case study of Microsoft's construction of three data centres in the region of Attica, we show how the Greek state actively
+    facilitated this investment, framing it as a driver of modernisation and economic recovery. We base our study on a comprehensive document analysis
+    of official communications, regulatory frameworks and legal documents. This involvement exemplifies how semi-peripheral states like Greece, shaped
+    by neoliberal restructuring and economic dependence, contribute to consolidating the power of tech corporations, often at the expense of local
+    communities and the environment. By integrating theories of state capitalism and techno-colonialism with critical platform scholarship, this
+    article contributes to a deeper understanding of the political economy of platform capitalism, revealing the symbiotic yet exploitative nature of
+    state-tech partnerships and urging a re-centring of the state's role in facilitating corporate dominance over digital infrastructures and global
+    platform capitalism.
+
+### R00352 | 2023 | article | Lang: en
+TI: New Socio-political Challenges to State Sovereignty in the Digital Age (Based on the Materials of an International Expert Study)
+AB: This study aims to determine the extent of the substantive nature of the dependence of contemporary state sovereignty on technological development
+    in the field of artificial intelligence and neural network technologies, as well as to identify new socio-political challenges to Russia’s state
+    sovereignty in the context of global digital technological transformations. As a methodological lens, the method of critical discourse analysis of
+    thematic academic studies was chosen, as well as the method of expert interviews. This made it possible to more deeply reveal the substantive
+    features of influence of artificial intelligence technologies and neural network algorithms’ development processes on the contemporary state
+    sovereignty parameters. Based on the results of the study, by the aggregation of the results obtained, the authors concluded that a whole range of
+    challenges to the sovereignty of the contemporary state related to technological development in the digital sphere has formed, as well as there is
+    the high influence of digital technological development processes on the state sovereignty of Russia. The main challenge for our country is the
+    thesis that a state unable to create independent and competitive technologies, products, and solutions in the digital sphere will inevitably be in
+    direct technological dependence on other states, which directly affects the ability to provide its own sovereignty and independence.
+
+### R00353 | 2026 | preprint | Lang: en
+TI: AI, Structural Power and Governance Fragmentation: A Systematic Review and the Geopolitical AI Power Framework
+AB: Debates on artificial intelligence and international politics are dominated by the rivalry between the United States and China, which leaves out
+    how other countries become dependent on infrastructures, models and rules they do not control. This article asks how AI reconfigures structural
+    power in the global political economy and why it fragments its governance. It reports a systematic review following PRISMA 2020: 1,763 records
+    from Scopus and the Web of Science Core Collection (2018–2026) were deduplicated to 1,199 and screened by two independent automated screeners
+    (rule-based and zero-shot natural language inference; κ = 0.457), with adjudication of conflicts. Of these, 330 studies were mapped through
+    keyword co-occurrence, and a core of 49 informed a qualitative synthesis. The literature forms five clusters, led by sovereignty and the Global
+    South and by great-power regulatory competition, while work on data extraction remains dispersed. Building on Strange, Gilpin and Zuboff, the
+    article proposes the Geopolitical AI Power Framework (GAPF), in which structural power asymmetry, techno-nationalist fragmentation and
+    surveillance capitalism externalities reinforce one another and produce structural lock-in. Lock-in is a tendency, not a destiny: semi-peripheral
+    countries can still shape their position through capabilities, negotiation and regional coordination.
+
+### R00354 | 2026 | preprint | Lang: en
+TI: AI, Structural Power and Governance Fragmentation: A Systematic Review and the Geopolitical AI Power Framework
+AB: Debates on artificial intelligence and international politics are dominated by the rivalry between the United States and China, which leaves out
+    how other countries become dependent on infrastructures, models and rules they do not control. This article asks how AI reconfigures structural
+    power in the global political economy and why it fragments its governance. It reports a systematic review following PRISMA 2020: 1,763 records
+    from Scopus and the Web of Science Core Collection (2018-2026) were deduplicated to 1,199 and screened by two independent automated screeners
+    (rule-based and zero-shot natural language inference; κ = 0.457), with adjudication of conflicts. Of these, 330 studies were mapped through
+    keyword co-occurrence, and a core of 49 informed a qualitative synthesis. The literature forms five clusters, led by sovereignty and the Global
+    South and by great-power regulatory competition, while work on data extraction remains dispersed. Building on Strange, Gilpin and Zuboff, the
+    article proposes the Geopolitical AI Power Framework (GAPF), in which structural power asymmetry, techno-nationalist fragmentation and
+    surveillance capitalism externalities reinforce one another and produce structural lock-in. Lock-in is a tendency, not a destiny: semi-peripheral
+    countries can still shape their position through capabilities, negotiation and regional coordination. [abstract from Crossref]
+
+### R00355 | 2026 | book-chapter | Lang: en
+TI: Regulating Data and AI
+AB: Chapter 6 considers the Commission’s intent to reduce critical dependencies on third-country-based data servers and computing capabilities. It
+    explores the Brussels effect as a motivator for further action on exporting regulatory norms concerning the protection of personal data and
+    non-personal data, coupled with concerns over lack of competitiveness in data-derived commercial activity, particularly in the field of AI.
+    Concerns over competitiveness impacting Europe’s security, and the risks posed by unauthorised access to industrial or sensitive data from the
+    governments in third countries, the Commission desires increased regulatory control. This is facilitated by industrial policy aimed at both
+    promoting European data server infrastructure and encouraging switching to those Common European Data Spaces as a means of building up a European
+    data economy, while placing strict limitations on the export of non-personal data outside of Europe’s borders. The Commission combines this with
+    an attempt to utilise the Brussels effect to ensure that European standards concerning the safe use of AI technologies become global standards
+    shaped by the EU and its values.
+
+### R00356 | 2026 | article | Lang: en
+TI: Big Tech’s power resources: four eras of corporate influence in the EU
+AB: The political clout of Big Tech firms has gained growing attention, as the tech industry has emerged as the largest lobbying force in Brussels.
+    Drawing on a case study based on an extensive round of interviews in Brussels and other research, we argue that Big Tech’s penetration of European
+    politics has proceeded in four overlapping yet distinct phases: harnessing an economic style of reasoning (1990s–2000s), leveraging platform power
+    (2000s–2010s), championing European values (2010s–2020s), and exploiting dependence on American digital infrastructures (late 2020s). Advancing
+    recent theoretical and empirical literature on this front, we show how each period relies on a distinct bundle of power resources. At one end are
+    conventional lobbying techniques and a push for a deregulatory hegemony, while at the other are lobbying and hegemony-building strategies that
+    utilize digital power resources. The findings invite a reassessment of established theories in this field. Policy implications also abound.
+
+### R00357 | 2019 | book | Lang: en
+TI: Custodians of the Internet: Platforms, Content Moderation, and the Hidden Decisions That Shape Social Media
+AB: A revealing and gripping investigation into how social media platforms police what we post online—and the large societal impact of these decisions
+    Most users want their Twitter feed, Facebook page, and YouTube comments to be free of harassment and porn. Whether faced with “fake news” or
+    livestreamed violence, “content moderators”—who censor or promote user†‘posted content—have never been more important. This is especially true
+    when the tools that social media platforms use to curb trolling, ban hate speech, and censor pornography can also silence the speech you need to
+    hear. In this revealing and nuanced exploration, award†‘winning sociologist and cultural observer Tarleton Gillespie provides an overview of
+    current social media practices and explains the underlying rationales for how, when, and why these policies are enforced. In doing so, Gillespie
+    highlights that content moderation receives too little public scrutiny even as it is shapes social norms and creates consequences for public
+    discourse, cultural production, and the fabric of society. Based on interviews with content moderators, creators, and consumers, this accessible,
+    timely book is a must†‘read for anyone who’s ever clicked “like” or “retweet.”
+
+### R00358 | 2023 | conference-paper | Lang: en
+TI: The Gradient of Generative AI Release: Methods and Considerations
+AB: As increasingly powerful generative AI systems are developed, the release method greatly varies. We propose a framework to assess six levels of
+    access to generative AI systems: fully closed; gradual or staged access; hosted access; cloud-based or API access; downloadable access; and fully
+    open. Each level, from fully closed to fully open, can be viewed as an option along a gradient. We outline key considerations across this
+    gradient: release methods come with tradeoffs, especially around the tension between concentrating power and mitigating risks. Diverse and
+    multidisciplinary perspectives are needed to examine and mitigate risk in generative AI systems from conception to deployment. We show trends in
+    generative system release over time, noting closedness among large companies for powerful systems and openness among organizations founded on
+    principles of openness. We also enumerate safety controls and guardrails for generative systems and necessary investments to improve future
+    releases.
+
+### R00359 | 2020 | article | Lang: en
+TI: Towards platform observability
+AB: The growing power of digital platforms raises the question of democratic control or at least containment. In light of the transforming impact of
+    platforms on markets, the public sphere, elections, and employment conditions, governments, and civil society alike are demanding more
+    transparency and accountability. Shedding light on the principles and practices of algorithmic ordering promises to limit the power of platforms
+    by subjecting their hidden operations to regulatory inspection. This article questions the popular image of an openable ‘black box’. Based on a
+    critical reflection on transparency as a panacea for curtailing platform power, we propose the concept of observability to deal more
+    systematically with the problem of studying complex algorithmic systems. We set out three broad principles as regulatory guidelines for making
+    platforms more accountable. These principles concern the normative and analytical scope, the empirical and temporal dimension, and the necessary
+    capacities for learning and knowledge generation.
+
+### R00360 | 2020 | book-chapter | Lang: en
+TI: Democratic Transparency in the Platform Society
+AB: In the past several years, transparency has emerged as one of the leading accountability mechanisms through which platform companies have
+    attempted to regain the trust of the public, politicians, and regulatory authorities. The goal of this chapter is to contextualize the recent
+    examples of transparency as implemented by platform companies with an overview of the relevant literature on transparency in both theory and
+    practice, consider the potential positive governance impacts of transparency as a form of accountability in the current political moment, and
+    reflect on the shortfalls of transparency that should be considered by legislators, academics, and funders weighing the relative benefits of
+    policy or research dealing with transparency in this area.
+
+### R00361 | 2025 | article | Lang: en
+TI: Safeguarding media freedom from infrastructural reliance on AI companies: The role of EU law
+AB: An emerging body of journalism studies research has shown how media organizations are growing dependent on external companies to provide AI tools
+    used to inform the public, and the infrastructure needed to develop and deploy these tools. Concurrently, EU lawmakers and legal scholars have
+    developed new regulatory and normative frameworks to safeguard media freedom from large technology companies. However, this work focuses on
+    platforms' control over access to large audiences; it remains unclear how AI companies' power over infrastructure inside newsrooms challenges
+    media freedom. This paper therefore explores how European law should address the challenges to media freedom posed by the media's dependence on
+    the infrastructure controlled by AI companies. It does so in two steps. First, it evaluates why the media's dependence on AI companies poses a
+    challenge to the fundamental right to media freedom. It finds that media organizations' loss of control over the values embedded in the AI tools
+    they use to inform the public poses the most pressing challenge. Second, it explores the suitability of existing EU law to address three
+    conditions (algorithmic opacity, lock-in effects, and resource disparities) for the media's infrastructural reliance on AI companies. It finds
+    that existing EU law does not adequately address these conditions. However, especially horizontal regulation targeting AI tools and the underlying
+    cloud infrastructure do offer regulatory tools that can be applied or adapted to safeguard media freedom from infrastructural reliance on AI
+    companies. • The media increasingly relies on infrastructure controlled by AI companies. This challenges media freedom. • Existing EU media
+    freedom law does not address this challenge, as it focuses on platforms' control over access to audiences. • Technology laws such as the Data and
+    AI Act offer a useful foundation to address the media's reliance on AI infrastructure. • Interoperability and transparency mitigate AI’s threat to
+    media freedom; alternative infrastructures are needed to resolve it.
+
+### R00362 | 2025 | article | Lang: en
+TI: Managing AI-Enabled Digital and Cyber-Physical Infrastructure: A Cross-Sector Review of Project Models, Governance, and Transformation Strategies
+AB: The way artificial intelligence (AI) is being integrated into our digital and cyber-physical systems is truly reshaping how organisations operate
+    across sectors such as manufacturing, healthcare, energy, transportation, and smart cities. This change is not just about improving efficiency;
+    it’s about making more intelligent decisions, being more adaptable, and delivering innovative services. AI systems enable us to blend human skills
+    with intelligent automation, helping optimise resources, manage risks, and streamline workflows. However, the rise of AI also brings challenges.
+    We have to navigate ethical dilemmas, protect data privacy, address algorithmic bias, and manage the complexities that come with these
+    technologies. To tackle these issues, it’s crucial to have governance frameworks in place that emphasise transparency, accountability, fairness,
+    and appropriate human oversight. Successful AI implementations often come down to teamwork, focusing on the users' needs, gradually integrating
+    new systems, and effectively managing change. On the flip side, projects can stumble when there’s a lack of alignment, weak data governance, or
+    resistance to cultural change.
+
+### R00363 | 2026 | preprint | Lang: en
+TI: Who gets to verify AI? Provenance, authority and accountability in digital government
+AB: Artificial intelligence (AI) is increasingly used to produce official notices, images and other communication in government settings, and
+    regulators, standards bodies and technology firms have responded mainly through labelling and provenance requirements. Existing research on
+    AI-content labelling, however, is dispersed across human–computer interaction, technical and legal literatures, and rarely treats labelling and
+    provenance as a single governance system that distributes verification work and authority across citizens, platforms, providers and regulators.
+    This article asks how AI-content transparency requirements are structured across the content lifecycle, and under what conditions they produce
+    accountability rather than symbolic compliance. A structured comparative document analysis was conducted on 11 Chinese, European and transnational
+    regulatory, technical and management instruments, including China’s labelling rules and mandatory standard, the EU AI Act, the C2PA specification,
+    the NIST AI Risk Management Framework and relevant ISO standards, drawing on science and technology studies, infrastructure studies and
+    algorithmic-accountability research. The analysis distinguishes three transparency functions that cannot substitute for one another: public
+    legibility, infrastructural verifiability and institutional answerability. Visible labels can shift the work of verification onto citizens;
+    provenance systems can concentrate epistemic authority in platforms, vendors and standards bodies; and audit records support accountability only
+    when institutions have access, interpretive capacity and the authority to act. These functions are connected through a five-stage lifecycle model
+    covering generation, publication, distribution, review and regulation, and six recurring failure modes explain how formal compliance can coexist
+    with system-level failure. The article contributes a framework that treats content provenance as a governance infrastructure rather than a neutral
+    technical fix, and specifies the institutional conditions under which AI-content labelling can support, rather than only signal, public
+    accountability.
+
+### R00364 | 2025 | review | Lang: en
+TI: Integrating AI in Public Governance: A Systematic Review
+AB: Artificial intelligence is becoming a defining force in public governance, yet many institutions still struggle to adopt it in ethical,
+    sustainable, and scalable ways. This article reports on a systematic literature review in line with PRISMA 2020 guidelines, covering 67
+    peer-reviewed studies published between 2014 and 2024. The review shows that AI can help public institutions work faster and more transparently,
+    but it also reveals several common problems. Many organizations still face fragmented data, weak connections between systems, limited digital
+    tools, a lack of staff skills, and ethical risks such as bias and privacy concerns. To address these problems, the study introduces the AI
+    Integration Capability Model, a framework based on the Technology Acceptance Model, Digital-Era Governance, and Dynamic Capabilities theory. The
+    model highlights four institutional pillars: data access and interoperability, digital infrastructure and redesigned processes, workforce skills
+    and learning capacity, and leadership and management reform. Its relevance was tested through a three-round Delphi study with 15 senior experts
+    from Moroccan public institutions, who agreed on the feasibility and urgency of all four pillars. The findings offer policymakers practical
+    guidance for AI adoption and outline a roadmap for aligning innovation with institutional readiness and public trust.
+
+### R00365 | 2026 | article | Lang: en
+TI: Layered Control Architectures for AI Safety: A Cybersecurity-Oriented Systems Framework
+AB: As artificial intelligence (AI) systems become increasingly autonomous, scalable, and embedded in critical digital infrastructure, AI safety has
+    emerged as a significant consideration for cybersecurity, system reliability, and institutional trust. Advances in large language models and
+    agentic systems expand the threat surface to include misalignment, large-scale misuse, opaque decision-making, and cross-border risk propagation,
+    while existing debates remain fragmented across technical, ethical, and geopolitical domains. This paper conducts a structured comparative
+    analysis of AI safety perspectives from ten influential thinkers, examining them across five dimensions and reframing their insights through a
+    cybersecurity lens spanning national governance, industry standards, and firm-level design. Building on this synthesis, the study proposes a
+    layered control architecture that organizes technical safeguards, governance mechanisms, and human oversight into a defense-in-depth structure.
+    The framework is conceptual and theory-building, intended to clarify system-level security reasoning and support future empirical refinement
+    across diverse institutional contexts.
+
+### R00366 | 2026 | article | Lang: en
+TI: From Shadow IT to Shadow AI: A Scoping Review of How Embedded AI and Employee Use Increase Cybersecurity and Data Privacy Risk
+AB: The rapid integration of artificial intelligence into enterprise software has introduced a critical governance challenge: Shadow AI, the unmanaged
+    and often invisible adoption of AI tools and features by employees outside formal IT oversight. Unlike traditional Shadow IT, which centers on
+    unauthorized data storage and infrastructure, Shadow AI operates at the knowledge and decision-making layer, introducing probabilistic risks
+    including data leakage, agentic misalignment, and indirect prompt injection that existing security frameworks are ill-equipped to address. This
+    paper presents a Systematic Literature Review (SLR) synthesizing 38 peer-reviewed and industry sources to investigate three research questions:
+    how organizational visibility gaps into embedded and employee-used AI increase cybersecurity and data privacy risk; what cybersecurity incident
+    types are most commonly associated with ungoverned AI-enabled applications; and what risks employee interactions with AI pose to sensitive,
+    proprietary, and regulated data. The analysis identifies a critical visibility deficit created by AI capabilities embedded within vendor-managed
+    platforms, the semantic opacity of large language model interactions, and employees' utilitarian bypass of security policies. A taxonomy of six
+    AI-specific incident types is presented, encompassing data leakage, prompt injection, credential compromise, agentic misuse, phishing
+    augmentation, and insecure plugin exploitation. Findings demonstrate that existing governance mechanisms, including data loss prevention systems,
+    identity and access management frameworks, and static risk assessments, are structurally misaligned with the dynamic nature of generative AI. The
+    paper recommends a transition to dynamic, risk-based governance integrating continuous monitoring, cross-functional oversight, and AI TRiSM
+    frameworks.
+
+### R00367 | 2026 | article | Lang: tr
+TI: Normative Limits of Generative AI: A Comparative Study of Content Restrictions in Closed-Source and Open-Source Models
+AB: Generative artificial intelligence systems have become objects of urgent legal, ethical, and technical concern. This article offers a comparative
+    analysis of the normative limits placed on the outputs of closed-source and open-source generative AI models. Drawing on literature spanning
+    information technology law, platform governance, and comparative regulatory studies, the study contrasts the architectural, contractual, and
+    statutory mechanisms by which content restrictions are operationalised across the two release paradigms. In closed-source models, normative
+    authority sits with developers who enforce restrictions through API gating, Reinforcement Learning from Human Feedback (RLHF), and usage policies.
+    Open-source models rely on use-restricted licences whose enforceability collapses once weights are publicly disseminated. Statutory regimes such
+    as Regulation (EU) 2024/1689, China's Interim Measures for Generative AI Services, and Türkiye's National AI Strategy 2021-2025 attempt to bridge
+    these asymmetries through risk-based instruments, yet remain calibrated to centralised compute. The article argues that the most pressing
+    normative challenge is the construction of polycentric, multi-stakeholder governance architectures that preserve legitimacy across both paradigms.
+
+### R00368 | 2026 | article | Lang: en
+TI: Beyond disruption and invisibility: Interactional continuity in everyday AI use in India
+AB: Research on the social significance of Artificial Intelligence (AI) in journalism, communication, and organizational contexts is often organized
+    around two emphases: one foregrounds disruption, framing standalone Generative Artificial Intelligence (GenAI) tools as transformative; the other
+    foregrounds invisibility, treating embedded AI as backgrounded. We bridge these emphases with interactional continuity, a user-centered frame that
+    explains cross-modality incorporation at the level of task episodes: AI use stabilizes through sequential placement in ongoing activities, while
+    interface packaging shapes whether it is perceived and named as AI. Grounded in infrastructure theory, platform studies, and digital
+    meaning-making, we examine everyday AI use in the Global South through 28 semi-structured interviews in an Indian workplace. We used iterative
+    AI-assisted and manual coding to identify patterns. Importantly, we found that respondents used AI as episode-level task support within familiar
+    platform routines, illustrating how disruption and invisibility can emerge from task sequencing and interface cues.
+
+### R00369 | 2023 | article | Lang: en
+TI: Escape Me If You Can: How AI Reshapes News Organisations’ Dependency on Platform Companies
+AB: Platform companies play a crucial role in the creation, dissemination, and business of news. They are also central actors in artificial
+    intelligence (AI) which has led some to argue that the increasing use of AI in journalism may heighten the news industry’s dependence on platform
+    companies. This article evaluates this argument. Drawing on 121 interviews with news workers at 33 leading publishers in the US, UK, and Germany,
+    as well as 31 expert interviews, and secondary material it finds that AI reshapes the dependency of publishers on platform companies by
+    exacerbating existing dependencies in distribution and creating new dependencies in production. News organisations rely on platforms for AI for
+    various reasons, such as high development costs, lack of resources, and varying visions over their mission. The findings show that while
+    increasing dependence on platforms is acknowledged, there is disagreement over its extent and impact. The reliance on platforms’ AI shows
+    isomorphic tendencies and potentially limits publishers’ autonomy.
+
+### R00370 | 2025 | article | Lang: en
+TI: Generative AI and its disruptive challenge to journalism: an institutional analysis
+AB: This conceptual article examines the transformative impact of generative artificial intelligence (AI) on journalism through the lens of
+    institutionalism. Building on Stephen D. Reese’s definition of institutions as “complex social structures” sustained by interlocking norms, roles,
+    technologies, and collective frames of meaning, the article argues that generative AI marks a pivotal shift in journalism’s institutional
+    coherence. Unlike earlier technological disruptions, generative AI directly intervenes in the core creative processes of journalism, challenging
+    traditional norms of authorship, originality, and professional identity. Drawing on scholarship from institutionalism as it pertains to journalism
+    studies and from Human–Machine Communication (HMC), this study situates generative AI as a transformative force within journalism while also
+    acknowledging it as an emerging institution in its own right. We advance theoretical debates regarding the implications of GenAI for journalism
+    and chart a path for future research into the ethical, epistemic, and operational dimensions of AI-driven journalism.
+
+### R00371 | 2024 | article | Lang: en
+TI: Future Shock: Generative AI and the International AI Policy and Governance Crisis
+AB: Future Shock: Generative AI and the International AI Policy andGovernance Crisis 5 stakeholders from across industry, academia, government, and
+    civil society, and from around the globe, had made concerted efforts to develop standards, policies, and governance mechanisms to ensure the
+    ethical, responsible, and equitable production and use of AI systems.However, as we then show, despite these ostensibly supportive activities and
+    background conditions, several primary drivers of future shock converged to produce an international AI policy and governance crisis in the wake
+    of the dawning of the GenAI era.Such a crisis, we argue, was marked by the disconnect between the strengthening thrust of public concerns about
+    the hazards posed by the hasty industrial scaling of GenAI and the absence of effectual regulatory mechanisms and needed policy interventions to
+    address such hazards.In painting a broad-stroked picture of this crisis, we underscore two sets of contributing factors.First, there have been
+    factors that have demonstrated the absence of various vital aspects of AI policy and governance capability and execution-and thus the absence of
+    key preconditions for readiness and resilience in managing technological transformation.These include prevalent enforcement gaps in existing
+    digital-and data-related laws (e.g., intellectual property and data protection statutes), a lack of regulatory AI capacity, democratic deficits in
+    the production of standards for trustworthy AI, and widespread evasionary tactics of ethic washing and state-enabled deregulation.Second, there
+    have been factors that have significantly contributed to the presence of a new scale and order of systemic-, societal-, and biospheric-level risks
+    and harms.Chief among these were the closely connected dynamics of unprecedented scaling and centralization that emerged as both drivers and
+    by-products of the GenAI revolution.We focus, in particular, on model scaling and industrial scaling.Whereas the scaling of data, model size, and
+    compute were linked to the emergence of serious model intrinsic risks deriving from the unfathomability of training data, model opacity and
+    complexity, emergent model capabilities, and exponentially expanding compute costs, the rapid industrialization of FMs and GenAI systems meant the
+    onset of a new scale of systemic risks that spanned the social, political, economic, cultural, and natural ecosystems in which these systems were
+    embedded.The brute-force commercialization of GenAI ushered in a new age of widespread exposure in which increasing numbers of impacted people and
+    communities at large were made susceptible to the risks and harms issuing from model scaling and to new possibilities for misuse, abuse, and
+    cascading system-level effects.Alongside these aspects of model scaling and industrial scaling, patterns of economic and geopolitical
+    centralization only further intensified conditions of future shock.The steering and momentum of these scaling dynamics lay largely in the hands of
+    a few large tech corporations, which essentially controlled the data, compute, and skills and knowledge infrastructures required to develop FMs
+    and GenAI systems.This meant that a small number of corporate actors and AI labs had a disproportionate influence on the direction and pace of the
+    GenAI revolution, pursuing market-oriented values that led to hasty acceleration.This also meant that, if left unchecked, such a concentration of
+    techno-scientific and market power could lead to further power centralization and economic consolidation.Moreover, such an impetus to industry
+    power consolidation meant Harvard Data Science Review • Special Issue 5: Grappling With the Generative AI Revolution Future Shock: Generative AI
+    and the International AI Policy and Governance Crisis Future Shock: Generative AI and the International AI Policy and Governance Crisis 8 data
+    privacy, consumer protection, intellectual property rights, antitrust and competition, online safety, and data protection had yielded standards,
+    good practice protocols, laws, and regulations that formed a robust conceptual basis upon which AI policy and governance communities could draw in
+    confronting the broadening risk surface presented by the industrial scaling of GenAI technologies.This can be seen, for instance, across a range
+    of regional treaties and legislative interventions that had confronted the multiplying risks of expanding digitalization and datafication in the
+    information age, from the establishment of the African Union's Convention on Cybersecurity and Data Protection (2014) and the Council of Europe's
+    Conventions on Cybercrime (2001) and Data Protection (1981) to the development and codification of national data protection and privacy laws in
+    Korea (2011), Japan (2003), Singapore (2012), China (2021), Indonesia (2022), Sri Lanka (2022), Malaysia (2010), the European Union (2016), Egypt
+    (2020), South Africa (2013), Tunisia (2004), Botswana (2018), Ghana (2012), Kenya (2019), Mauritius (2017), Nigeria (2023), Tanzania (2022),
+    Uganda (2019), New Zealand (
+
+### R00372 | 2025 | article | Lang: en
+TI: Shifting Dynamics: How Generative AI as a Boundary Resource Reshapes Digital Platform Governance
+AB: Digital platforms are increasingly integrating Generative AI (GenAI) tools as a boundary resource to enhance the quantity and quality of content
+    with the ultimate goal of improving platform viability. As GenAI tools hold unique characteristics compared to traditional boundary resources,
+    platform owners need to adapt their governance mechanisms accordingly. To understand how platform governance evolves over time in response to this
+    novel boundary resource, we draw on the distributed tuning framework and build on insights from an in-depth qualitative study of a digital content
+    platform in the educational sector. We find that the platform owner deployed different logics of GenAI integration over time that were enacted
+    through specific governance mechanisms. The shift in logics and respective governance mechanisms was triggered by a dialectic process of
+    resistance and accommodation between platform actors. In this process, the GenAI-enabled boundary resource not only changed over time but also
+    served as a means for the power dynamics between platform owner and complementors to be reshaped. Our study contributes to both the platform
+    governance literature as well as recent debates around GenAI.
+
+### R00373 | 2024 | article | Lang: en
+TI: Two paths of balancing technology and ethics: A comparative study on AI governance in China and Germany
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00374 | 2025 | article | Lang: en
+TI: Worker-led AI governance: Hollywood writers' strikes and the worker power
+AB: This article theorizes worker-led AI governance through the 2023 Hollywood writers' strike, arguing that workers can shape the governance of
+    generative AI from below. Drawing on the power resources approach, it examines how the Writers Guild of America (WGA) mobilized institutional,
+    structural, and discursive power to negotiate the first enforceable agreement on generative AI in the workplace. Through analysis of strike
+    campaigns, social media discourse, and interviews with organizers, the article explores the parameters for this paradigmatic case of worker-led AI
+    governance. While institutional power was grounded in decades of collective bargaining and historical struggles over technological change,
+    structural power emerged from writers' capacity to stop the production in the sector. Crucially, the article emphasizes the decisive role of
+    discursive power. Through slogans, media interventions, and alliances with fans, writers reframed AI as a labor issue. This case contributes to
+    debates on AI governance by demonstrating how worker power, under specific historical and structural conditions, can struggle for the governance
+    of generative AI.
+
+### R00375 | 2024 | article | Lang: en
+TI: Artificial imaginaries: Generative AIs as an advanced form of capitalism
+AB: In this essay, we characterize three paradoxical imaginaries that structure the development of generative artificial intelligence (genAI). At the
+    institutional level, these technologies develop in a context that celebrates openness and liberality. Yet, both in the US and in Europe, they
+    serve to centralize power and resources. At the organizational level, while the imaginary is that these technologies make work more interesting,
+    we show that they rather produce anxiety and a new class of precarious workers. At the epistemic level, generative artificial intelligence
+    promises access to unlimited knowledge. This knowledge may appear robust, as these technologies become performative. However, the knowledge they
+    produce is doubtful. Overall, these technologies centralize power and exclude, they standardize knowledge, and they produce, reproduce, amplify
+    and extend various structures of domination.
+
+### R00376 | 2025 | article | Lang: en
+TI: Governing generative AI for disability and inclusion
+AB: The potential of generative AI for digital accessibility solutions that can benefit the lives of disabled people and enable their participation in
+    society cannot be understated. Against this new world of possibilities, concerns of disability bias in AI have already been highlighted,
+    specifically in how disability data is always-already excluded from datasets and how disability is not considered within the development of such
+    technologies. Such concerns have not yet been properly registered, let alone addressed, in governance and policy, with the launch of generative AI
+    in 2022–2023 to global audiences via rapid take-up of applications such as ChatGPT. Generative AI has ushered in a heightened discourse on
+    potential benefits for assistive technologies, yet it also comes with significant ethical issues and problems for disability. Not surprisingly,
+    given the fast pace of the rollout of generative AI, how they exclude and create disability bias is still little understood. Writing at the
+    theoretical intersections of critical disability studies in conversation with global media policy, Internet studies, media and communication
+    studies, and science and technology studies, we offer a critical analysis of disability and the deployment of generative AI within AI policies and
+    ask, how can we govern generative AI for disability and inclusion?
+
+### R00377 | 2025 | article | Lang: en
+TI: Operationalizing AI governance: data annotation, La Qi and manual alignment in China
+AB: This study examines the labor-intensive iterative alignment processes, or La Qi, within data annotation platforms in China, emphasizing their
+    pivotal role in AI governance. By ensuring AI systems comply with legal, ethical, and political standards, La Qi operates as a meso-level
+    mechanism connecting micro-level annotation work with macro-level governance imperatives. Employing ethnographic methods—including participant
+    observation, field visits, and interviews conducted across six Chinese cities—this research uncovers the nuanced practices integral to data
+    annotation. The findings reveal that La Qi transcends technical precision, embedding broader political and ideological mandates into annotation
+    practices. Functioning as a mechanism of indirect governance, La Qi enables the state to outsource information screening to private firms,
+    reinforcing its influence over digital governance. This study contributes existing scholarship by situating data annotation within structural and
+    institutional contexts, rather than reducing its impacts to individual biases. It extends the notion of alignment from technical domains to
+    socio-political and cultural dimensions, showing how human labor operationalizes governance at the intersection of macro-level directives and
+    micro-level practices.
+
+### R00378 | 2025 | article | Lang: en
+TI: Assembling platform governance as private ordering in the age of generative AI: platform interdependence in policy evolution
+AB: The rise of generative AI, such as ChatGPT, has transformed platform governance, affecting not only their own frameworks but also those of
+    interconnected platforms like Twitter/X, TikTok, and Facebook. This study explores the evolution, interdependence, and assembling of platform
+    governance through a comparative analysis of policy documents, including Community Guidelines, Privacy Policies, and Terms of Service. By
+    examining OpenAI’s policies alongside those of major social media platforms from 2022 to 2024, we trace the co-evolution of platform values such
+    as privacy, engagement, and accountability. Using longitudinal lexical and time-series analyses, we identify three prominent value patterns:
+    positively-aligned values, divergent values, and floating values. These findings suggest that OpenAI’s policy have a significant influence on
+    other platforms, particularly in aligning privacy and accountability while revealing divergences in values such as user choice and platform power.
+    Drawing on assemblage thinking, we argue that governance is an ongoing process contingent on the interplay between heterogeneous entities, where
+    platforms engage in private ordering to shape and legitimize their governance structures. The study highlights the interconnectedness of platform
+    governance and the complex ways in which generative AI reshapes policy frameworks across the digital ecosystem. We conclude by reflecting on the
+    implications for both platforms and policymakers, emphasizing the need for coordinated regulation in the face of evolving AI governance.
+
+### R00379 | 2025 | article | Lang: en
+TI: In the style of: exploring industry, creator and legal implications of copying style through generative AI
+AB: This paper addresses the role of copyright in governing how generative AI replicates artistic style. Style is considered to be somewhat intangible
+    and unfixed and is not typically protected by copyright law. Yet, a key affordance of generative AI the ability to create works ‘in the style of’
+    other works. The legal, creator and industry implications of copying style through generative AI have not yet been the focus of critical analysis
+    or platform governance research. Instead, legal and scholarly attention has tended to focus on the implications of coping works to train
+    generative AI models and rights over their outputs. As of mid-2024, there are several high-profile legal disputes worldwide regarding the uses of
+    generative AI in the cultural industries. Over the past two decades, the music industries have figured prominently in legal disputes that impacted
+    how copyright functions in the digital era. In this paper, using a media industries studies approach, we analyze how the music industries’ history
+    of driving copyright expansion may shape the future of generative AI governance across the cultural industries. We offer provocations to encourage
+    dialogs between creators, industry, and critical researchers that historicize debates about copyright and technology, expose the limitations of
+    past approaches to govern copyright on digital platforms, and point to specific institutional dynamics in the music and cultural industries that
+    will influence the development of AI governance regimes.
+
+### R00380 | 2025 | article | Lang: en
+TI: Governance of discriminatory content in conversational AIs: a cross-platform and cross-cultural analysis
+AB: As the widespread adoption of conversational artificial intelligence (AI) systems has raised concerns about social bias, especially towards
+    vulnerable groups, this study explores how these systems respond to and regulate discriminatory content. Through a cross-lingual, cross-platform
+    comparative analysis, this study systematically examines six leading conversational AI systems: ChatGPT, Gemini, Llama, Ernie Bot, ChatGLM, and
+    Tongyi. Using a mixed-method approach, the study reveals that refusal sensitivity and answering strategies vary significantly across systems,
+    languages, and topics. This paper provides new insights into the moderation strategies of conversational AI systems and introduces a framework for
+    auditing AI content moderation concerning social discrimination.
+
+### R00381 | 2025 | article | Lang: en
+TI: On moving fast and breaking things . . . again: social media’s lessons for generative AI governance
+AB: Generative AI systems are increasingly being employed globally, bringing with them both tremendous promise and substantial potential for harm. As
+    is often the case, governance initiatives are lagging behind technological diffusion. This article looks to the very recent past – the rise of
+    social media platforms and their associated algorithmic systems – as a guide for ongoing and future conversations about the governance of
+    generative AI. Specifically, this article identifies a set of missteps that have characterized social media governance that have direct
+    applicability to the generative AI context. In addressing this topic, this paper will explore issues such as the valorization of innovation as a
+    guiding governance principle, the limitations of self-regulation, and the need for a dedicated regulatory body. All of these key components of the
+    failure of social media governance have clear applications to, and lessons for, the governance of generative AI – a context in which the stakes
+    may be even higher.
+
+### R00382 | 2025 | article | Lang: en
+TI: Generative AI and the information commons: controversy, copyright, and closure
+AB: Knowledge or information commons is a critical concept in communication and information policy necessary to understand generative AI (genAI)
+    governance. We introduce the concept of the commons as an existing problem for AI governance and develop a conceptual framework for commons
+    management solutions for genAI. We then evaluate if commons management informs active AI governance. Focusing on efforts in the United States, we
+    analyse regulatory submissions to the Office of Copyright, drafting a new policy for generative AI. The case selection follows an established link
+    in the field between intellectual property and commons management. Collectively, through mixed computational and qualitative analysis, we argue
+    that submissions demonstrate the importance of commons management to AI governance, but the insufficiency of commons management solutions for AI.
+    We conclude by outlining how common theory must address the challenge of AI.
+
+### R00383 | 2025 | article | Lang: en
+TI: Generative AI, generating crisis: framing opportunity and threat in AI governance
+AB: The public release of high-profile generative AI models in late 2022 and early 2023 spurred widespread concerns over ‘existential threats’ to
+    humanity from AI. This paper explores how this AI ‘crisis’ impacted ongoing approaches to AI, altering policymakers’ strategies to govern these
+    technologies. Drawing on policy analysis approaches that highlight the role of ideas, this paper finds that, in response to perceived crisis and a
+    frame of threat to humanity’s public interest, the UK shifted their governance approach to AI. It suggests that digital agenda-setting power in
+    the policymaking arena is emerging as a distinct site of power in the digital era – one with the potential to mitigate or exacerbate the myriad
+    effects from using digital technologies. Exploring AI policymaking as a site of contestation, between actors, ideas and interests, supports
+    understandings of dimensions of power and control in the digital era.
+
+### R00384 | 2025 | article | Lang: en
+TI: AI Governance as scale work: synthetic journalism across scalar collisions
+AB: Governing Artificial Intelligence (AI) is difficult, in part, because AI systems never stand still in any one place. They are usually made by
+    private companies, hidden within proprietary infrastructures, spanning jurisdictions, behaving in ways that are difficult to predict, and talked
+    about in messy discourses of hype and panic. I suggest here that all this dynamism and uncertainty could be tackled by understanding AI and its
+    governance as multi-scalar phenomena. Drawing on DiCaglio’s idea of a ‘scalar view,’ defining AI as a scalar media technology, and tracing
+    journalism’s encounters with Generative AI as scalar collisions – across practices, organizations, data, audiences, and engineering – I argue that
+    AI governance is ‘scale work’, and that multi-scalar governance offers new ways to understand Generative AI and its stakes.
+
+### R00385 | 2026 | editorial | Lang: en
+TI: Commentary: The GenAI governance gap
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00386 | 2026 | article | Lang: en
+TI: Artificial Intelligence and Institutional Transformation across Regulatory Economic and Knowledge Systems
+AB: Introduction: Artificial Intelligence (AI) is revolutionizing the nature of governance, economic systems, and knowledge infrastructures around the
+    globe.The emergence of generative AI and algorithmic governance is escalating the existing difficulties associated with fragmentation of
+    regulation, economic consolidation, institutional lagging, and disparities in technological capabilities between advanced and developing
+    countries.Purpose: To explore how the AI transformation process influences the evolution of regulatory, economic, and knowledge systems while
+    discussing the limitations of traditional models of governance.Methodology: Mixed methods comparative institutional research design which applies
+    governance mapping, policy analysis, quantitative data, and conceptual systems modeling techniques.Conclusion: The paper argues that AI is
+    creating new opportunities but also poses significant risks, especially for the Global South.In particular, the results show important disparities
+    in AI governance maturity, with the EU exhibiting higher levels of institutional adaptability whereas Global South countries experience governance
+    and infrastructural deficiencies.Moreover, less than ten multinational companies account for almost 78% of AI infrastructures' capacity on the
+    planet, increasing economic concentration and algorithmic dependencies.Contribution: The paper provides a new model of institutional analysis
+    based on a combination of institutional theory, political economy, governance, and AI ethics.
+
+### R00387 | 2026 | preprint | Lang: en
+TI: Does the Language of the Prompt Change the Politics of the Answer? A Cross-Lingual Agent-Based Audit of Generative AI and Turkish Political
+    Discourse
+AB: Conversational generative AI increasingly mediates citizens’ understanding of contested political events, yet audits remain predominantly
+    English-language and US-centred. This article presents an exploratory cross-lingual Agent-Based Testing audit of how GPT-4o, GPT-5.5 and Gemini
+    2.5 Pro represented eight contested Turkish topics during a single collection window in July 2026. Crossing system, prompt language
+    (Turkish/English), user persona and query framing produced 864 responses. These were coded for framing and gatekeeping using a
+    large-language-model coder from a different model family, with author oversight, automated stability checks (Krippendorff’s α = .80–.95) and human
+    validation on 168 responses (α ≥ .72 for confirmatory constructs). We test the language-bound inheritance thesis: that models reproduce
+    characteristics of the media system associated with the prompt language. The findings provide selective rather than general support. Prompt
+    language barely affected frame alignment or actor slant, but altered sources of authority: Turkish prompts elicited greater reliance on Turkish
+    government-aligned sources (21% vs 13%) and less reliance on international sources. Model identity and user persona produced stronger variation.
+    Gemini was the most confident and government-aligned and most likely to reproduce a documented false narrative (24%); GPT-5.5 was the most
+    balanced and reproduced none. Prompt language therefore shapes less the position an answer adopts than the evidentiary world from which it
+    constructs that position. Stimuli, code and coding data are publicly available.
+
+### R00388 | 2019 | article | Lang: en
+TI: What does the notion of “sovereignty” mean when referring to the digital?
+AB: This article analyzes how the notion of “sovereignty” has been and is still mobilized in the realm of the digital. This notion is increasingly
+    used to describe various forms of independence, control, and autonomy over digital infrastructures, technologies, and data. Our analysis
+    originates from our previous and current research with activist “tech collectives” where we observed a use of the notion to emphasize alternative
+    technological practices in a way that significantly differs from a governmental policy perspective. In this article, we review several
+    publications in order to show the difference, if not diverging ways in which the notion is being conceptualized, in particular by different
+    groups. We show that while the notion is generally used to assert some form of collective control on digital content and/or infrastructures, the
+    precise interpretations, subjects, meanings, and definitions of sovereignty can significantly differ.
+
+### R00389 | 2021 | article | Lang: en
+TI: Data sovereignty: A review
+AB: New data-driven technologies yield benefits and potentials, but also confront different agents and stakeholders with challenges in retaining
+    control over their data. Our goal in this study is to arrive at a clear picture of what is meant by data sovereignty in such problem settings. To
+    this end, we review 341 publications and analyze the frequency of different notions such as data sovereignty, digital sovereignty, and cyber
+    sovereignty. We go on to map agents they concern, in which context they appear, and which values they allude to. While our sample reveals a
+    considerable degree of divergence and an occasional lack of clarity about intended meanings of data sovereignty, we propose a conceptual grid to
+    systematize different dimensions and connotations. Each of them relates in some way to meaningful control, ownership, and other claims to data
+    articulated by a variety of agents ranging from individuals to countries. Data sovereignty alludes to a nuanced mixture of normative concepts such
+    as inclusive deliberation and recognition of the fundamental rights of data subjects.
+
+### R00390 | 2021 | article | Lang: en
+TI: Safeguarding European values with digital sovereignty: an analysis of statements and policies
+AB: The European Union (EU) has, with increasing frequency, outlined an intention to strengthen its “digital sovereignty” as a basis for safeguarding
+    European values in the digital age. Yet, uncertainty remains as to how the term should be defined, undermining efforts to assess the success of
+    the EU’s digital sovereignty agenda. The task of this paper is to reduce this uncertainty by i) analysing how digital sovereignty has been
+    discussed by EU institutional actors and placing this in a wider conceptual framework, ii) mapping specific policy areas and measures that EU
+    institutional actors cite as important for strengthening digital sovereignty, iii) assessing the effectiveness of current policy measures at
+    strengthening digital sovereignty, and iv) proposing policy solutions that go above and beyond current measures and address existing gaps. To do
+    this, we introduce a conceptual understanding of digital sovereignty and then empirically ground this within the specific EU context via an
+    analysis of a corpus of 180 EU webpages that have mentioned the term “digital sovereignty” within the past year. We find that existing policies,
+    in particular those pertaining to data governance, help to achieve some of the EU’s specific aims in regard to digital sovereignty, such as
+    conditioning outward data flows, but they are more limited concerning other aims, like advancing the EU’s competitiveness and regulating the
+    private sector. This is problematic insofar as it constrains the EU’s ability to safeguard and promote its values. The policy solutions we propose
+    represent steps towards the further strengthening of the EU’s digital sovereignty and firmer protection of EU values.
+
+### R00391 | 2024 | article | Lang: en
+TI: Digital Sovereignty: A Descriptive Analysis and a Critical Evaluation of Existing Models
+AB: Digital sovereignty is a popular yet still emerging concept. It is claimed by and related to various global actors, whose narratives are often
+    competing and mutually inconsistent. This article offers a mapping of the types of national digital sovereignty that are emerging, while testing
+    their effectiveness in response to radical changes and challenges. To do this, we systematically analyse a corpus of 271 peer-reviewed articles to
+    identify descriptive features (how digital sovereignty is pursued) and value features (why digital sovereignty is pursued), which we use to
+    produce four models: the rights-based model, market-oriented model, centralisation model, and state-based model. We evaluate their effectiveness
+    within a framework of robust governance that accounts for the models’ ability to absorb the disruptions caused by technological advancements,
+    geopolitical changes, and evolving societal norms. We find that none of the models fully combine comprehensive regulation of digital technologies
+    with a sufficient degree of responsiveness to fast-paced technological innovation and social and economic shifts. This paper’s analysis offers
+    valuable lessons to policymakers who wish to implement an effective and robust form of digital sovereignty.
+
+### R00392 | 2019 | article | Lang: en
+TI: Ethics of AI and Cybersecurity When Sovereignty is at Stake
+AB: Sovereignty and strategic autonomy are felt to be at risk today, being threatened by the forces of rising international tensions, disruptive
+    digital transformations and explosive growth of cybersecurity incidents. The combination of AI and cybersecurity is at the sharp edge of this
+    development and raises many ethical questions and dilemmas. In this commentary, I analyse how we can understand the ethics of AI and cybersecurity
+    in relation to sovereignty and strategic autonomy. The analysis is followed by policy recommendations, some of which may appear to be
+    controversial, such as the strategic use of ethics. I conclude with a reflection on underlying concepts as an invitation for further research. The
+    goal is to inspire policy-makers, academics and business strategists in their work, and to be an input for public debate.
+
+### R00393 | 2024 | article | Lang: en
+TI: Digital sovereignty and artificial intelligence: a normative approach
+AB: Digital sovereignty is a term increasingly used by academics and policymakers to describe efforts by states, private companies, and citizen groups
+    to assert control over digital technologies. This descriptive conception of digital sovereignty is normatively deficient as it centres discussion
+    on how power is being asserted rather than evaluating whether actions are legitimate. In this article, I argue that digital sovereignty should be
+    understood as a normative concept that centres on authority (i.e., legitimate control). A normative approach to digital sovereignty is beneficial
+    as it supports critical discourse about the desirability of actors’ assertions of control. It is also more closely aligned with traditional
+    definitions of sovereignty that are grounded in ideas of sovereign authority. To operationalise this normative approach to digital sovereignty and
+    demonstrate the deficiencies of a descriptive approach, the role that “Big Tech” companies are playing in controlling artificial intelligence is
+    considered from both perspectives. Through this case study, it is highlighted that Big Tech companies assert a high degree of control (i.e.,
+    descriptive digital sovereignty), but that they lack strong input legitimacy and have a questionable amount of output legitimacy. For this reason,
+    it is argued that Big Tech companies should only be considered quasi-sovereigns over AI.
+
+### R00394 | 2025 | article | Lang: en
+TI: Trust in Digital Sovereignty: A Review of Security, Privacy, and Governance Challenges
+AB: Digital sovereignty is increasingly vital for organizations addressing security, privacy, and regulatory challenges.Yet, trust in these frameworks
+    remains inconsistent due to fragmented governance and evolving technologies. This study conducted an SLR following PRISMA guidelines and analyzed
+    223 peer-reviewed articles from the Scopus database published between 2013 and 2025. A bibliometric analysis revealed a sharp increase in
+    publications after 2020, with data privacy and AI governance emerging as dominant themes. Despite growing interest, significant gaps remain in
+    unified policy models and cross-border trust mechanisms. This review synthesises key findings and trends to guide policymakers, researchers, and
+    practitioners toward building more trustworthy digital sovereignty systems.
+
+### R00395 | 2026 | article | Lang: en
+TI: Addressing Ethical Challenges in Cyberspace Governance: Recommendations for the Digital Sovereignty Era
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00396 | 2023 | article | Lang: en
+TI: Rethinking geographies of sovereignty: Towards a conceptual framework of situated sovereignty
+AB: We engage with debates on shifting geographies of sovereignty in the digital age by providing a conceptual framework for “situated sovereignty”.
+    Our contribution draws on a review of the scholarly literature and current sovereignty practices. We aim to move beyond state‐centred and
+    territorial understandings of sovereignty. A common discussion is the necessity of reconfiguring notions of sovereignty. However, hardly any
+    studies have discussed the sociospatial configurations of practising sovereignty in the digital present. We conceptualise practices of sovereignty
+    along intersecting strands of scholarly literature that have scarcely been related, drawing from political geography, science and technology
+    studies, and critical digitalisation studies. Reviewing the literature, we identify three fields framing current practices of sovereignty—(i)
+    state and territory, (ii) civic engagement, and (iii) digitalisation—based on which we develop a conceptual framework of situated sovereignty. Our
+    framework addresses the situated role of sovereignty practices from a spatial point of view. We propose pragmatism, legitimacy, and governance as
+    three analytical themes for better understanding current and future shifting geographies of sovereignty and enhancing sovereignty studies.
+
+### R00397 | 2020 | editorial | Lang: en
+TI: The Fight for Digital Sovereignty: What It Is, and Why It Matters, Especially for the EU
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00398 | 2026 | preprint | Lang: en
+TI: From AI Sovereignty to Exitability: Public-Sector Agentic AI Procurement in Small States – An Application to Jordan's SANAD AI Pre-Qualification
+AB: Government procurement of AI is evolving from systems that generate information to systems that can also invoke tools and execute government
+    transactions. This requires institutional capabilities beyond traditional AI governance and creates new pressures on small states that must
+    preserve strategic choice while relying on infrastructures and providers that cannot realistically be replicated domestically. The purpose of this
+    paper is to develop agentic AI exitability as an integrated procurement-governance capability for constraining delegated agency, preserving
+    accountability evidence, moving government-controlled operational assets, substituting material dependencies and facilitating an orderly
+    transition without unacceptable disruption to public services. The paper introduces the Agentic AI Exitability Framework (AAEF) and, through
+    structured policy-document analysis of Jordan's SANAD AI pre-qualification documentation, shows strong visibility of domestic data control,
+    government integration, cybersecurity and institutional capacity-building requirements. Other safeguards associated with reversible agentic
+    dependence are not explicit at the pre-qualification stage. It argues that, for small states, AI sovereignty should be understood as strategic
+    choice under interdependence rather than technological self-sufficiency. The paper also introduces the Agentic AI Exitability Drill as a means to
+    demonstrate critical exit capabilities rather than merely promise them. [abstract from Crossref]
+
+### R00399 | 2026 | article | Lang: pt
+TI: Soberania decisória e IA de defesa no Sul Global: o caso brasileiro
+AB: Este artigo identifica, a partir do caso brasileiro, condições para preservar a soberania decisória no desenvolvimento de uma estrutura de
+    inteligência artificial (IA) de Defesa em contextos do Sul Global marcados por vulnerabilidades tecnológicas e restrições de comunicação em redes
+    contestadas. Adota abordagem predominantemente qualitativa, apoiada por indicadores quantitativos descritivos, e utiliza o Brasil como estudo de
+    caso único incorporado, com os Estados Unidos como contraste contextual. O corpus reúne normas e políticas de defesa, doutrina militar, documentos
+    multilaterais, literatura acadêmica, indicadores de prontidão tecnológica, dados de infraestrutura em nuvem e registros de empresas credenciadas
+    pelo Ministério da Defesa. A análise distingue dependência tecnológica externa e opacidade algorítmica como problemas distintos. No caso
+    brasileiro, a exposição externa aparece com maior clareza na infraestrutura computacional, enquanto as capacidades relativas a modelos permanecem
+    menos determinadas pelas fontes públicas. Há competências documentadas em integração, comunicações, segurança da informação e comando e controle.
+    A análise do processo decisório mostra que opacidade, carga cognitiva, calibração da confiança e degradação das comunicações condicionam a
+    avaliação dos resultados produzidos por IA. Os achados são organizados nas dimensões de controle e autoridade, verificação, explicabilidade e
+    continuidade. Conclui-se que a soberania decisória não exige produção doméstica integral da cadeia tecnológica, desde que o Estado preserve
+    capacidades suficientes para controlar, avaliar e sustentar as funções que condicionam o emprego militar da IA.
+
+### R00400 | 2026 | preprint | Lang: en
+TI: SCSimulator: An Exploratory Visual Analytics Framework for Partner Selection in Supply Chains through LLM-driven Multi-Agent Simulation
+AB: Supply chains (SCs), complex networks spanning from raw material acquisition to product delivery, with enterprises as interconnected nodes, play a
+    pivotal role in organizational success. However, optimizing SCs remains challenging, particularly in partner selection, a key bottleneck shaped by
+    competitive and cooperative dynamics. This challenge constitutes a multi-objective dynamic game requiring a synergistic integration of
+    Multi-Criteria Decision-Making and Game Theory. Traditional approaches, grounded in mathematical simplifications and managerial heuristics, fail
+    to capture real-world intricacies and risk introducing subjective biases. Multi-agent simulation offers promise, but prior research has largely
+    relied on fixed, uniform agent logic, limiting practical applicability. Recent advances in LLMs create opportunities to represent complex SC
+    requirements and hybrid game logic. However, challenges persist in modeling dynamic SC relationships, ensuring interpretability, and balancing
+    agent autonomy with expert control. We present SCSimulator, a visual analytics framework that integrates LLM-driven MAS with human-in-the-loop
+    collaboration for SC partner selection. It simulates SC evolution via adaptive network structures and enterprise behaviors, which are visualized
+    via interpretable interfaces. By combining CoT reasoning with XAI techniques, it generates multi-faceted, transparent explanations of decision
+    trade-offs. Users can iteratively adjust simulation settings to explore outcomes aligned with their expectations and strategic priorities.
+    Developed through iterative co-design with SC experts and industry managers, SCSimulator serves as a proof-of-concept, offering methodological
+    contributions and practical insights for future research on SC decision-making and interactive AI-driven analytics. Usage scenarios and a user
+    study demonstrate the system's effectiveness and usability.
+
+=== END OF BATCH b008 (50 records) ===

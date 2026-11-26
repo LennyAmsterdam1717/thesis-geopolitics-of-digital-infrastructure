@@ -1,0 +1,79 @@
+BATCH b009 -- 6 records: R00401 .. R00406
+
+### R00401 | 2026 | preprint | Lang: en
+TI: Understanding Communication Failures in Multi-Agent LLM Systems
+AB: Multi-agent LLM systems aim to improve reasoning through debate, evidence sharing, and mutual correction, but interaction can also introduce
+    failures that final accuracy alone cannot explain. Agents may converge too early, ignore dissent, suppress correct minority answers, or preserve a
+    wrong framing across rounds. We present a corpus-grounded taxonomy of communication failures, built from 3,211 failed multi-round trajectories
+    across medical QA, coding, finance, multi-hop reasoning, ethics, and embodied text tasks. Using this taxonomy, we analyze failure distributions
+    across datasets and system designs, round-level error dynamics, recovery hardness, majority transitions, minority-signal suppression, and
+    self-reported confidence. We find that failures are dominated by recovery/correction and consensus/decision problems rather than isolated
+    first-round mistakes, with many emerging after agents first observe peer responses. Based on these findings, we recommend stronger disagreement
+    handling, evidence verification, minority-signal preservation, and recovery checks before finalization.
+
+### R00402 | 2025 | preprint | Lang: en
+TI: Why Do Multi-Agent LLM Systems Fail?
+AB: Despite enthusiasm for Multi-Agent LLM Systems (MAS), their performance gains on popular benchmarks are often minimal. This gap highlights a
+    critical need for a principled understanding of why MAS fail. Addressing this question requires systematic identification and analysis of failure
+    patterns. We introduce MAST-Data, a comprehensive dataset of 1600+ annotated traces collected across 7 popular MAS frameworks. MAST-Data is the
+    first multi-agent system dataset to outline the failure dynamics in MAS for guiding the development of better future systems. To enable systematic
+    classification of failures for MAST-Data, we build the first Multi-Agent System Failure Taxonomy (MAST). We develop MAST through rigorous analysis
+    of 150 traces, guided closely by expert human annotators and validated by high inter-annotator agreement (kappa = 0.88). This process identifies
+    14 unique modes, clustered into 3 categories: (i) system design issues, (ii) inter-agent misalignment, and (iii) task verification. To enable
+    scalable annotation, we develop an LLM-as-a-Judge pipeline with high agreement with human annotations. We leverage MAST and MAST-Data to analyze
+    failure patterns across models (GPT4, Claude 3, Qwen2.5, CodeLlama) and tasks (coding, math, general agent), demonstrating improvement headrooms
+    from better MAS design. Our analysis provides insights revealing that identified failures require more sophisticated solutions, highlighting a
+    clear roadmap for future research. We publicly release our comprehensive dataset (MAST-Data), the MAST, and our LLM annotator to facilitate
+    widespread research and development in MAS.
+
+### R00403 | 2025 | preprint | Lang: en
+TI: A Framework for the Private Governance of Frontier Artificial Intelligence
+AB: This paper presents a proposal for the governance of frontier AI systems through a hybrid public-private system. Private bodies, authorized and
+    overseen by government, provide certifications to developers of frontier AI systems on an opt-in basis. In exchange for opting in, frontier AI
+    firms receive protections from tort liability for customer misuse of their models. Before detailing the proposal, the paper explores more commonly
+    discussed approaches to AI governance, analyzing their strengths and flaws. It also examines the nature of frontier AI governance itself. The
+    paper includes consideration of the political economic, institutional, legal, safety, and other merits and tradeoffs inherent in the governance
+    system it proposes.
+
+### R00404 | 2026 | preprint | Lang: en
+TI: From Topology to Trajectory: LLM-Driven World Models For Supply Chain Resilience
+AB: Semiconductor supply chains face unprecedented resilience challenges amidst global geopolitical turbulence. Conventional Large Language Model
+    (LLM) planners, when confronting such non-stationary "Policy Black Swan" events, frequently suffer from Decision Paralysis or a severe Grounding
+    Gap due to the absence of physical environmental modeling. This paper introduces ReflectiChain, a cognitive agentic framework tailored for
+    resilient macroeconomic supply chain planning. The core innovation lies in the integration of Latent Trajectory Rehearsal powered by a generative
+    world model, which couples reflection-in-action (System 2 deliberation) with delayed reflection-on-action. Furthermore, we leverage a
+    Retrospective Agentic RL mechanism to enable autonomous policy evolution during the deployment phase (test-time). Evaluations conducted on our
+    high-fidelity benchmark, Semi-Sim, demonstrate that under extreme scenarios such as export bans and material shortages, ReflectiChain achieves a
+    250% improvement in average step rewards over the strongest LLM baselines. It successfully restores the Operability Ratio (OR) from a deficient
+    13.3% to over 88.5% while ensuring robust gradient convergence. Ablation studies further underscore that the synergy between physical grounding
+    constraints and double-loop learning is fundamental to bridging the gap between semantic reasoning and physical reality for long-horizon strategic
+    planning.
+
+### R00405 | 2025 | preprint | Lang: en
+TI: LLMs for Supply Chain Management
+AB: The development of large language models (LLMs) has provided new tools for research in supply chain management (SCM). In this paper, we introduce
+    a retrieval-augmented generation (RAG) framework that dynamically integrates external knowledge into the inference process, and develop a
+    domain-specialized SCM LLM, which demonstrates expert-level competence by passing standardized SCM examinations and beer game tests. We further
+    employ the use of LLMs to conduct horizontal and vertical supply chain games, in order to analyze competition and cooperation within supply
+    chains. Our experiments show that RAG significantly improves performance on SCM tasks. Moreover, game-theoretic analysis reveals that the LLM can
+    reproduce insights from the classical SCM literature, while also uncovering novel behaviors and offering fresh perspectives on phenomena such as
+    the bullwhip effect. This paper opens the door for exploring cooperation and competition for complex supply chain network through the lens of
+    LLMs.
+
+### R00406 | 2026 | preprint | Lang: en
+TI: Why Do Agent Teams Fail Across Boundaries? A Failure Taxonomy for Agent-to-Agent Systems with Private States
+AB: Agents are increasingly interacting with other agents that act for different principals (people or organizations on whose behalf they work), such
+    as a buyer's personal agent negotiating with an enterprise's seller agent. In such agent-to-agent (A2A) scenarios, each agent has its own
+    environment and holds information and authority that the other cannot see. Moreover, the interests of each agent may be aligned (cooperative),
+    partly aligned (mixed-motive), or opposed (competitive). Existing multi-agent system failure studies assume one orchestrator, shared workspace, or
+    single principal. We ask how A2A systems fail when these assumptions are removed. We study more than 2,500 recorded runs of A2A systems built from
+    different agent harnesses and models, spanning 488 scenarios across eight families (legal, CRM, security, commerce, etc.). From these traces, we
+    derive $A^2$-Failures, a taxonomy of 20 A2A failure modes in four categories: (i) discovery and delegation, (ii) grounding and record consistency,
+    (iii) verification, and (iv) conduct and fidelity. Three findings hold across every harness, model, and scenario studied: (1) discovery and
+    interaction are driven by the phrasing of the task rather than the availability of peer agents; (2) no agent verifies a peer's factual claim on
+    its own initiative, so an A2A system inherits the reliability of its least reliable participant unless the protocol or mechanism performs the
+    check; and (3) the aggregate outcome score credits the agent completing the task while staying blind to the coordination, verification, and
+    conduct failures beneath it, so A2A systems must be evaluated per agent, against each agent's own principal. We release the run logs behind the
+    taxonomy at https://huggingface.co/datasets/a2a-salesforce/a2-failures.
+
+=== END OF BATCH b009 (6 records) ===

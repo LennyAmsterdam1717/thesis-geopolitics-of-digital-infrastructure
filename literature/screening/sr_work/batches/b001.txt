@@ -1,0 +1,566 @@
+BATCH b001 -- 50 records: R00001 .. R00050
+
+### R00001 | 2023 | article | Lang: en
+TI: Observe, inspect, modify: Three conditions for generative AI governance
+AB: In a world increasingly shaped by generative AI systems like ChatGPT, the absence of benchmarks to examine the efficacy of oversight mechanisms is
+    a problem for research and policy. What are the structural conditions for governing generative AI systems? To answer this question, it is crucial
+    to situate generative AI systems as regulatory objects: material items that can be governed. On this conceptual basis, we introduce three
+    high-level conditions to structure research and policy agendas on generative AI governance: industrial observability, public inspectability, and
+    technical modifiability. Empirically, we explicate those conditions with a focus on the EU’s AI Act, grounding the analysis of oversight
+    mechanisms for generative AI systems in their granular material properties as observable, inspectable, and modifiable objects. Those three
+    conditions represent an action plan to help us perceive generative AI systems as negotiable objects, rather than seeing them as mysterious forces
+    that pose existential risks for humanity.
+
+### R00002 | 2026 | article | Lang: en
+TI: Generative AI governance: from regulatory design to institutional reordering
+AB: This special issue approaches generative AI governance as a multi-sited and contested process. Across diverse contexts, the contributions reveal
+    governance as distributed across institutions, geographies, and infrastructures. By foregrounding labour, knowledge, and values as key sites of
+    reordering, this special issue situates debates on generative AI within the institutional conditions through which systems are stabilised,
+    contested, and normalised. Across the special issue, generative AI governance emerges through struggles that determine whose labour is seen, whose
+    interests are protected, and whose voices are marginalised.
+
+### R00003 | 2026 | article | Lang: en
+TI: Opaque procurement: How transparency deficits compromise democratic digital sovereignty
+AB: While digital sovereignty has quickly become a European policy mantra, few public institutions in Europe possess a clear view of their actual
+    technological dependencies on proprietary infrastructure and non-European providers of data and AI products and services. This lack of insight not
+    only risks turning calls for more sovereignty into hollow slogans but also frustrates the responsible governance of digital technologies. This
+    article argues that opaque procurement practices contribute to the persistence of the problem. Without knowing what is bought, from whom, and
+    under what terms, public institutions are restricted in exercising effective control and cannot adequately plan for and use suitable alternatives.
+    Moreover, without meaningful mechanisms of transparency about procurement, researchers, critical members of the public, and journalists are denied
+    access to necessary resources for democratic contestation and holding public institutions accountable. Building on previous research in the
+    Netherlands, the article uses the Dutch public sector as a case study to show how an opaque procurement ecosystem may undermine democratic digital
+    sovereignty ambitions. To improve the situation, the article outlines strategies for making the procurement of data and AI products and services
+    more transparent.
+
+### R00004 | 2019 | article | Lang: en
+TI: China's Challenge: Geopolitics, De-Globalization, and the Future of Chinese Business
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00005 | 2026 | article | Lang: en
+TI: Frankenstein Technology: Implications for the Geopolitics of Export Control
+AB: Military technologies have always been critical tools in shaping how nation-States interact. Given this, the enactment of export controls has
+    played a fundamental role in the development of geopolitical blocs around the world. Recently, experts have observed a rise in “Frankenstein”
+    weapons, i.e., military technologies reassembled from export-controlled subcomponents, which are available from multiple foreign suppliers. This
+    paper argues that the core contributor to the increase in the creation of Frankenstein weapons has been nation-States favouring unilateralism over
+    multilateralism in enacting their export control laws. This nationalistic approach by numerous (but especially Western) nation-States has created
+    regulatory gaps, in which private players can more readily subvert the policy reasoning for global export control. We identify that Frankenstein
+    weapons are an emerging norm in the current geopolitical context, and we analyse the predominant causes for that emergence, suggesting a need for
+    drastic reframing of export control policy worldwide.
+
+### R00006 | 2025 | article | Lang: en
+TI: China’s semiconductor conundrum: understanding US export controls and their efficacy
+AB: This article discusses the evolution of the US–China tech rivalry from Trump’s first term to the Biden administration and examines the efficacy of
+    US export control measures. To highlight the changing relevance of traditional economic statecraft tools such as export controls, the article
+    explores the tech rivalry through three key objectives. First, it analyzes how the dynamics of hegemonic competition between the US and China have
+    evolved, particularly in light of their economic and military dependence on Taiwan’s semiconductor industry. Second, it reviews the state of
+    China’s semiconductor sector and assesses how American export control policies are reshaping the Chinese chip industry. Third, the article
+    evaluates the effectiveness of US sanctions on China, identifying four key ways in which Chinese chipmakers have managed to circumvent these
+    measures. The paper argues that America’s chokepoint strategy is increasingly proving to be a fallacy, as US policies have inadvertently
+    accelerated China’s push for domestic innovation in high-tech sectors. This trend exposes a structural flaw in the conventional geoeconomic
+    strategy of export controls, as global supply chains appear to be less controllable by US-led policies. It reflects a broader strategic
+    realignment with deeper implications for global power dynamics.
+
+### R00007 | 2024 | article | Lang: en
+TI: Geopolitics and geospatial strategies: the rise of regulatory supply chain controls for semiconductor GPN in Japan, South Korea and Taiwan
+AB: In this article, we present an analysis of how East Asian states (specifically, Japan, South Korea and Taiwan) are adapting to the emerging
+    geopolitical contexts of the ‘great powers competition’ between the United States and China. To the extent that the previous literature on GPN/GVC
+    governance included the state as one of the extra-firm actors, geopolitics has not been explicitly dealt with in its role in shaping GPN/GVC
+    governance. We build on the existing research on GPN/GVC governance and propose a shift in perspective, from one of cost-driven to
+    diplomacy-driven governance. Taking the case of the semiconductor industry, we conduct an analysis of native language sources and examine how
+    regulatory supply chain controls are shaping East Asian industrial and trade policies. Specifically, we focus on how East Asian states are
+    negotiating their dependence on the world’s two largest markets, the United States and China, and developing new policy strategies in order to
+    navigate the dual hegemony. The analysis reveals that, while varying strategies are adopted, multilateral alliances of the states are gaining
+    prominence in GPN/GVC governance. We conclude that a more state-centric analysis of GPN/GVC is in order.
+
+### R00008 | 2024 | book-chapter | Lang: en
+TI: Climate Change and Geopolitics
+AB: The drive to decarbonise the global economy has animated the United States–China great-power competition in two ways. First, China's dominance of
+    cleantech supply chains in solar and wind power, as well as lithium-ion batteries, has given Beijing the power to weaponise these supply chains
+    through export controls and other restrictions. Secondly, the cleantech sector is built on dual-use technologies such as semiconductors, the
+    Internet of Things and artificial intelligence. China's energy-infrastructure diplomacy reveals the paradox of great power rivalry in the face of
+    climate change. Geopolitics have primacy over decarbonisation. Emerging markets are, therefore, poised to become a stage for increased
+    climate-related infrastructure competition between the superpowers. Along with clean energy, the G7's focus has turned to digital infrastructure
+    projects in low-income and middle-income countries.
+
+### R00009 | 2026 | article | Lang: en
+TI: Semiconductor Geopolitics and U.S.-China Strategic Competition in the Era of Globalization, 2020-2025
+AB: The rivalry between the United States (US) and China in the semiconductor industry demonstrates that technological interdependence can serve as
+    both a source of geopolitical strength and a vulnerability. This study analyzes how semiconductor interdependence functions as an instrument of
+    power and how the US-China rivalry has shaped global supply chains from 2020 to 2025. It argues that holding a strategic position within
+    semiconductor networks enables interdependence to be leveraged as a geopolitical tool. Drawing on the concept of weaponized interdependence
+    specifically the chokepoint effect identified by Farrell and Newman the study employs a descriptive analytical qualitative approach, analyzing
+    policy documents, government publications, academic literature, and reports from international organizations and research institutions. The
+    findings reveal that the US has leveraged its strategic position by controlling exports of advanced chips, manufacturing equipment, and related
+    technologies, while simultaneously bolstering domestic capacity through the CHIPS and Science Act. In response, China has accelerated efforts to
+    achieve technological self-reliance, develop its domestic industry, and diversify its supply sources. This competition is driving a transformation
+    of supply chains toward a form of globalization increasingly oriented around resilience, economic security, and geopolitical interests.
+
+### R00010 | 2026 | preprint | Lang: en
+TI: AI, Geopolitics, and National Security (Chapter 8)
+AB: Artificial intelligence is reshaping geopolitics by transforming how states generate, interpret, and project power. Rather than producing a single
+    new weapon, AI operates as a general-purpose technology that scales perception, prediction, and decision-making across military, civilian, and
+    informational domains. This chapter argues that AI rivalry increasingly depends on control over material and organizational foundations, including
+    semiconductors, compute infrastructure, data centers, industrial coordination, and institutional adoption. It examines battlefield integration,
+    U.S.–China competition, semiconductor statecraft, cyber operations, information power, and governance. The chapter shows that AI capabilities
+    diffuse rapidly through commercial platforms, open-source ecosystems, and wartime experimentation, while frontier development remains constrained
+    by infrastructure and supply-chain chokepoints. Because AI capability is difficult to measure or verify, governance is shifting away from
+    traditional arms-control models toward export controls, standards, voluntary commitments, and multistakeholder coordination.
+
+### R00011 | 2020 | book | Lang: en
+TI: The Geopolitics of the Global Energy Transition
+AB: This open access book, written by leading energy scholars, examines the economic and geopolitical implications of the global energy transition,
+    from both regional and thematic perspectives. It will appeal to researchers in energy, climate change and international relations.
+
+### R00012 | 2026 | article | Lang: en
+TI: THE U.S.–CHINA SEMICONDUCTOR RIVALRY: EXPORT CONTROLS, CHINA’S TECHNOLOGICAL ADAPTATION, AND STRATEGIC IMPLICATIONS
+AB: The U.S.–China technology rivalry has made semiconductors central to economic competition and national security. Washington has introduced export
+    controls to restrict China’s access to advanced computing chips and semiconductor manufacturing equipment. China has responded by investing in
+    domestic fabrication, improving AI-software efficiency, expanding mature-node production, and exploring alternative technical pathways. This
+    qualitative study examines these reciprocal strategies through defensive realism and technological determinism, drawing on government documents,
+    industry reports, and technical literature. It evaluates self-aligned quadruple patterning (SAQP), the experimental steady-state microbunching
+    (SSMB) EUV-source concept, silicon photonics, and carbon-nanotube devices without treating research progress as commercial maturity. The analysis
+    argues that restrictions can constrain specific capabilities while also strengthening incentives for domestic substitution, thereby reshaping
+    supply chains and strategic calculations. It recommends targeted, coordinated controls, stronger domestic and allied manufacturing capabilities,
+    and sustained investment in emerging technologies and computing efficiency.
+
+### R00013 | 2026 | article | Lang: en
+TI: SEMICONDUCTOR GEOPOLITICS, TECHNO-NATIONALISM, AND STRATEGIC DECOUPLING CHINA–WEST COMPETITION IN THE GLOBAL TECHNOLOGICAL ORDER
+AB: Semiconductors have emerged as key elements for technology dominance, economic competitiveness, military modernization, AI and telecommunications,
+    as well as digital sovereignty. The study provides a review of the competition between China and the Western bloc, specifically the U.S. and its
+    allies, for semiconductor supply chains, cutting-edge chip technologies, export controls, industrial policy, and strategic autonomy. It maintains
+    that the rivalry for semiconductors is part of a global competition for "technological primes and command of the crucial elements in the global
+    digital economy. China is aiming to build self-sufficiency by means of state-led investment and upgrading industry, while localizing supply
+    chains, while Western countries want to maintain their leadership in chip design, advanced manufacturing equipment and high-end production chain.
+    The study adopts a qualitative analytical method and reveals that the semiconductor competition is in a state of spurting techno-nationalism,
+    selective decoupling and supply chain fragmentation. Achieving a qualitative analytical approach, the study concludes that the semiconductor
+    competition is in a process of techno-nationalist wave, selective and supply-chain fragmentation. A key conclusion of the article is that future
+    geopolitical alignments, economic interdependence, and technological balances of the technological order will increasingly be determined by the
+    contenders of the semiconductor business.
+
+### R00014 | 2026 | article | Lang: en
+TI: Weaponized Interdependence and Dynamics of Partial Decoupling: Chokepoints, Adaptation, and the Security Dilemma in Advanced Technologies
+AB: This paper examines the erosion of U.S.–China technological engagement through the lens of weaponized interdependence. It focuses specifically on
+    advanced technology sectors, particularly semiconductors, as a representative case study. Through examining U.S. export restraints after the first
+    Trump administration, this paper argues that current instability in U.S.– China relations arises less from complete ideological divergence or
+    failure of outright containment policy than from a structured reaction–counterre- action dynamic triggered by chokepoint activation. When the
+    United States employs export controls and allied coordination to manage perceived technological risks, China responds through defensive
+    reconfiguration aimed at reducing asymmetric vulnerability, in addition to retaliation in rare-earth export controls. Over time, these
+    interactions generate three structural transformations: supply-chain reconfiguration, substitution, and regulations reinforcing segmentation.
+    While previous literature is based primar- ily on the short-term effectiveness of coercion, this paper shifts attention to technological
+    restraints’ longer-term structural consequences. In summary, this paper suggests that technological interdependence is not dissolving but being
+    selectively restructured. The result is a durable condition of partial, segmented decoupling in which interdependence persists under increasingly
+    politicized rules of access.
+
+### R00015 | 2022 | article | Lang: en
+TI: Private infrastructure in weaponized interdependence
+AB: The ability of states to exploit private resources at an international level is an increasingly salient political issue. In explaining the
+    mechanisms of this shift, the framework of Weaponized Interdependence has quickly risen to prominence, arguing that those states that are
+    centrally placed in global networks can exploit their centrality given the appropriate domestic institutions. Building on this framework, I
+    suggest that the relationship between states and the private corporations holding the resources states seek to exploit is more dynamic and
+    contested than assumed. Drawing on developments in the industry for constructing and operating submarine cables, I find that a paradigm shift in
+    the market has significantly limited the authority of states vis-à-vis key market players. The contribution of this finding is to expand
+    Weaponized Interdependence as a framework, paying closer attention to the relationship between private companies and states. This expansion allows
+    for the utilization of Weaponized Interdependence as a framework for a broader set of cases, explaining not only when a network is prone to
+    weaponization but also the limitations states face when they seek to do so.
+
+### R00016 | 2026 | book-chapter | Lang: en
+TI: Weaponized Interdependence, Payment Systems, and Distributed Ledger Technologies: Examining Policy Challenges and Opportunities in Financial
+    Infrastructure
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00017 | 2026 | article | Lang: en
+TI: CHOKEPOINTS OF THE ENERGY TRANSITION: US-CHINA WEAPONIZED INTERDEPENDENCE IN CRITICAL MINERALS AND ITS IMPLICATIONS FOR GLOBAL CLIMATE GOVERNANCE
+AB: Contemporary clean energy transition has created a new forms of economic dependence for countries. Solar Panels, lithium-ion batteries, wind
+    turbines and electric vehicles need important minerals, whose refining is highly concentrated in China. This article examine how the United States
+    and China are weaponizing the clean-energy cooperation and outcomes in global climate governance, for their political and economic gains and how
+    this competition is affecting in cooperation and outcomes in global climate governance. This article utilize two theories , Newman's theory of
+    weaponized interdependence and Keohane and Victor's concept of the climate regime complex. This article traces the Chinese’s export restriction on
+    gallium, germanium etc ,as a case through which to investigate the strategic use of supply-chain dependence . The United States and China are
+    increasingly competing to control clean-energy technologies. Moreover, this competition divides the world into rival economic and technological
+    groups , also weakens their cooperation on climate change. including the partnership that helped support the Paris Agreement. It argues that
+    weaponized interdependence turns the energy transition from a global public good into an object of strategic competition. Developing nations are
+    paying more cost , as they were highly depended on low cost Chinese clean-energy technologies, if these Chinese products become expensive
+    developing countries will suffer most to means their climate goals.
+
+### R00018 | 2026 | preprint | Lang: en
+TI: Sovereign AI without Models: Weaponized Interdependence at the Cognitive Layer
+AB: States that host none of the frontier artificial intelligence laboratories increasingly frame their predicament as a loss of sovereignty and
+    prescribe ownership-of models, compute, and data-as its remedy. The article argues that this framing misconstrues both the problem and the
+    available strategies. Extending Farrell and Newman's theory of weaponized interdependence, it identifies a new hub type: the capability-gradient
+    hub, whose centrality derives from a compounding technological lead rather than network topology, and whose panopticon observes intentions rather
+    than transactions. The United States' Genesis Mission is read as hub formation, binding frontier cognition to the American scientific estate; the
+    June 2026 suspension of two frontier models-cognition halted while compute ran on-demonstrates that the cognitive layer is separately
+    weaponizable. Scope conditions are specified against the open-weight diffusion objection. Japan, weakest at the cognitive layer yet holding
+    lower-stratum chokepoints, exemplifies the recommended strategy: managed interdependence with named terms. [abstract from Crossref]
+
+### R00019 | 2026 | article | Lang: en
+TI: Weaponized Interdependence Revisited: Trade, Sanctions, and Geoeconomic Power in World Politics
+AB: Globalization has deepened economic interdependence across trade, finance, and regulatory networks, but this interconnectedness has also created
+    new opportunities for coercion and strategic control. In recent years, sanctions, export restrictions, and network-based economic pressure have
+    become increasingly central to the practice of power in world politics. This article examines how weaponized interdependence helps explain the
+    relationship between trade, sanctions, and geoeconomic power in the contemporary international system. The study employs a qualitative research
+    design grounded in document analysis and guided by the analytical framework of weaponized interdependence and geoeconomic power. Data are drawn
+    from sanctions regulations, trade policy documents, official government statements, institutional reports, and scholarly works addressing network
+    asymmetry, economic coercion, and strategic interdependence. The analysis focuses on key dimensions including network centrality, chokepoint
+    control, dependency relations, institutional compliance, and the wider implications of coercive economic practices for global order. Trade and
+    sanctions operate within the same structure of asymmetrical interdependence, enabling states with central network positions to convert openness
+    into coercive leverage. Geoeconomic power is increasingly exercised through the governance of connectivity rather than through economic exchange
+    alone. The article contributes to the field by integrating debates on sanctions, trade, and interdependence into a more coherent account of how
+    networked economic relations shape hierarchy and coercion in world politics.
+
+### R00020 | 2026 | article | Lang: en
+TI: Countering Weaponized Interdependence: US Critical Mineral Strategy and Greenland’s Sovereign Agency
+AB: As critical mineral supply chains become central vectors of “weaponized interdependence,” the United States (US) increasingly seeks to mitigate
+    its structural vulnerabilities by securitizing the Arctic resource frontier. This article investigates Washington’s strategic pivot toward
+    Greenland. Employing a novel multidimensional Strategic Weight Index calibrated with 2026 USGS data, we quantitatively map the topology of US
+    mineral reliance across variables of supply concentration, non-substitutability, and strategic application. The empirical analysis demonstrates
+    that China’s structural centrality confers latent “Panopticon” and “Chokepoint” capabilities, which can be operationalized as countermeasures
+    against US defense and high-tech sectors. In response, Washington bypasses traditional multilateral mechanisms to unilaterally assetize
+    Greenlandic rare earth and critical mineral deposits. However, this macrosecuritization collides with local ecopolitics in crucial ways. We reveal
+    that Greenlandic civil society increasingly operationalizes environmental legislation as a mechanism of “reverse weaponization,” leveraging
+    Western supply-chain anxieties to advance indigenous self-determination. Ultimately, the systemic de-risking strategies of great powers are
+    fundamentally constrained by local demands for distributive justice, demonstrating that marginalized resource frontiers wield substantial agential
+    power in the contemporary technological Cold War.
+
+### R00021 | 2026 | article | Lang: en
+TI: WEAPONIZED INTERDEPENDENCE AND SUPPLY CHAIN RECONFIGURATION: HOW GEOECONOMIC FRAGMENTATION RESHAPES TRADE DIVERSIFICATION STRATEGIES OF LANDLOCKED
+    AND TRANSIT ECONOMIES
+AB: This article examines how geoeconomic fragmentation and weaponized interdependence are reshaping trade diversification strategies in landlocked
+    and transit economies. The study draws on the theoretical framework of weaponized interdependence developed by Farrell and Newman and combines it
+    with contemporary research on geoeconomic fragmentation, supply-chain resilience, trade corridors, and the structural disadvantages of landlocked
+    developing countries. The analysis argues that globalization has not eliminated geopolitical power; rather, dense cross-border networks have
+    created asymmetric dependencies that can be exploited through financial sanctions, export controls, transport restrictions, technology
+    chokepoints, and access to critical infrastructure. These pressures are particularly significant for landlocked economies because their access to
+    global markets depends on neighboring transit states, external ports, railway systems, customs regimes, and cross-border logistics networks. Using
+    qualitative comparative analysis of IMF, World Bank, Asian Development Bank, UNCTAD, and official Central Asian policy documents, the article
+    identifies a strategic shift from cost-minimizing globalization toward resilience-oriented diversification. The findings show that successful
+    diversification increasingly requires not only more trading partners but also multiple transport corridors, diversified payment channels, greater
+    regional integration, digitalized transit procedures, domestic logistics capacity, and higher-value participation in supply chains. Uzbekistan
+    illustrates this transition through the development of alternative East–West and North–South routes, the China–Kyrgyzstan–Uzbekistan railway, the
+    Middle Corridor, and connections toward South Asia and Middle Eastern ports. The article concludes that geoeconomic fragmentation creates both
+    vulnerability and strategic opportunity for landlocked and transit economies. Their long-term resilience depends on transforming geographic
+    dependence into network optionality rather than merely replacing one dominant dependency with another. Keywords: weaponized interdependence,
+    geoeconomic fragmentation, supply chains, landlocked economies, transit economies, trade diversification
+
+### R00022 | 2026 | article | Lang: en
+TI: Beyond weaponized interdependence: the corporate chokehold in frontier semiconductor governance
+AB: Why can states restrict adversaries’ access to frontier semiconductors yet not control the speed and continuity of production on which their own
+    strategic capabilities depend? The article goes beyond Weaponized Interdependence while developing Corporate Infrastructural Governance through
+    the concept of the corporate chokehold. State-leveraged chokepoints govern access to frontier technology; a corporate chokehold, the term I
+    introduce, governs frontier production. These represent parallel yet distinct governance logics. I theorize the corporate chokehold as an
+    operational form of private authority manifested through a double-key configuration. ASML, a Dutch company, controls the lithography tools and
+    service regime needed to keep leading-edge fabs operating, while TSMC, a Taiwanese company, controls design qualification, advanced packaging, and
+    capacity schedules. The empirical focus is leading-edge semiconductors and advanced packaging. A three-part diagnostic that I develop –
+    infrastructural embedment, authority relocation, and temporal lock-in – is evaluated through theory-testing process tracing based on documentary
+    evidence. The analysis shows that US-orchestrated restrictions toward China and corporate constraints on US and allied production operate in
+    parallel: States alter access conditions, while firms govern whether qualified output reaches scale on schedule. Alternative explanations –
+    onshoring, OSAT redundancy, and market competition – expand capacity without yet changing control over servicing, qualification, and production
+    schedules.
+
+### R00023 | 2026 | preprint | Lang: en
+TI: Chokepoint Analysis of the Global Semiconductor Supply Chain and Its Geopolitical Implications for Technology Security
+AB: The semiconductor industry is the backbone of the digital economy and the critical infrastructure behind artificial intelligence (AI), cloud
+    computing, electric vehicles and defense systems. After the 2020-2022 chip shortage, evidence suggests that the supply chain continues to face
+    structural bottlenecks rather than temporary disruptions. This study identifies and examines strategic chokepoints in the global semiconductor
+    supply chain through Global Value Chain (GVC) theory, the Resource-Based View (RBV), bullwhipeffect theory and the weaponized-interdependence
+    perspective. A qualitative multiple-case design is applied to TSMC, ASML and NVIDIA, triangulated with secondary data from the Semiconductor
+    Industry Association (SIA), TrendForce, McKinsey, BCG, CSIS/CNAS and corporate disclosures updated to October 2026. Concentration is quantified
+    with the Herfindahl-Hirschman Index (HHI), and demand amplification is illustrated with a stylised bullwhip model. Four findings emerge: (1)
+    technological monopolisation and capital intensity (EUV lithography HHI = 10,000; foundry HHI ≈ 5,300-5,400, with TSMC holding 72.5% of top-10
+    foundry revenue in Q2 2026); (2) geopolitical fragmentation, in which export controls, subsidies and critical-mineral restrictions turn
+    interdependence into leverage; (3) AI-driven demand volatility, with NVIDIA quarterly revenue more than doubling year on year and hyperscaler
+    capital expenditure approaching USD 700 billion in 2026, which amplifies order variance upstream; and (4) the migration of the binding constraint
+    from wafer fabrication towards advanced packaging (CoWoS), high-bandwidth memory (HBM) and ABF substrates. The study concludes that semiconductor
+    supply chains are shaped by technological and geopolitical power structures more than by purely economic efficiency, and derives implications for
+    latecomer economies such as Vietnam. [abstract from Crossref]
+
+### R00024 | 2023 | article | Lang: en
+TI: Cross-Network Weaponization in the Semiconductor Supply Chain
+AB: How do states’ positions across multiple and interconnected economic networks affect their power? The Weaponized Interdependence (WI) scholarship
+    emphasizes that states centrally located in global economic networks have access to new sources of coercion. In this paper, we look at how their
+    positions across multiple networks interact with each other to create new opportunities and vulnerabilities. We use network analysis to map the
+    semiconductor supply chain and show that it can be viewed as four interrelated networks: (1) design, (2) raw material, (3) manufacturing
+    equipment, and (4) assembled chips. We then highlight how states’ centrality varies across these networks and how it shapes their respective
+    opportunities for coercion. Looking specifically at the United States, we emphasize how its centrality in the design network enables it to
+    weaponize chokepoints in the trade network of assembled chips. In so doing the paper makes three contributions. First, it highlights how
+    interactions among multiple economic networks provide new opportunities for states to weaponize interdependence. Second, it contributes to recent
+    attempts using network analysis to analyze structural power on the global stage. Last, it demonstrates how network methodology can help detect
+    potential (ab)uses of WI and how the potential for weaponization evolves over time.
+
+### R00025 | 2024 | article | Lang: en
+TI: The geopolitics of supply chains: EU efforts to ensure security of supply
+AB: Recently, the EU launched a number of initiatives to prevent the weaponising of supply chains and build resilience against interruptions. This
+    article explores attempts to ensure security of supply in three sectors: semiconductors, pharmaceuticals and critical raw materials. The analysis
+    contrasts the measures taken in each sector in order to highlight commonalities and explain differences in approach and impact. This comparison of
+    the EU's three principal policies for mitigating supply chain disruption shows the EU has equipped itself with more policy tools in the area of
+    critical raw materials. The argument put forward to explain this prioritisation is that the weaponisation of critical raw materials has already
+    taken place and risks stoking a political backlash against the EU green deal. Consequently, the evidence shows how the EU's geoeconomic hedging
+    marks a move away from an overriding commitment to free markets as part of the postwar liberal international order. Rather, the EU is
+    experimenting with market‐directing mechanisms involving state aid, stockpiling and regulatory interventions in the name of security of supply.
+    This change illustrates not just the fraying of the liberal international trade order but also the part that the EU is playing in this
+    transformation.
+
+### R00026 | 2024 | article | Lang: en
+TI: Semiconductor supply chain resilience and disruption: insights, mitigation, and future directions
+AB: In recent years, the semiconductor supply chain has experienced dramatic changes, due to geopolitical tensions and public health events, which
+    have provided insights into supply chain disruptions and the shortage economy. This review synthesises current research on semiconductor supply
+    chain disruptions to offer a comprehensive analysis of the vulnerabilities of the semiconductor supply chain and resilience strategies. We begin
+    with an overview of the key characteristics and complexities of the semiconductor supply chain. Focusing on geopolitical security issues and
+    public health events, we provide a comprehensive overview of the challenges faced and mitigation strategies adopted. Moreover, we identify
+    important gaps in the literature and propose future research directions, emphasising the need for innovative supply chain management practices and
+    decentralised networks for necessary redundancy. Our analysis contributes to the ongoing discussion on how the robustness and adaptability of the
+    semiconductor supply chain, to ensure its sustainability in the face of a rapidly changing global landscape.
+
+### R00027 | 2024 | article | Lang: en
+TI: Huawei Is Quietly Dominating China’s Semiconductor Supply Chain
+AB: Huawei is emerging as the leader of China’s national team in semiconductors, dominating chip manufacturing and seeking to integrate the country’s
+    entire supply chain. Its ambitions stem from both its placement on the U.S. Entity List and strong government support at the national and local
+    level. Internationally, Huawei is coy about these ambitions, hiding its supply chain involvement and often operating under a different company’s
+    name. Meanwhile, Huawei’s experience is also encouraging other Chinese technology companies to support China’s quest for chip self-sufficiency,
+    developing new hardware and software for that purpose. The clandestine nature of Huawei’s involvement—it is not known who serves what role in
+    semiconductor production—makes it more difficult for Western companies and governments to assess China’s progress in technology, vet potential
+    partners and customers, and conduct risk assessments.
+
+### R00028 | 2025 | book-chapter | Lang: en
+TI: Chips on the Deck: US-China Rivalry and Reorganizing the Supply Chains of Semiconductors
+AB: The semiconductor sector is critical for ensuring tech superiority, which will in turn shape the contest for global hegemony and order. Therefore,
+    it is no wonder why the US and China are locked in a contest for chip dominance, for it is the most critical aspect of tech superiority. The US is
+    determined to maintain its tech superiority over China through export controls and the reorganization of the current supply chains of chip
+    production, to curtail China’s tech rise. The US under the Biden administration is utilizing its control over the front end of the supply chains
+    such as softwares, IPs, and design as well as its network of allies and partners, to reduce China’s role in global chip production. In response,
+    China seeks to counter this US pressure by promoting indigenous technologies and self-sufficiency in the chip sector. This chapter analyzes the
+    US-China contest for chip dominance and argues that the contest for chip dominance takes on similar dynamics as an arms race. In this contest
+    China is unlikely to prevail due to the lack of capable partners and its weak standing in the equipment, softwares and IPs segments of chip
+    production.
+
+### R00029 | 2026 | book-chapter | Lang: en
+TI: Restructuring of Supply Chains Amid De-Globalization: A Case Study of the Semiconductor Industry
+AB: Against the backdrop of de-globalization, the global semiconductor supply chain is undergoing profound restructuring. This paper establishes a
+    “geography-technology” dual-dimensional analytical framework, and systematically examines the driving mechanisms, practical dilemmas, and China’s
+    breakthrough paths of this round of restructuring by integrating theoretical analysis with multi-case comparisons. The findings are as follows:
+    First, trade protectionism, the excessive expansion of security concerns, and crisis shocks are driving the supply chain logic to shift from
+    “efficiency first” to “security first.” The regionalized layout characterized by localization, nearshoring, and friendshoring has led to the
+    “fragmentation” of the global market. Second, although the aggressive industrial policies of major economies such as the United States, the
+    European Union, Japan, and South Korea aim to promote supply chain reshoring and alliance-building, they have intensified technological blockades
+    and resource misallocation—while enhancing regional security, they have significantly increased costs across the industry. Finally, although China
+    has established a policy framework for breakthroughs across the entire industrial chain, it still faces severe chokepoint constraints in advanced
+    process equipment, core materials, and high-end talents, making the path to self-reliant and secure development extremely challenging. This study
+    not only reveals the complex interaction between geopolitics and economic laws in this round of supply chain restructuring but also provides
+    decision-making references for China to formulate precise industrial breakthrough strategies under the new global competitive pattern.
+
+### R00030 | 2026 | article | Lang: en
+TI: Geoeconomics of Chip War: TSMC’S Influence in Tech Titans Rivalry
+AB: This research analyzes the geoeconomic aspects of the global semiconductor industry, concentrating on China's strategic goal of semiconductor
+    self-sufficiency and Taiwan's reliance on Taiwan Semiconductor Manufacturing Company (TSMC). The research used a qualitative cross-case analysis
+    of secondary data, such as policy papers, government reports, and industry analyses, to compare China's state-driven semiconductor development
+    strategy with Taiwan's economic leverage through TSMC. By highlighting how semiconductors function as strategic economic assets that influence
+    global power dynamics, this study fills a gap in the literature that frequently views semiconductor rivalry as merely a technological or security
+    concern. The results exhibit that Taiwan's ability to produce the most advanced chips strengthens its relationship with the US but also makes it
+    more vulnerable to global risks. China's investments, like the "Big Fund", have sped up the growth of local semiconductors; however, they are
+    still limited by export controls led by the U.S. This highlights the important relationship between economic infrastructure and geopolitical
+    impact in the growing tech rivalry and gives policymakers, business strategists, and scholars useful information.
+
+### R00031 | 2025 | article | Lang: en
+TI: Impact of Geopolitical Risks on Global Supply Chain Strategies: Evidence from the Semiconductor Industry
+AB: This study argues that geopolitical risk, not cost efficiency, now decisively structures semiconductor supply chains. Using a systematic
+    literature review (SLR) of 2020-2025 sources and reflexive thematic analysis, it synthesizes four findings. First, sanctions, export controls and
+    critical-mineral dependencies have converted long-known chokepoints (advanced lithography, leading-edge foundries, and specialist materials) into
+    systemic vulnerabilities. Second, firms are not simply “decoupling” but adopting a triad of adaptations: asset re-location (reshoring and
+    nearshoring and dual footprints), supply-base diversification with pre-approved alternates across tiers, and digital risk instrumentation
+    (predictive analytics, control-tower visibility, scenario stress-testing). These moves raise resilience but impose material trade-offs in capital
+    intensity, operating cost and talent constraints. Third, sovereignty-driven policies (e.g., subsidy regimes and export controls) are only
+    partially effective: they crowd in investment yet risk regulatory fragmentation, retaliation, and distorted competition that can reallocate rather
+    than reduce systemic exposure. Finally, the review rejects single-theory explanations. Global Value Chain mapping clarifies interdependence;
+    Resource-Dependency analysis explains power asymmetries; resilience frameworks capture operational levers, none suffice alone. The conclusion is
+    prescriptive and arguing that shift from reactive crisis management to anticipatory, data-driven resilience that hardens critical nodes, expands
+    dual sourcing beyond tier-1 visibility, and aligns industrial policy with interoperable standards to avoid a subsidy-arms race that undermines the
+    very robustness it seeks to build.
+
+### R00032 | 2026 | article | Lang: en
+TI: The EU Chips Act and the Promise of European Semiconductor Sovereignty
+AB: This commentary examines the gap between the political promises attached to the European Chips Act and what the resulting investments can
+    realistically deliver. Since 2022, the Act has subsidized 18 semiconductor investments worth €36 billion, justified repeatedly in terms of supply
+    security, resilience, technological sovereignty, and autonomy. Yet most support has gone to front-end manufacturing, while Europe remains highly
+    dependent on non-European capabilities in back-end production, equipment, materials, and design. Drawing on the structure of semiconductor global
+    production networks, the article argues that additional production capacity in Europe can strengthen industrial capabilities and Europe’s position
+    in the global industry but cannot by itself create secure or autonomous European semiconductor supply chains. This does not imply that
+    semiconductor subsidies are necessarily misguided; rather, they should be assessed against more realistic objectives. Recent policy debate has
+    begun to place greater emphasis on “strategic indispensability,” but the Chips Act 2.0 proposal largely adds this concept to the existing
+    vocabulary of sovereignty, resilience, dependency reduction, and security of supply instead of replacing it.
+
+### R00033 | 2022 | article | Lang: en
+TI: Mister Chips goes to Brussels: On the Pros and Cons of a Semiconductor Policy in the EU
+AB: Is making semiconductors in Europe a good idea? With the introduction of the European Chips Act in early 2022, this is no longer an academic
+    question. In this article we evaluate these plans in light of a wider—but remarkably one‐sided—debate on industrial policy in advanced capitalist
+    economies. Instead of focusing on policymakers, as most students of industrial policy have done, we draw attention to two first‐order conditions
+    that determine the chances of policy success: the existence of (proto‐)competitive incumbents, and the alignment of the policy objectives with the
+    prevailing institutional framework. We rely on that framework to evaluate the successes and failures in European aerospace, German biotech, and
+    French computers, before using these insights to evaluate the European Chips Act. Investing in manufacturing of mature chips is, in that light,
+    not a good idea. We suggest, instead, that the EU should concentrate on market segments that leverage its high‐skill workplaces and world‐class
+    research system, and in which Europe has either already developed a comparative advantage or will not find itself at an initial disadvantage.
+
+### R00034 | 2026 | article | Lang: en
+TI: Europe's Semiconductor Strategy: The European Chips Act, Strategic Autonomy and Supply-Chain Resilience
+AB: This working paper examines the European Chips Act (Regulation (EU) 2023/1781) as the European Union’s policy response to semiconductor
+    supply-chain vulnerability and strategic dependence. It analyses Europe’s semiconductor dependence, the emergence of semiconductors as a strategic
+    EU policy priority, and the structure and purpose of the three pillars of the European Chips Act. Particular attention is given to the Chips for
+    Europe Initiative, semiconductor manufacturing capacity, security of supply, crisis coordination and implementation monitoring. The paper also
+    applies a Theory of Change to examine how public investment, research infrastructure, advanced design capabilities, pilot lines, competence
+    centres and financing support are expected to strengthen European semiconductor innovation, manufacturing capability and economic resilience. The
+    paper contributes to policy discussions on European technology policy, industrial competitiveness, strategic autonomy, semiconductor supply-chain
+    resilience and the role of public policy in strengthening critical technology ecosystems
+
+### R00035 | 2025 | preprint | Lang: en
+TI: Industrial Policy Through the CHIPS and Science Act: A Preliminary Report
+AB: This PIIE Briefing assesses the effectiveness of the US government’s program of federal subsidies to foster domestic production of advanced
+    semiconductors. It focuses on the results so far of Division A of the 2022 CHIPS and Science Act, with a subsidy budget (including collateral
+    investment tax credits) approaching $200 billion. The authors evaluate the program across several goals: expanding US production, enhancing
+    economic and national security, reducing US reliance on imported chips, producing 20 percent of global leading-edge chips by 2030, and creating
+    jobs. They also explore questions not specifically identified as CHIPS Act goals: Is semiconductor technology accelerated by subsidies? Is capital
+    expenditure accelerated? Will future US subsidies be needed to achieve the 20 percent goal? And would tariff protection be a better policy than
+    subsidies? The semiconductor industry has been generously subsidized since its inception, not only by the United States but also by major
+    competitors (Japan, South Korea, Taiwan, China, and Europe). The authors conclude that the CHIPS Act burst of US subsidies will sharply increase
+    production of advanced chips on US territory. This will enhance national security to the extent that it boosts the domestic supply of chips,
+    reducing the risk of future shortages. But more US production might not provide the best security for the money, and it may reduce but not
+    eliminate US reliance on imported semiconductors. [abstract from Crossref]
+
+### R00036 | 2023 | article | Lang: en
+TI: The rise of techno-geopolitical uncertainty: Implications of the United States CHIPS and Science Act
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00037 | 2026 | article | Lang: ja
+TI: The Rise of the Direct Industrial Policy in US : The Case of the Semiconductor and Science Act of 2022 (2022 CHIPS) (1)
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00038 | 2025 | preprint | Lang: en
+TI: EU Chips Act as a Challenge for the EU, its Member States and Private Stakeholders
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00039 | 2025 | preprint | Lang: en
+TI: Towards a European Quantum Act
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00040 | 2024 | article | Lang: en
+TI: Revitalizing US Semiconductor Manufacturing: A Review of the CHIPS Act and its Implications for National Security and Economic Competitiveness
+AB: Mini ReviewThe semiconductor industry has become indispensable to contemporary technology, powering everything from consumer devices to critical
+    infrastructure and advanced military systems.Despite its early dominance, the United States has seen its global share in semiconductor
+    manufacturing decline drastically from 37% in 1990 to around 12% by 2020.This shift has raised concerns over US economic competitiveness, supply
+    chain resilience, and national security, given the concentration of semiconductor production in East Asia, particularly in Taiwan, South Korea,
+    and China.Recognizing these vulnerabilities, the US Congress passed the CHIPS Act as part of the National Defense Authorization Act in 2021, later
+    expanding and funding it through the CHIPS and Science Act of 2022.This report provides an overview of the CHIPS Act, its key provisions, and its
+    anticipated impact on the US semiconductor industry [1]. Key provisions of the CHIPS actThe CHIPS Act is structured around four primary
+    objectives: incentivizing domestic manufacturing, supporting research and development (R&D), bolstering supply chain security, and fostering
+    international collaboration.
+
+### R00041 | 2026 | article | Lang: en
+TI: EUROPEAN CHIPS ACT 2.0: STRATEGIC AUTONOMY AND TECHNOLOGICAL LEADERSHIP OF THE EU IN THE GLOBAL SEMICONDUCTOR ECOSYSTEM
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00042 | 2023 | article | Lang: en
+TI: The Extraterritorial Reach of US Export Control Law: The Foreign Direct Product Rules
+AB: In recent years, the United States (US) has dramatically expanded a set of extraterritorial rules, known as the ‘foreign direct product rules’.
+    The rules subject certain items to the jurisdiction of the Export Administration Regulations that are produced outside the US with the use of
+    specific types of US technology, software, or equipment, but contain no US-origin content and are traded between parties outside the US without
+    ever touching US territory. As such extraterritorial rules may breach other States’ sovereign rights, they are only permissible under
+    international law when there is a genuine nexus between the regulating State and the object of regulation. This article argues that, in principle,
+    the foreign direct product rules do not breach international law as US national security concerns, in principle, can justify the rules under the
+    protective principle. The US should, however, better substantiate its decisions to exert its extraterritorial legislative powers to increase
+    acceptance of the rules among affected states.
+
+### R00043 | 2025 | article | Lang: en
+TI: Globalization, Primacy, and the US–China Tech War in “Emerging and Foundational Technologies”
+AB: In 2018, the US Congress passed the Export Control Reform Act and the Foreign Investment Risk Review Modernization Act, both of which were
+    designed to bring about a targeted decoupling with China in what Congress called “emerging and foundational technologies.” This legislation is a
+    critical, but thus far overlooked, strand of Washington’s “tech war.” It seeks to go beyond individual companies, such as Huawei, to “decouple” in
+    two large new categories of technology—emerging and foundational. This article examines why Congress has tried to pursue this ambitious form of
+    tech decoupling and offers an empirical examination of its impact so far. The Department of Commerce has struggled to define these two new
+    categories of technology and has been unable to implement the legislation in the manner originally envisaged by Congress. Despite this, and
+    despite intense lobbying against these controls by affected industries, both Congress and the Executive appear to be expanding the tech war
+    further to pursue “as large of a lead as possible” over China. We argue that the tech war is an example of a deglobalizing impulse that is likely
+    to persist in US foreign policy regardless of whether it is successful.
+
+### R00044 | 2024 | article | Lang: en
+TI: The Evolution and Trend of US Export Control Laws and China’s Response
+AB: The U.S. export control legal system has gone through three periods. The introduction of the Export Control Reform Act of 2018 marks a new period
+    for U.S. export control. Based on the changes in the controlled items and control lists of the U.S. Export Administration Regulations in recent
+    years, this article analyzes the new trend of the current U.S. unilateral export control on China, which is based on lists, restricts high-tech
+    industries, and emphasizes country and military use. At the same time, a brief analysis is made of the multilateral control trends in China,
+    including the coordination of multilateral export control mechanisms, the blockade of high-tech fields, the construction of a global supply chain
+    system, the strengthening of foreign investment security reviews, and the generalization of human rights and labor issues. China should improve
+    relevant blocking legislation, deepen the construction of international industrial chains, strengthen independent research and development, and
+    promote corporate compliance from both the government and corporate levels, and actively respond to the new trend of U.S. export control on China.
+
+### R00045 | 2023 | article | Lang: en
+TI: The Impact of the Extraterritorial Application of American Law on China and the Response to it
+AB: The extraterritorial application of American law has a long history of development, which has developed from the original firm territorialism to
+    the " effect principle". Today, under the banner of the "America First" principle, the U.S. continues to expand the range of the extraterritorial
+    application of its laws by expanding the "connection point", to achieve its political objectives, putting on a“legitimacy” cloak. After continuous
+    development, it has been characterized by legal hegemony, extensive connection points, systematic operation, the politicization of applicable
+    objects, and low predictability. The improper extraterritorial application of American law has caused many adverse effects on China, and China has
+    actively responded to them through national legislation, regional cooperation, and enterprise compliance and legal remedy. However, these measures
+    are still insufficient to eliminate all the adverse effects and to safeguard the legitimate rights and interests of our country. Therefore, China
+    should also further improve it by formulating and revising relevant laws and regulations, improving working mechanisms, setting up compensation
+    mechanisms and strengthening foreign-related rule of law talents, making full use of international and domestic laws to effectively curb the
+    improper extraterritorial application of American law, and protect China's overseas interests.
+
+### R00046 | 2023 | article | Lang: en
+TI: Emerging Technology and Economic Security of the United States: The US Export Control Policy Toward China
+AB: Emerging technology has gained prominence in U.S. export controls, particularly following the 2019 National Defense Authorization Act, which
+    includes the Export Control Reform Act (ECRA) and the Foreign Investment Risk Review Modernization Act (FIRRMA). Influenced by China's draft
+    Export Control Law, these measures underscore a technological rivalry between the U.S. and China dating back to the 1970s. This paper reviews the
+    historical and current U.S. export control systems and U.S.-China relations. The U.S. approach balances national security with economic interests,
+    evolving from Cold War-era policies to recent unilateral measures on emerging technologies. The re-legislation of ECRA in 2018 marks a strategic
+    shift, highlighting China as a key competitor. This legislation aims to enhance control over advanced technologies, reflecting the U.S.'s
+    commitment to maintaining technological leadership and national security amidst global challenges. DOI:https://doi.org/10.52783/crlsj.384
+
+### R00047 | 2024 | book-chapter | Lang: en
+TI: The Spatial Expansion of China’s Digital Sovereignty: Extraterritoriality and Geopolitics
+AB: While China’s approach of re-territorializing the cyberspace is well known, this chapter argues that there is an emerging tendency of China
+    expanding its regulatory power beyond territorial borders, which indicates a more spatially expansive notion of China’s digital sovereignty. This
+    chapter examines this shift from territoriality to extraterritoriality in the conception and practice of China’s digital sovereignty by focusing
+    on three recent regulatory initiatives, that is, the Personal Information Protection Law, the Data Security Law, and the order by the Ministry of
+    Commerce on blocking unjustified extraterritorial application of foreign legislation and measures. From these initiatives, the chapter identifies
+    two main approaches of broadening the spatial dimension of China’s digital sovereignty and argues that they reflect how the notion of digital
+    sovereignty is developed to incorporate China’s changing geostrategic interests. This adaptation of China’s digital sovereignty can be compared to
+    practices of the EU and the US to observe both contrasting trends and important regulatory emulations. The trend toward extraterritoriality, while
+    conditioned by multiple internal and external factors, is likely to face important conceptual and practical challenges.
+
+### R00048 | 2023 | book-chapter | Lang: en
+TI: China’s Use of Export Restrictions and WTO Law: Heading toward “Weaponization” of Exports?
+AB: The US-China trade war and looming ‘technological de-coupling’ instigated major revisions of Chinese laws and regulations. These recent amendments
+    represent a major shift in the role assigned to export restrictions. In particular, China is more willing than before to use export restrictions
+    as a geopolitical tool. To test the veracity of this assertion, this chapter analyses China’s use of export restrictions in the period from 2001
+    to 2021. It suggests that three distinct phases can be discerned: (i) the elimination of export restrictions before and after joining the WTO;
+    (ii) the selective use of export restrictions for domestic policy reasons; and (iii) a shift toward strategic use of export restrictions as an
+    instrument of geopolitical competition. Several implications flow from this new development: it endangers existing supply chains, may bifurcate
+    the global economy by sapping its growth potential and contributes to the erosion of the multilateral trading system.
+
+### R00049 | 2026 | article | Lang: en
+TI: Understanding China's Export Controls
+AB: of the China Knowledge Network (CKN) initiative and represents the first comprehensive analysis of China's evolving export control regime and its
+    growing influence on global technological governance.The project was led by
+
+### R00050 | 2020 | article | Lang: en
+TI: Extraterritorial Damages in Patent Law
+AB: In 2018, the Supreme Court in WesternGeco LLC v. ION Geophysical Corp. held that the owner of a U.S. patent could recover its lost profit on sales
+    it would have made outside the United States, but for the defendant's violation of 35 U.S.C. § 271()(2) a rarely used provision of the Patent Act
+    that prohibits, subject to certain conditions, the export of patented components for combination abroad. The Court left open the question of
+    whether owners also can recover extraterritorial damages resulting from the (much more common) setting in which the defendant is accused of an
+    initial act of making, using, or selling the invention within the United States, in violation of section 271(a). Consideration of this question
+    exposes an ostensible tension between two long-established principles of U.S. patent law: first, that owners are, in general, entitled to full
+    compensation for their losses; and second, that patent rights are territorial that is, unenforceable against conduct occurring outside a nation's
+    borders. This Article argues that allowing patent owners to recover damages for extraterritorial losses stemming from violations of section 271(a)
+    does not, in fact, undermine the territoriality principle, as long as courts are consistent in their application of three limiting principles. The
+    first is that the domestic infringement must be the cause-in-fact (or "but-for" cause) of the defendant's subsequent foreign sales. While this
+    requirement might seem obvious, in the present context it means that, if the defendant could have avoided infringing the U.S. patent by
+    outsourcing production, then, as a matter of economic logic, the domestic infringement is not a cause-in-fact of the extraterritorial sales, and
+    at most the patent owner is entitled to a royalty reflecting the lower cost, if any, of domestic manufacture. Second, even if the domestic
+    infringement is the cause-in-fact offoreign sales, the patent owner cannot recover damages unless those sales also are proximately caused by the
+    domestic infringement. Contrary to the views of some commentators, however, there is nothing inherently unforeseeable, indirect, remote, or
+    speculative about foreign sales tied to domestic infringement, and there is no sound public policy reason for categorically excluding them from
+    consideration. The third principle is that courts should not compensate patent owners twice for the same loss. Fortunately, courts in the United
+    States and elsewhere have considerable experience applying, under a range of circumstances, the "single recovery" rule (otherwise known as the
+    rule against double recovery). Taken together, application of these principles should enable courts to avoid the parade of horribles that some
+    commentators fear will result from any slackening of the territoriality principle.
+
+=== END OF BATCH b001 (50 records) ===

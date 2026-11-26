@@ -1,0 +1,7127 @@
+[
+ {
+  "id": "https://openalex.org/W7220740166",
+  "doi": "https://doi.org/10.48550/arxiv.2610.04798",
+  "title": "Forecasting Cybersecurity Incidents Using Geopolitical Data and Large Language Models",
+  "display_name": "Forecasting Cybersecurity Incidents Using Geopolitical Data and Large Language Models",
+  "publication_year": 2026,
+  "publication_date": "2026-10-03",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5157665387",
+     "display_name": "Mark Fesenko",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I16391192",
+      "display_name": "Tel Aviv University",
+      "ror": "https://ror.org/04mhzgx49",
+      "country_code": "IL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I16391192"
+      ]
+     }
+    ],
+    "countries": [
+     "IL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fesenko, Mark",
+    "raw_affiliation_strings": [
+     "Tel Aviv University Israel"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tel Aviv University Israel",
+      "institution_ids": [
+       "https://openalex.org/I16391192"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5146930602",
+     "display_name": "Abdullah Garra",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I24603500",
+      "display_name": "University of Massachusetts Amherst",
+      "ror": "https://ror.org/0072zz521",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I24603500"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Garra, Abdullah",
+    "raw_affiliation_strings": [
+     "University of Massachusetts Amherst USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Massachusetts Amherst USA",
+      "institution_ids": [
+       "https://openalex.org/I24603500"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5062889825",
+     "display_name": "Yaniv Harel",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9067-3708",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9067-3708"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I16391192",
+      "display_name": "Tel Aviv University",
+      "ror": "https://ror.org/04mhzgx49",
+      "country_code": "IL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I16391192"
+      ]
+     }
+    ],
+    "countries": [
+     "IL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Harel, Yaniv",
+    "raw_affiliation_strings": [
+     "Tel Aviv University Israel"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tel Aviv University Israel",
+      "institution_ids": [
+       "https://openalex.org/I16391192"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5101501539",
+     "display_name": "Mahmood Sharif",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7661-2220",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7661-2220"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I16391192",
+      "display_name": "Tel Aviv University",
+      "ror": "https://ror.org/04mhzgx49",
+      "country_code": "IL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I16391192"
+      ]
+     }
+    ],
+    "countries": [
+     "IL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sharif, Mahmood",
+    "raw_affiliation_strings": [
+     "Tel Aviv University Israel"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tel Aviv University Israel",
+      "institution_ids": [
+       "https://openalex.org/I16391192"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2610.04798",
+   "doi": "https://doi.org/10.48550/arxiv.2610.04798",
+   "is_oa": true,
+   "landing_page_url": "https://arxiv.org/abs/2610.04798",
+   "pdf_url": "https://arxiv.org/pdf/2610.04798",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "Predicting": [
+    0
+   ],
+   "security": [
+    1,
+    71
+   ],
+   "incidents": [
+    2,
+    107,
+    117
+   ],
+   "is": [
+    3,
+    161
+   ],
+   "a": [
+    4,
+    101,
+    115
+   ],
+   "profound": [
+    5
+   ],
+   "task": [
+    6
+   ],
+   "critical": [
+    7
+   ],
+   "for": [
+    8,
+    172
+   ],
+   "informing": [
+    9
+   ],
+   "proactive": [
+    10
+   ],
+   "defensive": [
+    11
+   ],
+   "measures": [
+    12
+   ],
+   "and": [
+    13,
+    80,
+    135,
+    164
+   ],
+   "cyber-insurance": [
+    14
+   ],
+   "policies.": [
+    15
+   ],
+   "Prior": [
+    16
+   ],
+   "work": [
+    17,
+    57
+   ],
+   "tackling": [
+    18
+   ],
+   "this": [
+    19,
+    54
+   ],
+   "problem": [
+    20
+   ],
+   "mainly": [
+    21
+   ],
+   "utilized": [
+    22
+   ],
+   "structured,": [
+    23
+   ],
+   "manually": [
+    24
+   ],
+   "defined": [
+    25
+   ],
+   "features": [
+    26,
+    42,
+    145
+   ],
+   "based": [
+    27,
+    108,
+    142
+   ],
+   "on": [
+    28,
+    77,
+    109,
+    143,
+    157
+   ],
+   "network": [
+    29,
+    136,
+    144
+   ],
+   "measurements": [
+    30,
+    137
+   ],
+   "(e.g.,": [
+    31
+   ],
+   "protocol": [
+    32
+   ],
+   "misconfigurations).": [
+    33
+   ],
+   "Still,": [
+    34
+   ],
+   "despite": [
+    35
+   ],
+   "leading": [
+    36
+   ],
+   "to": [
+    37,
+    45,
+    49,
+    86,
+    90,
+    100,
+    104
+   ],
+   "promising": [
+    38
+   ],
+   "performance,": [
+    39
+   ],
+   "the": [
+    40,
+    139,
+    165
+   ],
+   "network-based": [
+    41
+   ],
+   "may": [
+    43,
+    65
+   ],
+   "fail": [
+    44
+   ],
+   "capture": [
+    46,
+    67
+   ],
+   "aspects": [
+    47
+   ],
+   "related": [
+    48
+   ],
+   "adversaries'": [
+    50
+   ],
+   "motives.": [
+    51
+   ],
+   "To": [
+    52
+   ],
+   "fill": [
+    53
+   ],
+   "gap,": [
+    55
+   ],
+   "our": [
+    56,
+    74
+   ],
+   "leverages": [
+    58
+   ],
+   "geopolitical": [
+    59,
+    128,
+    133,
+    159
+   ],
+   "data": [
+    60,
+    129,
+    134,
+    160,
+    166
+   ],
+   "mined": [
+    61
+   ],
+   "from": [
+    62
+   ],
+   "public": [
+    63
+   ],
+   "sources--which": [
+    64
+   ],
+   "help": [
+    66
+   ],
+   "attacker": [
+    68
+   ],
+   "motives--to": [
+    69
+   ],
+   "forecast": [
+    70,
+    105
+   ],
+   "incidents.": [
+    72
+   ],
+   "Specifically,": [
+    73
+   ],
+   "approach": [
+    75
+   ],
+   "relies": [
+    76
+   ],
+   "news": [
+    78
+   ],
+   "articles": [
+    79
+   ],
+   "transcribed": [
+    81
+   ],
+   "podcasts": [
+    82
+   ],
+   "that": [
+    83,
+    168
+   ],
+   "are": [
+    84,
+    97,
+    169
+   ],
+   "fed": [
+    85,
+    99
+   ],
+   "large": [
+    87,
+    116
+   ],
+   "language": [
+    88
+   ],
+   "models": [
+    89
+   ],
+   "automatically": [
+    91
+   ],
+   "produce": [
+    92
+   ],
+   "rich": [
+    93
+   ],
+   "representations.": [
+    94
+   ],
+   "The": [
+    95
+   ],
+   "representations": [
+    96
+   ],
+   "then": [
+    98
+   ],
+   "classifier": [
+    102
+   ],
+   "trained": [
+    103
+   ],
+   "future": [
+    106
+   ],
+   "historical": [
+    110
+   ],
+   "ones.": [
+    111
+   ],
+   "Our": [
+    112,
+    151
+   ],
+   "evaluation": [
+    113
+   ],
+   "with": [
+    114,
+    127
+   ],
+   "dataset": [
+    118
+   ],
+   "(>15,700": [
+    119
+   ],
+   "records)": [
+    120
+   ],
+   "demonstrates": [
+    121
+   ],
+   "substantial": [
+    122
+   ],
+   "accuracy": [
+    123
+   ],
+   "(71.4%": [
+    124
+   ],
+   "ROC": [
+    125,
+    149
+   ],
+   "AUC)": [
+    126
+   ],
+   "alone.": [
+    130
+   ],
+   "Notably,": [
+    131
+   ],
+   "combining": [
+    132
+   ],
+   "outperforms": [
+    138
+   ],
+   "state-of-the-art": [
+    140
+   ],
+   "technique": [
+    141
+   ],
+   "alone": [
+    146
+   ],
+   "(81.3%": [
+    147
+   ],
+   "vs.77.5%": [
+    148
+   ],
+   "AUC).": [
+    150
+   ],
+   "analysis": [
+    152
+   ],
+   "also": [
+    153
+   ],
+   "helps": [
+    154
+   ],
+   "shed": [
+    155
+   ],
+   "light": [
+    156
+   ],
+   "when": [
+    158
+   ],
+   "most": [
+    162,
+    170
+   ],
+   "helpful": [
+    163
+   ],
+   "sources": [
+    167
+   ],
+   "useful": [
+    171
+   ],
+   "accurate": [
+    173
+   ],
+   "forecasting.": [
+    174
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7162109889",
+  "doi": "https://doi.org/10.3390/bdcc10060166",
+  "title": "Large Language Models for Energy Market Analytics: An Exploratory Feasibility Study Across Geopolitical Monitoring, Commodity Summarisation, and Renewable Forecasting",
+  "display_name": "Large Language Models for Energy Market Analytics: An Exploratory Feasibility Study Across Geopolitical Monitoring, Commodity Summarisation, and Renewable Forecasting",
+  "publication_year": 2026,
+  "publication_date": "2026-05-22",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5120807633",
+     "display_name": "Alex Krempask\u00fd",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0006-5877-2902",
+     "observed_orcids": [
+      "https://orcid.org/0009-0006-5877-2902"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I183764125",
+      "display_name": "Technical University of Ko\u0161ice",
+      "ror": "https://ror.org/05xm08015",
+      "country_code": "SK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I183764125"
+      ]
+     }
+    ],
+    "countries": [
+     "SK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alex Krempasky",
+    "raw_affiliation_strings": [
+     "Institute of Artificial Intelligence, Faculty of Electrical Engineering and Informatics, Technical University of Kosice, 042 00 Kosice, Slovakia"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0006-5877-2902",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Artificial Intelligence, Faculty of Electrical Engineering and Informatics, Technical University of Kosice, 042 00 Kosice, Slovakia",
+      "institution_ids": [
+       "https://openalex.org/I183764125"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5021749036",
+     "display_name": "Erik Kaj\u00e1ti",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4182-6162",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4182-6162"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I183764125",
+      "display_name": "Technical University of Ko\u0161ice",
+      "ror": "https://ror.org/05xm08015",
+      "country_code": "SK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I183764125"
+      ]
+     }
+    ],
+    "countries": [
+     "SK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Erik Kajati",
+    "raw_affiliation_strings": [
+     "Institute of Artificial Intelligence, Faculty of Electrical Engineering and Informatics, Technical University of Kosice, 042 00 Kosice, Slovakia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-4182-6162",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Artificial Intelligence, Faculty of Electrical Engineering and Informatics, Technical University of Kosice, 042 00 Kosice, Slovakia",
+      "institution_ids": [
+       "https://openalex.org/I183764125"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5088770281",
+     "display_name": "Peter Papcun",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3937-286X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3937-286X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I183764125",
+      "display_name": "Technical University of Ko\u0161ice",
+      "ror": "https://ror.org/05xm08015",
+      "country_code": "SK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I183764125"
+      ]
+     }
+    ],
+    "countries": [
+     "SK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Peter Papcun",
+    "raw_affiliation_strings": [
+     "Institute of Artificial Intelligence, Faculty of Electrical Engineering and Informatics, Technical University of Kosice, 042 00 Kosice, Slovakia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-3937-286X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute of Artificial Intelligence, Faculty of Electrical Engineering and Informatics, Technical University of Kosice, 042 00 Kosice, Slovakia",
+      "institution_ids": [
+       "https://openalex.org/I183764125"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/bdcc10060166",
+   "doi": "https://doi.org/10.3390/bdcc10060166",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/bdcc10060166",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210238752",
+    "display_name": "Big Data and Cognitive Computing",
+    "issn_l": "2504-2289",
+    "issn": [
+     "2504-2289"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Big Data and Cognitive Computing",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Large": [
+    0
+   ],
+   "Language": [
+    1
+   ],
+   "Models": [
+    2
+   ],
+   "(LLMs)": [
+    3
+   ],
+   "offer": [
+    4
+   ],
+   "opportunities": [
+    5
+   ],
+   "for": [
+    6,
+    42,
+    70,
+    130,
+    185,
+    235
+   ],
+   "processing": [
+    7
+   ],
+   "heterogeneous": [
+    8
+   ],
+   "information": [
+    9
+   ],
+   "streams": [
+    10
+   ],
+   "relevant": [
+    11
+   ],
+   "to": [
+    12,
+    172
+   ],
+   "energy-market": [
+    13,
+    37
+   ],
+   "decision-making,": [
+    14
+   ],
+   "but": [
+    15,
+    209
+   ],
+   "their": [
+    16
+   ],
+   "practical": [
+    17
+   ],
+   "role": [
+    18
+   ],
+   "in": [
+    19,
+    189
+   ],
+   "forecasting-oriented": [
+    20
+   ],
+   "analytical": [
+    21
+   ],
+   "workflows": [
+    22
+   ],
+   "remains": [
+    23
+   ],
+   "uncertain.": [
+    24
+   ],
+   "This": [
+    25
+   ],
+   "paper": [
+    26
+   ],
+   "presents": [
+    27
+   ],
+   "an": [
+    28
+   ],
+   "exploratory": [
+    29,
+    75
+   ],
+   "feasibility": [
+    30
+   ],
+   "study": [
+    31,
+    80
+   ],
+   "of": [
+    32,
+    53,
+    62,
+    231
+   ],
+   "LLM": [
+    33
+   ],
+   "use": [
+    34
+   ],
+   "across": [
+    35
+   ],
+   "four": [
+    36
+   ],
+   "tasks:": [
+    38
+   ],
+   "geopolitical": [
+    39,
+    204
+   ],
+   "event": [
+    40
+   ],
+   "monitoring": [
+    41,
+    119,
+    219
+   ],
+   "Dutch": [
+    43
+   ],
+   "Title": [
+    44
+   ],
+   "Transfer": [
+    45
+   ],
+   "Facility": [
+    46
+   ],
+   "(TTF)": [
+    47
+   ],
+   "market": [
+    48,
+    107,
+    237
+   ],
+   "context": [
+    49,
+    205
+   ],
+   "using": [
+    50
+   ],
+   "Global": [
+    51
+   ],
+   "Database": [
+    52
+   ],
+   "Events,": [
+    54
+   ],
+   "Language,": [
+    55
+   ],
+   "and": [
+    56,
+    67,
+    72,
+    87,
+    114,
+    117,
+    137
+   ],
+   "Tone": [
+    57
+   ],
+   "(GDELT)-based": [
+    58
+   ],
+   "data,": [
+    59,
+    108
+   ],
+   "structured": [
+    60,
+    106,
+    138
+   ],
+   "summarisation": [
+    61,
+    143
+   ],
+   "commodity-intelligence": [
+    63
+   ],
+   "articles,": [
+    64
+   ],
+   "prompt-engineered": [
+    65
+   ],
+   "solar-power": [
+    66
+   ],
+   "grid-load": [
+    68
+   ],
+   "forecasting": [
+    69,
+    97
+   ],
+   "Austria,": [
+    71
+   ],
+   "a": [
+    73,
+    84,
+    94,
+    224
+   ],
+   "short-horizon": [
+    74,
+    207
+   ],
+   "TTF": [
+    76,
+    196
+   ],
+   "price-estimation": [
+    77
+   ],
+   "case.": [
+    78
+   ],
+   "The": [
+    79,
+    121,
+    194,
+    217
+   ],
+   "is": [
+    81,
+    221
+   ],
+   "positioned": [
+    82
+   ],
+   "as": [
+    83,
+    93,
+    223
+   ],
+   "pilot": [
+    85
+   ],
+   "investigation": [
+    86
+   ],
+   "hybrid": [
+    88
+   ],
+   "workflow": [
+    89
+   ],
+   "blueprint": [
+    90
+   ],
+   "rather": [
+    91
+   ],
+   "than": [
+    92,
+    152
+   ],
+   "statistically": [
+    95
+   ],
+   "conclusive": [
+    96
+   ],
+   "benchmark.": [
+    98
+   ],
+   "A": [
+    99
+   ],
+   "four-layer": [
+    100
+   ],
+   "reference": [
+    101
+   ],
+   "architecture": [
+    102
+   ],
+   "was": [
+    103
+   ],
+   "devised,": [
+    104
+   ],
+   "including": [
+    105
+   ],
+   "semi-structured": [
+    109
+   ],
+   "news": [
+    110
+   ],
+   "intelligence,": [
+    111
+   ],
+   "web-scraping": [
+    112
+   ],
+   "concepts,": [
+    113
+   ],
+   "implemented": [
+    115
+   ],
+   "Twitter/X": [
+    116,
+    218
+   ],
+   "GDELT": [
+    118
+   ],
+   "layers.": [
+    120
+   ],
+   "empirical": [
+    122
+   ],
+   "cases": [
+    123
+   ],
+   "indicate": [
+    124
+   ],
+   "that": [
+    125,
+    199
+   ],
+   "LLMs": [
+    126,
+    200
+   ],
+   "are": [
+    127
+   ],
+   "most": [
+    128
+   ],
+   "useful": [
+    129
+   ],
+   "text-heavy": [
+    131
+   ],
+   "reasoning,": [
+    132,
+    208
+   ],
+   "event-context": [
+    133
+   ],
+   "integration,": [
+    134
+   ],
+   "source": [
+    135
+   ],
+   "triage,": [
+    136
+   ],
+   "interpretation.": [
+    139
+   ],
+   "In": [
+    140,
+    160
+   ],
+   "the": [
+    141,
+    173,
+    190,
+    229
+   ],
+   "20-article": [
+    142
+   ],
+   "corpus,": [
+    144
+   ],
+   "Gemini": [
+    145
+   ],
+   "1.5": [
+    146
+   ],
+   "Pro": [
+    147
+   ],
+   "achieved": [
+    148
+   ],
+   "higher": [
+    149
+   ],
+   "commodity-direction": [
+    150
+   ],
+   "accuracy": [
+    151
+   ],
+   "GPT-4,": [
+    153
+   ],
+   "while": [
+    154,
+    179
+   ],
+   "GPT-4": [
+    155
+   ],
+   "showed": [
+    156
+   ],
+   "stronger": [
+    157
+   ],
+   "output-format": [
+    158
+   ],
+   "stability.": [
+    159
+   ],
+   "selected": [
+    161
+   ],
+   "solar": [
+    162
+   ],
+   "case": [
+    163
+   ],
+   "checks,": [
+    164
+   ],
+   "OpenAI": [
+    165
+   ],
+   "models": [
+    166
+   ],
+   "produced": [
+    167
+   ],
+   "plausible": [
+    168
+   ],
+   "generation": [
+    169
+   ],
+   "curves": [
+    170
+   ],
+   "close": [
+    171
+   ],
+   "Fraunhofer": [
+    174
+   ],
+   "ISE": [
+    175
+   ],
+   "Energy": [
+    176,
+    180
+   ],
+   "Charts": [
+    177,
+    181
+   ],
+   "reference,": [
+    178
+   ],
+   "remained": [
+    182
+   ],
+   "more": [
+    183
+   ],
+   "accurate": [
+    184
+   ],
+   "aggregate": [
+    186
+   ],
+   "load": [
+    187
+   ],
+   "estimation": [
+    188
+   ],
+   "available": [
+    191
+   ],
+   "benchmark": [
+    192
+   ],
+   "comparison.": [
+    193
+   ],
+   "two-day": [
+    195
+   ],
+   "experiment": [
+    197
+   ],
+   "illustrated": [
+    198
+   ],
+   "can": [
+    201
+   ],
+   "incorporate": [
+    202
+   ],
+   "qualitative": [
+    203
+   ],
+   "into": [
+    206
+   ],
+   "it": [
+    210
+   ],
+   "did": [
+    211
+   ],
+   "not": [
+    212
+   ],
+   "establish": [
+    213
+   ],
+   "reliable": [
+    214
+   ],
+   "price-forecasting": [
+    215
+   ],
+   "capability.": [
+    216
+   ],
+   "layer": [
+    220
+   ],
+   "retained": [
+    222
+   ],
+   "documented": [
+    225
+   ],
+   "negative": [
+    226
+   ],
+   "pathway,": [
+    227
+   ],
+   "showing": [
+    228
+   ],
+   "limitations": [
+    230
+   ],
+   "informal": [
+    232
+   ],
+   "social-media": [
+    233
+   ],
+   "scraping": [
+    234
+   ],
+   "reproducible": [
+    236
+   ],
+   "intelligence.": [
+    238
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7153163279",
+  "doi": "https://doi.org/10.1111/exsy.70258",
+  "title": "LLM4Geopolitics: A Framework Leveraging Large Language Models for Predicting Geopolitical Events",
+  "display_name": "LLM4Geopolitics: A Framework Leveraging Large Language Models for Predicting Geopolitical Events",
+  "publication_year": 2026,
+  "publication_date": "2026-04-10",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5056127784",
+     "display_name": "Amira Mouakher",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1346-3851",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1346-3851"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I151295451",
+      "display_name": "Universit\u00e9 de Perpignan",
+      "ror": "https://ror.org/03am2jy38",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I151295451"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210166444",
+      "display_name": "Institut de Recherche pour le D\u00e9veloppement",
+      "ror": "https://ror.org/05q3vnk25",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I2802818602",
+       "https://openalex.org/I4210090127",
+       "https://openalex.org/I4210131494",
+       "https://openalex.org/I4210166444"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Amira Mouakher",
+    "raw_affiliation_strings": [
+     "Espace Dev UMR 228 UPVD, IRD, UM, UG University of Perpignan  Perpignan France",
+     "Future Potentials Observatory, MOME Foundation  Budapest Hungary"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-1346-3851",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Espace Dev UMR 228 UPVD, IRD, UM, UG University of Perpignan  Perpignan France",
+      "institution_ids": [
+       "https://openalex.org/I151295451",
+       "https://openalex.org/I4210166444"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Future Potentials Observatory, MOME Foundation  Budapest Hungary",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5020772386",
+     "display_name": "Nuno Morgado",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9354-2700",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9354-2700"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I163245316",
+      "display_name": "Corvinus University of Budapest",
+      "ror": "https://ror.org/01vxfm326",
+      "country_code": "HU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I163245316"
+      ]
+     }
+    ],
+    "countries": [
+     "HU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Nuno Morgado",
+    "raw_affiliation_strings": [
+     "CIAS, Corvinus University of Budapest  Budapest Hungary",
+     "Future Potentials Observatory, MOME Foundation  Budapest Hungary"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "CIAS, Corvinus University of Budapest  Budapest Hungary",
+      "institution_ids": [
+       "https://openalex.org/I163245316"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Future Potentials Observatory, MOME Foundation  Budapest Hungary",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5119181531",
+     "display_name": "Farah Ftouhi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79619799",
+      "display_name": "University of Birmingham",
+      "ror": "https://ror.org/03angcq70",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79619799"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Farah Ftouhi",
+    "raw_affiliation_strings": [
+     "School of Computer Science University of Birmingham  Birmingham UK"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Computer Science University of Birmingham  Birmingham UK",
+      "institution_ids": [
+       "https://openalex.org/I79619799"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1111/exsy.70258",
+   "doi": "https://doi.org/10.1111/exsy.70258",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1111/exsy.70258",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S72232612",
+    "display_name": "Expert Systems",
+    "issn_l": "0266-4720",
+    "issn": [
+     "0266-4720",
+     "1468-0394"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "ccf-c",
+     "cwts-core",
+     "dongbi-c",
+     "fnege-4",
+     "jufo-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Expert Systems",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    77
+   ],
+   "accelerating": [
+    1
+   ],
+   "infusion": [
+    2
+   ],
+   "of": [
+    3,
+    138
+   ],
+   "advanced": [
+    4
+   ],
+   "computational": [
+    5
+   ],
+   "methods": [
+    6
+   ],
+   "into": [
+    7,
+    97
+   ],
+   "geopolitical": [
+    8,
+    156
+   ],
+   "analysis": [
+    9
+   ],
+   "has": [
+    10
+   ],
+   "created": [
+    11
+   ],
+   "new": [
+    12
+   ],
+   "opportunities": [
+    13
+   ],
+   "to": [
+    14,
+    38,
+    50,
+    85,
+    149
+   ],
+   "anticipate": [
+    15
+   ],
+   "unrest,": [
+    16
+   ],
+   "economic": [
+    17,
+    103
+   ],
+   "shocks": [
+    18
+   ],
+   "and": [
+    19,
+    104,
+    121,
+    130,
+    146,
+    152
+   ],
+   "diplomatic": [
+    20
+   ],
+   "shifts.": [
+    21
+   ],
+   "Traditional": [
+    22
+   ],
+   "machine": [
+    23
+   ],
+   "learning": [
+    24
+   ],
+   "pipelines": [
+    25
+   ],
+   "can": [
+    26
+   ],
+   "extract": [
+    27
+   ],
+   "statistical": [
+    28
+   ],
+   "patterns": [
+    29
+   ],
+   "from": [
+    30
+   ],
+   "large": [
+    31,
+    63
+   ],
+   "event": [
+    32,
+    88
+   ],
+   "corpora,": [
+    33
+   ],
+   "but": [
+    34
+   ],
+   "they": [
+    35
+   ],
+   "often": [
+    36
+   ],
+   "struggle": [
+    37
+   ],
+   "incorporate": [
+    39
+   ],
+   "real\u2010time": [
+    40
+   ],
+   "contextual": [
+    41
+   ],
+   "information": [
+    42
+   ],
+   "or": [
+    43
+   ],
+   "explain": [
+    44
+   ],
+   "their": [
+    45
+   ],
+   "predictions": [
+    46
+   ],
+   "in": [
+    47,
+    72
+   ],
+   "language": [
+    48,
+    64
+   ],
+   "accessible": [
+    49
+   ],
+   "decision\u2010makers.": [
+    51
+   ],
+   "This": [
+    52
+   ],
+   "study": [
+    53
+   ],
+   "proposes": [
+    54
+   ],
+   "a": [
+    55,
+    61,
+    67,
+    73,
+    81
+   ],
+   "comprehensive": [
+    56
+   ],
+   "framework,": [
+    57
+   ],
+   "LLM4Geopolitics,": [
+    58
+   ],
+   "that": [
+    59,
+    114
+   ],
+   "couples": [
+    60
+   ],
+   "domain\u2010adapted": [
+    62
+   ],
+   "model": [
+    65,
+    95
+   ],
+   "with": [
+    66,
+    101,
+    126
+   ],
+   "retrieval\u2010augmented": [
+    68
+   ],
+   "generation": [
+    69
+   ],
+   "mechanism": [
+    70
+   ],
+   "grounded": [
+    71
+   ],
+   "structured": [
+    74
+   ],
+   "knowledge": [
+    75,
+    144
+   ],
+   "graph.": [
+    76
+   ],
+   "forecasting": [
+    78
+   ],
+   "component": [
+    79,
+    93
+   ],
+   "employs": [
+    80
+   ],
+   "transformer": [
+    82
+   ],
+   "architecture": [
+    83
+   ],
+   "tailored": [
+    84
+   ],
+   "sparse,": [
+    86
+   ],
+   "irregular": [
+    87
+   ],
+   "streams,": [
+    89
+   ],
+   "while": [
+    90
+   ],
+   "the": [
+    91,
+    110,
+    115,
+    136
+   ],
+   "generative": [
+    92,
+    147
+   ],
+   "translates": [
+    94
+   ],
+   "outputs": [
+    96
+   ],
+   "dialogue\u2010ready": [
+    98
+   ],
+   "assessments": [
+    99
+   ],
+   "enriched": [
+    100
+   ],
+   "up\u2010to\u2010date": [
+    102
+   ],
+   "peace\u2010index": [
+    105
+   ],
+   "indicators.": [
+    106
+   ],
+   "Experiments": [
+    107
+   ],
+   "conducted": [
+    108
+   ],
+   "on": [
+    109
+   ],
+   "Gdelt": [
+    111
+   ],
+   "dataset": [
+    112
+   ],
+   "demonstrate": [
+    113
+   ],
+   "integrated": [
+    116
+   ],
+   "approach": [
+    117
+   ],
+   "improves": [
+    118
+   ],
+   "event\u2010severity": [
+    119
+   ],
+   "prediction": [
+    120
+   ],
+   "generates": [
+    122
+   ],
+   "fact\u2010consistent": [
+    123
+   ],
+   "narratives": [
+    124
+   ],
+   "compared": [
+    125
+   ],
+   "baseline": [
+    127
+   ],
+   "time": [
+    128
+   ],
+   "series": [
+    129
+   ],
+   "text\u2010only": [
+    131
+   ],
+   "models.": [
+    132
+   ],
+   "These": [
+    133
+   ],
+   "findings": [
+    134
+   ],
+   "highlight": [
+    135
+   ],
+   "potential": [
+    137
+   ],
+   "combining": [
+    139
+   ],
+   "specialised": [
+    140
+   ],
+   "sequence": [
+    141
+   ],
+   "models,": [
+    142
+   ],
+   "on\u2010demand": [
+    143
+   ],
+   "retrieval": [
+    145
+   ],
+   "reasoning": [
+    148
+   ],
+   "deliver": [
+    150
+   ],
+   "timely": [
+    151
+   ],
+   "interpretable": [
+    153
+   ],
+   "insights": [
+    154
+   ],
+   "for": [
+    155
+   ],
+   "forecasting.": [
+    157
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4415282899",
+  "doi": "https://doi.org/10.1177/01461672251375500",
+  "title": "Do People Listen to Cassandra? Persuasion and Accuracy in Geopolitical Forecasts",
+  "display_name": "Do People Listen to Cassandra? Persuasion and Accuracy in Geopolitical Forecasts",
+  "publication_year": 2025,
+  "publication_date": "2025-10-17",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "Yhonatan S. Shemesh",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-8802-8997",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-8802-8997"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I124227911",
+      "display_name": "Ben-Gurion University of the Negev",
+      "ror": "https://ror.org/05tkyf982",
+      "country_code": "IL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124227911"
+      ]
+     }
+    ],
+    "countries": [
+     "IL"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Yhonatan S. Shemesh",
+    "raw_affiliation_strings": [
+     "Ben-Gurion University of the Negev, Beer-Sheva, Israel"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0007-8802-8997",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Ben-Gurion University of the Negev, Beer-Sheva, Israel",
+      "institution_ids": [
+       "https://openalex.org/I124227911"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5074722895",
+     "display_name": "Avi Gamoran",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8559-5941",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8559-5941"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I124227911",
+      "display_name": "Ben-Gurion University of the Negev",
+      "ror": "https://ror.org/05tkyf982",
+      "country_code": "IL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124227911"
+      ]
+     }
+    ],
+    "countries": [
+     "IL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Avi Gamoran",
+    "raw_affiliation_strings": [
+     "Ben-Gurion University of the Negev, Beer-Sheva, Israel"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-8559-5941",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Ben-Gurion University of the Negev, Beer-Sheva, Israel",
+      "institution_ids": [
+       "https://openalex.org/I124227911"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5048733472",
+     "display_name": "David Leiser",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1619-8106",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1619-8106"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I124227911",
+      "display_name": "Ben-Gurion University of the Negev",
+      "ror": "https://ror.org/05tkyf982",
+      "country_code": "IL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124227911"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I55693919",
+      "display_name": "Netanya Academic College",
+      "ror": "https://ror.org/03d7p8g51",
+      "country_code": "IL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I55693919"
+      ]
+     }
+    ],
+    "countries": [
+     "IL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "David Leiser",
+    "raw_affiliation_strings": [
+     "Ben-Gurion University of the Negev, Beer-Sheva, Israel",
+     "Netanya Academic College, Israel"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-1619-8106",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Ben-Gurion University of the Negev, Beer-Sheva, Israel",
+      "institution_ids": [
+       "https://openalex.org/I124227911"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Netanya Academic College, Israel",
+      "institution_ids": [
+       "https://openalex.org/I55693919"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5079662533",
+     "display_name": "Michael Gilead",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7009-5223",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7009-5223"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I16391192",
+      "display_name": "Tel Aviv University",
+      "ror": "https://ror.org/04mhzgx49",
+      "country_code": "IL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I16391192"
+      ]
+     }
+    ],
+    "countries": [
+     "IL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Michael Gilead",
+    "raw_affiliation_strings": [
+     "Tel Aviv University, Israel"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-7009-5223",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tel Aviv University, Israel",
+      "institution_ids": [
+       "https://openalex.org/I16391192"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1177/01461672251375500",
+   "doi": "https://doi.org/10.1177/01461672251375500",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1177/01461672251375500",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S187348256",
+    "display_name": "Personality and Social Psychology Bulletin",
+    "issn_l": "0146-1672",
+    "issn": [
+     "0146-1672",
+     "1552-7433"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-a-star",
+     "cwts-core",
+     "dongbi-b",
+     "erih-plus",
+     "jufo-3",
+     "ki-jl-2",
+     "medline",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320017",
+    "host_organization_name": "SAGE Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320017"
+    ],
+    "host_organization_lineage_names": [
+     "SAGE Publishing"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Personality and Social Psychology Bulletin",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0,
+    52
+   ],
+   "a": [
+    1,
+    53,
+    75
+   ],
+   "world": [
+    2
+   ],
+   "marked": [
+    3
+   ],
+   "by": [
+    4,
+    96,
+    144
+   ],
+   "persistent": [
+    5
+   ],
+   "uncertainty,": [
+    6
+   ],
+   "accurately": [
+    7
+   ],
+   "predicting": [
+    8
+   ],
+   "the": [
+    9,
+    25,
+    43
+   ],
+   "future": [
+    10,
+    59
+   ],
+   "is": [
+    11
+   ],
+   "vital.": [
+    12
+   ],
+   "While": [
+    13
+   ],
+   "certain": [
+    14
+   ],
+   "people": [
+    15,
+    135
+   ],
+   "(\"superforecasters\")": [
+    16
+   ],
+   "and": [
+    17,
+    47,
+    62,
+    112,
+    120,
+    124
+   ],
+   "practices": [
+    18
+   ],
+   "(aggregation)": [
+    19
+   ],
+   "can": [
+    20
+   ],
+   "produce": [
+    21
+   ],
+   "more": [
+    22,
+    94
+   ],
+   "accurate": [
+    23,
+    97
+   ],
+   "forecasts,": [
+    24
+   ],
+   "utility": [
+    26
+   ],
+   "of": [
+    27
+   ],
+   "these": [
+    28,
+    70
+   ],
+   "forecasts": [
+    29
+   ],
+   "depends": [
+    30
+   ],
+   "on": [
+    31
+   ],
+   "whether": [
+    32
+   ],
+   "they": [
+    33
+   ],
+   "are": [
+    34,
+    136,
+    142
+   ],
+   "persuasive": [
+    35
+   ],
+   "enough": [
+    36
+   ],
+   "to": [
+    37,
+    130,
+    138
+   ],
+   "be": [
+    38
+   ],
+   "heeded.": [
+    39
+   ],
+   "This": [
+    40
+   ],
+   "study": [
+    41
+   ],
+   "investigates": [
+    42
+   ],
+   "relationship": [
+    44
+   ],
+   "between": [
+    45
+   ],
+   "persuasion": [
+    46,
+    119
+   ],
+   "accuracy": [
+    48
+   ],
+   "in": [
+    49
+   ],
+   "geopolitical": [
+    50
+   ],
+   "forecasts.": [
+    51,
+    98
+   ],
+   "forecasting": [
+    54,
+    84
+   ],
+   "competition,": [
+    55
+   ],
+   "153": [
+    56
+   ],
+   "forecasters": [
+    57
+   ],
+   "predicted": [
+    58
+   ],
+   "global": [
+    60
+   ],
+   "events": [
+    61
+   ],
+   "explained": [
+    63
+   ],
+   "their": [
+    64
+   ],
+   "rationales.": [
+    65
+   ],
+   "Next,": [
+    66
+   ],
+   "474": [
+    67
+   ],
+   "evaluators": [
+    68,
+    91
+   ],
+   "rated": [
+    69
+   ],
+   "rationales": [
+    71,
+    85
+   ],
+   "for": [
+    72,
+    89
+   ],
+   "persuasiveness.": [
+    73
+   ],
+   "Using": [
+    74
+   ],
+   "neural": [
+    76
+   ],
+   "network-based": [
+    77
+   ],
+   "language": [
+    78,
+    103
+   ],
+   "model,": [
+    79
+   ],
+   "we": [
+    80
+   ],
+   "found": [
+    81
+   ],
+   "that": [
+    82,
+    106,
+    134
+   ],
+   "although": [
+    83
+   ],
+   "contained": [
+    86
+   ],
+   "valid": [
+    87,
+    139
+   ],
+   "cues": [
+    88
+   ],
+   "accuracy,": [
+    90,
+    121
+   ],
+   "were": [
+    92,
+    115,
+    128
+   ],
+   "no": [
+    93
+   ],
+   "persuaded": [
+    95
+   ],
+   "Further": [
+    99
+   ],
+   "analyses": [
+    100
+   ],
+   "using": [
+    101
+   ],
+   "large": [
+    102
+   ],
+   "models": [
+    104
+   ],
+   "revealed": [
+    105
+   ],
+   "psychological": [
+    107
+   ],
+   "attributes": [
+    108
+   ],
+   "indicating": [
+    109
+   ],
+   "expertise,": [
+    110
+   ],
+   "trustworthiness,": [
+    111
+   ],
+   "emotional": [
+    113
+   ],
+   "composure": [
+    114
+   ],
+   "associated": [
+    116
+   ],
+   "with": [
+    117
+   ],
+   "both": [
+    118
+   ],
+   "while": [
+    122
+   ],
+   "eloquence": [
+    123
+   ],
+   "confidence,": [
+    125
+   ],
+   "though": [
+    126
+   ],
+   "persuasive,": [
+    127
+   ],
+   "unrelated": [
+    129
+   ],
+   "accuracy.": [
+    131
+   ],
+   "We": [
+    132
+   ],
+   "conclude": [
+    133
+   ],
+   "sensitive": [
+    137
+   ],
+   "cues,": [
+    140
+   ],
+   "but": [
+    141
+   ],
+   "misled": [
+    143
+   ],
+   "invalid": [
+    145
+   ],
+   "ones,": [
+    146
+   ],
+   "impairing": [
+    147
+   ],
+   "overall": [
+    148
+   ],
+   "calibration.": [
+    149
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7131368628",
+  "doi": "https://doi.org/10.1007/978-3-032-11892-9_3",
+  "title": "Crowds, Machines and Foresight: Combining Volunteer Crowds and Large Language Models to Sharpen Strategic Forecasts",
+  "display_name": "Crowds, Machines and Foresight: Combining Volunteer Crowds and Large Language Models to Sharpen Strategic Forecasts",
+  "publication_year": 2026,
+  "publication_date": "2026-02-26",
+  "type": "book-chapter",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5031571788",
+     "display_name": "Tuomas Husu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Tuomas Husu",
+    "raw_affiliation_strings": [
+     "Reaktor, Helsinki, Finland"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Reaktor, Helsinki, Finland",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/978-3-032-11892-9_3",
+   "doi": "https://doi.org/10.1007/978-3-032-11892-9_3",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1007/978-3-032-11892-9_3",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-3-032-11892-9_3.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306463937",
+    "display_name": "Springer eBooks",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319965",
+    "host_organization_name": "Springer Nature",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Nature"
+    ],
+    "type": "ebook platform"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Inevitable Instability in Russia",
+   "raw_type": "book-chapter"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "article": [
+    1
+   ],
+   "investigates": [
+    2
+   ],
+   "how": [
+    3
+   ],
+   "volunteer": [
+    4,
+    33,
+    92,
+    156
+   ],
+   "forecasters,": [
+    5,
+    38
+   ],
+   "large": [
+    6
+   ],
+   "language": [
+    7
+   ],
+   "models": [
+    8,
+    133,
+    160
+   ],
+   "(LLMs)": [
+    9
+   ],
+   "and": [
+    10,
+    35,
+    77,
+    94,
+    147,
+    150,
+    158
+   ],
+   "their": [
+    11
+   ],
+   "combinations": [
+    12
+   ],
+   "can": [
+    13
+   ],
+   "support": [
+    14
+   ],
+   "anticipatory": [
+    15
+   ],
+   "foreign": [
+    16,
+    85,
+    162
+   ],
+   "policy": [
+    17,
+    86,
+    163
+   ],
+   "analysis": [
+    18
+   ],
+   "in": [
+    19,
+    166
+   ],
+   "resource-constrained": [
+    20
+   ],
+   "national": [
+    21
+   ],
+   "security": [
+    22
+   ],
+   "contexts.": [
+    23
+   ],
+   "A": [
+    24
+   ],
+   "9-month": [
+    25
+   ],
+   "quasi-experimental": [
+    26
+   ],
+   "study": [
+    27
+   ],
+   "was": [
+    28,
+    110
+   ],
+   "conducted": [
+    29
+   ],
+   "with": [
+    30,
+    50,
+    131
+   ],
+   "34": [
+    31
+   ],
+   "Finnish": [
+    32
+   ],
+   "forecasters": [
+    34,
+    93,
+    157
+   ],
+   "six": [
+    36
+   ],
+   "LLM-based": [
+    37
+   ],
+   "generated": [
+    39,
+    124
+   ],
+   "by": [
+    40,
+    83,
+    129
+   ],
+   "crossing": [
+    41
+   ],
+   "model": [
+    42
+   ],
+   "type": [
+    43
+   ],
+   "(cloud-hosted": [
+    44
+   ],
+   "GPT-4o": [
+    45
+   ],
+   "versus": [
+    46
+   ],
+   "on-premises": [
+    47
+   ],
+   "Gemma": [
+    48
+   ],
+   "2)": [
+    49
+   ],
+   "input": [
+    51,
+    109
+   ],
+   "richness": [
+    52
+   ],
+   "(question": [
+    53
+   ],
+   "only,": [
+    54
+   ],
+   "news": [
+    55
+   ],
+   "summaries,": [
+    56
+   ],
+   "hybrid": [
+    57,
+    95,
+    132
+   ],
+   "including": [
+    58
+   ],
+   "human": [
+    59,
+    108,
+    144
+   ],
+   "forecasts).": [
+    60
+   ],
+   "In": [
+    61
+   ],
+   "total,": [
+    62
+   ],
+   "46": [
+    63
+   ],
+   "geopolitical": [
+    64
+   ],
+   "outcomes": [
+    65
+   ],
+   "were": [
+    66,
+    69
+   ],
+   "predicted.": [
+    67
+   ],
+   "Forecasts": [
+    68
+   ],
+   "evaluated": [
+    70
+   ],
+   "both": [
+    71
+   ],
+   "for": [
+    72,
+    78,
+    112,
+    154
+   ],
+   "accuracy,": [
+    73,
+    105
+   ],
+   "using": [
+    74
+   ],
+   "Brier": [
+    75
+   ],
+   "scores,": [
+    76
+   ],
+   "analytical": [
+    79
+   ],
+   "value,": [
+    80
+   ],
+   "through": [
+    81
+   ],
+   "assessments": [
+    82
+   ],
+   "professional": [
+    84
+   ],
+   "analysts.": [
+    87
+   ],
+   "The": [
+    88
+   ],
+   "results": [
+    89
+   ],
+   "show": [
+    90
+   ],
+   "that": [
+    91,
+    107
+   ],
+   "configurations": [
+    96
+   ],
+   "achieved": [
+    97
+   ],
+   "essentially": [
+    98
+   ],
+   "the": [
+    99,
+    114,
+    119,
+    140
+   ],
+   "same": [
+    100,
+    120
+   ],
+   "high": [
+    101
+   ],
+   "level": [
+    102
+   ],
+   "of": [
+    103,
+    143
+   ],
+   "predictive": [
+    104
+   ],
+   "indicating": [
+    106
+   ],
+   "necessary": [
+    111
+   ],
+   "producing": [
+    113
+   ],
+   "most": [
+    115
+   ],
+   "accurate": [
+    116
+   ],
+   "forecasts.": [
+    117
+   ],
+   "At": [
+    118
+   ],
+   "time,": [
+    121
+   ],
+   "LLMs": [
+    122
+   ],
+   "consistently": [
+    123
+   ],
+   "rationales": [
+    125
+   ],
+   "rated": [
+    126
+   ],
+   "more": [
+    127
+   ],
+   "useful": [
+    128
+   ],
+   "analysts,": [
+    130
+   ],
+   "again": [
+    134
+   ],
+   "performing": [
+    135
+   ],
+   "best.": [
+    136
+   ],
+   "These": [
+    137
+   ],
+   "findings": [
+    138
+   ],
+   "highlight": [
+    139
+   ],
+   "complementary": [
+    141
+   ],
+   "strengths": [
+    142
+   ],
+   "contextual": [
+    145
+   ],
+   "insight": [
+    146
+   ],
+   "AI-generated": [
+    148
+   ],
+   "analysis,": [
+    149
+   ],
+   "demonstrate": [
+    151
+   ],
+   "practical": [
+    152
+   ],
+   "pathways": [
+    153
+   ],
+   "integrating": [
+    155
+   ],
+   "advanced": [
+    159
+   ],
+   "into": [
+    161
+   ],
+   "workflows,": [
+    164
+   ],
+   "particularly": [
+    165
+   ],
+   "small": [
+    167
+   ],
+   "states": [
+    168
+   ],
+   "facing": [
+    169
+   ],
+   "rapidly": [
+    170
+   ],
+   "expanding": [
+    171
+   ],
+   "information": [
+    172
+   ],
+   "demands.": [
+    173
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4416281578",
+  "doi": "https://doi.org/10.2991/978-94-6463-872-1_43",
+  "title": "Large Language Models (LLMs) for Financial Sentiment Analysis and Market Forecasting",
+  "display_name": "Large Language Models (LLMs) for Financial Sentiment Analysis and Market Forecasting",
+  "publication_year": 2025,
+  "publication_date": "2025-11-02",
+  "type": "book-chapter",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5116880877",
+     "display_name": "Vishnu Ravi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Vishnu Ravi",
+    "raw_affiliation_strings": [
+     "Lead Software Engineer , Bayonne , New Jersey , 07002 , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Lead Software Engineer , Bayonne , New Jersey , 07002 , USA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101849435",
+     "display_name": "Vineet Kumar Srivastava",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9259-1076",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9259-1076"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Vineet Kumar Srivastava",
+    "raw_affiliation_strings": [
+     "Sr. Software Engineer , Peoria , Arizona , 85382 , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Sr. Software Engineer , Peoria , Arizona , 85382 , USA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101423720",
+     "display_name": "Maninder Singh",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2911-9139",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2911-9139"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Maninder Pal Singh",
+    "raw_affiliation_strings": [
+     "Lead Software Engineer , Princeton , New Jersey , 08540 , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Lead Software Engineer , Princeton , New Jersey , 08540 , USA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5114978603",
+     "display_name": "Srinivas Chippagiri",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-9456-3951",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-9456-3951"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210155268",
+      "display_name": "Salesforce (United States)",
+      "ror": "https://ror.org/057315g56",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I4210155268"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Srinivas Chippagiri",
+    "raw_affiliation_strings": [
+     "Sr. MTS , Salesforce Inc , Bellevue , WA , 98004 , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Sr. MTS , Salesforce Inc , Bellevue , WA , 98004 , USA",
+      "institution_ids": [
+       "https://openalex.org/I4210155268"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5115635769",
+     "display_name": "Nikhil Kassetty",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-7540-3656",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-7540-3656"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I88773910",
+      "display_name": "Intuit (United States)",
+      "ror": "https://ror.org/049mrbr98",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I88773910"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Nikhil Kassetty",
+    "raw_affiliation_strings": [
+     "Sr. Software Engineer , Intuit Inc , Atlanta , GA , 30040 , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Sr. Software Engineer , Intuit Inc , Atlanta , GA , 30040 , USA",
+      "institution_ids": [
+       "https://openalex.org/I88773910"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5116880875",
+     "display_name": "Padma Naresh Vardhineedi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Padma Naresh Vardhineedi",
+    "raw_affiliation_strings": [
+     "AVP Software Tech , LPL Financial , Odessa , Florida , 33556 , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "AVP Software Tech , LPL Financial , Odessa , Florida , 33556 , USA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5121761582",
+     "display_name": "Ravi Kumar Burila",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-4006-9325",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-4006-9325"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ravi Kumar Burila",
+    "raw_affiliation_strings": [
+     "VP, Data and Cloud Services , Columbus , OH , 43240 , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "VP, Data and Cloud Services , Columbus , OH , 43240 , USA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5093819473",
+     "display_name": "Nuzhat Noor Islam Prova",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0000-9534-1761",
+     "observed_orcids": [
+      "https://orcid.org/0009-0000-9534-1761"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Nuzhat Noor Islam Prova",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2991/978-94-6463-872-1_43",
+   "doi": "https://doi.org/10.2991/978-94-6463-872-1_43",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2991/978-94-6463-872-1_43",
+   "pdf_url": "https://www.atlantis-press.com/article/126017597.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210228009",
+    "display_name": "Advances in economics, business and management research/Advances in Economics, Business and Management Research",
+    "issn_l": "2352-5428",
+    "issn": [
+     "2352-5428",
+     "2731-7854"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4310315540",
+    "host_organization_name": "Atlantis Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315540",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Atlantis Press",
+     "Springer Nature"
+    ],
+    "type": "book series"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advances in Economics, Business and Management Research",
+   "raw_type": "book-chapter"
+  },
+  "abstract_inverted_index": {
+   "Financial": [
+    0
+   ],
+   "markets": [
+    1
+   ],
+   "are": [
+    2,
+    60,
+    72
+   ],
+   "always": [
+    3
+   ],
+   "volatile": [
+    4
+   ],
+   "and": [
+    5,
+    46,
+    55,
+    94,
+    115,
+    133,
+    156,
+    187
+   ],
+   "do": [
+    6
+   ],
+   "not": [
+    7,
+    61
+   ],
+   "depend": [
+    8
+   ],
+   "on": [
+    9,
+    18,
+    211
+   ],
+   "a": [
+    10,
+    19,
+    73
+   ],
+   "single": [
+    11
+   ],
+   "macro-economic": [
+    12
+   ],
+   "indicator": [
+    13
+   ],
+   "or": [
+    14,
+    31
+   ],
+   "economic": [
+    15
+   ],
+   "data": [
+    16,
+    51,
+    130
+   ],
+   "but": [
+    17
+   ],
+   "whole": [
+    20
+   ],
+   "range": [
+    21
+   ],
+   "of": [
+    22,
+    57,
+    83,
+    105,
+    129,
+    151,
+    179,
+    183
+   ],
+   "factors,": [
+    23
+   ],
+   "primarily": [
+    24
+   ],
+   "events": [
+    25
+   ],
+   "related": [
+    26
+   ],
+   "to": [
+    27,
+    86,
+    139,
+    203
+   ],
+   "government,": [
+    28
+   ],
+   "geopolitical": [
+    29
+   ],
+   "issues,": [
+    30
+   ],
+   "corporate": [
+    32
+   ],
+   "earnings,": [
+    33
+   ],
+   "as": [
+    34,
+    36
+   ],
+   "well": [
+    35
+   ],
+   "investor": [
+    37
+   ],
+   "sentiment.": [
+    38
+   ],
+   "Unlike": [
+    39
+   ],
+   "traditional": [
+    40
+   ],
+   "quantitative": [
+    41
+   ],
+   "models": [
+    42,
+    59,
+    210
+   ],
+   "like": [
+    43
+   ],
+   "time": [
+    44
+   ],
+   "series": [
+    45
+   ],
+   "econometric": [
+    47
+   ],
+   "models,": [
+    48,
+    147
+   ],
+   "financial": [
+    49,
+    90,
+    112,
+    116,
+    206,
+    213
+   ],
+   "text": [
+    50
+   ],
+   "is": [
+    52
+   ],
+   "very": [
+    53,
+    201
+   ],
+   "complex,": [
+    54
+   ],
+   "most": [
+    56
+   ],
+   "these": [
+    58
+   ],
+   "suitable": [
+    62
+   ],
+   "for": [
+    63
+   ],
+   "capturing": [
+    64
+   ],
+   "such": [
+    65
+   ],
+   "complexities.": [
+    66
+   ],
+   "Large": [
+    67
+   ],
+   "Language": [
+    68
+   ],
+   "Mod-": [
+    69
+   ],
+   "els": [
+    70
+   ],
+   "(LLMs)": [
+    71
+   ],
+   "game": [
+    74
+   ],
+   "changer": [
+    75
+   ],
+   "that": [
+    76,
+    163,
+    198
+   ],
+   "has": [
+    77
+   ],
+   "brought": [
+    78
+   ],
+   "forth": [
+    79
+   ],
+   "the": [
+    80,
+    103,
+    124,
+    168,
+    173,
+    177,
+    180,
+    184
+   ],
+   "effective": [
+    81
+   ],
+   "use": [
+    82,
+    204
+   ],
+   "NLP": [
+    84
+   ],
+   "techniques": [
+    85
+   ],
+   "extract": [
+    87
+   ],
+   "meaning": [
+    88
+   ],
+   "from": [
+    89
+   ],
+   "news,": [
+    91
+   ],
+   "earnings": [
+    92
+   ],
+   "reports,": [
+    93
+   ],
+   "social": [
+    95
+   ],
+   "media": [
+    96
+   ],
+   "sentiments.": [
+    97
+   ],
+   "In": [
+    98
+   ],
+   "this": [
+    99
+   ],
+   "study,": [
+    100
+   ],
+   "we": [
+    101
+   ],
+   "test": [
+    102
+   ],
+   "efficacy": [
+    104
+   ],
+   "LLMs": [
+    106,
+    164,
+    199
+   ],
+   "(Llama3,": [
+    107
+   ],
+   "Gemma2,": [
+    108
+   ],
+   "RoBERTa)": [
+    109
+   ],
+   "in": [
+    110,
+    176,
+    190,
+    205
+   ],
+   "performing": [
+    111,
+    188
+   ],
+   "segment": [
+    113
+   ],
+   "evaluation": [
+    114
+   ],
+   "market": [
+    117,
+    170
+   ],
+   "prediction.": [
+    118
+   ],
+   "To": [
+    119
+   ],
+   "improve": [
+    120
+   ],
+   "sentiment": [
+    121
+   ],
+   "classification": [
+    122
+   ],
+   "accuracy,": [
+    123
+   ],
+   "structured": [
+    125
+   ],
+   "methodology": [
+    126
+   ],
+   "employed": [
+    127
+   ],
+   "consists": [
+    128
+   ],
+   "preprocessing,": [
+    131
+   ],
+   "tokenization,": [
+    132
+   ],
+   "fine-": [
+    134
+   ],
+   "tuning": [
+    135
+   ],
+   "using": [
+    136
+   ],
+   "QLoRA.": [
+    137
+   ],
+   "According": [
+    138
+   ],
+   "experimental": [
+    140
+   ],
+   "results,": [
+    141
+   ],
+   "Llama3": [
+    142
+   ],
+   "performs": [
+    143
+   ],
+   "better": [
+    144
+   ],
+   "than": [
+    145
+   ],
+   "other": [
+    146
+   ],
+   "achieving": [
+    148
+   ],
+   "an": [
+    149
+   ],
+   "accuracy": [
+    150
+   ],
+   "86.1%,": [
+    152
+   ],
+   "RoBERTa": [
+    153
+   ],
+   "attains": [
+    154
+   ],
+   "85.9%,": [
+    155
+   ],
+   "Gemma2": [
+    157
+   ],
+   "gets": [
+    158
+   ],
+   "84.4%.": [
+    159
+   ],
+   "The": [
+    160,
+    193
+   ],
+   "study": [
+    161,
+    194
+   ],
+   "demonstrates": [
+    162
+   ],
+   "can": [
+    165
+   ],
+   "effectively": [
+    166
+   ],
+   "capture": [
+    167
+   ],
+   "sentiment-based": [
+    169
+   ],
+   "movements": [
+    171
+   ],
+   "however,": [
+    172
+   ],
+   "challenge": [
+    174
+   ],
+   "lies": [
+    175
+   ],
+   "interpretability": [
+    178
+   ],
+   "model,": [
+    181
+   ],
+   "removal": [
+    182
+   ],
+   "model": [
+    185
+   ],
+   "bias,": [
+    186
+   ],
+   "inference": [
+    189
+   ],
+   "real": [
+    191
+   ],
+   "time.": [
+    192
+   ],
+   "findings": [
+    195
+   ],
+   "further": [
+    196
+   ],
+   "indicate": [
+    197
+   ],
+   "look": [
+    200
+   ],
+   "promising": [
+    202
+   ],
+   "forecasting,": [
+    207
+   ],
+   "outperforming": [
+    208
+   ],
+   "conventional": [
+    209
+   ],
+   "predicting": [
+    212
+   ],
+   "outcomes.": [
+    214
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7118665100",
+  "doi": "https://doi.org/10.48550/arxiv.2601.00430",
+  "title": "Toward Better Temporal Structures for Geopolitical Events Forecasting",
+  "display_name": "Toward Better Temporal Structures for Geopolitical Events Forecasting",
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5076242590",
+     "display_name": "Kian Ahrabian",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6606-9735",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6606-9735"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1174212",
+      "display_name": "University of Southern California",
+      "ror": "https://ror.org/03taz7m60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ahrabian, Kian",
+    "raw_affiliation_strings": [
+     "University of Southern California , Los Angeles , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Southern California , Los Angeles , USA",
+      "institution_ids": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5119844408",
+     "display_name": "Eric Boxer",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1174212",
+      "display_name": "University of Southern California",
+      "ror": "https://ror.org/03taz7m60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Boxer, Eric",
+    "raw_affiliation_strings": [
+     "University of Southern California , Los Angeles , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Southern California , Los Angeles , USA",
+      "institution_ids": [
+       "https://openalex.org/I1174212"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5073443117",
+     "display_name": "Jay Pujara",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6921-1744",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6921-1744"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Pujara, Jay",
+    "raw_affiliation_strings": [
+     "Information Sciences Institute , Marina del Rey , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Information Sciences Institute , Marina del Rey , USA",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2601.00430",
+   "doi": "https://doi.org/10.48550/arxiv.2601.00430",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2601.00430",
+   "pdf_url": "https://arxiv.org/pdf/2601.00430",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "Forecasting": [
+    0
+   ],
+   "on": [
+    1,
+    140
+   ],
+   "geopolitical": [
+    2,
+    115
+   ],
+   "temporal": [
+    3,
+    25,
+    36,
+    67
+   ],
+   "knowledge": [
+    4,
+    26
+   ],
+   "graphs": [
+    5,
+    27
+   ],
+   "(TKGs)": [
+    6
+   ],
+   "through": [
+    7
+   ],
+   "the": [
+    8,
+    40,
+    50,
+    123,
+    128,
+    147,
+    152
+   ],
+   "lens": [
+    9
+   ],
+   "of": [
+    10,
+    49,
+    53,
+    58,
+    86,
+    110,
+    150
+   ],
+   "large": [
+    11
+   ],
+   "language": [
+    12
+   ],
+   "models": [
+    13
+   ],
+   "(LLMs)": [
+    14
+   ],
+   "has": [
+    15
+   ],
+   "recently": [
+    16
+   ],
+   "gained": [
+    17
+   ],
+   "traction.": [
+    18
+   ],
+   "While": [
+    19
+   ],
+   "TKGs": [
+    20
+   ],
+   "and": [
+    21,
+    136,
+    159,
+    163
+   ],
+   "their": [
+    22,
+    102
+   ],
+   "generalization,": [
+    23
+   ],
+   "hyper-relational": [
+    24
+   ],
+   "(HTKGs),": [
+    28
+   ],
+   "offer": [
+    29
+   ],
+   "a": [
+    30,
+    56,
+    84,
+    97
+   ],
+   "straightforward": [
+    31
+   ],
+   "structure": [
+    32
+   ],
+   "to": [
+    33,
+    43,
+    156
+   ],
+   "represent": [
+    34
+   ],
+   "simple": [
+    35
+   ],
+   "relationships,": [
+    37
+   ],
+   "they": [
+    38
+   ],
+   "lack": [
+    39,
+    57
+   ],
+   "expressive": [
+    41
+   ],
+   "power": [
+    42
+   ],
+   "convey": [
+    44
+   ],
+   "complex": [
+    45,
+    108,
+    166
+   ],
+   "facts": [
+    46,
+    111
+   ],
+   "efficiently.": [
+    47
+   ],
+   "One": [
+    48
+   ],
+   "critical": [
+    51
+   ],
+   "limitations": [
+    52
+   ],
+   "HTKGs": [
+    54
+   ],
+   "is": [
+    55
+   ],
+   "support": [
+    59
+   ],
+   "for": [
+    60,
+    99
+   ],
+   "more": [
+    61
+   ],
+   "than": [
+    62
+   ],
+   "two": [
+    63,
+    107
+   ],
+   "primary": [
+    64
+   ],
+   "entities": [
+    65
+   ],
+   "in": [
+    66,
+    72,
+    79,
+    114,
+    165
+   ],
+   "facts,": [
+    68
+   ],
+   "which": [
+    69
+   ],
+   "commonly": [
+    70,
+    112
+   ],
+   "occur": [
+    71
+   ],
+   "real-world": [
+    73
+   ],
+   "events.": [
+    74
+   ],
+   "To": [
+    75
+   ],
+   "address": [
+    76
+   ],
+   "this": [
+    77,
+    80,
+    119
+   ],
+   "limitation,": [
+    78
+   ],
+   "work,": [
+    81
+   ],
+   "we": [
+    82,
+    121,
+    134
+   ],
+   "study": [
+    83
+   ],
+   "generalization": [
+    85
+   ],
+   "HTKGs,": [
+    87
+   ],
+   "Hyper-Relational": [
+    88
+   ],
+   "Temporal": [
+    89
+   ],
+   "Knowledge": [
+    90
+   ],
+   "Generalized": [
+    91
+   ],
+   "Hypergraphs": [
+    92
+   ],
+   "(HTKGHs).": [
+    93
+   ],
+   "We": [
+    94
+   ],
+   "first": [
+    95
+   ],
+   "derive": [
+    96
+   ],
+   "formalization": [
+    98,
+    154
+   ],
+   "HTKGHs,": [
+    100
+   ],
+   "demonstrating": [
+    101
+   ],
+   "backward": [
+    103
+   ],
+   "compatibility": [
+    104
+   ],
+   "while": [
+    105
+   ],
+   "supporting": [
+    106
+   ],
+   "types": [
+    109
+   ],
+   "found": [
+    113
+   ],
+   "incidents.": [
+    116
+   ],
+   "Then,": [
+    117
+   ],
+   "utilizing": [
+    118,
+    151
+   ],
+   "formalization,": [
+    120
+   ],
+   "introduce": [
+    122
+   ],
+   "htkgh-polecat": [
+    124
+   ],
+   "dataset,": [
+    125,
+    142
+   ],
+   "built": [
+    126
+   ],
+   "upon": [
+    127
+   ],
+   "global": [
+    129
+   ],
+   "event": [
+    130
+   ],
+   "database": [
+    131
+   ],
+   "POLECAT.": [
+    132
+   ],
+   "Finally,": [
+    133
+   ],
+   "benchmark": [
+    135
+   ],
+   "analyze": [
+    137
+   ],
+   "popular": [
+    138
+   ],
+   "LLMs": [
+    139
+   ],
+   "our": [
+    141
+   ],
+   "providing": [
+    143
+   ],
+   "insights": [
+    144
+   ],
+   "into": [
+    145
+   ],
+   "1)": [
+    146
+   ],
+   "positive": [
+    148
+   ],
+   "impact": [
+    149
+   ],
+   "HTKGH": [
+    153
+   ],
+   "compared": [
+    155
+   ],
+   "existing": [
+    157
+   ],
+   "ones": [
+    158
+   ],
+   "2)": [
+    160
+   ],
+   "LLMs'": [
+    161
+   ],
+   "adaptability": [
+    162
+   ],
+   "capabilities": [
+    164
+   ],
+   "forecasting": [
+    167
+   ],
+   "tasks.": [
+    168
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7124729347",
+  "doi": "https://doi.org/10.17323/j.jcfr.2073-0438.19.4.2025.88-104",
+  "title": "Forecasting Dynamics of Stock Based on Sparse Neural Networks and Large Language Models",
+  "display_name": "Forecasting Dynamics of Stock Based on Sparse Neural Networks and Large Language Models",
+  "publication_year": 2026,
+  "publication_date": "2026-01-15",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5013312748",
+     "display_name": "Ekaterina Borisovna Gribanova",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6499-5893",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6499-5893"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I114376631",
+      "display_name": "Tomsk State University of Control Systems and Radio-Electronics",
+      "ror": "https://ror.org/032j5hw78",
+      "country_code": "RU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I114376631"
+      ]
+     }
+    ],
+    "countries": [
+     "RU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ekaterina Gribanova",
+    "raw_affiliation_strings": [
+     "Tomsk State University of Control Systems and Radioelectronics, Tomsk, Russia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-6499-5893",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tomsk State University of Control Systems and Radioelectronics, Tomsk, Russia",
+      "institution_ids": [
+       "https://openalex.org/I114376631"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5117017340",
+     "display_name": "Elena V. Viktorenko",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3871-8993",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3871-8993"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I114376631",
+      "display_name": "Tomsk State University of Control Systems and Radio-Electronics",
+      "ror": "https://ror.org/032j5hw78",
+      "country_code": "RU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I114376631"
+      ]
+     }
+    ],
+    "countries": [
+     "RU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Elena Viktorenko",
+    "raw_affiliation_strings": [
+     "Tomsk State University of Control Systems and Radioelectronics, Tomsk, Russia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3871-8993",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tomsk State University of Control Systems and Radioelectronics, Tomsk, Russia",
+      "institution_ids": [
+       "https://openalex.org/I114376631"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5051861058",
+     "display_name": "R.V. Gerasimov",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-5934-7304",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-5934-7304"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I114376631",
+      "display_name": "Tomsk State University of Control Systems and Radio-Electronics",
+      "ror": "https://ror.org/032j5hw78",
+      "country_code": "RU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I114376631"
+      ]
+     }
+    ],
+    "countries": [
+     "RU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Roman Gerasimov",
+    "raw_affiliation_strings": [
+     "Tomsk State University of Control Systems and Radioelectronics, Tomsk, Russia"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0008-5934-7304",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Tomsk State University of Control Systems and Radioelectronics, Tomsk, Russia",
+      "institution_ids": [
+       "https://openalex.org/I114376631"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.17323/j.jcfr.2073-0438.19.4.2025.88-104",
+   "doi": "https://doi.org/10.17323/j.jcfr.2073-0438.19.4.2025.88-104",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.17323/j.jcfr.2073-0438.19.4.2025.88-104",
+   "pdf_url": "https://cfjournal.hse.ru/article/download/27283/25181",
+   "source": {
+    "id": "https://openalex.org/S2764598072",
+    "display_name": "Journal of Corporate Finance Research / \u041a\u043e\u0440\u043f\u043e\u0440\u0430\u0442\u0438\u0432\u043d\u044b\u0435 \u0424\u0438\u043d\u0430\u043d\u0441\u044b",
+    "issn_l": "2073-0438",
+    "issn": [
+     "2073-0438"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": false,
+    "listed_in": [
+     "anvur-scientific",
+     "doaj",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310312710",
+    "host_organization_name": "National Research University \u2013 Higher School of Economics",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310312710"
+    ],
+    "host_organization_lineage_names": [
+     "National Research University \u2013 Higher School of Economics"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Corporate Finance Research / \u041a\u043e\u0440\u043f\u043e\u0440\u0430\u0442\u0438\u0432\u043d\u044b\u0435 \u0424\u0438\u043d\u0430\u043d\u0441\u044b | ISSN: 2073-0438",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0,
+    285
+   ],
+   "the": [
+    1,
+    7,
+    11,
+    17,
+    21,
+    27,
+    57,
+    88,
+    100,
+    109,
+    116,
+    122,
+    125,
+    174,
+    191,
+    241,
+    248,
+    253
+   ],
+   "context": [
+    2
+   ],
+   "of": [
+    3,
+    10,
+    20,
+    43,
+    48,
+    56,
+    90,
+    99,
+    102,
+    115,
+    127,
+    176,
+    193,
+    212,
+    243,
+    255,
+    275
+   ],
+   "modern": [
+    4,
+    257
+   ],
+   "economic": [
+    5,
+    295
+   ],
+   "challenges,": [
+    6
+   ],
+   "effective": [
+    8,
+    32,
+    273
+   ],
+   "functioning": [
+    9
+   ],
+   "stock": [
+    12,
+    80,
+    146,
+    213,
+    276
+   ],
+   "market": [
+    13,
+    35,
+    81,
+    147,
+    277
+   ],
+   "becomes": [
+    14
+   ],
+   "crucial": [
+    15
+   ],
+   "for": [
+    16,
+    34,
+    64,
+    78,
+    141,
+    144,
+    153,
+    205
+   ],
+   "sustainable": [
+    18
+   ],
+   "development": [
+    19
+   ],
+   "Russian": [
+    22
+   ],
+   "economy.": [
+    23
+   ],
+   "Attracting": [
+    24
+   ],
+   "investments": [
+    25
+   ],
+   "to": [
+    26,
+    60,
+    172,
+    271
+   ],
+   "real": [
+    28
+   ],
+   "sector": [
+    29
+   ],
+   "requires": [
+    30
+   ],
+   "creating": [
+    31
+   ],
+   "tools": [
+    33
+   ],
+   "information": [
+    36
+   ],
+   "analysis,": [
+    37
+   ],
+   "which": [
+    38,
+    106
+   ],
+   "involves": [
+    39
+   ],
+   "processing": [
+    40,
+    260
+   ],
+   "large": [
+    41,
+    134,
+    198,
+    249
+   ],
+   "volumes": [
+    42
+   ],
+   "heterogeneous": [
+    44
+   ],
+   "data": [
+    45
+   ],
+   "under": [
+    46
+   ],
+   "conditions": [
+    47
+   ],
+   "high": [
+    49
+   ],
+   "volatility": [
+    50
+   ],
+   "and": [
+    51,
+    215,
+    234,
+    279
+   ],
+   "geopolitical": [
+    52
+   ],
+   "instability.": [
+    53
+   ],
+   "The": [
+    54,
+    83,
+    112,
+    162,
+    168,
+    187,
+    221,
+    265
+   ],
+   "aim": [
+    55
+   ],
+   "research": [
+    58,
+    117,
+    163
+   ],
+   "is": [
+    59
+   ],
+   "develop": [
+    61
+   ],
+   "an": [
+    62,
+    150,
+    225
+   ],
+   "algorithm": [
+    63,
+    152
+   ],
+   "building": [
+    65
+   ],
+   "a": [
+    66,
+    92,
+    97,
+    133,
+    155
+   ],
+   "sparse": [
+    67,
+    156,
+    177,
+    222,
+    287
+   ],
+   "neural": [
+    68,
+    157,
+    178
+   ],
+   "network.": [
+    69
+   ],
+   "This": [
+    70
+   ],
+   "model": [
+    71,
+    136
+   ],
+   "automatically": [
+    72
+   ],
+   "eliminates": [
+    73
+   ],
+   "insignificant": [
+    74
+   ],
+   "connections": [
+    75
+   ],
+   "between": [
+    76
+   ],
+   "neurons": [
+    77
+   ],
+   "predicting": [
+    79,
+    145
+   ],
+   "dynamics.": [
+    82,
+    148
+   ],
+   "proposed": [
+    84
+   ],
+   "approachis": [
+    85
+   ],
+   "based": [
+    86
+   ],
+   "on": [
+    87,
+    209
+   ],
+   "method": [
+    89
+   ],
+   "solving": [
+    91,
+    293
+   ],
+   "single-point": [
+    93
+   ],
+   "inverse": [
+    94
+   ],
+   "problem": [
+    95
+   ],
+   "with": [
+    96
+   ],
+   "minimization": [
+    98
+   ],
+   "sum": [
+    101
+   ],
+   "absolute": [
+    103
+   ],
+   "parameter": [
+    104
+   ],
+   "values,": [
+    105
+   ],
+   "allows": [
+    107
+   ],
+   "reducing": [
+    108
+   ],
+   "model\u2019s": [
+    110
+   ],
+   "dimensionality.": [
+    111
+   ],
+   "scientific": [
+    113
+   ],
+   "novelty": [
+    114
+   ],
+   "comprises": [
+    118
+   ],
+   "two": [
+    119,
+    165
+   ],
+   "aspects.": [
+    120
+   ],
+   "First,": [
+    121
+   ],
+   "work": [
+    123
+   ],
+   "explores": [
+    124
+   ],
+   "possibility": [
+    126
+   ],
+   "using": [
+    128,
+    194
+   ],
+   "new": [
+    129
+   ],
+   "factors": [
+    130
+   ],
+   "generated": [
+    131
+   ],
+   "by": [
+    132,
+    197,
+    247
+   ],
+   "language": [
+    135,
+    199,
+    250,
+    259
+   ],
+   "(an": [
+    137
+   ],
+   "artificial": [
+    138
+   ],
+   "intelligence": [
+    139
+   ],
+   "system": [
+    140
+   ],
+   "text": [
+    142,
+    203
+   ],
+   "processing)": [
+    143
+   ],
+   "Second,": [
+    149
+   ],
+   "original": [
+    151
+   ],
+   "constructing": [
+    154
+   ],
+   "network": [
+    158
+   ],
+   "has": [
+    159
+   ],
+   "been": [
+    160
+   ],
+   "developed.": [
+    161
+   ],
+   "tested": [
+    164
+   ],
+   "main": [
+    166
+   ],
+   "hypotheses.": [
+    167,
+    220
+   ],
+   "first": [
+    169
+   ],
+   "hypothesis": [
+    170,
+    189
+   ],
+   "aimed": [
+    171
+   ],
+   "verify": [
+    173
+   ],
+   "advantages": [
+    175
+   ],
+   "networks": [
+    179
+   ],
+   "over": [
+    180,
+    227
+   ],
+   "fully": [
+    181,
+    228
+   ],
+   "connected": [
+    182,
+    229
+   ],
+   "architectures": [
+    183
+   ],
+   "in": [
+    184,
+    231,
+    292
+   ],
+   "prediction": [
+    185,
+    232
+   ],
+   "accuracy.": [
+    186
+   ],
+   "second": [
+    188
+   ],
+   "investigated": [
+    190
+   ],
+   "effectiveness": [
+    192
+   ],
+   "features": [
+    195
+   ],
+   "extracted": [
+    196,
+    246
+   ],
+   "models": [
+    200,
+    230,
+    288
+   ],
+   "from": [
+    201
+   ],
+   "unstructured": [
+    202
+   ],
+   "sources": [
+    204
+   ],
+   "financial": [
+    206,
+    263
+   ],
+   "forecasting.Experimental": [
+    207
+   ],
+   "verification": [
+    208
+   ],
+   "three": [
+    210
+   ],
+   "tasks": [
+    211
+   ],
+   "price": [
+    214
+   ],
+   "dividend": [
+    216
+   ],
+   "forecasting": [
+    217
+   ],
+   "confirmed": [
+    218
+   ],
+   "both": [
+    219
+   ],
+   "architecture": [
+    223
+   ],
+   "demonstrated": [
+    224
+   ],
+   "advantage": [
+    226
+   ],
+   "accuracy": [
+    233
+   ],
+   "computational": [
+    235
+   ],
+   "efficiency.": [
+    236
+   ],
+   "Automatic": [
+    237
+   ],
+   "feature": [
+    238
+   ],
+   "selection": [
+    239
+   ],
+   "revealed": [
+    240
+   ],
+   "relevance": [
+    242
+   ],
+   "macroeconomic": [
+    244
+   ],
+   "characteristics": [
+    245
+   ],
+   "model,": [
+    251
+   ],
+   "confirming": [
+    252
+   ],
+   "promise": [
+    254
+   ],
+   "integrating": [
+    256
+   ],
+   "natural": [
+    258
+   ],
+   "technologies": [
+    261
+   ],
+   "into": [
+    262
+   ],
+   "forecasting.": [
+    264
+   ],
+   "obtained": [
+    266
+   ],
+   "results": [
+    267
+   ],
+   "can": [
+    268,
+    289
+   ],
+   "be": [
+    269,
+    290
+   ],
+   "used": [
+    270,
+    291
+   ],
+   "form": [
+    272
+   ],
+   "strategies": [
+    274
+   ],
+   "behavior": [
+    278
+   ],
+   "create": [
+    280
+   ],
+   "intelligent": [
+    281
+   ],
+   "decision": [
+    282
+   ],
+   "support": [
+    283
+   ],
+   "systems.": [
+    284
+   ],
+   "addition,": [
+    286
+   ],
+   "other": [
+    294
+   ],
+   "problems,": [
+    296
+   ],
+   "including": [
+    297
+   ],
+   "portfolio": [
+    298
+   ],
+   "optimization": [
+    299
+   ],
+   "andfinancial": [
+    300
+   ],
+   "performance": [
+    301
+   ],
+   "management.": [
+    302
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4401662125",
+  "doi": "https://doi.org/10.48550/arxiv.2407.11638",
+  "title": "A Comprehensive Evaluation of Large Language Models on Temporal Event Forecasting",
+  "display_name": "A Comprehensive Evaluation of Large Language Models on Temporal Event Forecasting",
+  "publication_year": 2024,
+  "publication_date": "2024-07-16",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5076422515",
+     "display_name": "He Chang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7203-0677",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7203-0677"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I75689368",
+      "display_name": "Communication University of China",
+      "ror": "https://ror.org/04facbs33",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I75689368"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     }
+    ],
+    "raw_author_name": "Chang, He",
+    "raw_affiliation_strings": [
+     "School of Computer and Cyber Sciences , Communication University of China , Beijing , 100024 , China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Computer and Cyber Sciences , Communication University of China , Beijing , 100024 , China",
+      "institution_ids": [
+       "https://openalex.org/I75689368"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5004191675",
+     "display_name": "Chenchen Ye",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-5318-2265",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-5318-2265"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I161318765",
+      "display_name": "University of California, Los Angeles",
+      "ror": "https://ror.org/046rm7j60",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I161318765"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Ye, Chenchen",
+    "raw_affiliation_strings": [
+     "Department of Computer Science , University of California , Los Angeles , Los Angeles , 90095 , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Computer Science , University of California , Los Angeles , Los Angeles , 90095 , USA",
+      "institution_ids": [
+       "https://openalex.org/I161318765"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5019100110",
+     "display_name": "Zhulin Tao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9011-8464",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9011-8464"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I75689368",
+      "display_name": "Communication University of China",
+      "ror": "https://ror.org/04facbs33",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I75689368"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Tao, Zhulin",
+    "raw_affiliation_strings": [
+     "School of Information and Communication Engineering , Communication University of China , Beijing , 100024 , China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Information and Communication Engineering , Communication University of China , Beijing , 100024 , China",
+      "institution_ids": [
+       "https://openalex.org/I75689368"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5075868903",
+     "display_name": "Jie Wu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3494-9711",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3494-9711"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I75689368",
+      "display_name": "Communication University of China",
+      "ror": "https://ror.org/04facbs33",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I75689368"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     }
+    ],
+    "raw_author_name": "Wu, Jie",
+    "raw_affiliation_strings": [
+     "School of Information and Communication Engineering , Communication University of China , Beijing , 100024 , China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Information and Communication Engineering , Communication University of China , Beijing , 100024 , China",
+      "institution_ids": [
+       "https://openalex.org/I75689368"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5109625114",
+     "display_name": "Zhengmao Yang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0005-9919-3678",
+     "observed_orcids": [
+      "https://orcid.org/0009-0005-9919-3678"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I76130692",
+      "display_name": "Zhejiang University",
+      "ror": "https://ror.org/00a2xv884",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I76130692"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     }
+    ],
+    "raw_author_name": "Yang, Zhengmao",
+    "raw_affiliation_strings": [
+     "College of Computer Science and Technology , Zhejiang University , 310058 , Hangzhou , China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Computer Science and Technology , Zhejiang University , 310058 , Hangzhou , China",
+      "institution_ids": [
+       "https://openalex.org/I76130692"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5102608964",
+     "display_name": "Yunshan Ma",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I79891267",
+      "display_name": "Singapore Management University",
+      "ror": "https://ror.org/050qmg959",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I79891267"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     }
+    ],
+    "raw_author_name": "Ma, Yunshan",
+    "raw_affiliation_strings": [
+     "School of Computing and Information Systems , Singapore Management University , 178902 , Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Computing and Information Systems , Singapore Management University , 178902 , Singapore",
+      "institution_ids": [
+       "https://openalex.org/I79891267"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5059973993",
+     "display_name": "Xianglin Huang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0324-4687",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0324-4687",
+      "https://orcid.org/0009-0008-1579-4241"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I75689368",
+      "display_name": "Communication University of China",
+      "ror": "https://ror.org/04facbs33",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I75689368"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Huang, Xianglin",
+    "raw_affiliation_strings": [
+     "School of Computer and Cyber Sciences , Communication University of China , Beijing , 100024 , China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Computer and Cyber Sciences , Communication University of China , Beijing , 100024 , China",
+      "institution_ids": [
+       "https://openalex.org/I75689368"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5089404640",
+     "display_name": "Tat\u2010Seng Chua",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6097-7807",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6097-7807"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I165932596",
+      "display_name": "National University of Singapore",
+      "ror": "https://ror.org/01tgyzw49",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I165932596"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Chua, Tat-Seng",
+    "raw_affiliation_strings": [
+     "School of Computing , National University of Singapore , 119077 , Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Computing , National University of Singapore , 119077 , Singapore",
+      "institution_ids": [
+       "https://openalex.org/I165932596"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2407.11638",
+   "doi": "https://doi.org/10.48550/arxiv.2407.11638",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2407.11638",
+   "pdf_url": "https://arxiv.org/pdf/2407.11638",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "Recently,": [
+    0
+   ],
+   "Large": [
+    1
+   ],
+   "Language": [
+    2
+   ],
+   "Models": [
+    3
+   ],
+   "(LLMs)": [
+    4
+   ],
+   "have": [
+    5
+   ],
+   "demonstrated": [
+    6
+   ],
+   "great": [
+    7
+   ],
+   "potential": [
+    8
+   ],
+   "in": [
+    9,
+    42,
+    148,
+    162,
+    165
+   ],
+   "various": [
+    10,
+    94
+   ],
+   "data": [
+    11
+   ],
+   "mining": [
+    12
+   ],
+   "tasks,": [
+    13
+   ],
+   "such": [
+    14,
+    153
+   ],
+   "as": [
+    15,
+    154
+   ],
+   "knowledge": [
+    16
+   ],
+   "question": [
+    17
+   ],
+   "answering,": [
+    18
+   ],
+   "mathematical": [
+    19
+   ],
+   "reasoning,": [
+    20
+   ],
+   "and": [
+    21,
+    70,
+    97,
+    157
+   ],
+   "commonsense": [
+    22
+   ],
+   "reasoning.": [
+    23
+   ],
+   "However,": [
+    24,
+    151
+   ],
+   "the": [
+    25,
+    60,
+    114,
+    158,
+    166,
+    198
+   ],
+   "reasoning": [
+    26
+   ],
+   "capability": [
+    27
+   ],
+   "of": [
+    28,
+    51,
+    62,
+    89,
+    116,
+    178
+   ],
+   "LLMs": [
+    29,
+    117,
+    127,
+    136
+   ],
+   "on": [
+    30,
+    82,
+    208
+   ],
+   "temporal": [
+    31,
+    43,
+    55,
+    144,
+    209
+   ],
+   "event": [
+    32,
+    44,
+    56,
+    180,
+    210
+   ],
+   "forecasting": [
+    33,
+    181,
+    211
+   ],
+   "has": [
+    34
+   ],
+   "been": [
+    35
+   ],
+   "under-explored.": [
+    36
+   ],
+   "To": [
+    37
+   ],
+   "systematically": [
+    38
+   ],
+   "investigate": [
+    39
+   ],
+   "their": [
+    40
+   ],
+   "abilities": [
+    41
+   ],
+   "forecasting,": [
+    45
+   ],
+   "we": [
+    46,
+    73,
+    85,
+    106
+   ],
+   "conduct": [
+    47
+   ],
+   "a": [
+    48,
+    63,
+    76,
+    87
+   ],
+   "comprehensive": [
+    49,
+    194
+   ],
+   "evaluation": [
+    50
+   ],
+   "LLM-based": [
+    52,
+    179
+   ],
+   "methods": [
+    53,
+    182
+   ],
+   "for": [
+    54
+   ],
+   "forecasting.": [
+    57
+   ],
+   "Due": [
+    58
+   ],
+   "to": [
+    59,
+    205
+   ],
+   "lack": [
+    61
+   ],
+   "high-quality": [
+    64
+   ],
+   "dataset": [
+    65
+   ],
+   "that": [
+    66,
+    108,
+    192
+   ],
+   "involves": [
+    67
+   ],
+   "both": [
+    68
+   ],
+   "graph": [
+    69
+   ],
+   "textual": [
+    71
+   ],
+   "data,": [
+    72
+   ],
+   "first": [
+    74
+   ],
+   "construct": [
+    75
+   ],
+   "benchmark": [
+    77
+   ],
+   "dataset,": [
+    78,
+    84
+   ],
+   "named": [
+    79
+   ],
+   "MidEast-TE-mini.": [
+    80
+   ],
+   "Based": [
+    81
+   ],
+   "this": [
+    83,
+    193
+   ],
+   "design": [
+    86
+   ],
+   "series": [
+    88
+   ],
+   "baseline": [
+    90
+   ],
+   "methods,": [
+    91
+   ],
+   "characterized": [
+    92
+   ],
+   "by": [
+    93
+   ],
+   "input": [
+    95,
+    115
+   ],
+   "formats": [
+    96
+   ],
+   "retrieval": [
+    98,
+    139
+   ],
+   "augmented": [
+    99
+   ],
+   "generation": [
+    100,
+    168
+   ],
+   "(RAG)": [
+    101,
+    169
+   ],
+   "modules.": [
+    102
+   ],
+   "From": [
+    103
+   ],
+   "extensive": [
+    104
+   ],
+   "experiments,": [
+    105
+   ],
+   "find": [
+    107
+   ],
+   "directly": [
+    109
+   ],
+   "integrating": [
+    110
+   ],
+   "raw": [
+    111,
+    129
+   ],
+   "texts": [
+    112,
+    130
+   ],
+   "into": [
+    113
+   ],
+   "does": [
+    118
+   ],
+   "not": [
+    119,
+    173
+   ],
+   "enhance": [
+    120
+   ],
+   "zero-shot": [
+    121
+   ],
+   "extrapolation": [
+    122
+   ],
+   "performance.": [
+    123,
+    134
+   ],
+   "In": [
+    124
+   ],
+   "contrast,": [
+    125
+   ],
+   "fine-tuning": [
+    126
+   ],
+   "with": [
+    128,
+    138,
+    197
+   ],
+   "can": [
+    131,
+    141
+   ],
+   "significantly": [
+    132,
+    203
+   ],
+   "improve": [
+    133
+   ],
+   "Additionally,": [
+    135
+   ],
+   "enhanced": [
+    137
+   ],
+   "modules": [
+    140
+   ],
+   "effectively": [
+    142
+   ],
+   "capture": [
+    143
+   ],
+   "relational": [
+    145
+   ],
+   "patterns": [
+    146
+   ],
+   "hidden": [
+    147
+   ],
+   "historical": [
+    149
+   ],
+   "events.": [
+    150
+   ],
+   "issues": [
+    152
+   ],
+   "popularity": [
+    155
+   ],
+   "bias": [
+    156
+   ],
+   "long-tail": [
+    159
+   ],
+   "problem": [
+    160
+   ],
+   "persist": [
+    161
+   ],
+   "LLMs,": [
+    163
+   ],
+   "particularly": [
+    164
+   ],
+   "retrieval-augmented": [
+    167
+   ],
+   "method.": [
+    170
+   ],
+   "These": [
+    171
+   ],
+   "findings": [
+    172
+   ],
+   "only": [
+    174
+   ],
+   "deepen": [
+    175
+   ],
+   "our": [
+    176
+   ],
+   "understanding": [
+    177
+   ],
+   "but": [
+    183
+   ],
+   "also": [
+    184
+   ],
+   "highlight": [
+    185
+   ],
+   "several": [
+    186
+   ],
+   "promising": [
+    187
+   ],
+   "research": [
+    188,
+    200,
+    207
+   ],
+   "directions.": [
+    189
+   ],
+   "We": [
+    190
+   ],
+   "consider": [
+    191
+   ],
+   "evaluation,": [
+    195
+   ],
+   "along": [
+    196
+   ],
+   "identified": [
+    199
+   ],
+   "opportunities,": [
+    201
+   ],
+   "will": [
+    202
+   ],
+   "contribute": [
+    204
+   ],
+   "future": [
+    206
+   ],
+   "through": [
+    212
+   ],
+   "LLMs.": [
+    213
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4415198716",
+  "doi": "https://doi.org/10.48550/arxiv.2505.09852",
+  "title": "Do Large Language Models Know Conflict? Investigating Parametric vs. Non-Parametric Knowledge of LLMs for Conflict Forecasting",
+  "display_name": "Do Large Language Models Know Conflict? Investigating Parametric vs. Non-Parametric Knowledge of LLMs for Conflict Forecasting",
+  "publication_year": 2025,
+  "publication_date": "2025-05-14",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5123454248",
+     "display_name": "Poli Nemkova",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I123534392",
+      "display_name": "University of North Texas",
+      "ror": "https://ror.org/00v97ad02",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I123534392"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Nemkova, Apollinaire Poli",
+    "raw_affiliation_strings": [
+     "University of North Texas , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of North Texas , USA",
+      "institution_ids": [
+       "https://openalex.org/I123534392"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5120005014",
+     "display_name": "Sarath Chandra Lingareddy",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I123534392",
+      "display_name": "University of North Texas",
+      "ror": "https://ror.org/00v97ad02",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I123534392"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lingareddy, Sarath Chandra",
+    "raw_affiliation_strings": [
+     "University of North Texas , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of North Texas , USA",
+      "institution_ids": [
+       "https://openalex.org/I123534392"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Choudhury, Sagnik Ray",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I123534392",
+      "display_name": "University of North Texas",
+      "ror": "https://ror.org/00v97ad02",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I123534392"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Choudhury, Sagnik Ray",
+    "raw_affiliation_strings": [
+     "University of North Texas , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of North Texas , USA",
+      "institution_ids": [
+       "https://openalex.org/I123534392"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": null,
+     "display_name": "Albert, Mark V.",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I123534392",
+      "display_name": "University of North Texas",
+      "ror": "https://ror.org/00v97ad02",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I123534392"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Albert, Mark V.",
+    "raw_affiliation_strings": [
+     "University of North Texas , USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of North Texas , USA",
+      "institution_ids": [
+       "https://openalex.org/I123534392"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2505.09852",
+   "doi": "https://doi.org/10.48550/arxiv.2505.09852",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2505.09852",
+   "pdf_url": "https://arxiv.org/pdf/2505.09852",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "Large": [
+    0
+   ],
+   "Language": [
+    1
+   ],
+   "Models": [
+    2
+   ],
+   "(LLMs)": [
+    3
+   ],
+   "have": [
+    4
+   ],
+   "shown": [
+    5
+   ],
+   "impressive": [
+    6
+   ],
+   "performance": [
+    7,
+    87
+   ],
+   "across": [
+    8,
+    103
+   ],
+   "natural": [
+    9
+   ],
+   "language": [
+    10
+   ],
+   "tasks,": [
+    11
+   ],
+   "but": [
+    12
+   ],
+   "their": [
+    13,
+    30
+   ],
+   "ability": [
+    14
+   ],
+   "to": [
+    15
+   ],
+   "forecast": [
+    16
+   ],
+   "violent": [
+    17
+   ],
+   "conflict": [
+    18,
+    34,
+    68,
+    121,
+    139,
+    148,
+    172
+   ],
+   "remains": [
+    19
+   ],
+   "underexplored.": [
+    20
+   ],
+   "We": [
+    21,
+    52,
+    145
+   ],
+   "investigate": [
+    22
+   ],
+   "whether": [
+    23
+   ],
+   "LLMs": [
+    24,
+    61,
+    119,
+    170
+   ],
+   "possess": [
+    25
+   ],
+   "meaningful": [
+    26
+   ],
+   "parametric": [
+    27,
+    55,
+    117
+   ],
+   "knowledge-encoded": [
+    28
+   ],
+   "in": [
+    29,
+    106
+   ],
+   "pretrained": [
+    31,
+    95,
+    128
+   ],
+   "weights-to": [
+    32
+   ],
+   "predict": [
+    33,
+    120
+   ],
+   "escalation": [
+    35
+   ],
+   "and": [
+    36,
+    50,
+    64,
+    73,
+    111,
+    123,
+    142,
+    157,
+    167,
+    174
+   ],
+   "fatalities": [
+    37,
+    124,
+    158
+   ],
+   "without": [
+    38
+   ],
+   "external": [
+    39,
+    82,
+    182
+   ],
+   "data.": [
+    40,
+    161
+   ],
+   "This": [
+    41
+   ],
+   "is": [
+    42
+   ],
+   "critical": [
+    43
+   ],
+   "for": [
+    44,
+    171
+   ],
+   "early": [
+    45
+   ],
+   "warning": [
+    46
+   ],
+   "systems,": [
+    47
+   ],
+   "humanitarian": [
+    48
+   ],
+   "planning,": [
+    49
+   ],
+   "policy-making.": [
+    51
+   ],
+   "compare": [
+    53,
+    146
+   ],
+   "this": [
+    54
+   ],
+   "knowledge": [
+    56
+   ],
+   "with": [
+    57,
+    180
+   ],
+   "non-parametric": [
+    58,
+    132
+   ],
+   "capabilities,": [
+    59
+   ],
+   "where": [
+    60
+   ],
+   "access": [
+    62
+   ],
+   "structured": [
+    63,
+    181
+   ],
+   "unstructured": [
+    65
+   ],
+   "context": [
+    66,
+    91
+   ],
+   "from": [
+    67,
+    94
+   ],
+   "datasets": [
+    69
+   ],
+   "(e.g.,": [
+    70,
+    151
+   ],
+   "ACLED,": [
+    71
+   ],
+   "GDELT)": [
+    72
+   ],
+   "recent": [
+    74,
+    138
+   ],
+   "news": [
+    75
+   ],
+   "reports": [
+    76
+   ],
+   "via": [
+    77
+   ],
+   "Retrieval-Augmented": [
+    78
+   ],
+   "Generation": [
+    79
+   ],
+   "(RAG).": [
+    80
+   ],
+   "Incorporating": [
+    81
+   ],
+   "information": [
+    83
+   ],
+   "could": [
+    84
+   ],
+   "enhance": [
+    85
+   ],
+   "model": [
+    86
+   ],
+   "by": [
+    88
+   ],
+   "providing": [
+    89
+   ],
+   "up-to-date": [
+    90
+   ],
+   "otherwise": [
+    92
+   ],
+   "missing": [
+    93
+   ],
+   "weights.": [
+    96
+   ],
+   "Our": [
+    97,
+    162
+   ],
+   "two-part": [
+    98
+   ],
+   "evaluation": [
+    99
+   ],
+   "framework": [
+    100
+   ],
+   "spans": [
+    101
+   ],
+   "2020-2024": [
+    102
+   ],
+   "conflict-prone": [
+    104
+   ],
+   "regions": [
+    105
+   ],
+   "the": [
+    107,
+    112,
+    116,
+    131,
+    165,
+    175
+   ],
+   "Horn": [
+    108
+   ],
+   "of": [
+    109,
+    137,
+    169,
+    177
+   ],
+   "Africa": [
+    110
+   ],
+   "Middle": [
+    113
+   ],
+   "East.": [
+    114
+   ],
+   "In": [
+    115,
+    130
+   ],
+   "setting,": [
+    118,
+    133
+   ],
+   "trends": [
+    122
+   ],
+   "relying": [
+    125
+   ],
+   "only": [
+    126
+   ],
+   "on": [
+    127
+   ],
+   "knowledge.": [
+    129,
+    183
+   ],
+   "models": [
+    134
+   ],
+   "receive": [
+    135
+   ],
+   "summaries": [
+    136
+   ],
+   "events,": [
+    140
+   ],
+   "indicators,": [
+    141
+   ],
+   "geopolitical": [
+    143
+   ],
+   "developments.": [
+    144
+   ],
+   "predicted": [
+    147
+   ],
+   "trend": [
+    149
+   ],
+   "labels": [
+    150
+   ],
+   "Escalate,": [
+    152
+   ],
+   "Stable": [
+    153
+   ],
+   "Conflict,": [
+    154
+   ],
+   "De-escalate,": [
+    155
+   ],
+   "Peace)": [
+    156
+   ],
+   "against": [
+    159
+   ],
+   "historical": [
+    160
+   ],
+   "findings": [
+    163
+   ],
+   "highlight": [
+    164
+   ],
+   "strengths": [
+    166
+   ],
+   "limitations": [
+    168
+   ],
+   "forecasting": [
+    173
+   ],
+   "benefits": [
+    176
+   ],
+   "augmenting": [
+    178
+   ],
+   "them": [
+    179
+   ]
+  }
+ }
+]

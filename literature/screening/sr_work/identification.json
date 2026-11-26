@@ -1,0 +1,109 @@
+{
+ "tool": "sr-screener 1.0.0",
+ "files": [
+  {
+   "file": "other_methods_seeds.csv",
+   "format": "csv",
+   "records": 3,
+   "databases": {
+    "Other methods (seed papers)": 3
+   }
+  },
+  {
+   "file": "round1_openalex.csv",
+   "format": "csv",
+   "records": 60,
+   "databases": {
+    "OpenAlex R1": 60
+   }
+  },
+  {
+   "file": "round2_openalex.csv",
+   "format": "csv",
+   "records": 60,
+   "databases": {
+    "OpenAlex R2": 60
+   }
+  },
+  {
+   "file": "round3_arxiv.csv",
+   "format": "csv",
+   "records": 40,
+   "databases": {
+    "arXiv R3": 40
+   }
+  },
+  {
+   "file": "round3_openalex.csv",
+   "format": "csv",
+   "records": 50,
+   "databases": {
+    "OpenAlex R3": 50
+   }
+  },
+  {
+   "file": "round4_arxiv.csv",
+   "format": "csv",
+   "records": 48,
+   "databases": {
+    "arXiv R4": 48
+   }
+  },
+  {
+   "file": "round4_openalex.csv",
+   "format": "csv",
+   "records": 70,
+   "databases": {
+    "OpenAlex R4": 70
+   }
+  },
+  {
+   "file": "round5_citation_chasing.csv",
+   "format": "csv",
+   "records": 97,
+   "databases": {
+    "OpenAlex R5 citation chasing": 97
+   }
+  },
+  {
+   "file": "round_web_search.csv",
+   "format": "csv",
+   "records": 7,
+   "databases": {
+    "Web search": 7
+   }
+  }
+ ],
+ "by_database": {
+  "Other methods (seed papers)": 3,
+  "OpenAlex R1": 60,
+  "OpenAlex R2": 60,
+  "arXiv R3": 40,
+  "OpenAlex R3": 50,
+  "arXiv R4": 48,
+  "OpenAlex R4": 70,
+  "OpenAlex R5 citation chasing": 97,
+  "Web search": 7
+ },
+ "raw_total": 435,
+ "unique_total": 406,
+ "duplicates_removed": 29,
+ "no_abstract": 23,
+ "overlap": {
+  "Other methods (seed papers)": 3,
+  "OpenAlex R1": 58,
+  "OpenAlex R2 + OpenAlex R5 citation chasing": 2,
+  "OpenAlex R2": 57,
+  "arXiv R3": 37,
+  "arXiv R3 + OpenAlex R3": 3,
+  "OpenAlex R3": 45,
+  "OpenAlex R3 + OpenAlex R4": 1,
+  "arXiv R4 + OpenAlex R4": 8,
+  "arXiv R4": 39,
+  "OpenAlex R4": 61,
+  "OpenAlex R5 citation chasing": 85,
+  "Web search": 7
+ },
+ "batches": 9,
+ "max_record_lines": 40
+}

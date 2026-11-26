@@ -1,0 +1,62 @@
+[
+ {
+  "seed": "10.1177/20539517241232630",
+  "title": "Big AI: Cloud infrastructure dependence and the industrialisation of artificial intelligence",
+  "refs_total": 31,
+  "refs_resolved": 31,
+  "back_kept": 8,
+  "cited_by": 377,
+  "fwd_engine_total": 301,
+  "fwd_kept": 8
+ },
+ {
+  "seed": "10.1177/26349825231193226",
+  "title": "Neural production networks: AI\u2019s infrastructural geographies",
+  "refs_total": 45,
+  "refs_resolved": 43,
+  "back_kept": 7,
+  "cited_by": 36,
+  "fwd_engine_total": 24,
+  "fwd_kept": 8
+ },
+ {
+  "seed": "10.1177/10245294231218335",
+  "title": "State roles in platform governance: AI\u2019s regulatory geographies",
+  "refs_total": 35,
+  "refs_resolved": 32,
+  "back_kept": 9,
+  "cited_by": 37,
+  "fwd_engine_total": 25,
+  "fwd_kept": 8
+ },
+ {
+  "seed": "10.1177/14614448231214811",
+  "title": "Observe, inspect, modify: Three conditions for generative AI governance",
+  "refs_total": 29,
+  "refs_resolved": 29,
+  "back_kept": 6,
+  "cited_by": 79,
+  "fwd_engine_total": 44,
+  "fwd_kept": 8
+ },
+ {
+  "seed": "10.1080/1369118X.2026.2639565",
+  "title": "Generative AI governance: from regulatory design to institutional reordering",
+  "refs_total": 26,
+  "refs_resolved": 26,
+  "back_kept": 19,
+  "cited_by": 4,
+  "fwd_engine_total": 2,
+  "fwd_kept": 2
+ },
+ {
+  "seed": "10.1016/j.jrt.2026.100178",
+  "title": "Opaque procurement: How transparency deficits compromise democratic digital sovereignty",
+  "refs_total": 15,
+  "refs_resolved": 15,
+  "back_kept": 11,
+  "cited_by": 3,
+  "fwd_engine_total": 3,
+  "fwd_kept": 3
+ }
+]

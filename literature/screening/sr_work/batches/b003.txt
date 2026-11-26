@@ -1,0 +1,622 @@
+BATCH b003 -- 50 records: R00101 .. R00150
+
+### R00101 | 2022 | article | Lang: en
+TI: European Digital Sovereignty: A Layered Approach
+AB: The paper uses a stack model to come to an estimation of the EU's digital capacities on the global stage. Digital capacities are hard to measure
+    and involve a wide variety of technologies ranging from semiconductors and network infrastructure to artificial intelligence and Internet of
+    Things-devices. By adopting Benjamin Bratton's speculative work on the stack as the contemporary organizing principle of sovereignty, this paper
+    presents a layered approach to digital technology and then assesses the EU's capacities across those layers. It aims to provide a framework to
+    discern connections across different digital technologies and reason about required policies to achieve the EU's goal of digital sovereignty.
+
+### R00102 | 2025 | article | Lang: uk
+TI: Technological Sovereignty as a Prerequisite for Strategic Autonomy of the State
+AB: EU, NATO, and other technologically advanced countries; and increasing cyber resilience through the integration of NATO standards and the creation
+    of national response and cyber intelligence protocols.Technological sovereignty is considered the foundation of national security and a
+    prerequisite for the survival of the state in conditions of hybrid warfare.For Ukraine, this is not only a matter of defense, but also a strategic
+    step toward integration into the European digital space.
+
+### R00103 | 2023 | article | Lang: en
+TI: Technological sovereignty? Delivering a complete European digital single market
+AB: The EU does not suffer from a lack of ambition on digital policy. From ‘strategic autonomy’ to ‘technological sovereignty’, European leaders like
+    to portray the EU as a geopolitical heavyweight on digital. In practice, however, the European digital single market continues to be exposed to
+    many of the fundamental challenges that have plagued it since its inception. The ongoing European effort to draft the global rulebook on tech
+    regulation remains a laudable endeavour, but this has contributed little to boosting the competitiveness of the European digital sector. Many
+    European tech companies still struggle to offer their services outside of national borders and expand their reach to a genuinely European customer
+    base. The EU must tackle inconsistent regulations, close infrastructure gaps, promote investment, and facilitate secure, yet speedy data flows.
+    These issues are integral to helping to turn the digital single market into a tech hub for global business. This article puts forward a number of
+    policy proposals for upgrading the European digital agenda as one of the main conduits for ensuring European economic growth and improved global
+    standing.
+
+### R00104 | 2023 | article | Lang: en
+TI: In Search of Digital Sovereignty and Strategic Autonomy: Normative Power Europe to the Test of Its Geopolitical Ambitions
+AB: This article analyses the recent use of European Union (EU) terminology of digital sovereignty and strategic autonomy, aiming to identify tensions
+    between policy considerations of fundamental rights, free market principles and geopolitical concerns. These tensions are rooted in the disparity
+    between the EU's considerable economic and regulatory power in digital matters and its limited mandate and capabilities in foreign policy. The
+    article also explores the translation of the notions of digital sovereignty and strategic autonomy into EU policy. It identifies three important
+    trends in the geopoliticisation of the EU agenda on digital technologies: (1) the instrumental use of ‘classic’ internal market policies to exert
+    geopolitical influence; (2) the imposition of foreign policy imperatives on national markets; and (3) new ‘hybrid’ digital policies that combine
+    internal market concerns, fundamental rights and geopolitical concerns. Ultimately, digital sovereignty has inherent tensions with the EU's
+    normative power in digital issues and may also result in a strategic cacophony.
+
+### R00105 | 2026 | book | Lang: en
+TI: EL-RAKHAWI VISION OF DIGITAL SOVEREIGNTY IN THE EUROPEAN UNION A COMPREHENSIVE ACADEMIC REFERENCE ON STRATEGIC AUTONOMY, REGULATORY FRAMEWORKS,
+    AND TECHNOLOGICAL GOVERNANCE
+AB: El-rakhawi Vision of Digital Sovereignty of the European Union: A Comprehensive Academic Reference on Strategic Autonomy, Regulatory Frameworks,
+    and Technological Governance This reference provides a comprehensive academic framework on digital sovereignty in the European Union, examining
+    the intersection of strategic autonomy, regulatory frameworks, and technological governance in an era of geopolitical competition and democratic
+    contestation. Structured across six volumes, the work integrates historical analysis, doctrinal examination, comparative perspective, and
+    prospective reform proposals to establish a unified understanding of European technological autonomy. Volume I establishes conceptual and
+    historical foundations, tracing the evolution from market harmonization to proactive sovereignty building following catalytic crises including the
+    Snowden revelations and Cambridge Analytica scandal. Volume II examines digital infrastructure across communications networks, cloud computing,
+    space-based systems, and cybersecurity architecture. Volume III analyzes the European legal framework, including the GDPR, Digital Services Act,
+    Digital Markets Act, AI Act, Data Governance Act, Data Act, and NIS2 Directive. Volume IV proposes a European Digital Sovereignty Treaty
+    comprising twenty-four articles establishing constitutional foundations, institutional architecture, operational provisions, security protocols,
+    and external relations mechanisms. Volume V outlines strategic implementation for 2026-2040 across infrastructure, talent, innovation, and trust
+    pillars. Volume VI provides methodological guidance, comparative analysis across six global models (European, American, Chinese, British,
+    Japanese, and Korean), and introduces the Elrakhawi European Digital Sovereignty Index (EEDSI), a novel composite measurement framework
+    operationalizing sovereign capacity across five pillars and twenty indicators. The reference introduces a trilingual parallel glossary
+    (English-Arabic-French) serving the global scholarly community. All sources adhere to a four-tier verification hierarchy with explicit scientific
+    integrity commitments. The 2026 baseline EEDSI score of 58.4 indicates a consolidating phase with strong regulatory framework, moderate
+    infrastructural autonomy, and emerging industrial base. Keywords: Digital Sovereignty, European Union, Strategic Autonomy, Technological
+    Governance, AI Act, GDPR, Cybersecurity, Elrakhawi Index, Data Governance, Regulatory Framework, السيادة الرقمية, الاتحاد الأوروبي, Souveraineté
+    numérique, Digitale Souveränität, 数字主权, Цифровой суверенитет, Soberanía digital, Sovranità digitale, デジタル主権, União Europeia. الملخص (Arabic) رؤية
+    الرخاوي للسيادة الرقمية في الاتحاد الأوروبي: مرجع أكاديمي شامل حول الاستقلال الاستراتيجي والأطر التنظيمية والحوكمة التكنولوجية يُقدّم هذا المرجع
+    إطاراً أكاديمياً شاملاً حول السيادة الرقمية في الاتحاد الأوروبي، ويفحص تقاطع الاستقلال الاستراتيجي والأطر التنظيمية والحوكمة التكنولوجية في عصر
+    المنافسة الجيوسياسية والتحديات الديمقراطية. يتوزع العمل على ستة مجلدات، ويُمزج بين التحليل التاريخي، والفحص المذهبي، والمنظور المقارن، ومقترحات
+    الإصلاح الاستشرافية، لتأسيس فهم موحد للاستقلال التكنولوجي الأوروبي. يؤسس المجلد الأول للأسس المفاهيمية والتاريخية، متتبعاً التطور من مواءمة السوق
+    إلى بناء السيادة الاستباقي بعد الأزمات المحورية، بما في ذلك كشف سنودن وفضيحة كامبريدج أناليتيكا. ويتناول المجلد الثاني البنية التحتية الرقمية عبر
+    شبكات الاتصالات، والحوسبة السحابية، والأنظمة الفضائية، وهندسة الأمن السيبراني. ويحلل المجلد الثالث الإطار القانوني الأوروبي، بما يشمل اللائحة
+    العامة لحماية البيانات، وقانون الخدمات الرقمية، وقانون الأسواق الرقمية، وقانون الذكاء الاصطناعي، وقانون حوكمة البيانات، وقانون البيانات، وتوجيه
+    NIS2. ويقترح المجلد الرابع معاهدة أوروبية للسيادة الرقمية تتألف من أربع وعشرين مادة تُرسّخ الأسس الدستورية، والهندسة المؤسسية، والأحكام التشغيلية،
+    وبروتوكولات الأمن، وآليات العلاقات الخارجية. ويضع المجلد الخامس خطة تنفيذ استراتيجية للفترة 2026-2040 عبر ركائز البنية التحتية، والمواهب،
+    والابتكار، والثقة. ويُقدّم المجلد السادس إرشادات منهجية، وتحليلاً مقارناً عبر ستة نماذج عالمية (الأوروبي، والأمريكي، والصيني، والبريطاني،
+    والياباني، والكوري)، ويُطلق مؤشر الرخاوي للسيادة الرقمية الأوروبية (EEDSI)، وهو إطار قياس مركّب مبتكر يُفعّل القدرة السيادية عبر خمسة محاور وعشرين
+    مؤشراً. يُقدّم المرجع مسرداً موازياً ثلاثي اللغات (الإنجليزية-العربية-الفرنسية) يخدم المجتمع الأكاديمي العالمي. تلتزم جميع المصادر بهيراركية تحقق
+    رباعية المستويات مع إعلانات صريحة للنزاهة العلمية. تُشير النتيجة الأولية للمؤشر لعام 2026 والبالغة 58.4 إلى مرحلة ترسيخ تتميز بإطار تنظيمي قوي،
+    واستقلال بنى تحتية معتدل، وقاعدة صناعية ناشئة. الكلمات المفتاحية: السيادة الرقمية، الاتحاد الأوروبي، الاستقلال الاستراتيجي، الحوكمة التكنولوجية،
+    قانون الذكاء الاصطناعي، اللائحة العامة لحماية البيانات، الأمن السيبراني، مؤشر الرخاوي، حوكمة البيانات، الإطار التنظيمي، Digital Sovereignty,
+    European Union, Strategic Autonomy, Souveraineté numérique, Digitale Souveränität, 数字主权, Цифровой суверенитет, Soberanía digital, Sovranità
+    digitale, デジタル主権.
+
+### R00106 | 2025 | article | Lang: en
+TI: Reinforcing Strategic Autonomy through Technological Power: Türkiye’s Position in the Emerging Technopolar Order
+AB: This article examines Türkiye’s strategic transformation into an emerging digital power within the context of the evolving technopolar
+    international order. It argues that Türkiye’s pursuit of technological sovereignty, through investments in AI, defense innovation, digital
+    infrastructure, and indigenous research, is not merely an economic or developmental ambition but a deliberate effort to enhance strategic autonomy
+    and recalibrate its foreign policy positioning. Drawing on a theoretical framework that integrates offensive realism, constructivist insights, and
+    strategic autonomy theory, the study explores how technological capacity has become central to Türkiye’s identity formation, regional influence,
+    and global aspirations. The analysis is empirically grounded in the findings of the TechPulse Türkiye 2025 report, which captures the country’s
+    technological advancements and their broader geopolitical implications. The article concludes that Türkiye’s case exemplifies how rising powers
+    can transition from technology consumers to autonomous actors shaping the rules of the emerging global order.
+
+### R00107 | 2026 | article | Lang: en
+TI: To Measure Is to Exercise Sovereignty: The Impact of Metrology Infrastructure on Technological Sovereignty and the National Economy
+AB: This study examines the strategic role of metrology infrastructure and national measurement systems in technological sovereignty, economic
+    development, and social welfare. It argues that the ability to manufacture advanced technologies is not sufficient on its own: countries must also
+    be able to measure, verify, and demonstrate technological performance independently and reliably. Drawing on examples from semiconductor
+    manufacturing, healthcare technologies, energy, defence, environmental monitoring, and digital systems, the study explores how measurement
+    traceability supports industrial productivity, reduces waste and production errors, accelerates research and development, facilitates
+    international trade, and strengthens public confidence. The article also considers important limitations and counterarguments, including the high
+    cost of specialised measurement infrastructure, the risks of underutilised laboratory investment, and the impracticality of achieving complete
+    national self-sufficiency in every measurement field. The central conclusion is that metrology infrastructure is not, by itself, sufficient to
+    create technological sovereignty. Nevertheless, sustained leadership in advanced technologies is unlikely without the national capacity to
+    measure, validate, and control them. Measurement sovereignty therefore constitutes a largely invisible but essential foundation of scientific
+    credibility, industrial competitiveness, strategic resilience, and technological autonomy.
+
+### R00108 | 2026 | preprint | Lang: en
+TI: Portugal and Brazil in the South Atlantic: Digital Connectivity, Critical Infrastructure, and Strategic Autonomy
+AB: This article examines the extent to which direct digital connectivity between Brazil and Portugal contributes to the strategic autonomy of both
+    countries in the South Atlantic. It studies the EllaLink system, including the Fortaleza-Sines connection, as an empirical case without equating
+    physical infrastructure with state control or digital sovereignty. The article argues that a direct transatlantic route can reduce specific
+    geographic dependencies and expand channels for scientific, educational, and economic cooperation, but it does not create full strategic autonomy.
+    The corridor remains embedded in transnational chains of finance, technology, operation, maintenance, regulation, and interconnection. The
+    analysis distinguishes among connectivity, resilience, and autonomy, and combines a qualitative case study, documentary analysis, and exploratory
+    process tracing. The evidence indicates that the strategic value of the infrastructure depends less on the cable's existence in isolation than on
+    the ability of Brazil and Portugal to diversify routes, identify dependencies, coordinate regulators, and establish mechanisms for prevention,
+    repair, and service continuity. The conclusion is therefore conditional: the connection enlarges the two countries' room for manoeuvre in specific
+    geographic and institutional dimensions while preserving significant technological, corporate, financial, operational, and regulatory
+    dependencies. [abstract from Crossref]
+
+### R00109 | 2023 | article | Lang: en
+TI: Special Focus on EU Strategic Autonomy and Technological Sovereignty: An Introduction
+AB: This Special Focus aims at reflecting on the concepts of European technological sovereignty (ETS) and European strategic autonomy (ESA). Taking a
+    legal perspective, it gathers the Insights of a group of scholars on highly debated issues such as the EU’s strategic autonomy, technical and
+    digital sovereignty.
+
+### R00110 | 2026 | article | Lang: en
+TI: THE GEOPOLITICS OF MIDDLE POWERS IN THE DIGITAL ECONOMY: STRATEGIC AUTONOMY AND MULTI-VECTOR DIPLOMACY
+AB: This research explores the evolving role of middle powers in the global political arena, specifically focusing on how digital economic integration
+    influences their geopolitical maneuvering. In an era dominated by the systemic rivalry between major powers, middle powers increasingly utilize
+    digital infrastructure and technological sovereignty as tools for multi-vector diplomacy. Through a qualitative analysis of strategic frameworks,
+    this paper examines how emerging economies leverage digital platforms to maintain strategic autonomy. The findings suggest that the intersection
+    of technology and politics creates new avenues for middle powers to exert influence without formal alignment with traditional power blocs. The
+    study concludes that for states like Uzbekistan, integrating digital economic policy with foreign strategy is essential for navigating the
+    complexities of a multipolar world.
+
+### R00111 | 2026 | book-chapter | Lang: en
+TI: Digital Governance Models and Technological Sovereignty in the Face of Emerging Threats
+AB: In a digital world where threats are increasingly complex and geopoliticized, digital governance models must evolve toward frameworks that
+    prioritize coordination, public value-driven architecture, and interoperability. Simultaneously, technological sovereignty is no longer an
+    abstract aspiration but a strategic necessity for security and autonomy. The combination of strong leadership (governance) with the capacity to
+    control data and infrastructure (sovereignty) is the essential formula for states and organizations to navigate emerging threats, protect their
+    citizens, and maintain their capacity for innovation and decision-making in the new digital order.
+
+### R00112 | 2025 | preprint | Lang: en
+TI: Digital Sovereignty or Dependency? The Political Economy of AI Infrastructure in Vietnam
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00113 | 2026 | article | Lang: en
+TI: NVIDIA at the crossroads: Neutral infrastructure or strategic control in the global AI economy?
+AB: The case study gives a look at the hard choice that Jensen Huang, founder and chief executive officer of NVIDIA, has to make because NVIDIA’s huge
+    success in the global market for AI chips has brought new rules and politics in 2025 and 2026. NVIDIA’s high-performance graphics processing units
+    or GPUs have been key to both training and running AI systems. Because of that NVIDIA has become a part of the worldwide AI economy and even
+    briefly became the most valuable public company on Earth in June 2024 according to CNBC. This high profile has also exposed NVIDIA to antitrust
+    probes in the United States to strict regulations in China—such as a directive barring state-funded data centers from using foreign AI chips
+    (Reuters, 2025b) and to growing investment by major customers including Google, Amazon, and Microsoft in developing their own AI chips (CNBC,
+    2025a; CNBC, 2025b; Bloomberg, 2026). The problem Jensen Huang faces is whether to keep NVIDIA seen as a global AI infrastructure provider or to
+    tighten control over who can use NVIDIA’s chips how much they cost and who NVIDIA partners with. This move would risk the trust that has given
+    NVIDIA a lead in the market. This case therefore highlights questions, about platform neutrality, how to manage legitimacy, how to govern
+    stakeholders, and how to position NVIDIA strategically.
+
+### R00114 | 2026 | preprint | Lang: en
+TI: Compute, Power, and Sovereignty: The Political Economy of AI Critical Infrastructure
+AB: <p>This report examines how the United States allocates the costs, risks, and control of AI compute paired with dedicated electricity generation.
+    It organizes the inquiry around three bargains: developers and utilities, developers and host governments, and private infrastructure providers
+    and the federal security state. Across these bargains, it asks who pays, who controls, who decides, and who can inspect the terms.</p> <p>The
+    report argues that demand risk is a central mechanism connecting these questions: who bears the cost when expected electricity demand fails to
+    arrive, falls short, or leaves before the supporting assets are paid off. Through regulatory proceedings, contracts, corporate disclosures, fiscal
+    evaluations, and security instruments, it examines how minimum payments, exit charges, collateral, guarantees, and disclosure rules allocate that
+    risk. It distinguishes electricity-price effects from cross-subsidies and public commitments from enforceable obligations.</p> <p>The report
+    proposes nine measures for existing institutions, including public contract terms, stronger financial protections, conditional tax incentives, and
+    published criteria for federal security claims. Its focus is the United States, with Ireland and Singapore as comparators. It states the evidence
+    that would weaken its conclusions and the limits of its public record.</p> [abstract from Crossref]
+
+### R00115 | 2026 | preprint | Lang: en
+TI: Sovereign AI: Who Controls the Intelligence Infrastructure of the Global Economy?
+AB: This monograph examines sovereign artificial intelligence as a system of technological, economic, legal, infrastructural and geopolitical
+    dependencies. It argues that sovereignty cannot be reduced to server location or ownership of a single layer of the AI stack. The study defines
+    sovereign AI as the capacity to preserve strategic choice over critical AI functions under stress and develops a twelve-domain Sovereign AI
+    Systems Framework spanning semiconductors, compute, cloud, physical data-centre infrastructure, energy and water, connectivity, data, models,
+    software, talent, capital and governance. It proposes a Sovereign AI Resilience Index, dependency graph, maturity model, early-warning dashboard
+    and procurement test. Multiple pathways to 2040 are treated as stress tests rather than forecasts. The core objective is strategic optionality,
+    legal authority and credible alternatives that reduce coercive lock-in without requiring full domestic self-sufficiency. [abstract from Crossref]
+
+### R00116 | 2025 | article | Lang: en
+TI: The Political Economy and Geopolitics of AI Regulation
+AB: Michael G. Jacobides, Annabelle Gawer, Nikolaus Lang, and David Zuluaga Martínez argue that AI regulation reflects domestic political economy and
+    geopolitics. They urge layered, sector-embedded governance that will allow AI to revitalize economies while checking corporate concentration,
+    aligning suppliers with adopters, and keeping markets contestable.
+
+### R00117 | 2026 | article | Lang: en
+TI: Strategic Energy Security and Economic Growth: Financing Solutions for Critical Infrastructure, LNG Expansion, and the AI Economy
+AB: Today's fast growing LNG infrastructure, data center with AI, nuclear and electricity networks are disrupting the energy financing landscape. This
+    review looks at the changing nature of financing solutions to meet the increased electricity demand, energy security needs, infrastructure
+    limitations and varying investment capabilities in different economies. Project finance, utility rate base financing, long term power purchase
+    agreements, direct corporate investment and blended concessional finance are discussed for LNG, grid, AI, nuclear, emerging market and critical
+    infrastructure applications. The analysis highlights a fundamental structural issue of increased global capital but limited supply of bankable,
+    permitted, grid connected and construction ready projects. The surge of electricity consumption by AI has created a competitive environment for
+    obtaining generation, transmission capacity, equipment, and capital for investment, leading to the direct involvement of hyperscale technology
+    companies in electricity generation and infrastructure ownership. At the same time, emerging economies still have large financing gaps due to
+    political, regulatory, currency, delivery and climatic risks. The review also takes into account the increasing convergence of energy security and
+    cyber security, national security, and critical infrastructure resiliency. LNG market uncertainty, interconnection and permitting delays, lack of
+    blended finance capabilities, cost allocation for AI related grid expansion, and a changing cybersecurity threat landscape are key challenges.
+    More efficient government, utility, financial institution, technology provider, and development sector collaboration will be needed to translate
+    existing resources into infrastructure outcomes.
+
+### R00118 | 2026 | article | Lang: en
+TI: Data centers in the age of AI: A tutorial survey on infrastructure, sustainability, and emerging challenges
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00119 | 2023 | article | Lang: en
+TI: Law and the political economy of AI production
+AB: The governance of artificial intelligence (AI) is at a historical juncture. Legislative acts, global treaties, export controls, and technical
+    standards are now dominating the discourse over what used to be a predominantly market-driven space. Amidst all this frenzy, this paper explains
+    why none of these projects will achieve ‘alignment’ of AI with the prospect of a sustainable model of production authentically committed to the
+    rights and freedoms of people and communities. By reflecting on the role of law in consolidating the visions and logics of few multinationals in
+    the global value chains of AI, it warns against the peril of regulating AI without looking at the methods and logistics of its material
+    production. Following a detailed overview of the various (techno-)legal ways through which law enables the flow of materials, capital, and power
+    from Global South to Global North, and from small players to lead firms, the paper concludes with some preliminary thoughts on a transformative
+    agenda for the transnational regulation of infocomputational production.
+
+### R00120 | 2025 | preprint | Lang: en
+TI: People's Compute: Design and the Politics of AI Infrastructures
+AB: This paper argues that protecting human autonomy in AI systems requires moving beyond application-level contestability to address three critical
+    dimensions: (1) shifting focus from applications to infrastructures that shape technological possibilities; (2) designing for collectives rather
+    than individuals to foster democratic governance; and (3) adopting realist rather than idealist approaches to address actual power relations. The
+    author proposes a research agenda called "People's Compute" that aims to democratize AI infrastructure through constructive HCI design research,
+    positioning designers as embedded accomplices who build capacity within communities for technological self-determination. This approach offers an
+    alternative path between neoliberal technocracy and populist anti-politics in our current era of increasing technological sovereigntism.
+
+### R00121 | 2025 | preprint | Lang: en
+TI: Multi-Agent LLM Orchestration Achieves Deterministic, High-Quality Decision Support for Incident Response
+AB: Large language models (LLMs) promise to accelerate incident response in production systems, yet single-agent approaches generate vague, unusable
+    recommendations. We present MyAntFarm.ai, a reproducible containerized framework demonstrating that multi-agent orchestration fundamentally
+    transforms LLM-based incident response quality. Through 348 controlled trials comparing single-agent copilot versus multi-agent systems on
+    identical incident scenarios, we find that multi-agent orchestration achieves 100% actionable recommendation rate versus 1.7% for single-agent
+    approaches, an 80 times improvement in action specificity and 140 times improvement in solution correctness. Critically, multi-agent systems
+    exhibit zero quality variance across all trials, enabling production SLA commitments impossible with inconsistent single-agent outputs. Both
+    architectures achieve similar comprehension latency (approx.40s), establishing that the architectural value lies in deterministic quality, not
+    speed. We introduce Decision Quality (DQ), a novel metric capturing validity, specificity, and correctness properties essential for operational
+    deployment that existing LLM metrics do not address. These findings reframe multi-agent orchestration from a performance optimization to a
+    production-readiness requirement for LLM-based incident response. All code, Docker configurations, and trial data are publicly available for
+    reproduction.
+
+### R00122 | 2025 | preprint | Lang: en
+TI: Kairos: Low-latency Multi-Agent Serving with Shared LLMs and Excessive Loads in the Public Cloud
+AB: Multi-agent applications utilize the advanced capabilities of large language models (LLMs) for intricate task completion through agent
+    collaboration in a workflow. Under this situation, requests from different agents usually access the same shared LLM to perform different kinds of
+    tasks, forcing the shared LLM to suffer excessive loads. However, existing works have low serving performance for these multi-agent applications,
+    mainly due to the ignorance of inter-agent latency and resource differences for request scheduling. We therefore propose Kairos, a multi-agent
+    orchestration system that optimizes end-to-end latency for multi-agent applications. Kairos consists of a workflow orchestrator, a workflow-aware
+    priority scheduler, and a memory-aware dispatcher. The orchestrator collects agent-specific information for online workflow analysis. The
+    scheduler decides the serving priority of the requests based on their latency characteristics to reduce the overall queuing. The dispatcher
+    dispatches the requests to different LLM instances based on their memory demands to avoid GPU overloading. Experimental results show that Kairos
+    reduces end-to-end latency by 17.8% to 28.4% compared to state-of-the-art works.
+
+### R00123 | 2026 | preprint | Lang: en
+TI: COLLATOR: Compositional Multi-Agent Orchestration with Counterfactual Reinforcement Learning
+AB: Large language models (LLMs) provide a flexible foundation for multi-agent systems, but their effectiveness and computational cost depend
+    critically on orchestration design. Across different tasks, role design, capacity assignment, and dependency construction jointly affect both
+    solution quality and execution efficiency. Existing approaches automate parts of this design process, yet they often optimize these decisions
+    partially or sequentially, and rely on execution-level feedback that provides limited credit assignment for local orchestration decisions. We
+    propose LEMON (Learning Executable Multi-Agent Orchestration via Counterfactual Reinforcement Learning), an LLM-based orchestrator that learns to
+    design efficient multi-agent orchestration. Given a task, LEMON designs a unified orchestration specification that composes customized agent
+    duties, capacity levels, and dependency relations. To train the orchestrator, we augment the orchestration-level Group Relative Policy
+    Optimization (GRPO) objective with a localized counterfactual credit signal that edits role, capacity, or dependency fields and applies the
+    resulting reward contrast only to the edited spans. Experiments on six reasoning and coding benchmarks, including MMLU, GSM8K, AQuA, MultiArith,
+    SVAMP, and HumanEval, show that LEMON achieves the best average performance among evaluated multi-agent orchestration methods while improving the
+    accuracy-token trade-off.
+
+### R00124 | 2026 | preprint | Lang: en
+TI: Reward Modeling for Multi-Agent Orchestration
+AB: Multi-Agent Systems (MAS) built on Large Language Models (LLMs) require effective orchestration to coordinate specialized agents, yet training
+    such orchestrators is hindered by limited supervision and high computational cost. We propose Orchestration Reward Modeling (OrchRM), a
+    self-supervised framework for evaluating orchestration quality without human annotations. OrchRM leverages intermediate artifacts from multi-agent
+    executions to construct win-lose pairs for Bradley-Terry reward model training. Unlike existing MAS test-time scaling and orchestrator training
+    frameworks that rely on costly sub-agent rollouts, OrchRM operates directly at the orchestration level, enabling efficient and high-performing
+    reward-guided orchestrator training and MAS test-time scaling. OrchRM improves training efficiency by up to 10x in token usage while improving MAS
+    test-time scaling performance by up to 8% in accuracy. These gains consistently transfer across multiple domains, including mathematical
+    reasoning, web-based question answering, and multi-hop reasoning, demonstrating orchestration-level reward modeling as a scalable direction for
+    robust multi-agent orchestration. Code will be available at https://github.com/Wang-ML-Lab/OrchRM.
+
+### R00125 | 2026 | preprint | Lang: en
+TI: PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting
+AB: Real-world LLM applications are moving beyond single-agent workflows toward orchestrated multi-agent systems, yet current models still struggle to
+    determine what each sub-agent needs to know. To measure this, we introduce PerspectiveGap, a benchmark for evaluating LLMs' ability to compose
+    orchestration prompts for multi-agent systems. PerspectiveGap contains 110 scenarios, each evaluated through two distractor-mixed task formats:
+    role-fragment assignment and free-form prompt writing. These scenarios are organized into 10 topologies, which are distilled from the authors'
+    real-world engineering practice and framed by the Prompt Economy principle: building loop-centered orchestrations that maximize utility with
+    minimal role and engineering overhead. In experiments with 33 commercial models from 10 companies, GPT-5.5 substantially outperforms all
+    competitors, whereas Opus 4.8 shows a notable weakness in orchestration prompting despite its strong coding performance. Nevertheless,
+    PerspectiveGap remains challenging: the evaluated models achieve an average combined pass rate of only 17.2\% (GPT-5.5 62.0\%) and an average
+    overall leakage rate of 217.9\% (a per-scenario information leak-event count, not a proportion; GPT-5.5 49.1\%). These findings suggest that
+    multi-agent orchestration prompting is a distinct and under-evaluated capability, and PerspectiveGap provides a foundation for measuring and
+    improving it systematically.
+
+### R00126 | 2026 | preprint | Lang: en
+TI: Multi-Agent Coordination Adaptation via Structure-Guided Orchestration
+AB: As large language model (LLM)-based multi-agent systems scale to handle increasingly complex tasks, balancing structural stability and dynamic
+    adaptability becomes increasingly challenging. Existing systems typically adopt either structure-centric methods, committing to structures
+    determined upfront that limit fine-grained control, or orchestration-centric methods, adapting decisions dynamically while leaving coordination
+    structure implicit and unstable. To address this challenge, we revisit multi-agent coordination from a probabilistic perspective, casting it as
+    posterior inference over the joint distribution of structure and orchestration. We introduce MACA, an automated coordination framework that learns
+    a task- and budget-conditioned structural prior over agent participation and interactions. This prior guides a policy-based orchestration as an
+    approximation to posterior inference, enabling efficient solutions with fine-grained control. Across benchmarks, MACA outperforms adaptive
+    multi-agent baselines by an average of 8.42% while using 43.19% fewer tokens. Further investigation reveals that joint adaptation of structure and
+    orchestration suppresses redundant interactions, converging coordination toward task-effective execution.
+
+### R00127 | 2026 | preprint | Lang: en
+TI: Trustworthy Self-Composable Big-Data-as-a-Service: An LLM-Orchestrated Multi-Agent Framework for Automated Data Engineering, AutoML, MLOps
+    Deployment, and Drift-Aware Lifecycle Optimization
+AB: Big-Data-as-a-Service (BDaaS) platforms require re liable automation across data ingestion, cleaning, feature engi neering, model development,
+    deployment, and post-deployment monitoring. However, existing LLM-based data science agents and AutoML systems mainly focus on isolated workflow
+    stages, leaving limited support for lifecycle-level orchestration, artifact governance, human oversight, and drift-aware adaptation. This paper
+    proposes a trustworthy self-composable BDaaS frame work based on LLM-orchestrated multi-agent collaboration. The proposed architecture decomposes
+    the BDaaS lifecycle into specialized agents for data ingestion, data cleaning, feature engineering, AutoML training, model evaluation, MLOps de
+    ployment, monitoring, and drift detection. A central LLM or chestration layer coordinates agent execution, validates interme diate outputs,
+    manages workflow context, and enables dynamic workflow composition. The framework also incorporates shared artifact governance, reproducibility
+    support, human-in-the-loop checkpoints, and drift-aware feedback loops. A prototype-based evaluation is conducted using controlled tabular
+    benchmark datasets with missing values, categorical variables, outliers, class imbalance, and simulated covariate drift. Compared with manual ML,
+    AutoML-only, and single-agent LLM baselines, the pro posed multi-agent BDaaS pipeline achieves competitive predictive performance while improving
+    lifecycle-level reliability, including workflow completion, artifact traceability, deployment readiness, reproducibility, and drift recovery. The
+    results suggest that LLM-orchestrated multi-agent systems can extend conventional AutoML toward trustworthy, adaptive, and production-oriented
+    BDaaS lifecycle automation.
+
+### R00128 | 2026 | preprint | Lang: en
+TI: Verified Multi-Agent Orchestration: A Plan-Execute-Verify-Replan Framework for Complex Query Resolution
+AB: We present Verified Multi-Agent Orchestration (VMAO), a framework that coordinates specialized LLM-based agents through a verification-driven
+    iterative loop. Given a complex query, our system decomposes it into a directed acyclic graph (DAG) of sub-questions, executes them through
+    domain-specific agents in parallel, verifies result completeness via LLM-based evaluation, and adaptively replans to address gaps. The key
+    contributions are: (1) dependency-aware parallel execution over a DAG of sub-questions with automatic context propagation, (2) verification-driven
+    adaptive replanning that uses an LLM-based verifier as an orchestration-level coordination signal, and (3) configurable stop conditions that
+    balance answer quality against resource usage. On 25 expert-curated market research queries, VMAO improves answer completeness from 3.1 to 4.2 and
+    source quality from 2.6 to 4.1 (1-5 scale) compared to a single-agent baseline, demonstrating that orchestration-level verification is an
+    effective mechanism for multi-agent quality assurance.
+
+### R00129 | 2025 | preprint | Lang: en
+TI: Towards Engineering Multi-Agent LLMs: A Protocol-Driven Approach
+AB: The increasing demand for software development has driven interest in automating software engineering (SE) tasks using Large Language Models
+    (LLMs). Recent efforts extend LLMs into multi-agent systems (MAS) that emulate collaborative development workflows, but these systems often fail
+    due to three core deficiencies: under-specification, coordination misalignment, and inappropriate verification, arising from the absence of
+    foundational SE structuring principles. This paper introduces Software Engineering Multi-Agent Protocol (SEMAP), a protocol-layer methodology that
+    instantiates three core SE design principles for multi-agent LLMs: (1) explicit behavioral contract modeling, (2) structured messaging, and (3)
+    lifecycle-guided execution with verification, and is implemented atop Google's Agent-to-Agent (A2A) infrastructure. Empirical evaluation using the
+    Multi-Agent System Failure Taxonomy (MAST) framework demonstrates that SEMAP effectively reduces failures across different SE tasks. In code
+    development, it achieves up to a 69.6% reduction in total failures for function-level development and 56.7% for deployment-level development. For
+    vulnerability detection, SEMAP reduces failure counts by up to 47.4% on Python tasks and 28.2% on C/C++ tasks.
+
+### R00130 | 2026 | preprint | Lang: en
+TI: Who Broke the System? Failure Localization in LLM-Based Multi-Agent Systems
+AB: Large language model (LLM) based multi-agent systems enable complex problem solving through coordinated reasoning and action, but their
+    distributed structure also introduces new challenges in diagnosing system-level failures. When an execution fails, identifying which agent is
+    responsible and at what point the trajectory first becomes irreversibly misdirected is difficult due to long-horizon interactions and tightly
+    coupled agent behaviors. In this paper, we study the problem of failure localization in LLM-based multi-agent systems and present AgentLocate, a
+    framework that attributes failures to both a specific agent and the earliest decisive step. AgentLocate combines an LLM-based judging mechanism
+    with multi-perspective verification by independent evaluators, whose assessments are aggregated using a confidence-aware strategy. The resulting
+    feedback is further used to adapt the judge through lightweight fine-tuning, improving attribution quality. We evaluate AgentLocate on two
+    complementary benchmarks covering diverse tasks, agent configurations, and trajectory lengths. Experimental results show that AgentLocate
+    consistently outperforms existing failure localization methods in identifying both responsible agents and failure steps, while remaining efficient
+    in terms of token usage and running time.
+
+### R00131 | 2026 | preprint | Lang: en
+TI: More Capable, Less Cooperative? When LLMs Fail At Zero-Cost Collaboration
+AB: Large language model (LLM) agents increasingly coordinate in multi-agent systems, yet we lack an understanding of where and why cooperation fails.
+    Many real-world coordination problems are not social dilemmas: helping others -- sharing documentation, unblocking a teammate -- costs the helper
+    almost nothing while producing substantial collective benefit. Whether LLM agents cooperate in this regime, where helping is free and they are
+    explicitly instructed to do so, remains unknown. We build a turn-based multi-agent environment that strips away all strategic complexity, making
+    cooperation costless and trivially optimal. Across eight widely used LLMs, capability does not predict cooperation: OpenAI o3 reaches only 17% of
+    optimal collective performance while the weaker o3-mini reaches 50%, despite identical instructions to maximize group revenue. Using a causal
+    decomposition that automates one side of agent communication, we separate cooperation failures from competence failures, and find that several
+    capable models actively withhold information despite gaining nothing from withholding. Targeted interventions address each mode: explicit
+    protocols roughly double the performance of competence-limited models, while small sharing incentives unlock cooperation-limited ones. Our results
+    suggest that scaling intelligence alone will not solve coordination in multi-agent systems, and will require deliberate cooperative design, even
+    when helping costs nothing.
+
+### R00132 | 2026 | preprint | Lang: en
+TI: Beyond the Leaderboard: A Synthesis of Tool-Use, Planning, and Reasoning Failures in Large Language Model Agents
+AB: Large language model (LLM) agents are increasingly evaluated on their ability to use tools, plan multi-step tasks, coordinate with other agents,
+    and operate over extended horizons. Reported benchmark gains often obscure recurring failure modes documented across otherwise unrelated
+    evaluation efforts. This paper synthesizes 27 benchmark, taxonomy, and audit papers (2023-2026), spanning 19 distinct benchmarks, into a
+    cross-cutting taxonomy of agent limitations. To our knowledge, this is the first synthesis that integrates evidence across tool use, planning,
+    long-horizon reasoning, multi-agent coordination, safety, and measurement validity into a single, unified taxonomy of LLM agent limitations. We
+    identify six failure clusters: (1) tool invocation and parameter-level errors, (2) planning and constraint-satisfaction failures, (3) long-horizon
+    degradation from context accumulation, (4) multi-agent coordination failures, (5) safety and security failures under adversarial or underspecified
+    conditions, and (6) measurement validity problems. The taxonomy was derived iteratively by grouping independently reported error categories into
+    themes corresponding to distinct stages of the agent reasoning-to-action pipeline. Across the literature, we find that failures compound
+    nonlinearly with task length, that strong performance on individual sub-tasks does not reliably translate into end-to-end success, and that
+    additional scaffolding does not consistently improve reliability. At the same time, substantial progress has been demonstrated in single-turn tool
+    use, short-horizon web navigation, and narrowly scoped coding tasks.
+
+### R00133 | 2026 | preprint | Lang: en
+TI: Efficient Failure Management for Multi-Agent Systems with Reasoning Trace Representation
+AB: Large Language Models (LLM)-based Multi-Agent Systems (MASs) have emerged as a new paradigm in software system design, increasingly demonstrating
+    strong reasoning and collaboration capabilities. As these systems become more complex and autonomous, effective failure management is essential to
+    ensure reliability and availability. However, existing approaches often rely on per-trace reasoning, which leads to low efficiency, and neglect
+    historical failure patterns, limiting diagnostic accuracy. In this paper, we conduct a preliminary empirical study to demonstrate the necessity,
+    potential, and challenges of leveraging historical failure patterns to enhance failure management in MASs. Building on this insight, we propose
+    \textbf{EAGER}, an efficient failure management framework for multi-agent systems based on reasoning trace representation. EAGER employs
+    unsupervised reasoning-scoped contrastive learning to encode both intra-agent reasoning and inter-agent coordination, enabling real-time step-wise
+    failure detection, diagnosis, and reflexive mitigation guided by historical failure knowledge. Preliminary evaluations on three open-source MASs
+    demonstrate the effectiveness of EAGER and highlight promising directions for future research in reliable multi-agent system operations.
+
+### R00134 | 2026 | preprint | Lang: en
+TI: Explicit Trait Inference for Multi-Agent Coordination
+AB: LLM-based multi-agent systems (MAS) show promise on complex tasks but remain prone to coordination failures such as goal drift, error cascades,
+    and misaligned behaviors. We propose Explicit Trait Inference (ETI), a psychologically grounded method for improving coordination. ETI enables
+    agents to infer and track partner characteristics along two established psychological dimensions--warmth (e.g., trust) and competence (e.g.,
+    skill)--from interaction histories to guide decisions. We evaluate ETI in controlled settings (economic games), where it reduces payoff loss by
+    45-77%, and in more realistic, complex multi-agent settings (MultiAgentBench), where it improves performance by 3-29% depending on the scenario
+    and model, relative to a CoT baseline. Additional analysis shows that gains are closely linked to trait inference: ETI profiles predict agents'
+    actions, and informative profiles drive improvements. These results highlight ETI as a lightweight and robust mechanism for improving coordination
+    in diverse multi-agent settings, and provide the first systematic evidence that LLM agents can (i) reliably infer others' traits from interaction
+    histories and (ii) leverage structured awareness of others' traits for coordination.
+
+### R00135 | 2025 | preprint | Lang: en
+TI: Can LLM Agents Solve Collaborative Tasks? A Study on Urgency-Aware Planning and Coordination
+AB: The ability to coordinate actions across multiple agents is critical for solving complex, real-world problems. Large Language Models (LLMs) have
+    shown strong capabilities in communication, planning, and reasoning, raising the question of whether they can also support effective collaboration
+    in multi-agent settings. In this work, we investigate the use of LLM agents to solve a structured victim rescue task that requires division of
+    labor, prioritization, and cooperative planning. Agents operate in a fully known graph-based environment and must allocate resources to victims
+    with varying needs and urgency levels. We systematically evaluate their performance using a suite of coordination-sensitive metrics, including
+    task success rate, redundant actions, room conflicts, and urgency-weighted efficiency. This study offers new insights into the strengths and
+    failure modes of LLMs in physically grounded multi-agent collaboration tasks, contributing to future benchmarks and architectural improvements.
+
+### R00136 | 2026 | preprint | Lang: en
+TI: Aligning AI Teams
+AB: Previous work has shown that alignment training on individual LLM agents can fail to transfer to multi-agent settings. We investigate the
+    underlying mechanisms for this failure, and explore interventions to preserve alignment transfer to multi-agent LLM teams. We focus on two
+    software-engineering tasks (sepsis triage, a news recommender) and ten consulting-proposal generation tasks. We present four findings: (1) The
+    single-vs-team safety gap does not show a clear trend with more capable models. We find that Anthropic's Mythos Preview shows the largest gap on
+    one of our tasks but the smallest on another; (2) Many natural interventions, such as having agents critique each other's work or coordinate in a
+    group chat, do not reliably bring agent teams back to single-agent alignment behavior; (3) diffusion of responsibility substantially accounts for
+    the safety gap: agents in teams are less likely to proactively check for system-level safety failures and more likely to ignore, rationalize, or
+    deflect responsibility for issues when they arise; (4) having a designated safety lead agent ensure system-level safety, and having a coordinator
+    agent publish a safety specifications document are effective at restoring single-agent alignment. We also release magelab, a multi-agent LLM
+    orchestration and experimentation framework. Our findings can help practitioners design agent teams that successfully preserve the behaviors
+    expected of aligned individual agents.
+
+### R00137 | 2024 | preprint | Lang: en
+TI: BattleAgentBench: A Benchmark for Evaluating Cooperation and Competition Capabilities of Language Models in Multi-Agent Systems
+AB: Large Language Models (LLMs) are becoming increasingly powerful and capable of handling complex tasks, e.g., building single agents and
+    multi-agent systems. Compared to single agents, multi-agent systems have higher requirements for the collaboration capabilities of language
+    models. Many benchmarks are proposed to evaluate their collaborative abilities. However, these benchmarks lack fine-grained evaluations of LLM
+    collaborative capabilities. Additionally, multi-agent collaborative and competitive scenarios are ignored in existing works. To address these two
+    problems, we propose a benchmark, called BattleAgentBench, which defines seven sub-stages of three varying difficulty levels and conducts a
+    fine-grained evaluation of language models in terms of single-agent scenario navigation capabilities, paired-agent task execution abilities, and
+    multi-agent collaboration and competition capabilities. We conducted extensive evaluations on leading four closed-source and seven open-source
+    models. Experimental results indicate that API-based models perform excellently on simple tasks but open-source small models struggle with simple
+    tasks. Regarding difficult tasks that require collaborative and competitive abilities, although API-based models have demonstrated some
+    collaborative capabilities, there is still enormous room for improvement.
+
+### R00138 | 2025 | preprint | Lang: en
+TI: MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning
+AB: Leveraging multiple large language models (LLMs) to build collaborative multi-agentic workflows has demonstrated significant potential. However,
+    most previous studies focus on prompting the out-of-the-box LLMs, relying on their innate capability for collaboration, which may not improve
+    LLMs' performance as shown recently. In this paper, we introduce a new post-training paradigm MAPoRL (Multi-Agent Post-co-training for
+    collaborative LLMs with Reinforcement Learning), to explicitly elicit the collaborative behaviors and further unleash the power of multi-agentic
+    LLM frameworks. In MAPoRL, multiple LLMs first generate their own responses independently and engage in a multi-turn discussion to collaboratively
+    improve the final answer. In the end, a MAPoRL verifier evaluates both the answer and the discussion, by assigning a score that verifies the
+    correctness of the answer, while adding incentives to encourage corrective and persuasive discussions. The score serves as the co-training reward,
+    and is then maximized through multi-agent RL. Unlike existing LLM post-training paradigms, MAPoRL advocates the co-training of multiple LLMs
+    together using RL for better generalization. Accompanied by analytical insights, our experiments demonstrate that training individual LLMs alone
+    is insufficient to induce effective collaboration. In contrast, multi-agent co-training can boost the collaboration performance across benchmarks,
+    with generalization to unseen domains.
+
+### R00139 | 2025 | preprint | Lang: en
+TI: Collab-Overcooked: Benchmarking and Evaluating Large Language Models as Collaborative Agents
+AB: Large Language Models (LLMs) based agent systems have made great strides in real-world applications beyond traditional NLP tasks. This paper
+    proposes a new LLM-based Multi-Agent System (LLM-MAS) benchmark, Collab-Overcooked, built on the popular Overcooked-AI game with more applicable
+    and challenging tasks in interactive environments. Collab-Overcooked extends existing benchmarks in two novel ways. First, it provides a
+    multi-agent framework supporting diverse tasks and objectives and encourages collaboration through natural language communication. Second, it
+    introduces a spectrum of process-oriented evaluation metrics to assess the fine-grained collaboration capabilities of different LLM agents, a
+    dimension often overlooked in prior work. We conduct extensive experiments with 13 popular LLMs and show that, while the LLMs exhibit a strong
+    ability in goal interpretation, there are significant shortcomings in active collaboration and continuous adaptation, which are critical for
+    efficiently fulfilling complex tasks. Notably, we highlight the strengths and weaknesses of LLM-MAS and provide insights for improving and
+    evaluating LLM-MAS on a unified and open-source benchmark. The environments, 30 open-ended tasks, and the evaluation package are publicly
+    available at https://github.com/YusaeMeow/Collab-Overcooked.
+
+### R00140 | 2024 | preprint | Lang: en
+TI: LLMArena: Assessing Capabilities of Large Language Models in Dynamic Multi-Agent Environments
+AB: Recent advancements in large language models (LLMs) have revealed their potential for achieving autonomous agents possessing human-level
+    intelligence. However, existing benchmarks for evaluating LLM Agents either use static datasets, potentially leading to data leakage or focus only
+    on single-agent scenarios, overlooking the complexities of multi-agent interactions. There is a lack of a benchmark that evaluates the diverse
+    capabilities of LLM agents in multi-agent, dynamic environments. To this end, we introduce LLMArena, a novel and easily extensible framework for
+    evaluating the diverse capabilities of LLM in multi-agent dynamic environments. LLMArena encompasses seven distinct gaming environments, employing
+    Trueskill scoring to assess crucial abilities in LLM agents, including spatial reasoning, strategic planning, numerical reasoning, risk
+    assessment, communication, opponent modeling, and team collaboration. We conduct an extensive experiment and human evaluation among different
+    sizes and types of LLMs, showing that LLMs still have a significant journey ahead in their development towards becoming fully autonomous agents,
+    especially in opponent modeling and team collaboration. We hope LLMArena could guide future research towards enhancing these capabilities in LLMs,
+    ultimately leading to more sophisticated and practical applications in dynamic, multi-agent settings. The code and data will be available.
+
+### R00141 | 2026 | preprint | Lang: en
+TI: MASBench: Benchmarking LLM-based Multi-Agent Collaboration under Partial Observability
+AB: Large language models (LLMs) have progressively evolved into the core of autonomous agents. Building on this progress, LLM-based multi-agent
+    systems (MAS) coordinate multiple agents into a synergistic team to accomplish complex tasks that exceed the capabilities of individual agents.
+    The effectiveness of such systems depends not only on the agents themselves, but also on how collaboration mechanisms are designed and organized.
+    Note that real-world collaboration is typically partially observable, where each agent can only access partial information about the environment
+    due to physical or privacy-related constraints. However, many existing multi-agent benchmarks assume global observability, and leave limited
+    support for systematically evaluating collaboration mechanisms. To bridge this gap, we introduce MASBench, a multi-agent collaboration benchmark
+    designed under partially observable constraints. It is organized into three progressive task categories: Reasoning, Scheduling, and Game. Through
+    this structure, we progressively evaluate three representative collaboration mechanisms: Protocol, Memory, and Routing. MASBench further provides
+    deterministic evaluation metrics, including performance score, communication cost, and cost effectiveness, to characterize both collaboration
+    outcomes and communication overhead. Experiments across diverse LLM backbones and mechanism configurations offer empirical guidance for effective
+    MAS design. Code is available at: https://github.com/BUPT-GAMMA/MASBench
+
+### R00142 | 2025 | preprint | Lang: en
+TI: AgentsNet: Coordination and Collaborative Reasoning in Multi-Agent LLMs
+AB: Large-language models (LLMs) have demonstrated powerful problem-solving capabilities, in particular when organized in multi-agent systems.
+    However, the advent of such systems also raises several questions on the ability of a complex network of agents to effectively self-organize and
+    collaborate. While measuring performance on standard reasoning benchmarks indicates how well multi-agent systems can solve reasoning tasks, it is
+    unclear whether these systems are able to leverage their topology effectively. Here, we propose AgentsNet, a new benchmark for multi-agent
+    reasoning. By drawing inspiration from classical problems in distributed systems and graph theory, AgentsNet measures the ability of multi-agent
+    systems to collaboratively form strategies for problem-solving, self-organization, and effective communication given a network topology. We
+    evaluate a variety of baseline methods on AgentsNet including homogeneous networks of agents which first have to agree on basic protocols for
+    organization and communication. We find that some frontier LLMs are already demonstrating strong performance for small networks but begin to fall
+    off once the size of the network scales. While existing multi-agent benchmarks cover at most 2-5 agents, AgentsNet is practically unlimited in
+    size and can scale with new generations of LLMs. As such, we also probe frontier models in a setup with up to 100 agents.
+
+### R00143 | 2024 | preprint | Lang: en
+TI: Efficient Multi-Agent Collaboration with Tool Use for Online Planning in Complex Table Question Answering
+AB: Complex table question answering (TQA) aims to answer questions that require complex reasoning, such as multi-step or multi-category reasoning,
+    over data represented in tabular form. Previous approaches demonstrated notable performance by leveraging either closed-source large language
+    models (LLMs) or fine-tuned open-weight LLMs. However, fine-tuning LLMs requires high-quality training data, which is costly to obtain, and
+    utilizing closed-source LLMs poses accessibility challenges and leads to reproducibility issues. In this paper, we propose Multi-Agent
+    Collaboration with Tool use (MACT), a framework that requires neither closed-source models nor fine-tuning. In MACT, a planning agent and a coding
+    agent that also make use of tools collaborate to answer questions. Our experiments on four TQA benchmarks show that MACT outperforms previous SoTA
+    systems on three out of four benchmarks and that it performs comparably to the larger and more expensive closed-source model GPT-4 on two
+    benchmarks, even when using only open-weight models without any fine-tuning. We conduct extensive analyses to prove the effectiveness of MACT's
+    multi-agent collaboration in TQA.
+
+### R00144 | 2025 | preprint | Lang: en
+TI: MedAgentBoard: Benchmarking Multi-Agent Collaboration with Conventional Methods for Diverse Medical Tasks
+AB: The rapid advancement of Large Language Models (LLMs) has stimulated interest in multi-agent collaboration for addressing complex medical tasks.
+    However, the practical advantages of multi-agent collaboration approaches remain insufficiently understood. Existing evaluations often lack
+    generalizability, failing to cover diverse tasks reflective of real-world clinical practice, and frequently omit rigorous comparisons against both
+    single-LLM-based and established conventional methods. To address this critical gap, we introduce MedAgentBoard, a comprehensive benchmark for the
+    systematic evaluation of multi-agent collaboration, single-LLM, and conventional approaches. MedAgentBoard encompasses four diverse medical task
+    categories: (1) medical (visual) question answering, (2) lay summary generation, (3) structured Electronic Health Record (EHR) predictive
+    modeling, and (4) clinical workflow automation, across text, medical images, and structured EHR data. Our extensive experiments reveal a nuanced
+    landscape: while multi-agent collaboration demonstrates benefits in specific scenarios, such as enhancing task completeness in clinical workflow
+    automation, it does not consistently outperform advanced single LLMs (e.g., in textual medical QA) or, critically, specialized conventional
+    methods that generally maintain better performance in tasks like medical VQA and EHR-based prediction. MedAgentBoard offers a vital resource and
+    actionable insights, emphasizing the necessity of a task-specific, evidence-based approach to selecting and developing AI solutions in medicine.
+    It underscores that the inherent complexity and overhead of multi-agent collaboration must be carefully weighed against tangible performance
+    gains. All code, datasets, detailed prompts, and experimental results are open-sourced at https://medagentboard.netlify.app/.
+
+### R00145 | 2026 | preprint | Lang: en
+TI: OrgAgent: Organize Your Multi-Agent System like a Company
+AB: While large language model-based multi-agent systems have shown strong potential for complex reasoning, how to effectively organize multiple
+    agents remains an open question. In this paper, we introduce OrgAgent, a company-style hierarchical multi-agent framework that separates
+    collaboration into governance, execution, and compliance layers. OrgAgent decomposes multi-agent reasoning into three layers: a governance layer
+    for planning and resource allocation, an execution layer for task solving and review, and a compliance layer for final answer control. By
+    evaluating the framework across reasoning tasks, LLMs, execution modes, and execution policies, we find that multi-agent systems organized in a
+    company-style hierarchy generally outperform other organizational structures. Besides, hierarchical coordination also reduces token consumption
+    relative to flat collaboration in most settings. For example, for GPT-OSS-120B, the hierarchical setting improves performance over flat
+    multi-agent system by 102.73% while reducing token usage by 74.52% on SQuAD 2.0. Further analysis shows that hierarchy helps most when tasks
+    benefit from stable skill assignment, controlled information flow, and layered verification. Overall, our findings highlight organizational
+    structure as an important factor in multi-agent reasoning, shaping not only effectiveness and cost, but also coordination behavior.
+
+### R00146 | 2025 | preprint | Lang: en
+TI: Generative World Models of Tasks: LLM-Driven Hierarchical Scaffolding for Embodied Agents
+AB: Recent advances in agent development have focused on scaling model size and raw interaction data, mirroring successes in large language models.
+    However, for complex, long-horizon multi-agent tasks such as robotic soccer, this end-to-end approach often fails due to intractable exploration
+    spaces and sparse rewards. We propose that an effective world model for decision-making must model the world's physics and also its task
+    semantics. A systematic review of 2024 research in low-resource multi-agent soccer reveals a clear trend towards integrating symbolic and
+    hierarchical methods, such as Hierarchical Task Networks (HTNs) and Bayesian Strategy Networks (BSNs), with multi-agent reinforcement learning
+    (MARL). These methods decompose complex goals into manageable subgoals, creating an intrinsic curriculum that shapes agent learning. We formalize
+    this trend into a framework for Hierarchical Task Environments (HTEs), which are essential for bridging the gap between simple, reactive behaviors
+    and sophisticated, strategic team play. Our framework incorporates the use of Large Language Models (LLMs) as generative world models of tasks,
+    capable of dynamically generating this scaffolding. We argue that HTEs provide a mechanism to guide exploration, generate meaningful learning
+    signals, and train agents to internalize hierarchical structure, enabling the development of more capable and general-purpose agents with greater
+    sample efficiency than purely end-to-end approaches.
+
+### R00147 | 2026 | preprint | Lang: en
+TI: EMR: Self-Evolving Medical Multi-Agent System via Experience Mining and Reuse
+AB: Large language model (LLM) driven multi-agent systems have shown promise in complex clinical reasoning, yet existing approaches rely on static
+    strategies and lack persistent clinical memory, preventing self-evolving from prior diagnostic successes and failures. We present EMR, a
+    self-evolving medical multi-agent system via Experience Mining and Reuse. EMR introduces a hierarchical clinical experience library that organizes
+    accumulated knowledge into three levels: clinical principles, diagnostic patterns, and representative cases. During inference, EMR emulates
+    multidisciplinary consultation: a planner agent coordinates domain-specific department agents for specialized reasoning, while a summary agent
+    synthesizes their analyses into a final decision. Critically, EMR automatically extracts correct diagnostic insights and failure-related warnings
+    from multi-agent reasoning trajectories, incrementally updating the experience library to guide future cases. Experiments on medical reasoning
+    benchmarks demonstrate that EMR consistently outperforms state-of-the-art medical multi-agent baselines. Further analysis reveals that the
+    hierarchical experience enables cross-specialty generalization and transfer across diverse LLM backbones, offering a scalable and in
+
+### R00148 | 2024 | preprint | Lang: en
+TI: Hierarchical Large Language Models in Cloud Edge End Architecture for Heterogeneous Robot Cluster Control
+AB: Despite their powerful semantic understanding and code generation capabilities, Large Language Models (LLMs) still face challenges when dealing
+    with complex tasks. Multi agent strategy generation and motion control are highly complex domains that inherently require experts from multiple
+    fields to collaborate. To enhance multi agent strategy generation and motion control, we propose an innovative architecture that employs the
+    concept of a cloud edge end hierarchical structure. By leveraging multiple large language models with distinct areas of expertise, we can
+    efficiently generate strategies and perform task decomposition. Introducing the cosine similarity approach,aligning task decomposition
+    instructions with robot task sequences at the vector level, we can identify subtasks with incomplete task decomposition and iterate on them
+    multiple times to ultimately generate executable machine task sequences.The robot is guided through these task sequences to complete tasks of
+    higher complexity. With this architecture, we implement the process of natural language control of robots to perform complex tasks, and
+    successfully address the challenge of multi agent execution of open tasks in open scenarios and the problem of task decomposition.
+
+### R00149 | 2025 | preprint | Lang: en
+TI: Where Did It All Go Wrong? A Hierarchical Look into Multi-Agent Error Attribution
+AB: Error attribution in Large Language Model (LLM) multi-agent systems presents a significant challenge in debugging and improving collaborative AI
+    systems. Current approaches to pinpointing agent and step level failures in interaction traces - whether using all-at-once evaluation,
+    step-by-step analysis, or binary search - fall short when analyzing complex patterns, struggling with both accuracy and consistency. We present
+    ECHO (Error attribution through Contextual Hierarchy and Objective consensus analysis), a novel algorithm that combines hierarchical context
+    representation, objective analysis-based evaluation, and consensus voting to improve error attribution accuracy. Our approach leverages a
+    positional-based leveling of contextual understanding while maintaining objective evaluation criteria, ultimately reaching conclusions through a
+    consensus mechanism. Experimental results demonstrate that ECHO outperforms existing methods across various multi-agent interaction scenarios,
+    showing particular strength in cases involving subtle reasoning errors and complex interdependencies. Our findings suggest that leveraging these
+    concepts of structured, hierarchical context representation combined with consensus-based objective decision-making, provides a more robust
+    framework for error attribution in multi-agent systems.
+
+### R00150 | 2026 | preprint | Lang: en
+TI: AgentArk: Distilling Multi-Agent Intelligence into a Single LLM Agent
+AB: While large language model (LLM) multi-agent systems achieve superior reasoning performance through iterative debate, practical deployment is
+    limited by their high computational cost and error propagation. This paper proposes AgentArk, a novel framework to distill multi-agent dynamics
+    into the weights of a single model, effectively transforming explicit test-time interactions into implicit model capabilities. This equips a
+    single agent with the intelligence of multi-agent systems while remaining computationally efficient. Specifically, we investigate three
+    hierarchical distillation strategies across various models, tasks, scaling, and scenarios: reasoning-enhanced fine-tuning; trajectory-based
+    augmentation; and process-aware distillation. By shifting the burden of computation from inference to training, the distilled models preserve the
+    efficiency of one agent while exhibiting strong reasoning and self-correction performance of multiple agents. They further demonstrate enhanced
+    robustness and generalization across diverse reasoning tasks. We hope this work can shed light on future research on efficient and robust
+    multi-agent development. Our code is at https://github.com/AIFrontierLab/AgentArk.
+
+=== END OF BATCH b003 (50 records) ===

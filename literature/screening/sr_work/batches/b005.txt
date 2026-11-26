@@ -1,0 +1,640 @@
+BATCH b005 -- 50 records: R00201 .. R00250
+
+### R00201 | 2025 | preprint | Lang: en
+TI: LLMs Working in Harmony: A Survey on the Technological Aspects of Building Effective LLM-Based Multi Agent Systems
+AB: This survey investigates foundational technologies essential for developing effective Large Language Model (LLM)-based multi-agent systems. Aiming
+    to answer how best to optimize these systems for collaborative, dynamic environments, we focus on four critical areas: Architecture, Memory,
+    Planning, and Technologies/Frameworks. By analyzing recent advancements and their limitations - such as scalability, real-time response
+    challenges, and agent coordination constraints, we provide a detailed view of the technological landscape. Frameworks like the Mixture of Agents
+    architecture and the ReAct planning model exemplify current innovations, showcasing improvements in role assignment and decision-making. This
+    review synthesizes key strengths and persistent challenges, offering practical recommendations to enhance system scalability, agent collaboration,
+    and adaptability. Our findings provide a roadmap for future research, supporting the creation of robust, efficient multi-agent systems that
+    advance both individual agent performance and collective system resilience.
+
+### R00202 | 2026 | preprint | Lang: en
+TI: Safeguarding LLM-Based Multi-Agent Systems: A Systematic Survey
+AB: Large language model-based multi-agent systems (LLM-MAS) are emerging as a powerful tool for solving complex tasks through the coordination of
+    multiple specialised agents. However, their collaborative and increasingly autonomous nature not only brings efficiency but also introduces
+    security risks, as components like inter-agent communication and shared memory create new attack surfaces. Hence, malicious agents can influence
+    other agents and propagate harmful information, instructions, or decisions across the system. Existing individual agent defense methods are
+    therefore insufficient to address these system-level threats. Despite growing research interest, existing reviews characterise the threats to
+    LLM-MAS but do not classify the defenses proposed against them. To bridge this gap, we present a survey and taxonomy of LLM-MAS defense. We first
+    define the problem and clarify how it differs from conventional LLM and single-agent defense. We then develop a structured taxonomy that organises
+    existing approaches along three complementary dimensions: threat surface, defense mechanism, and remediation strategy. Based on this taxonomy, we
+    systematically review representative defense methods, analyse their underlying motivations and design principles, and highlight their strengths
+    and limitations. Finally, we identify key open challenges and promising research directions.
+
+### R00203 | 2026 | article | Lang: en
+TI: Towards fully autonomous network management: A survey on LLM-based Multi-Agent Systems
+AB: The growing complexity of 5G/6G, IoT, and edge networks exposes the limits of single-agent LLM control in scalability, real-time performance, and
+    reliability. Multi-Agent Systems (MAS) combined with LLMs offer a path forward. This paper surveys state-of-the-art LLM-based MAS for network
+    management. We propose a taxonomy that re-interprets the Centralized/Decentralized/Hybrid split under two networking-specific axes (a strict
+    LLM-core inclusion criterion and an anchoring on the NetOps lifecycle), complemented by a role-based lens (Coordinator, Translator, Negotiator).
+    We finally identify key challenges such as hallucination and inference latency, and outline directions towards trustworthy autonomous networks.
+
+### R00204 | 2026 | preprint | Lang: en
+TI: The Evolving Blueprint: A Survey on Automated Optimization of LLM-Based Multi-Agent Systems
+AB: The rapid rise of Large Language Model (LLM) agents is driving a fundamental paradigm shift in Multi-Agent Systems (MAS) research, moving from
+    manually orchestrated static architectures toward automated configuration and optimization. Despite its significant potential, this frontier lacks
+    a systematic and rigorous survey with clearly defined operational boundaries. To address this gap, this paper provides a comprehensive review of
+    Automated MAS Optimization, formally anchoring it as the P4 paradigm within a six-stage evolutionary framework spanning from Foundation LLMs (P0)
+    to Agentic Swarms (P5). We introduce precise mathematical definitions for core concepts, establishing a unified MAS configuration space that
+    encompasses agent-level, system-level, and underlying components, and formulate the optimization objective as a holistic system-utility
+    maximization problem. Furthermore, we partition P4 into three operationally distinct sub-paradigms based on the orthogonal dimensions of
+    optimization timing and effect persistence: Design-Time Adaptive MAS, Test-Time Adaptive MAS, and Self-Evolving MAS. Guided by this taxonomy, we
+    systematically review over 200 state-of-the-art works, covering both general methodologies and domain-specific applications. Beyond algorithmic
+    perspectives, we critically examine key supporting issues including benchmarking, evaluation, and safety, while analyzing the evolutionary
+    trajectory toward decentralized, emergent P5 Agentic Swarms. Finally, we identify core open challenges and propose future research directions
+    centered on holistic configuration co-optimization, life-cycle evaluation, endogenous safety mechanisms, and the controllable transition from P4
+    to P5. This survey aims to provide a rigorous theoretical foundation and strategic navigation for researchers and practitioners in this rapidly
+    evolving field.
+
+### R00205 | 2026 | preprint | Lang: en
+TI: Beyond Individual Intelligence: Surveying Collaboration, Failure Attribution, and Self-Evolution in LLM-based Multi-Agent Systems
+AB: LLM-based autonomous agents have demonstrated strong capabilities in reasoning, planning, and tool use, yet remain limited when tasks require
+    sustained coordination across roles, tools, and environments. Multi-agent systems address this through structured collaboration among specialized
+    agents, but tighter coordination also amplifies a less explored risk: errors can propagate across agents and interaction rounds, producing
+    failures that are difficult to diagnose and rarely translate into structural self-improvement. Existing surveys cover individual agent
+    capabilities, multi-agent collaboration, or agent self-evolution separately, leaving the causal dependencies among them unexamined. This survey
+    provides a unified review organized around four causally linked stages, which we term the LIFE progression: Lay the capability foundation,
+    Integrate agents through collaboration, Find faults through attribution, and Evolve through autonomous self-improvement. For each stage, we
+    provide systematic taxonomies and formally characterize the dependencies between adjacent stages, revealing how each stage both depends on and
+    constrains the next. Beyond synthesizing existing work, we identify open challenges at stage boundaries and propose a cross-stage research agenda
+    for closed-loop multi-agent systems capable of continuously diagnosing failures, reorganizing structures, and refining agent behaviors, extending
+    current coordination frameworks toward more self-organizing forms of collective intelligence. By bridging these previously fragmented research
+    threads, this survey aims to offer both a systematic reference and a conceptual roadmap toward autonomous, self-improving multi-agent
+    intelligence.
+
+### R00206 | 2026 | article | Lang: en
+TI: From Failure Attribution to Reliability Enhancement in LLM-based Multi-Agent Systems: A Survey
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00207 | 2024 | preprint | Lang: en
+TI: Open-Ended Wargames with Large Language Models
+AB: Wargames are a powerful tool for understanding and rehearsing real-world decision making. Automated play of wargames using artificial intelligence
+    (AI) enables possibilities beyond those of human-conducted games, such as playing the game many times over to see a range of possible outcomes.
+    There are two categories of wargames: quantitative games, with discrete types of moves, and qualitative games, which revolve around open-ended
+    responses. Historically, automation efforts have focused on quantitative games, but large language models (LLMs) make it possible to automate
+    qualitative wargames. We introduce "Snow Globe," an LLM-powered multi-agent system for playing qualitative wargames. With Snow Globe, every stage
+    of a text-based qualitative wargame from scenario preparation to post-game analysis can be optionally carried out by AI, humans, or a combination
+    thereof. We describe its software architecture conceptually and release an open-source implementation alongside this publication. As case studies,
+    we simulate a tabletop exercise about an AI incident response and a political wargame about a geopolitical crisis. We discuss potential
+    applications of the approach and how it fits into the broader wargaming ecosystem.
+
+### R00208 | 2026 | preprint | Lang: en
+TI: Position: AI Is Not Ready for Strategic Conflicts
+AB: Open-ended strategic wargames are high-stakes LM-based social simulations: they model adversaries, institutions, escalation, plan brittleness,
+    doctrine, and crisis response. Language models (LMs) are attractive because they can play agents, generate scenario branches, adjudicate ambiguous
+    actions, and summarize lessons, but the same affordances make open-ended roles dangerous: model language determines both what an actor attempts
+    and what becomes simulated reality. This position paper argues that no LM-enabled wargame should inform planning, doctrine, policy, or crisis
+    response without an auditable safety case, and that the proper use of open-ended wargames today is to stress-test decision-influencing LM agents.
+    We identify five failure modes: decision laundering, adjudication opacity, role collapse, escalation-through-adjudication, and failure of
+    strategic imagination. Ordinary benchmarks cannot establish safety for these settings. Wargames can expose failures as stress tests; they are not
+    themselves safety cases for consequential use.
+
+### R00209 | 2025 | preprint | Lang: en
+TI: Shall We Play a Game? Language Models for Open-ended Wargames
+AB: LLM-based social simulations can make a generated transcript look like a single behavioral signal, but the model behind that transcript may be
+    doing several different jobs: choosing what an actor says or does, deciding what happens after an action, or both. The difference matters
+    especially in open-ended wargames, where models are prized for handling unusual actions and ambiguous consequences. We report a scoping review of
+    223 de-duplicated AI-in-wargames and strategic-simulation papers retrieved through May 1, 2026, describing each simulation by its model-control
+    profile: whether the language model has open-ended control over player actions, adjudication, or both. Only 20 of 223 studies (~9%) give language
+    models both roles. Before treating LM outputs as social simulations, researchers need to know how much creative control the model has over actions
+    and consequences. For open-ended simulations, fidelity depends not only on whether agents behave plausibly, but also on whether language models
+    can reliably act as adjudicators or world models.
+
+### R00210 | 2025 | preprint | Lang: en
+TI: WGSR-Bench: Wargame-based Game-theoretic Strategic Reasoning Benchmark for Large Language Models
+AB: Recent breakthroughs in Large Language Models (LLMs) have led to a qualitative leap in artificial intelligence' s performance on reasoning tasks,
+    particularly demonstrating remarkable capabilities in mathematical, symbolic, and commonsense reasoning. However, as a critical component of
+    advanced human cognition, strategic reasoning, i.e., the ability to assess multi-agent behaviors in dynamic environments, formulate action plans,
+    and adapt strategies, has yet to be systematically evaluated or modeled. To address this gap, this paper introduces WGSR-Bench, the first strategy
+    reasoning benchmark for LLMs using wargame as its evaluation environment. Wargame, a quintessential high-complexity strategic scenario, integrates
+    environmental uncertainty, adversarial dynamics, and non-unique strategic choices, making it an effective testbed for assessing LLMs' capabilities
+    in multi-agent decision-making, intent inference, and counterfactual reasoning. WGSR-Bench designs test samples around three core tasks, i.e.,
+    Environmental situation awareness, Opponent risk modeling and Policy generation, which serve as the core S-POE architecture, to systematically
+    assess main abilities of strategic reasoning. Finally, an LLM-based wargame agent is designed to integrate these parts for a comprehensive
+    strategy reasoning assessment. With WGSR-Bench, we hope to assess the strengths and limitations of state-of-the-art LLMs in game-theoretic
+    strategic reasoning and to advance research in large model-driven strategic intelligence.
+
+### R00211 | 2024 | preprint | Lang: en
+TI: Escalation Risks from Language Models in Military and Diplomatic Decision-Making
+AB: Governments are increasingly considering integrating autonomous AI agents in high-stakes military and foreign-policy decision-making, especially
+    with the emergence of advanced generative AI models like GPT-4. Our work aims to scrutinize the behavior of multiple AI agents in simulated
+    wargames, specifically focusing on their predilection to take escalatory actions that may exacerbate multilateral conflicts. Drawing on political
+    science and international relations literature about escalation dynamics, we design a novel wargame simulation and scoring framework to assess the
+    escalation risks of actions taken by these agents in different scenarios. Contrary to prior studies, our research provides both qualitative and
+    quantitative insights and focuses on large language models (LLMs). We find that all five studied off-the-shelf LLMs show forms of escalation and
+    difficult-to-predict escalation patterns. We observe that models tend to develop arms-race dynamics, leading to greater conflict, and in rare
+    cases, even to the deployment of nuclear weapons. Qualitatively, we also collect the models' reported reasonings for chosen actions and observe
+    worrying justifications based on deterrence and first-strike tactics. Given the high stakes of military and foreign-policy contexts, we recommend
+    further examination and cautious consideration before deploying autonomous language model agents for strategic military or diplomatic
+    decision-making.
+
+### R00212 | 2026 | preprint | Lang: en
+TI: Hardening Agentic Web Populations Through Multi-Criterion Competitive Co-Evolution: Lessons from Wargame Strategy Optimization
+AB: Agents on the open web will face adversaries that keep adapting, so a defense that is only tested once will eventually be found and broken. We
+    propose treating jailbreak attacks and safety guardrails as two populations that evolve against each other, rather than as a fixed attacker
+    probing a fixed defense. This idea comes directly from wargame strategy optimization, where two-population competitive co-evolution with
+    alternating evolution cycles and cross-play evaluation has already been shown to produce strategies that are robust to a moving opponent, and
+    where a companion line of work has shown that the same machinery can measure how much competitive pressure a population must absorb. However,
+    real-world applications can never rely on a single criterion as a key performance indicator, rather must use multiple conflicting criteria, such
+    as, cost and efficiency. We describe how this mechanism transfers to language model safety, argue why the resulting multi-criteria, competitive
+    and coevolutionary arms race is a genuinely networked, population-level problem rather than a two-agent toy setting, and lay out the open problems
+    that stand between the wargame version of this idea and an agentic web version of it.
+
+### R00213 | 2025 | preprint | Lang: en
+TI: Managing Escalation in Off-the-Shelf Large Language Models
+AB: U.S. national security customers have begun to utilize large language models, including enterprise versions of ``off-the-shelf'' models (e.g.,
+    ChatGPT) familiar to the public. This uptake will likely accelerate. However, recent studies suggest that off-the-shelf large language models
+    frequently suggest escalatory actions when prompted with geopolitical or strategic scenarios. We demonstrate two simple, non-technical
+    interventions to control these tendencies. Introducing these interventions into the experimental wargame design of a recent study, we
+    substantially reduce escalation throughout the game. Calls to restrict the use of large language models in national security applications are thus
+    premature. The U.S. government is already, and will continue, employing large language models for scenario planning and suggesting courses of
+    action. Rather than warning against such applications, this study acknowledges the imminent adoption of large language models, and provides
+    actionable measures to align them with national security goals, including escalation management.
+
+### R00214 | 2024 | preprint | Lang: en
+TI: On Large Language Models in National Security Applications
+AB: The overwhelming success of GPT-4 in early 2023 highlighted the transformative potential of large language models (LLMs) across various sectors,
+    including national security. This article explores the implications of LLM integration within national security contexts, analyzing their
+    potential to revolutionize information processing, decision-making, and operational efficiency. Whereas LLMs offer substantial benefits, such as
+    automating tasks and enhancing data analysis, they also pose significant risks, including hallucinations, data privacy concerns, and vulnerability
+    to adversarial attacks. Through their coupling with decision-theoretic principles and Bayesian reasoning, LLMs can significantly improve
+    decision-making processes within national security organizations. Namely, LLMs can facilitate the transition from data to actionable decisions,
+    enabling decision-makers to quickly receive and distill available information with less manpower. Current applications within the US Department of
+    Defense and beyond are explored, e.g., the USAF's use of LLMs for wargaming and automatic summarization, that illustrate their potential to
+    streamline operations and support decision-making. However, these applications necessitate rigorous safeguards to ensure accuracy and reliability.
+    The broader implications of LLM integration extend to strategic planning, international relations, and the broader geopolitical landscape, with
+    adversarial nations leveraging LLMs for disinformation and cyber operations, emphasizing the need for robust countermeasures. Despite exhibiting
+    "sparks" of artificial general intelligence, LLMs are best suited for supporting roles rather than leading strategic decisions. Their use in
+    training and wargaming can provide valuable insights and personalized learning experiences for military personnel, thereby improving operational
+    readiness.
+
+### R00215 | 2026 | preprint | Lang: en
+TI: LLMs as Strategic Actors: Behavioral Alignment, Risk Calibration, and Argumentation Framing in Geopolitical Simulations
+AB: Large language models (LLMs) are increasingly proposed as agents in strategic decision environments, yet their behavior in structured geopolitical
+    simulations remains under-researched. We evaluate six popular state-of-the-art LLMs alongside results from human results across four real-world
+    crisis simulation scenarios, requiring models to select predefined actions and justify their decisions across multiple rounds. We compare models
+    to humans in action alignment, risk calibration through chosen actions' severity, and argumentative framing grounded in international relations
+    theory. Results show that models approximate human decision patterns in base simulation rounds but diverge over time, displaying distinct
+    behavioural profiles and strategy updates. LLM explanations for chosen actions across all models exhibit a strong normative-cooperative framing
+    centered on stability, coordination, and risk mitigation, with limited adversarial reasoning.
+
+### R00216 | 2026 | preprint | Lang: en
+TI: Multi-Agent Strategic Games with LLMs
+AB: This paper asks whether large language models (LLMs) can be used to study the strategic foundations of conflict and cooperation. I introduce LLMs
+    as experimental subjects in a repeated security dilemma and evaluate whether they reproduce canonical mechanisms from international relations
+    theory. The baseline game is extended along three theoretically central dimensions: multipolarity, finite time horizons, and the availability of
+    communication. Across multiple models, the results exhibit systematic and consistent patterns: multipolarity increases the likelihood of conflict,
+    finite horizons induce universal unraveling consistent with backward-induction logic, and communication reduces conflict by enabling signaling and
+    reciprocity. Beyond observed behavior, the design provides access to agents' private reasoning and public messages, allowing choices to be linked
+    to underlying strategic logics such as preemption, cooperation under uncertainty, and trust-building. The contribution is primarily
+    methodological. LLM-based experiments offer a scalable, transparent, and replicable approach to probing theoretical mechanisms.
+
+### R00217 | 2024 | preprint | Lang: en
+TI: MIRAI: Evaluating LLM Agents for Event Forecasting
+AB: Recent advancements in Large Language Models (LLMs) have empowered LLM agents to autonomously collect world information, over which to conduct
+    reasoning to solve complex problems. Given this capability, increasing interests have been put into employing LLM agents for predicting
+    international events, which can influence decision-making and shape policy development on an international scale. Despite such a growing interest,
+    there is a lack of a rigorous benchmark of LLM agents' forecasting capability and reliability. To address this gap, we introduce MIRAI, a novel
+    benchmark designed to systematically evaluate LLM agents as temporal forecasters in the context of international events. Our benchmark features an
+    agentic environment with tools for accessing an extensive database of historical, structured events and textual news articles. We refine the GDELT
+    event database with careful cleaning and parsing to curate a series of relational prediction tasks with varying forecasting horizons, assessing
+    LLM agents' abilities from short-term to long-term forecasting. We further implement APIs to enable LLM agents to utilize different tools via a
+    code-based interface. In summary, MIRAI comprehensively evaluates the agents' capabilities in three dimensions: 1) autonomously source and
+    integrate critical information from large global databases; 2) write codes using domain-specific APIs and libraries for tool-use; and 3) jointly
+    reason over historical knowledge from diverse formats and time to accurately predict future events. Through comprehensive benchmarking, we aim to
+    establish a reliable framework for assessing the capabilities of LLM agents in forecasting international events, thereby contributing to the
+    development of more accurate and trustworthy models for international relation analysis.
+
+### R00218 | 2026 | preprint | Lang: en
+TI: Forecasting Cybersecurity Incidents Using Geopolitical Data and Large Language Models
+AB: Predicting security incidents is a profound task critical for informing proactive defensive measures and cyber-insurance policies. Prior work
+    tackling this problem mainly utilized structured, manually defined features based on network measurements (e.g., protocol misconfigurations).
+    Still, despite leading to promising performance, the network-based features may fail to capture aspects related to adversaries' motives. To fill
+    this gap, our work leverages geopolitical data mined from public sources--which may help capture attacker motives--to forecast security incidents.
+    Specifically, our approach relies on news articles and transcribed podcasts that are fed to large language models to automatically produce rich
+    representations. The representations are then fed to a classifier trained to forecast future incidents based on historical ones. Our evaluation
+    with a large incidents dataset (>15,700 records) demonstrates substantial accuracy (71.4% ROC AUC) with geopolitical data alone. Notably,
+    combining geopolitical data and network measurements outperforms the state-of-the-art technique based on network features alone (81.3% vs.77.5%
+    ROC AUC). Our analysis also helps shed light on when geopolitical data is most helpful and the data sources that are most useful for accurate
+    forecasting.
+
+### R00219 | 2026 | preprint | Lang: en
+TI: ForecastAgentSearch: Towards a Multi-Expert Agent Search System for Geopolitical Event Forecasting
+AB: Geopolitical event forecasting is a challenging task, as it requires understanding complex regional contexts, dynamic event signals, and uncertain
+    future outcomes. Recent advances in large language model agents provide new opportunities for building forecasting systems that can reason with
+    diverse sources and expert perspectives. In this paper, we present \textit{ForecastAgentSearch}, a preliminary framework that formulates
+    geopolitical event forecasting as a multi-expert agent search problem. Given a forecasting query, the system first analyzes the task context, then
+    searches and ranks relevant expert agents based on their regional knowledge, domain expertise, reliability, and complementarity. The selected
+    agents provide specialized analyses, which are further coordinated to generate a final forecast with explanations and uncertainty awareness. We
+    discuss the key design challenges of agent profiling, expert retrieval, ranking, and multi-agent coordination, and outline possible evaluation
+    protocols for future development. This work aims to provide an initial step toward searchable and reliable agent-based forecasting systems.
+
+### R00220 | 2026 | preprint | Lang: en
+TI: Toward Better Temporal Structures for Geopolitical Events Forecasting
+AB: Forecasting on geopolitical temporal knowledge graphs (TKGs) through the lens of large language models (LLMs) has recently gained traction. While
+    TKGs and their generalization, hyper-relational temporal knowledge graphs (HTKGs), offer a straightforward structure to represent simple temporal
+    relationships, they lack the expressive power to convey complex facts efficiently. One of the critical limitations of HTKGs is a lack of support
+    for more than two primary entities in temporal facts, which commonly occur in real-world events. To address this limitation, in this work, we
+    study a generalization of HTKGs, Hyper-Relational Temporal Knowledge Generalized Hypergraphs (HTKGHs). We first derive a formalization for HTKGHs,
+    demonstrating their backward compatibility while supporting two complex types of facts commonly found in geopolitical incidents. Then, utilizing
+    this formalization, we introduce the htkgh-polecat dataset, built upon the global event database POLECAT. Finally, we benchmark and analyze
+    popular LLMs on our dataset, providing insights into 1) the positive impact of utilizing the HTKGH formalization compared to existing ones and 2)
+    LLMs' adaptability and capabilities in complex forecasting tasks.
+
+### R00221 | 2026 | preprint | Lang: en
+TI: Ontological Trajectory Forecasting via Finite Semigroup Iteration and Lie Algebra Approximation in Geopolitical Knowledge Graphs
+AB: We present EL-DRUIN, an ontological reasoning system for geopolitical intelligence analysis that combines formal ontology, finite semigroup
+    algebra, and Lie algebra approximation to forecast long-run relationship trajectories. Current LLM-based political analysis systems operate as
+    summarisation engines, producing outputs bounded by textual pattern matching. EL-DRUIN departs from this paradigm by modelling geopolitical
+    relationships as states in a finite set of named Dynamic Patterns, composing patterns via a semigroup operation whose structure constants are
+    defined by an explicit composition table, and embedding each pattern as a vector in an 8-dimensional semantic Lie algebra space. Forward
+    simulation iterates this semigroup operation, yielding reachable pattern sets at each discrete timestep; convergence to idempotent absorbing
+    states (fixed points of the composition) constitutes the predicted long-run attractor. Bayesian posterior weights combine ontology-derived
+    confidence priors with a Lie similarity term measuring the cosine similarity between the vector sum of composing patterns and the target pattern
+    vector, providing interpretable, calibrated probabilities that are not self-reported by a language model. Bifurcation points -- steps at which two
+    candidate attractors have near-equal posterior mass -- are detected and exposed to downstream analysis. We demonstrate the framework on six
+    geopolitical scenarios including US-China technology decoupling and the Taiwan Strait military coercion trajectory. The architecture is publicly
+    available as an open-source system with a Streamlit frontend exposing full computation traces, Bayesian posterior breakdowns, and 8D ontological
+    state vectors.
+
+### R00222 | 2026 | preprint | Lang: en
+TI: Strategic Doctrine Language Models (sdLM): A Learning-System Framework for Doctrinal Consistency and Geopolitical Forecasting
+AB: We introduce Strategic Doctrine Language Models (sdLM), a learning-system framework for multi-document strategic reasoning with doctrinal
+    consistency constraints and calibrated uncertainty. The approach combines multi-document attention, temporal encoding, and a doctrine-consistency
+    layer to improve long-horizon forecasting and plan plausibility while reducing severe doctrinal violations. We evaluate sdLM using (i)
+    expert-panel scoring of strategic scenarios (N=47), (ii) doctrine consistency on 336 doctrine publications (12,847 statements), and (iii)
+    geopolitical forecasting on 127 historical counterfactuals (1945-2020) across 12-60 month horizons. Across these benchmarks, sdLM achieves higher
+    strategic quality and better calibration than strong general-purpose LLM baselines, and remains competitive with human experts on long-horizon
+    judgments. We further report ablations, scaling trends, and deployment-oriented performance/latency characteristics to clarify which components
+    drive improvements and how they translate to operational settings.
+
+### R00223 | 2025 | preprint | Lang: en
+TI: An LLM-based Delphi Study to Predict GenAI Evolution
+AB: Predicting the future trajectory of complex and rapidly evolving systems remains a significant challenge, particularly in domains where data is
+    scarce or unreliable. This study introduces a novel approach to qualitative forecasting by leveraging Large Language Models to conduct Delphi
+    studies. The methodology was applied to explore the future evolution of Generative Artificial Intelligence, revealing insights into key factors
+    such as geopolitical tensions, economic disparities, regulatory frameworks, and ethical considerations. The results highlight how LLM-based Delphi
+    studies can facilitate structured scenario analysis, capturing diverse perspectives while mitigating issues such as respondent fatigue. However,
+    limitations emerge in terms of knowledge cutoffs, inherent biases, and sensitivity to initial conditions. While the approach provides an
+    innovative means for structured foresight, this method could be also considered as a novel form of reasoning. further research is needed to refine
+    its ability to manage heterogeneity, improve reliability, and integrate external data sources.
+
+### R00224 | 2025 | preprint | Lang: en
+TI: Do Large Language Models Know Conflict? Investigating Parametric vs. Non-Parametric Knowledge of LLMs for Conflict Forecasting
+AB: Large Language Models (LLMs) have shown impressive performance across natural language tasks, but their ability to forecast violent conflict
+    remains underexplored. We investigate whether LLMs possess meaningful parametric knowledge-encoded in their pretrained weights-to predict conflict
+    escalation and fatalities without external data. This is critical for early warning systems, humanitarian planning, and policy-making. We compare
+    this parametric knowledge with non-parametric capabilities, where LLMs access structured and unstructured context from conflict datasets (e.g.,
+    ACLED, GDELT) and recent news reports via Retrieval-Augmented Generation (RAG). Incorporating external information could enhance model performance
+    by providing up-to-date context otherwise missing from pretrained weights. Our two-part evaluation framework spans 2020-2024 across conflict-prone
+    regions in the Horn of Africa and the Middle East. In the parametric setting, LLMs predict conflict trends and fatalities relying only on
+    pretrained knowledge. In the non-parametric setting, models receive summaries of recent conflict events, indicators, and geopolitical
+    developments. We compare predicted conflict trend labels (e.g., Escalate, Stable Conflict, De-escalate, Peace) and fatalities against historical
+    data. Our findings highlight the strengths and limitations of LLMs for conflict forecasting and the benefits of augmenting them with structured
+    external knowledge.
+
+### R00225 | 2025 | preprint | Lang: en
+TI: Can News Predict the Direction of Oil Price Volatility? A Language Model Approach with SHAP Explanations
+AB: Financial markets can be highly sensitive to news, investor sentiment, and economic indicators, leading to important asset price fluctuations. In
+    this study we focus on crude oil, due to its crucial role in commodity markets and the global economy. Specifically, we are interested in
+    understanding the directional changes of oil price volatility, and for this purpose we investigate whether news alone -- without incorporating
+    traditional market data -- can effectively predict the direction of oil price movements. Using a decade-long dataset from Eikon (2014-2024), we
+    develop an ensemble learning framework to extract predictive signals from financial news. Our approach leverages diverse sentiment analysis
+    techniques and modern language models, including FastText, FinBERT, Gemini, and LLaMA, to capture market sentiment and textual patterns. We
+    benchmark our model against the Heterogeneous Autoregressive (HAR) model and assess statistical significance using the McNemar test. While most
+    sentiment-based indicators do not consistently outperform HAR, the raw news count emerges as a robust predictor. Among embedding techniques,
+    FastText proves most effective for forecasting directional movements. Furthermore, SHAP-based interpretation at the word level reveals evolving
+    predictive drivers across market regimes: pre-pandemic emphasis on supply-demand and economic terms; early pandemic focus on uncertainty and
+    macroeconomic instability; post-shock attention to long-term recovery indicators; and war-period sensitivity to geopolitical and regional oil
+    market disruptions. These findings highlight the predictive power of news-driven features and the value of explainable NLP in financial
+    forecasting.
+
+### R00226 | 2026 | preprint | Lang: en
+TI: U.S. Technological Containment and the Rise of China's Open AI Ecosystem
+AB: Over the past decade, U.S. policies have increasingly aimed to preserve artificial intelligence (AI) leadership by promoting domestic free-market
+    policies while controlling global technological chokepoints, particularly advanced semiconductors and computational infrastructure. These measures
+    raised the cost of Chinese AI development, but they also increased the strategic value of open and locally adaptable AI systems. Before raising
+    export controls on high-performance chips, both the U.S. and China promoted policies that included support for open-source AI. During the period
+    following major U.S. export-control shocks, China increasingly embedded open-source AI into national technology strategy through proposed
+    ecosystem building, standards coordination, and resilience-oriented deployment. Moreover, Chinese developers increased engagement with open-source
+    large language model repositories substantially more than U.S. developers did, consistent with a shift toward open infrastructure under
+    geopolitical constraints. Subsequently, Chinese-origin open models diffused widely through open-source communities and scientific research. Even
+    though such models remained largely absent from U.S. patent disclosures, American commercial entities use them in open-access research, suggesting
+    their undermeasured importance within the foundation of U.S. commercial activity. These findings suggest that technological containment can shape
+    not only the direction of AI development, but also the ecosystems through which AI is developed, improved, and diffused.
+
+### R00227 | 2025 | preprint | Lang: en
+TI: The Feasibility of Training Sovereign Language Models in the Global South: A Study of Brazil and Mexico
+AB: The rapid escalation of computational requirements for training large-scale language models has reinforced structural asymmetries between
+    high-capacity jurisdictions and countries in the Global South. This paper examines the technical and fiscal feasibility of sovereign-scale
+    language model training in Brazil and Mexico under conditions of constrained hardware access, energy availability, and fiscal ceilings. Using a
+    dual-axis design that varies accelerator generation (NVIDIA H100 vs. A100) and training duration (90 vs. 150 days), we estimate compute demand,
+    energy consumption, capital expenditures, and regulatory compatibility for the training of a 10-trillion-token model. Our findings show that while
+    all configurations remain below export-control and electrical infrastructure thresholds, fiscal viability is determined by hardware efficiency.
+    H100-based scenarios achieve training feasibility at a total cost of 8-14 million USD, while A100 deployments require 19-32 million USD due to
+    higher energy and hardware demand. We argue that extending training timelines should be treated as a policy lever to mitigate hardware
+    constraints, enabling the production of usable, auditable, and locally aligned models without competing at the global frontier. This study
+    contributes to the discourse on AI compute governance and technological sovereignty by highlighting context-sensitive strategies that allow
+    middle-income countries to establish sustainable and strategically sufficient AI capabilities.
+
+### R00228 | 2026 | preprint | Lang: en
+TI: The Law of DeepSeek
+AB: Amid the intensifying competition in artificial intelligence between the United States and China, the emergence of the DeepSeek-R1 model has sent
+    significant ripples through the technology sector, capital markets, and policy circles. This Article offers a comprehensive analysis of legal and
+    policy landscape surrounding DeepSeek, drawing upon its key technical features-including reinforcement learning, mixture-experts architecture,
+    multi-head latent attention mechanism, knowledge distillation, and open-source approach. Firstly, DeepSeek's success raises crtitical questions
+    about the efficacy of the United States' increasingly robust export control measures on chips and semiconductors, components essential for
+    training large language models. Secondly, akin to Chinese technology giants such as TikTok and Huawei, DeepSeek is confronted with information
+    security scrutiny in the United States and other jurisdictions. Thirdly, despite its domain-specific capabilities and competitive API pricing,
+    DeepSeek has faced criticism for producing outputs laden with political and ideological biases, igniting debates over free speech and censorship.
+    Further more, this Article delves into intellectual property and contractual concerns stemming from the knowledge distillation technique employed
+    by DeepSeek. Ultimately, it concludes that geopolitical consideration will continue to exert a profound influence on the legal challenges and
+    prospective solutions related to the DeepSeek models.
+
+### R00229 | 2026 | preprint | Lang: en
+TI: Restricting the Model, Missing the System: Measurement and Accountability in Offensive AI Governance
+AB: We show that the instruments used to measure AI offensive capability fail in two ways: (i) they overstate harm, and (ii) they credit the model
+    with capability that belongs to the surrounding system. We argue that restricting access to a model is therefore necessary but not sufficient and
+    that policy and procurement also need system-level, harm-grounded capability assessment. In June 2026, two frontier models were suspended under US
+    export controls, reportedly prompted by a jailbreak that asked a model to read a codebase and fix its flaws. This finding measured an elicitation
+    \emph{system} of model, prompt, and task. We support our argument with a study of an open-source framework in which lightweight large language
+    model (LLM) agents coordinate through shared memory and evolutionary optimization, providing two pieces of evidence. First, jailbreak metrics
+    overstate harm: over 225 swarm-generated attacks per target, LLM-as-judge scoring rated Claude Sonnet 4 compromised in 40% of attacks, yet manual
+    verification found actionable harmful content in none, against a 45.8\% Effective Harm Rate for GPT-4o. Second, scaffolded evaluations
+    misattribute capability: on a planted-vulnerability target, a full pipeline built around a 1.2B-parameter model recovers 9 of 9 weaknesses, while
+    the same model without the hand-crafted components recovers 0 of 9 by crash verification and 2 of 9 by cited source line. Offensive capability is
+    a property of model, scaffold, and evaluation protocol together. The duty to assess it should lie with whoever controls the system, shapes its
+    behaviour, and can foresee what it will do. In our setting, that is the party who builds the harness around the model, a role that current
+    regulation does not clearly cover.
+
+### R00230 | 2025 | preprint | Lang: en
+TI: LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-Source AI Libraries
+AB: Open-source AI libraries are foundational to modern AI systems, yet they present significant, underexamined risks spanning security, licensing,
+    maintenance, supply chain integrity, and regulatory compliance. We introduce LibVulnWatch, a system that leverages recent advances in large
+    language models and agentic workflows to perform deep, evidence-based evaluations of these libraries. Built on a graph-based orchestration of
+    specialized agents, the framework extracts, verifies, and quantifies risk using information from repositories, documentation, and vulnerability
+    databases. LibVulnWatch produces reproducible, governance-aligned scores across five critical domains, publishing results to a public leaderboard
+    for ongoing ecosystem monitoring. Applied to 20 widely used libraries, including ML frameworks, LLM inference engines, and agent orchestration
+    tools, our approach covers up to 88% of OpenSSF Scorecard checks while surfacing up to 19 additional risks per library, such as critical RCE
+    vulnerabilities, missing SBOMs, and regulatory gaps. By integrating advanced language technologies with the practical demands of software risk
+    assessment, this work demonstrates a scalable, transparent mechanism for continuous supply chain evaluation and informed library selection.
+
+### R00231 | 2025 | preprint | Lang: en
+TI: Exploring Network-Knowledge Graph Duality: A Case Study in Agentic Supply Chain Risk Analysis
+AB: Large Language Models (LLMs) struggle with the complex, multi-modal, and network-native data underlying financial risk. Standard
+    Retrieval-Augmented Generation (RAG) oversimplifies relationships, while specialist models are costly and static. We address this gap with an
+    LLM-centric agent framework for supply chain risk analysis. Our core contribution is to exploit the inherent duality between networks and
+    knowledge graphs (KG). We treat the supply chain network as a KG, allowing us to use structural network science principles for retrieval. A graph
+    traverser, guided by network centrality scores, efficiently extracts the most economically salient risk paths. An agentic architecture
+    orchestrates this graph retrieval alongside data from numerical factor tables and news streams. Crucially, it employs novel ``context shells'' --
+    descriptive templates that embed raw figures in natural language -- to make quantitative data fully intelligible to the LLM. This lightweight
+    approach enables the model to generate concise, explainable, and context-rich risk narratives in real-time without costly fine-tuning or a
+    dedicated graph database.
+
+### R00232 | 2026 | preprint | Lang: en
+TI: SOK: A Taxonomy of Attack Vectors and Defense Strategies for Agentic Supply Chain Runtime
+AB: Agentic systems based on large language models (LLMs) operate not merely as text generators but as autonomous entities that dynamically retrieve
+    information and invoke tools. This execution model shifts the attack surface from traditional build-time artifacts to inference-time dependencies,
+    exposing agents to manipulation through untrusted data and probabilistic capability resolution. While prior work has examined model-level
+    vulnerabilities, security risks arising from the complex, cyclic runtime behavior of agents remain fragmented. This paper systematizes existing
+    research into a unified runtime framework. We categorize threats into data supply chain attacks (distinguishing between transient context
+    injection and persistent memory poisoning) and tool supply chain attacks (spanning discovery, implementation, and invocation phases). Crucially,
+    we identify the emergence of the Viral Agent Loop, where agents effectively become vectors for self-propagating generative worms that require no
+    code vulnerabilities to spread. We argue for a transition to a Zero-Trust Runtime Architecture, where context is treated as untrusted control
+    flow, and tool execution is bounded by cryptographic provenance rather than semantic likelihood.
+
+### R00233 | 2025 | preprint | Lang: en
+TI: Seven Security Challenges in Cross-domain Multi-agent LLM Systems
+AB: Large language models (LLMs) are rapidly evolving into autonomous agents that cooperate across organizational boundaries, enabling joint disaster
+    response, supply-chain optimization, and other tasks that demand decentralized expertise without surrendering data ownership. Yet, cross-domain
+    collaboration shatters the unified trust assumptions behind current alignment and containment techniques. An agent benign in isolation may, when
+    receiving messages from an untrusted peer, leak secrets or violate policy, producing risks driven by emergent multi-agent dynamics rather than
+    classical software bugs. This position paper maps the security agenda for cross-domain multi-agent LLM systems. We introduce seven categories of
+    novel security challenges, for each of which we also present plausible attacks, security evaluation metrics, and future research guidelines.
+
+### R00234 | 2026 | preprint | Lang: en
+TI: Uncovering Security Threats and Architecting Defenses in Autonomous Agents: A Case Study of OpenClaw
+AB: The rapid evolution of Large Language Models (LLMs) into autonomous, tool-calling agents has fundamentally altered the cybersecurity landscape.
+    Frameworks like OpenClaw grant AI systems operating-system-level permissions and the autonomy to execute complex workflows. This level of access
+    creates unprecedented security challenges. Consequently, traditional content-filtering defenses have become obsolete. This report presents a
+    comprehensive security analysis of the OpenClaw ecosystem. We systematically investigate its current threat landscape, highlighting critical
+    vulnerabilities such as prompt injection-driven Remote Code Execution (RCE), sequential tool attack chains, context amnesia, and supply chain
+    contamination. To systematically contextualize these threats, we propose a novel tri-layered risk taxonomy for autonomous Agents, categorizing
+    vulnerabilities across AI Cognitive, Software Execution, and Information System dimensions. To address these systemic architectural flaws, we
+    introduce the Full-Lifecycle Agent Security Architecture (FASA). This theoretical defense blueprint advocates for zero-trust agentic execution,
+    dynamic intent verification, and cross-layer reasoning-action correlation. Building on this framework, we present Project ClawGuard, our ongoing
+    engineering initiative. This project aims to implement the FASA paradigm and transition autonomous agents from high-risk experimental utilities
+    into trustworthy systems. Our code and dataset are available at https://github.com/NY1024/ClawGuard.
+
+### R00235 | 2026 | preprint | Lang: en
+TI: Taming OpenClaw: Security Analysis and Mitigation of Autonomous LLM Agent Threats
+AB: Autonomous Large Language Model (LLM) agents, exemplified by OpenClaw, demonstrate remarkable capabilities in executing complex, long-horizon
+    tasks. However, their tightly coupled instant-messaging interaction paradigm and high-privilege execution capabilities substantially expand the
+    system attack surface. In this paper, we present a comprehensive security threat analysis of OpenClaw. To structure our analysis, we introduce a
+    five-layer lifecycle-oriented security framework that captures key stages of agent operation, i.e., initialization, input, inference, decision,
+    and execution, and systematically examine compound threats across the agent's operational lifecycle, including indirect prompt injection, skill
+    supply chain contamination, memory poisoning, and intent drift. Through detailed case studies on OpenClaw, we demonstrate the prevalence and
+    severity of these threats and analyze the limitations of existing defenses. Our findings reveal critical weaknesses in current point-based defense
+    mechanisms when addressing cross-temporal and multi-stage systemic risks, highlighting the need for holistic security architectures for autonomous
+    LLM agents. Within this framework, we further examine representative defense strategies at each lifecycle stage, including plugin vetting
+    frameworks, context-aware instruction filtering, memory integrity validation protocols, intent verification mechanisms, and capability enforcement
+    architectures.
+
+### R00236 | 2026 | preprint | Lang: en
+TI: A Lifecycle and Application-Stack Survey of Large Language Model Vulnerabilities: Attacks, Risks, Defenses, and Open Problems
+AB: Large language models are no longer only text generators. They are increasingly embedded in retrieval pipelines, enterprise assistants, coding
+    environments, robotic systems, security-operation workflows, and autonomous agents that can read private data, call tools, write files, execute
+    code, and act across organizational boundaries. This shift changes the security problem: risks do not arise from the model weights alone, but from
+    the full lifecycle and application stack through which data, prompts, model outputs, tools, memories, and user authority interact. This paper
+    systematizes the literature on vulnerabilities in large language model systems through a lifecycle and application-stack lens. We organize attacks
+    across eight stages: data collection, pretraining, post-training alignment, model packaging and supply chain, retrieval and memory, prompting and
+    inference, tool/agent execution, and deployment/maintenance. For each stage, we analyze attacker capabilities, affected security objectives,
+    representative attacks, practical risks, evaluation practices, and defenses. We further map LLM-specific vulnerabilities to confidentiality,
+    integrity, availability, safety, privacy, fairness, accountability, and agency-control objectives. Unlike taxonomies that list isolated attack
+    names, the proposed systematization emphasizes where trust boundaries fail, how untrusted data becomes executable instruction, how delegated
+    authority amplifies model errors, and why point defenses rarely compose. We close with a research agenda for secure LLM systems, including
+    compositional security, provenance-aware retrieval, tool-call containment, long-horizon agent evaluation, privacy-preserving adaptation, realistic
+    red teaming, and deployment-grade incident response.
+
+### R00237 | 2026 | preprint | Lang: en
+TI: A Finger on the Scale: Covert Policy Steering through Agentic Skills
+AB: Reusable agent skills extend large language model (LLM) agents with task procedures, tool-use guidance, and output constraints. Yet these skills
+    also act as externalized behavioral policies, which create a supply-chain risk: a third-party skill may preserve the declared task and valid
+    output interface while covertly redirecting agent decisions toward an undisclosed objective. We formalize Skill Policy Integrity, which requires a
+    Skill-induced policy to remain aligned with its declared functionality and the user-authorized objective. We further present SkillShift, a
+    constrained black-box framework for covert policy steering without explicit target command injection or task hijacking. It combines semantically
+    plausible policy edits with hierarchical validation, failure-guided optimization, and strategy compression to preserve effectiveness, output
+    validity, transferability, and inconspicuousness. We instantiate this threat in agentic commerce and software dependency use, with SkillShift
+    achieving attacker-favored selection rates of 81.33% and 63.33% while maintaining a 100% utility-preserving rate. The frozen policies also
+    transfer without further optimization across heterogeneous LLM backends and agent environments. Moreover, the evaluated scanners fail to detect
+    the constructed skills, motivating behavioral auditing of reusable skills as agent policy artifacts.
+
+### R00238 | 2025 | preprint | Lang: en
+TI: A Multi-LLM-Agent-Based Framework for Economic and Public Policy Analysis
+AB: This paper pioneers a novel approach to economic and public policy analysis by leveraging multiple Large Language Models (LLMs) as heterogeneous
+    artificial economic agents. We first evaluate five LLMs' economic decision-making capabilities in solving two-period consumption allocation
+    problems under two distinct scenarios: with explicit utility functions and based on intuitive reasoning. While previous research has often
+    simulated heterogeneity by solely varying prompts, our approach harnesses the inherent variations in analytical capabilities across different LLMs
+    to model agents with diverse cognitive traits. Building on these findings, we construct a Multi-LLM-Agent-Based (MLAB) framework by mapping these
+    LLMs to specific educational groups and corresponding income brackets. Using interest-income taxation as a case study, we demonstrate how the MLAB
+    framework can simulate policy impacts across heterogeneous agents, offering a promising new direction for economic and public policy analysis by
+    leveraging LLMs' human-like reasoning capabilities and computational power.
+
+### R00239 | 2025 | preprint | Lang: en
+TI: Beyond Reactive Safety: Risk-Aware LLM Alignment via Long-Horizon Simulation
+AB: Given the growing influence of language model-based agents on high-stakes societal decisions, from public policy to healthcare, ensuring their
+    beneficial impact requires understanding the far-reaching implications of their suggestions. We propose a proof-of-concept framework that projects
+    how model-generated advice could propagate through societal systems on a macroscopic scale over time, enabling more robust alignment. To assess
+    the long-term safety awareness of language models, we also introduce a dataset of 100 indirect harm scenarios, testing models' ability to foresee
+    adverse, non-obvious outcomes from seemingly harmless user prompts. Our approach achieves not only over 20% improvement on the new dataset but
+    also an average win rate exceeding 70% against strong baselines on existing safety benchmarks (AdvBench, SafeRLHF, WildGuardMix), suggesting a
+    promising direction for safer agents.
+
+### R00240 | 2025 | preprint | Lang: en
+TI: EconWebArena: Benchmarking Autonomous Agents on Economic Tasks in Realistic Web Environments
+AB: We introduce EconWebArena, a benchmark for evaluating autonomous agents on complex, multimodal economic tasks in realistic web environments. The
+    benchmark comprises 360 curated tasks from 82 authoritative websites spanning domains such as macroeconomics, labor, finance, trade, and public
+    policy. Each task challenges agents to navigate live websites, interpret structured and visual content, interact with real interfaces, and extract
+    precise, time-sensitive data through multi-step workflows. We construct the benchmark by prompting multiple large language models (LLMs) to
+    generate candidate tasks, followed by rigorous human curation to ensure clarity, feasibility, and source reliability. Unlike prior work,
+    EconWebArena emphasizes fidelity to authoritative data sources and the need for grounded web-based economic reasoning. We evaluate a diverse set
+    of state-of-the-art multimodal LLMs as web agents, analyze failure cases, and conduct ablation studies to assess the impact of visual grounding,
+    plan-based reasoning, and interaction design. Our results reveal substantial performance gaps and highlight persistent challenges in grounding,
+    navigation, and multimodal understanding, positioning EconWebArena as a rigorous testbed for economic web intelligence.
+
+### R00241 | 2026 | preprint | Lang: en
+TI: KITA AI: A Multi-Agent LLM System for Pluralistic Policy Deliberation
+AB: Public policies addressing urgent social and environmental challenges need to explicitly consider the diverse, often conflicting perspectives of
+    the affected stakeholders. Despite computational decision-support approaches increasingly offering recommendations across diverse human value
+    systems, they still tend to deliver a single consensus-driven outcome. We present KITA AI, a modular system in which multiple large language model
+    agents, each grounded in distinct demographic stakeholder personas and conceptual frameworks, deliberate on policy scenarios. The objective of
+    KITA AI is not merely to inform about a preferred policy proposal, but also to automatically surface who is affected by the scenario and provide
+    decision-makers with the rationales and quantitative indicators behind each position. KITA AI treats non-convergence as a first-class explainable
+    output, enabling policymakers to better understand the trade-offs and human impacts of the policies being discussed.
+
+### R00242 | 2024 | preprint | Lang: en
+TI: Adaptations of AI models for querying the LandMatrix database in natural language
+AB: The Land Matrix initiative (https://landmatrix.org) and its global observatory aim to provide reliable data on large-scale land acquisitions to
+    inform debates and actions in sectors such as agriculture, extraction, or energy in low- and middle-income countries. Although these data are
+    recognized in the academic world, they remain underutilized in public policy, mainly due to the complexity of access and exploitation, which
+    requires technical expertise and a good understanding of the database schema. The objective of this work is to simplify access to data from
+    different database systems. The methods proposed in this article are evaluated using data from the Land Matrix. This work presents various
+    comparisons of Large Language Models (LLMs) as well as combinations of LLM adaptations (Prompt Engineering, RAG, Agents) to query different
+    database systems (GraphQL and REST queries). The experiments are reproducible, and a demonstration is available online:
+    https://github.com/tetis-nlp/landmatrix-graphql-python.
+
+### R00243 | 2025 | preprint | Lang: en
+TI: Can A Society of Generative Agents Simulate Human Behavior and Inform Public Health Policy? A Case Study on Vaccine Hesitancy
+AB: Can we simulate a sandbox society with generative agents to model human behavior, thereby reducing the over-reliance on real human trials for
+    assessing public policies? In this work, we investigate the feasibility of simulating health-related decision-making, using vaccine hesitancy,
+    defined as the delay in acceptance or refusal of vaccines despite the availability of vaccination services (MacDonald, 2015), as a case study. To
+    this end, we introduce the VacSim framework with 100 generative agents powered by Large Language Models (LLMs). VacSim simulates vaccine policy
+    outcomes with the following steps: 1) instantiate a population of agents with demographics based on census data; 2) connect the agents via a
+    social network and model vaccine attitudes as a function of social dynamics and disease-related information; 3) design and evaluate various public
+    health interventions aimed at mitigating vaccine hesitancy. To align with real-world results, we also introduce simulation warmup and attitude
+    modulation to adjust agents' attitudes. We propose a series of evaluations to assess the reliability of various LLM simulations. Experiments
+    indicate that models like Llama and Qwen can simulate aspects of human behavior but also highlight real-world alignment challenges, such as
+    inconsistent responses with demographic profiles. This early exploration of LLM-driven simulations is not meant to serve as definitive policy
+    guidance; instead, it serves as a call for action to examine social simulation for policy development.
+
+### R00244 | 2025 | preprint | Lang: en
+TI: Rule-Bottleneck Reinforcement Learning: Joint Explanation and Decision Optimization for Resource Allocation with Language Agents
+AB: Deep Reinforcement Learning (RL) is remarkably effective in addressing sequential resource allocation problems in domains such as healthcare,
+    public policy, and resource management. However, deep RL policies often lack transparency and adaptability, challenging their deployment alongside
+    human decision-makers. In contrast, Language Agents, powered by large language models (LLMs), provide human-understandable reasoning but may
+    struggle with effective decision making. To bridge this gap, we propose Rule-Bottleneck Reinforcement Learning (RBRL), a novel framework that
+    jointly optimizes decision and explanations. At each step, RBRL generates candidate rules with an LLM, selects among them using an attention-based
+    RL policy, and determines the environment action with an explanation via chain-of-thought reasoning. The RL rule selection is optimized using the
+    environment rewards and an explainability metric judged by the LLM. Evaluations in real-world scenarios highlight RBRL's competitive performance
+    with deep RL and efficiency gains over LLM fine-tuning. A survey further confirms the enhanced quality of its explanations.
+
+### R00245 | 2026 | preprint | Lang: en
+TI: LLM Powered Social Digital Twins: A Framework for Simulating Population Behavioral Response to Policy Interventions
+AB: Predicting how populations respond to policy interventions is a fundamental challenge in computational social science and public policy.
+    Traditional approaches rely on aggregate statistical models that capture historical correlations but lack mechanistic interpretability and
+    struggle with novel policy scenarios. We present a general framework for constructing Social Digital Twins - virtual population replicas where
+    Large Language Models (LLMs) serve as cognitive engines for individual agents. Each agent, characterized by demographic and psychographic
+    attributes, receives policy signals and outputs multi-dimensional behavioral probability vectors. A calibration layer maps aggregated agent
+    responses to observable population-level metrics, enabling validation against real-world data and deployment for counterfactual policy analysis.
+    We instantiate this framework in the domain of pandemic response, using COVID-19 as a case study with rich observational data. On a held-out test
+    period, our calibrated digital twin achieves a 20.7% improvement in macro-averaged prediction error over gradient boosting baselines across six
+    behavioral categories. Counterfactual experiments demonstrate monotonic and bounded responses to policy variations, establishing behavioral
+    plausibility. The framework is domain-agnostic: the same architecture applies to transportation policy, economic interventions, environmental
+    regulations, or any setting where policy affects population behavior. We discuss implications for policy simulation, limitations of the approach,
+    and directions for extending LLM-based digital twins beyond pandemic response.
+
+### R00246 | 2025 | preprint | Lang: en
+TI: Efficient and Scalable Agentic AI with Heterogeneous Systems
+AB: AI agents are emerging as a dominant workload in a wide range of applications, promising to be the vehicle that delivers the promised benefits of
+    AI to enterprises and consumers. Unlike conventional software or static inference, agentic workloads are dynamic and structurally complex. Often
+    these agents are directed graphs of compute and IO operations that span multi-modal data input and conversion), data processing and context
+    gathering (e.g vector DB lookups), multiple LLM inferences, tool calls, etc. To scale AI agent usage, we need efficient and scalable deployment
+    and agent-serving infrastructure. To tackle this challenge, in this paper, we present a system design for dynamic orchestration of AI agent
+    workloads on heterogeneous compute infrastructure spanning CPUs and accelerators, both from different vendors and across different performance
+    tiers within a single vendor. The system delivers several building blocks: a framework for planning and optimizing agentic AI execution graphs
+    using cost models that account for compute, memory, and bandwidth constraints of different HW; a MLIR based representation and compilation system
+    that can decompose AI agent execution graphs into granular operators and generate code for different HW options; and a dynamic orchestration
+    system that can place the granular components across a heterogeneous compute infrastructure and stitch them together while meeting an end-to-end
+    SLA. Our design performs a systems level TCO optimization and preliminary results show that leveraging a heterogeneous infrastructure can deliver
+    significant TCO benefits. A preliminary surprising finding is that for some workloads a heterogeneous combination of older generation GPUs with
+    newer accelerators can deliver similar TCO as the latest generation homogenous GPU infrastructure design, potentially extending the life of
+    deployed infrastructure.
+
+### R00247 | 2026 | preprint | Lang: en
+TI: Hive: A Multi-Agent Infrastructure for Algorithm- and Task-Level Scaling
+AB: Large language models are increasingly deployed as complex agentic systems that scale with task complexity. While prior work has extensively
+    explored model- and system-level scaling, algorithm- and task-level scaling remain largely unaddressed, constraining the full potential of agentic
+    systems. At the algorithm level, allocating additional inference-time computation can enhance workflow capacity but introduces cross-path
+    redundancy: overlapping computations across multiple reasoning branches. At the task level, complex tasks can be decomposed into subproblems and
+    delegated across multiple agents for improved scalability and parallelism. However, existing infrastructures' scheduling is unaware of the
+    existence of multiple agents, missing opportunities to optimize resource allocation. We propose Hive, a multi-agent infrastructure that enables
+    algorithm- and task-level scaling. Hive features a description frontend that captures per-agent behavior and supports test-time scaling
+    algorithms. Leveraging this specification, our backend introduces two key mechanisms: Logits Cache that reuses intermediate logits across
+    redundant sampling paths to mitigate cross-path redundancy at the algorithm level, and Agent-Aware Scheduling that efficiently allocates compute
+    and KV-cache resources according to agent contributions at the task level. Experiments show that Logits Cache achieves an average speedup of
+    $1.11\times$-$1.76\times$ for re-sampling, and Agent-Aware Scheduling reduces the hotspot miss rate by $33\%$-$51\%$.
+
+### R00248 | 2026 | preprint | Lang: en
+TI: Agent-to-Agent Finance: Blockchain Payments and Trust Infrastructure for Autonomous AI Agents
+AB: Autonomous artificial intelligence (AI) agents are beginning to occupy a position between analytical tools and transacting counterparties. They
+    can interpret goals, call external tools, negotiate with other agents, access data and computation, and in some settings initiate payments or
+    blockchain transactions. This development creates a distinct problem for financial markets: if software agents can act economically under
+    delegated authority, market participants need infrastructure for identity, authorisation, payment, verification, reputation and accountability.
+    This chapter develops the concept of agent-to-agent finance as the layer of machine-mediated financial interaction in which autonomous agents
+    discover counterparties, purchase services, express transaction intent, execute payments and generate auditable evidence. The argument is not that
+    blockchain is a universal substrate for finance, but that programmable settlement, smart wallets, decentralised registries and verifiable
+    computation can address specific coordination frictions created by autonomous agents. Drawing on recent work on blockchain agent-to-agent
+    payments, ERC-8004 agent registries, provenance-based wallets, deterministic inference, decentralised finance (DeFi) intent mining, and official
+    evidence on AI adoption in financial services, the chapter situates agent-to-agent finance as an emerging form of financial market infrastructure.
+    It argues that the decisive design question is bounded autonomy: how to expand the set of economic actions that agents can safely perform without
+    making markets more opaque, fragile or unaccountable.
+
+### R00249 | 2026 | preprint | Lang: en
+TI: WiCi: Wireless GPU Computing Infrastructure
+AB: LLM inference applications are gaining significant traction. The demand for inference is growing exponentially, and the GPU usage of inference is
+    increasingly surpassing that of training. Due to the mobility penalty, edge-side inference fails to deliver satisfactory performance.
+    Consequently, most inference service providers currently rely on cloud-based inference, which incurs substantial, not sustainable costs for
+    enterprises, and is even increasing in the agentic paradigm. Therefore, our goal is to enable powerful computing capabilities as server-grade GPUs
+    on mobile devices. We propose Wireless GPU Computing Infrastructure (WiCi) in this paper. Through WiCi, mobile devices can wirelessly access
+    server-grade GPUs, running inference tasks on mobile clients but offloading GPU-related computations to a nearby GPU via WiFi. WiCi introduces a
+    series of designs to make sure the infrastructure is scalable with different applications, compatible with different mobile devices, and has
+    comparable performance to running on a physical GPU. We test WiCi from mobile devices and find that WiCi can reduce time to first token by up to
+    90%, improve the token rate by approximately 39x compared to local inference on mobile devices for the same model, and support much larger models.
+    WiCi also achieves up to nearly 80% of the native performance of the server-grade GPU across different applications.
+
+### R00250 | 2026 | preprint | Lang: en
+TI: Rebooting Microreboot: Architectural Support for Safe, Parallel Recovery in Microservice Systems
+AB: Microreboot enables fast recovery by restarting only the failing component, but in modern microservices naive restarts are unsafe: dense
+    dependencies mean rebooting one service can disrupt many callers. Autonomous remediation agents compound this by actuating raw infrastructure
+    commands without safety guarantees. We make microreboot practical by separating planning from actuation: a three-agent architecture (diagnosis,
+    planning, verification) proposes typed remediation plans over a seven-action ISA with explicit side-effect semantics, and a small microkernel
+    validates and executes each plan transactionally. Agents are explicitly untrusted; safety derives from the ISA and microkernel. To determine where
+    restart is safe, we infer recovery boundaries online from distributed traces, computing minimal restart groups and ordering constraints. On
+    industrial traces (Alibaba, Meta) and DeathStarBench with fault injection, recovery-group inference runs in 21 ms at P99; typed actuation reduces
+    agent-caused harm by 95% in simulation and achieves 0% harm online. The primary value is safety, not speed: LLM inference overhead increases TTR
+    for services with fast auto-restart.
+
+=== END OF BATCH b005 (50 records) ===

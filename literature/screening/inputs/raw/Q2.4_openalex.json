@@ -1,0 +1,5595 @@
+[
+ {
+  "id": "https://openalex.org/W4386440666",
+  "doi": "https://doi.org/10.1002/poi3.358",
+  "title": "The cloud sovereignty nexus: How the European Union seeks to reverse strategic dependencies in its digital ecosystem",
+  "display_name": "The cloud sovereignty nexus: How the European Union seeks to reverse strategic dependencies in its digital ecosystem",
+  "publication_year": 2023,
+  "publication_date": "2023-09-05",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5070265828",
+     "display_name": "Filippo Gualtiero Blancato",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4624-867X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4624-867X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I45129253",
+      "display_name": "University College London",
+      "ror": "https://ror.org/02jx3x895",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124357947",
+       "https://openalex.org/I45129253"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Filippo Gualtiero Blancato",
+    "raw_affiliation_strings": [
+     "Department of Computer Science, University College London, London, UK"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4624-867X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Computer Science, University College London, London, UK",
+      "institution_ids": [
+       "https://openalex.org/I45129253"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1002/poi3.358",
+   "doi": "https://doi.org/10.1002/poi3.358",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/poi3.358",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2170549",
+    "display_name": "Policy & Internet",
+    "issn_l": "1944-2866",
+    "issn": [
+     "1944-2866"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Policy &amp; Internet",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "How": [
+    0
+   ],
+   "does": [
+    1
+   ],
+   "the": [
+    2,
+    6,
+    12,
+    15,
+    32,
+    35,
+    40,
+    47,
+    62,
+    71,
+    80,
+    86,
+    103,
+    111,
+    124,
+    135
+   ],
+   "European": [
+    3,
+    36,
+    74,
+    87,
+    112,
+    129
+   ],
+   "Union": [
+    4,
+    37
+   ],
+   "balance": [
+    5
+   ],
+   "need": [
+    7
+   ],
+   "to": [
+    8,
+    11,
+    69,
+    78,
+    123
+   ],
+   "migrate": [
+    9
+   ],
+   "data": [
+    10,
+    93,
+    121
+   ],
+   "cloud": [
+    13,
+    23,
+    88,
+    130,
+    139
+   ],
+   "with": [
+    14
+   ],
+   "imperative": [
+    16
+   ],
+   "of": [
+    17,
+    34,
+    53,
+    65,
+    73,
+    82,
+    126,
+    138
+   ],
+   "reducing": [
+    18
+   ],
+   "its": [
+    19
+   ],
+   "dependence": [
+    20
+   ],
+   "on": [
+    21,
+    134
+   ],
+   "foreign": [
+    22
+   ],
+   "providers?": [
+    24
+   ],
+   "Cloud": [
+    25
+   ],
+   "computing": [
+    26,
+    140
+   ],
+   "is": [
+    27,
+    49
+   ],
+   "a": [
+    28,
+    51,
+    127,
+    142
+   ],
+   "critical": [
+    29
+   ],
+   "technology": [
+    30
+   ],
+   "for": [
+    31,
+    114
+   ],
+   "competitiveness": [
+    33
+   ],
+   "(EU)": [
+    38
+   ],
+   "in": [
+    39,
+    85,
+    141
+   ],
+   "digital": [
+    41
+   ],
+   "economy.": [
+    42
+   ],
+   "This": [
+    43
+   ],
+   "paper": [
+    44,
+    104
+   ],
+   "argues": [
+    45
+   ],
+   "that": [
+    46,
+    144
+   ],
+   "EU": [
+    48,
+    100
+   ],
+   "adopting": [
+    50
+   ],
+   "host": [
+    52
+   ],
+   "regulatory": [
+    54
+   ],
+   "requirements": [
+    55
+   ],
+   "and": [
+    56,
+    110,
+    118
+   ],
+   "industrial": [
+    57
+   ],
+   "policy": [
+    58,
+    101
+   ],
+   "tools\u2014which": [
+    59
+   ],
+   "fall": [
+    60
+   ],
+   "under": [
+    61
+   ],
+   "umbrella": [
+    63
+   ],
+   "term": [
+    64
+   ],
+   "\u2018data": [
+    66
+   ],
+   "sovereignty\u2019\u2014not": [
+    67
+   ],
+   "only": [
+    68
+   ],
+   "protect": [
+    70
+   ],
+   "confidentiality": [
+    72
+   ],
+   "data,": [
+    75
+   ],
+   "but": [
+    76
+   ],
+   "also": [
+    77
+   ],
+   "counter": [
+    79
+   ],
+   "dominance": [
+    81
+   ],
+   "US": [
+    83
+   ],
+   "vendors": [
+    84
+   ],
+   "market.": [
+    89
+   ],
+   "To": [
+    90
+   ],
+   "demonstrate": [
+    91
+   ],
+   "how": [
+    92
+   ],
+   "sovereignty": [
+    94,
+    122
+   ],
+   "principles": [
+    95
+   ],
+   "are": [
+    96
+   ],
+   "woven": [
+    97
+   ],
+   "into": [
+    98
+   ],
+   "current": [
+    99
+   ],
+   "initiatives,": [
+    102
+   ],
+   "presents": [
+    105
+   ],
+   "two": [
+    106
+   ],
+   "case": [
+    107
+   ],
+   "studies:": [
+    108
+   ],
+   "Gaia\u2010X": [
+    109
+   ],
+   "Alliance": [
+    113
+   ],
+   "Industrial": [
+    115
+   ],
+   "Data,": [
+    116
+   ],
+   "Edge,": [
+    117
+   ],
+   "Cloud.": [
+    119
+   ],
+   "Linking": [
+    120
+   ],
+   "lack": [
+    125
+   ],
+   "competitive": [
+    128
+   ],
+   "ecosystem": [
+    131
+   ],
+   "sheds": [
+    132
+   ],
+   "light": [
+    133
+   ],
+   "strategic": [
+    136
+   ],
+   "dimension": [
+    137
+   ],
+   "way": [
+    143
+   ],
+   "treating": [
+    145
+   ],
+   "them": [
+    146
+   ],
+   "separately": [
+    147
+   ],
+   "would": [
+    148
+   ],
+   "not": [
+    149
+   ],
+   "do.": [
+    150
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4396613352",
+  "doi": "https://doi.org/10.1111/jcms.13594",
+  "title": "The Discursive Struggle for Digital Sovereignty: Security, Economy, Rights and the Cloud Project Gaia\u2010X",
+  "display_name": "The Discursive Struggle for Digital Sovereignty: Security, Economy, Rights and the Cloud Project Gaia\u2010X",
+  "publication_year": 2024,
+  "publication_date": "2024-05-03",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5071773542",
+     "display_name": "Rebecca Adler\u2010Nissen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7924-9957",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7924-9957"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I124055696",
+      "display_name": "University of Copenhagen",
+      "ror": "https://ror.org/035b05819",
+      "country_code": "DK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124055696"
+      ]
+     }
+    ],
+    "countries": [
+     "DK"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Rebecca Adler\u2010Nissen",
+    "raw_affiliation_strings": [
+     "University of Copenhagen, Copenhagen"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-7924-9957",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Copenhagen, Copenhagen",
+      "institution_ids": [
+       "https://openalex.org/I124055696"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5062971006",
+     "display_name": "Kristin Anabel Eggeling",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3987-5301",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3987-5301"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I124055696",
+      "display_name": "University of Copenhagen",
+      "ror": "https://ror.org/035b05819",
+      "country_code": "DK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124055696"
+      ]
+     }
+    ],
+    "countries": [
+     "DK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kristin Anabel Eggeling",
+    "raw_affiliation_strings": [
+     "University of Copenhagen, Copenhagen"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-3987-5301",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Copenhagen, Copenhagen",
+      "institution_ids": [
+       "https://openalex.org/I124055696"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1111/jcms.13594",
+   "doi": "https://doi.org/10.1111/jcms.13594",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1111/jcms.13594",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S122406424",
+    "display_name": "JCMS Journal of Common Market Studies",
+    "issn_l": "0021-9886",
+    "issn": [
+     "0021-9886",
+     "1468-5965"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-b",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "JCMS: Journal of Common Market Studies",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    94
+   ],
+   "article": [
+    1,
+    95
+   ],
+   "explores": [
+    2
+   ],
+   "the": [
+    3,
+    9,
+    17,
+    22,
+    30,
+    36,
+    43,
+    61,
+    78,
+    87,
+    101,
+    110,
+    118,
+    121,
+    126,
+    137
+   ],
+   "struggle": [
+    4
+   ],
+   "for": [
+    5,
+    99
+   ],
+   "\u2018digital": [
+    6
+   ],
+   "sovereignty\u2019": [
+    7
+   ],
+   "in": [
+    8,
+    42,
+    77
+   ],
+   "European": [
+    10,
+    62
+   ],
+   "Union": [
+    11
+   ],
+   "(EU).": [
+    12
+   ],
+   "A": [
+    13
+   ],
+   "seeming": [
+    14
+   ],
+   "contradiction": [
+    15
+   ],
+   "\u2013": [
+    16,
+    24
+   ],
+   "internet,": [
+    18
+   ],
+   "after": [
+    19
+   ],
+   "all,": [
+    20
+   ],
+   "spans": [
+    21
+   ],
+   "globe": [
+    23
+   ],
+   "digital": [
+    25,
+    44,
+    47,
+    75,
+    102,
+    112
+   ],
+   "sovereignty": [
+    26,
+    48,
+    76,
+    103
+   ],
+   "is": [
+    27,
+    70
+   ],
+   "portrayed": [
+    28
+   ],
+   "as": [
+    29,
+    49
+   ],
+   "winning": [
+    31
+   ],
+   "geoeconomic": [
+    32
+   ],
+   "formula": [
+    33
+   ],
+   "to": [
+    34,
+    142
+   ],
+   "keep": [
+    35
+   ],
+   "EU": [
+    37
+   ],
+   "secure,": [
+    38
+   ],
+   "competitive": [
+    39
+   ],
+   "and": [
+    40,
+    53,
+    92,
+    107,
+    114
+   ],
+   "democratic": [
+    41
+   ],
+   "future.": [
+    45
+   ],
+   "Approaching": [
+    46
+   ],
+   "a": [
+    50,
+    57
+   ],
+   "discursive": [
+    51
+   ],
+   "claim": [
+    52
+   ],
+   "analysing": [
+    54
+   ],
+   "it": [
+    55
+   ],
+   "through": [
+    56
+   ],
+   "case": [
+    58
+   ],
+   "study": [
+    59
+   ],
+   "of": [
+    60,
+    74,
+    89,
+    120
+   ],
+   "cloud": [
+    63
+   ],
+   "project": [
+    64
+   ],
+   "Gaia\u2010X,": [
+    65
+   ],
+   "we": [
+    66,
+    81
+   ],
+   "show": [
+    67
+   ],
+   "that": [
+    68
+   ],
+   "there": [
+    69
+   ],
+   "no": [
+    71
+   ],
+   "singular": [
+    72
+   ],
+   "understanding": [
+    73
+   ],
+   "EU.": [
+    79
+   ],
+   "Instead,": [
+    80
+   ],
+   "identify": [
+    82
+   ],
+   "six": [
+    83
+   ],
+   "different": [
+    84
+   ],
+   "conceptions": [
+    85,
+    127
+   ],
+   "across": [
+    86
+   ],
+   "domains": [
+    88
+   ],
+   "security,": [
+    90
+   ],
+   "economy": [
+    91
+   ],
+   "rights.": [
+    93
+   ],
+   "outlines": [
+    96
+   ],
+   "three": [
+    97
+   ],
+   "scenarios": [
+    98
+   ],
+   "how": [
+    100
+   ],
+   "agenda": [
+    104,
+    138
+   ],
+   "may": [
+    105
+   ],
+   "develop": [
+    106
+   ],
+   "thus": [
+    108
+   ],
+   "shape": [
+    109
+   ],
+   "EU's": [
+    111
+   ],
+   "policy": [
+    113
+   ],
+   "its": [
+    115
+   ],
+   "relations": [
+    116
+   ],
+   "with": [
+    117
+   ],
+   "rest": [
+    119
+   ],
+   "world:": [
+    122
+   ],
+   "constitutional": [
+    123
+   ],
+   "tolerance": [
+    124
+   ],
+   "(where": [
+    125,
+    130,
+    136
+   ],
+   "co\u2010exist),": [
+    128
+   ],
+   "hegemony": [
+    129
+   ],
+   "one": [
+    131
+   ],
+   "conception": [
+    132
+   ],
+   "dominates)": [
+    133
+   ],
+   "or": [
+    134
+   ],
+   "collapse": [
+    135
+   ],
+   "falls": [
+    139
+   ],
+   "apart": [
+    140
+   ],
+   "due": [
+    141
+   ],
+   "inbuilt": [
+    143
+   ],
+   "conceptual": [
+    144
+   ],
+   "contradictions).": [
+    145
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4411542316",
+  "doi": "https://doi.org/10.2139/ssrn.5298046",
+  "title": "EuroStack \u2013 A European Alternative for Digital Sovereignty",
+  "display_name": "EuroStack \u2013 A European Alternative for Digital Sovereignty",
+  "publication_year": 2025,
+  "publication_date": "2025-01-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5049746086",
+     "display_name": "Francesca Bria",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210119286",
+      "display_name": "Nesta",
+      "ror": "https://ror.org/02rqc5533",
+      "country_code": "GB",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I4210119286"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Francesca Bria",
+    "raw_affiliation_strings": [
+     "Nesta, United Kingdom"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Nesta, United Kingdom",
+      "institution_ids": [
+       "https://openalex.org/I4210119286"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5048462915",
+     "display_name": "Paul Timmers",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3446-583X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3446-583X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I201118511",
+      "display_name": "European University Cyprus",
+      "ror": "https://ror.org/04xp48827",
+      "country_code": "CY",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I201118511"
+      ]
+     }
+    ],
+    "countries": [
+     "CY"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Paul Timmers",
+    "raw_affiliation_strings": [
+     "European University Cyprus, 6 Diogenes Street, Engomi, Nicosia, 1516, Cyprus",
+     "iivii BV, iivii.eu, Belgium"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "European University Cyprus, 6 Diogenes Street, Engomi, Nicosia, 1516, Cyprus",
+      "institution_ids": [
+       "https://openalex.org/I201118511"
+      ]
+     },
+     {
+      "raw_affiliation_string": "iivii BV, iivii.eu, Belgium",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5138770753",
+     "display_name": "Fausto Gernone",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0005-4072-7436",
+     "observed_orcids": [
+      "https://orcid.org/0009-0005-4072-7436"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I45129253",
+      "display_name": "University College London",
+      "ror": "https://ror.org/02jx3x895",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124357947",
+       "https://openalex.org/I45129253"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Fausto Gernone",
+    "raw_affiliation_strings": [
+     "University College London - Institute for Innovation and Public Purpose, 11, Montague Street, London, WC1B 5BP, United Kingdom"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0005-4072-7436",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University College London - Institute for Innovation and Public Purpose, 11, Montague Street, London, WC1B 5BP, United Kingdom",
+      "institution_ids": [
+       "https://openalex.org/I45129253"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2139/ssrn.5298046",
+   "doi": "https://doi.org/10.2139/ssrn.5298046",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.5298046",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4226347367",
+  "doi": "https://doi.org/10.1080/14650045.2022.2050070",
+  "title": "Contested Spatialities of Digital Sovereignty",
+  "display_name": "Contested Spatialities of Digital Sovereignty",
+  "publication_year": 2022,
+  "publication_date": "2022-04-05",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5086489497",
+     "display_name": "Georg Glasze",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2508-3637",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2508-3637"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181369854",
+      "display_name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "ror": "https://ror.org/00f7hpc57",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Georg Glasze",
+    "raw_affiliation_strings": [
+     "Research Group Discourses and Practices of a Digital Sovereignty & Institute of Geography, Friedrich-Alexander Universit\u00e4t Erlangen-N\u00fcrnberg (FAU), Erlangen, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-2508-3637",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Discourses and Practices of a Digital Sovereignty & Institute of Geography, Friedrich-Alexander Universit\u00e4t Erlangen-N\u00fcrnberg (FAU), Erlangen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5071620894",
+     "display_name": "Ama\u00ebl Cattaruzza",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5683-1968",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5683-1968"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I48825208",
+      "display_name": "Universit\u00e9 Paris 8",
+      "ror": "https://ror.org/04wez5e68",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ama\u00ebl Cattaruzza",
+    "raw_affiliation_strings": [
+     "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France",
+      "institution_ids": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5059825826",
+     "display_name": "Fr\u00e9d\u00e9rick Douzet",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2516-439X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2516-439X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I48825208",
+      "display_name": "Universit\u00e9 Paris 8",
+      "ror": "https://ror.org/04wez5e68",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Fr\u00e9d\u00e9rick Douzet",
+    "raw_affiliation_strings": [
+     "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-2516-439X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France",
+      "institution_ids": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5085953264",
+     "display_name": "Finn Dammann",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5387-4065",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5387-4065"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181369854",
+      "display_name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "ror": "https://ror.org/00f7hpc57",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Finn Dammann",
+    "raw_affiliation_strings": [
+     "Research Group Discourses and Practices of a Digital Sovereignty & Institute of Geography, Friedrich-Alexander Universit\u00e4t Erlangen-N\u00fcrnberg (FAU), Erlangen, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Discourses and Practices of a Digital Sovereignty & Institute of Geography, Friedrich-Alexander Universit\u00e4t Erlangen-N\u00fcrnberg (FAU), Erlangen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5073803536",
+     "display_name": "Marie-Gabrielle Bertran",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3225-8324",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3225-8324"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I48825208",
+      "display_name": "Universit\u00e9 Paris 8",
+      "ror": "https://ror.org/04wez5e68",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Marie-Gabrielle Bertran",
+    "raw_affiliation_strings": [
+     "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3225-8324",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France",
+      "institution_ids": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5045832975",
+     "display_name": "Clotilde B\u00f4mont",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-3733-2527",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-3733-2527"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I51101395",
+      "display_name": "Universit\u00e9 Paris 1 Panth\u00e9on-Sorbonne",
+      "ror": "https://ror.org/002t25c44",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I51101395"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Clotilde B\u00f4mont",
+    "raw_affiliation_strings": [
+     "GEODE & Ecole doctorale de G\u00e9ographie, Universit\u00e9 Paris I Panth\u00e9on-Sorbonne, Paris, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "GEODE & Ecole doctorale de G\u00e9ographie, Universit\u00e9 Paris I Panth\u00e9on-Sorbonne, Paris, France",
+      "institution_ids": [
+       "https://openalex.org/I51101395"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5011693562",
+     "display_name": "Matthias Braun",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6687-6027",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6687-6027"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181369854",
+      "display_name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "ror": "https://ror.org/00f7hpc57",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Matthias Braun",
+    "raw_affiliation_strings": [
+     "Research Group Discourses and Practices of a Digital Sovereignty & Young Researchers Group \u201cEthics and Governance of Emerging Technologies\u201d, FAU, Erlangen, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6687-6027",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Discourses and Practices of a Digital Sovereignty & Young Researchers Group \u201cEthics and Governance of Emerging Technologies\u201d, FAU, Erlangen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5066586373",
+     "display_name": "Didier Danet",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6554-3370",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6554-3370"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I56067802",
+      "display_name": "Universit\u00e9 de Rennes",
+      "ror": "https://ror.org/015m7wh34",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I56067802"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Didier Danet",
+    "raw_affiliation_strings": [
+     "GEODE & Universit\u00e9 de Rennes 1"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-6554-3370",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "GEODE & Universit\u00e9 de Rennes 1",
+      "institution_ids": [
+       "https://openalex.org/I56067802"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5083386901",
+     "display_name": "Alix Desforges",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I48825208",
+      "display_name": "Universit\u00e9 Paris 8",
+      "ror": "https://ror.org/04wez5e68",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Alix Desforges",
+    "raw_affiliation_strings": [
+     "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France",
+      "institution_ids": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5077400267",
+     "display_name": "Aude G\u00e9ry",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I48825208",
+      "display_name": "Universit\u00e9 Paris 8",
+      "ror": "https://ror.org/04wez5e68",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Aude G\u00e9ry",
+    "raw_affiliation_strings": [
+     "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France",
+      "institution_ids": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5065309966",
+     "display_name": "St\u00e9phane Grumbach",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2093-2262",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2093-2262"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1326498283",
+      "display_name": "Institut national de recherche en sciences et technologies du num\u00e9rique",
+      "ror": "https://ror.org/02kvxyf05",
+      "country_code": "FR",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I1326498283"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "St\u00e9phane Grumbach",
+    "raw_affiliation_strings": [
+     "GEODE & INRIA \u2013 Institut National de Recherche en Sciences et Technologies du Num\u00e9rique, France"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-2093-2262",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "GEODE & INRIA \u2013 Institut National de Recherche en Sciences et Technologies du Num\u00e9rique, France",
+      "institution_ids": [
+       "https://openalex.org/I1326498283"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5034828275",
+     "display_name": "Patrik Hummel",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9668-0810",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9668-0810"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I83019370",
+      "display_name": "Eindhoven University of Technology",
+      "ror": "https://ror.org/02c2kyt77",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I83019370"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Patrik Hummel",
+    "raw_affiliation_strings": [
+     "Philosphy & Ethics Group; Department of Industrial Engineering and Innovation Sciences, Eindhoven University of Technology, Netherlands",
+     "Philosphy & Ethics Group"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9668-0810",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Philosphy & Ethics Group; Department of Industrial Engineering and Innovation Sciences, Eindhoven University of Technology, Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I83019370"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Philosphy & Ethics Group",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5005456517",
+     "display_name": "K\u00e9vin Limonier",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2686-032X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2686-032X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I48825208",
+      "display_name": "Universit\u00e9 Paris 8",
+      "ror": "https://ror.org/04wez5e68",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Kevin Limonier",
+    "raw_affiliation_strings": [
+     "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-2686-032X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France",
+      "institution_ids": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5059170942",
+     "display_name": "Max M\u00fcn\u00dfinger",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-7359-3676",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-7359-3676"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181369854",
+      "display_name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "ror": "https://ror.org/00f7hpc57",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Max M\u00fcn\u00dfinger",
+    "raw_affiliation_strings": [
+     "Research Group Discourses and Practices of a Digital Sovereignty & Institute of Geography, Friedrich-Alexander Universit\u00e4t Erlangen-N\u00fcrnberg (FAU), Erlangen, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Discourses and Practices of a Digital Sovereignty & Institute of Geography, Friedrich-Alexander Universit\u00e4t Erlangen-N\u00fcrnberg (FAU), Erlangen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5103081971",
+     "display_name": "Florian Nicolai",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-2074-4402",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-2074-4402"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181369854",
+      "display_name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "ror": "https://ror.org/00f7hpc57",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Florian Nicolai",
+    "raw_affiliation_strings": [
+     "Research Group Discourses and Practices of a Digital Sovereignty & Research Training Group: Cybercrime and Forensic Computing, The Institute of Criminal Law, Criminal Procedure and Criminology at FAU, Erlangen, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Discourses and Practices of a Digital Sovereignty & Research Training Group: Cybercrime and Forensic Computing, The Institute of Criminal Law, Criminal Procedure and Criminology at FAU, Erlangen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5074821096",
+     "display_name": "Louis P\u00e9tiniaud",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1961-7006",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1961-7006"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I48825208",
+      "display_name": "Universit\u00e9 Paris 8",
+      "ror": "https://ror.org/04wez5e68",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Louis P\u00e9tiniaud",
+    "raw_affiliation_strings": [
+     "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Geopolitics of the Datasphere (GEODE) & Institut Fran\u00e7ais de G\u00e9opolitique, Universit\u00e9 Paris 8, Paris, France",
+      "institution_ids": [
+       "https://openalex.org/I48825208"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5042640790",
+     "display_name": "Jan Winkler",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9558-2052",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9558-2052"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181369854",
+      "display_name": "Friedrich-Alexander-Universit\u00e4t Erlangen-N\u00fcrnberg",
+      "ror": "https://ror.org/00f7hpc57",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Jan Winkler",
+    "raw_affiliation_strings": [
+     "Research Group Discourses and Practices of a Digital Sovereignty & Institute of Geography, Friedrich-Alexander Universit\u00e4t Erlangen-N\u00fcrnberg (FAU), Erlangen, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Research Group Discourses and Practices of a Digital Sovereignty & Institute of Geography, Friedrich-Alexander Universit\u00e4t Erlangen-N\u00fcrnberg (FAU), Erlangen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I181369854"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5036017056",
+     "display_name": "Caroline Zanin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4458-870X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4458-870X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I113428412",
+      "display_name": "\u00c9cole Normale Sup\u00e9rieure de Lyon",
+      "ror": "https://ror.org/04zmssz18",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I113428412",
+       "https://openalex.org/I203339264"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Caroline Zanin",
+    "raw_affiliation_strings": [
+     "GEODE & \u00c9cole normale sup\u00e9rieure de Lyon, Lyon, France"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-4458-870X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "GEODE & \u00c9cole normale sup\u00e9rieure de Lyon, Lyon, France",
+      "institution_ids": [
+       "https://openalex.org/I113428412"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1080/14650045.2022.2050070",
+   "doi": "https://doi.org/10.1080/14650045.2022.2050070",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1080/14650045.2022.2050070",
+   "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/14650045.2022.2050070?needAccess=true",
+   "source": {
+    "id": "https://openalex.org/S20737860",
+    "display_name": "Geopolitics",
+    "issn_l": "1465-0045",
+    "issn": [
+     "1465-0045",
+     "1557-3028"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-a",
+     "erih-plus",
+     "jufo-3",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320547",
+    "host_organization_name": "Taylor & Francis",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320547",
+     "https://openalex.org/P4310320449"
+    ],
+    "host_organization_lineage_names": [
+     "Taylor & Francis",
+     "Informa"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Geopolitics",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "\u201cDigital": [
+    0
+   ],
+   "sovereignty\u201d": [
+    1
+   ],
+   "has": [
+    2
+   ],
+   "become": [
+    3
+   ],
+   "a": [
+    4,
+    159,
+    188
+   ],
+   "buzzword": [
+    5
+   ],
+   "in": [
+    6,
+    24,
+    93,
+    145,
+    167,
+    202,
+    214
+   ],
+   "digital": [
+    7,
+    14,
+    42,
+    49,
+    76,
+    99,
+    121,
+    154,
+    190,
+    196
+   ],
+   "policies.": [
+    8
+   ],
+   "Contrary": [
+    9
+   ],
+   "to": [
+    10,
+    28,
+    184
+   ],
+   "the": [
+    11,
+    25,
+    84,
+    94,
+    103,
+    125,
+    134,
+    153,
+    185,
+    195,
+    207
+   ],
+   "imaginary": [
+    12
+   ],
+   "of": [
+    13,
+    20,
+    33,
+    75,
+    98,
+    109,
+    128,
+    130,
+    136,
+    187
+   ],
+   "transformation": [
+    15,
+    155,
+    197
+   ],
+   "as": [
+    16,
+    36,
+    38,
+    88,
+    90,
+    113,
+    120,
+    176
+   ],
+   "preceding": [
+    17
+   ],
+   "an": [
+    18
+   ],
+   "era": [
+    19
+   ],
+   "limitless": [
+    21
+   ],
+   "global": [
+    22
+   ],
+   "networking": [
+    23
+   ],
+   "1990s,": [
+    26
+   ],
+   "approaches": [
+    27
+   ],
+   "state": [
+    29
+   ],
+   "regulation": [
+    30
+   ],
+   "and": [
+    31,
+    66,
+    70,
+    73,
+    83,
+    96,
+    116,
+    133,
+    138,
+    170,
+    174,
+    179,
+    200,
+    205,
+    209,
+    212,
+    217
+   ],
+   "delimitation": [
+    32
+   ],
+   "data": [
+    34
+   ],
+   "flows": [
+    35
+   ],
+   "well": [
+    37,
+    89
+   ],
+   "programmes": [
+    39
+   ],
+   "for": [
+    40,
+    48
+   ],
+   "national": [
+    41
+   ],
+   "infrastructures": [
+    43
+   ],
+   "are": [
+    44
+   ],
+   "justified": [
+    45
+   ],
+   "with": [
+    46
+   ],
+   "calls": [
+    47
+   ],
+   "sovereignty": [
+    50
+   ],
+   "across": [
+    51
+   ],
+   "very": [
+    52
+   ],
+   "different": [
+    53
+   ],
+   "contexts.": [
+    54
+   ],
+   "This": [
+    55
+   ],
+   "forum": [
+    56,
+    147,
+    182
+   ],
+   "brings": [
+    57
+   ],
+   "together": [
+    58
+   ],
+   "contributions": [
+    59
+   ],
+   "from": [
+    60
+   ],
+   "political": [
+    61,
+    189
+   ],
+   "geography,": [
+    62
+   ],
+   "law,": [
+    63
+   ],
+   "computer": [
+    64
+   ],
+   "science,": [
+    65
+   ],
+   "ethics": [
+    67
+   ],
+   "that": [
+    68,
+    124,
+    152,
+    192
+   ],
+   "compare": [
+    69
+   ],
+   "analyse": [
+    71
+   ],
+   "discourses": [
+    72,
+    178,
+    216
+   ],
+   "practices": [
+    74
+   ],
+   "sovereignty.": [
+    77,
+    100
+   ],
+   "The": [
+    78,
+    143,
+    181
+   ],
+   "case": [
+    79
+   ],
+   "studies": [
+    80
+   ],
+   "on": [
+    81,
+    102
+   ],
+   "Russia": [
+    82
+   ],
+   "EU": [
+    85
+   ],
+   "reveal": [
+    86
+   ],
+   "parallels": [
+    87
+   ],
+   "fundamental": [
+    91
+   ],
+   "differences": [
+    92
+   ],
+   "conception": [
+    95
+   ],
+   "implementation": [
+    97
+   ],
+   "Essays": [
+    101
+   ],
+   "challenges": [
+    104
+   ],
+   "posed": [
+    105
+   ],
+   "by": [
+    106
+   ],
+   "new": [
+    107,
+    117
+   ],
+   "forms": [
+    108
+   ],
+   "cross-border": [
+    110
+   ],
+   "interaction": [
+    111
+   ],
+   "(such": [
+    112,
+    119
+   ],
+   "cloud": [
+    114
+   ],
+   "computing)": [
+    115
+   ],
+   "actors": [
+    118
+   ],
+   "platforms)": [
+    122
+   ],
+   "illustrate": [
+    123
+   ],
+   "traditional": [
+    126
+   ],
+   "coupling": [
+    127
+   ],
+   "concepts": [
+    129
+   ],
+   "sovereignty,": [
+    131
+   ],
+   "territoriality": [
+    132
+   ],
+   "state,": [
+    135
+   ],
+   "jurisdiction": [
+    137
+   ],
+   "borders,": [
+    139
+   ],
+   "must": [
+    140
+   ],
+   "be": [
+    141,
+    172
+   ],
+   "rethought.": [
+    142
+   ],
+   "essays": [
+    144
+   ],
+   "this": [
+    146
+   ],
+   "thus": [
+    148
+   ],
+   "make": [
+    149
+   ],
+   "it": [
+    150
+   ],
+   "clear": [
+    151
+   ],
+   "is": [
+    156,
+    164,
+    198
+   ],
+   "not": [
+    157
+   ],
+   "simply": [
+    158
+   ],
+   "socio-technical": [
+    160
+   ],
+   "modernisation": [
+    161
+   ],
+   "process.": [
+    162
+   ],
+   "It": [
+    163
+   ],
+   "rather": [
+    165
+   ],
+   "shaped": [
+    166
+   ],
+   "specific": [
+    168,
+    203
+   ],
+   "ways": [
+    169,
+    204
+   ],
+   "should": [
+    171
+   ],
+   "understood": [
+    173
+   ],
+   "analysed": [
+    175
+   ],
+   "(geo)-political": [
+    177
+   ],
+   "practices.": [
+    180,
+    218
+   ],
+   "contributes": [
+    183
+   ],
+   "development": [
+    186
+   ],
+   "geography": [
+    191
+   ],
+   "analyses": [
+    193
+   ],
+   "how": [
+    194
+   ],
+   "contested": [
+    199
+   ],
+   "produced": [
+    201,
+    213
+   ],
+   "unearths": [
+    206
+   ],
+   "politics": [
+    208
+   ],
+   "spatialities": [
+    210
+   ],
+   "conceived": [
+    211
+   ],
+   "these": [
+    215
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7212671506",
+  "doi": "https://doi.org/10.36250/01328_08",
+  "title": "Digital Sovereignty of the European Union",
+  "display_name": "Digital Sovereignty of the European Union",
+  "publication_year": 2026,
+  "publication_date": "2026-07-24",
+  "type": "book-chapter",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5012480650",
+     "display_name": "D\u00f3ra Moln\u00e1r",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1476-5253",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1476-5253"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1331168281",
+      "display_name": "Ludovika University of Public Service",
+      "ror": "https://ror.org/040yeqy86",
+      "country_code": "HU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1331168281"
+      ]
+     }
+    ],
+    "countries": [
+     "HU"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "D\u00f3ra Moln\u00e1r",
+    "raw_affiliation_strings": [
+     "Ludovika University of Public Service"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-1476-5253",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Ludovika University of Public Service",
+      "institution_ids": [
+       "https://openalex.org/I1331168281"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.36250/01328_08",
+   "doi": "https://doi.org/10.36250/01328_08",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.36250/01328_08",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407089394",
+    "display_name": "Ludovika Egyetemi Kiad\u00f3 eBooks",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "ebook platform"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "European Strategic Autonomy and Hungary",
+   "raw_type": "book-chapter"
+  },
+  "abstract_inverted_index": {
+   "Past,": [
+    0
+   ],
+   "Pr": [
+    1
+   ],
+   "esent": [
+    2
+   ],
+   "or": [
+    3
+   ],
+   "Is": [
+    4
+   ],
+   "It": [
+    5
+   ],
+   "the": [
+    6,
+    15,
+    18,
+    21,
+    31,
+    34,
+    55,
+    69,
+    72,
+    82,
+    86
+   ],
+   "Futur": [
+    7
+   ],
+   "e?1": [
+    8
+   ],
+   "The": [
+    9
+   ],
+   "EU's": [
+    10
+   ],
+   "2016": [
+    11
+   ],
+   "Global": [
+    12
+   ],
+   "Strategy": [
+    13
+   ],
+   "puts": [
+    14
+   ],
+   "security": [
+    16,
+    43
+   ],
+   "of": [
+    17,
+    23,
+    33,
+    57,
+    61,
+    74,
+    85
+   ],
+   "Union": [
+    19,
+    71
+   ],
+   "at": [
+    20
+   ],
+   "top": [
+    22
+   ],
+   "its": [
+    24,
+    39
+   ],
+   "priorities.In": [
+    25
+   ],
+   "this": [
+    26,
+    50
+   ],
+   "context,": [
+    27
+   ],
+   "it": [
+    28
+   ],
+   "specifically": [
+    29
+   ],
+   "emphasises": [
+    30
+   ],
+   "strengthening": [
+    32
+   ],
+   "Union's": [
+    35
+   ],
+   "strategic": [
+    36
+   ],
+   "autonomy": [
+    37
+   ],
+   "and": [
+    38
+   ],
+   "role": [
+    40
+   ],
+   "as": [
+    41,
+    49
+   ],
+   "a": [
+    42
+   ],
+   "community.This": [
+    44
+   ],
+   "is": [
+    45,
+    51
+   ],
+   "not": [
+    46
+   ],
+   "without": [
+    47
+   ],
+   "reason,": [
+    48
+   ],
+   "one": [
+    52
+   ],
+   "year": [
+    53
+   ],
+   "after": [
+    54
+   ],
+   "start": [
+    56
+   ],
+   "an": [
+    58,
+    66
+   ],
+   "unprecedented": [
+    59
+   ],
+   "wave": [
+    60,
+    88
+   ],
+   "migration,": [
+    62
+   ],
+   "which": [
+    63,
+    75
+   ],
+   "has": [
+    64
+   ],
+   "had": [
+    65
+   ],
+   "impact": [
+    67
+   ],
+   "on": [
+    68
+   ],
+   "European": [
+    70,
+    76
+   ],
+   "like": [
+    73
+   ],
+   "states": [
+    77
+   ],
+   "have": [
+    78
+   ],
+   "never": [
+    79
+   ],
+   "seen": [
+    80
+   ],
+   "before.On": [
+    81
+   ],
+   "new": [
+    83
+   ],
+   "features": [
+    84
+   ],
+   "migration": [
+    87
+   ],
+   "see": [
+    89
+   ],
+   "Vecsey": [
+    90
+   ],
+   "2019.": [
+    91
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4411377093",
+  "doi": "https://doi.org/10.1080/1369118x.2025.2516545",
+  "title": "European ambitions captured by American clouds: digital sovereignty through Gaia-X?",
+  "display_name": "European ambitions captured by American clouds: digital sovereignty through Gaia-X?",
+  "publication_year": 2025,
+  "publication_date": "2025-06-17",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5055972318",
+     "display_name": "Andreas Baur",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3245-056X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3245-056X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I8087733",
+      "display_name": "University of T\u00fcbingen",
+      "ror": "https://ror.org/03a1kwz48",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I8087733"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I887064364",
+      "display_name": "University of Amsterdam",
+      "ror": "https://ror.org/04dkp9463",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I887064364"
+      ]
+     }
+    ],
+    "countries": [
+     "DE",
+     "NL"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Andreas Baur",
+    "raw_affiliation_strings": [
+     "Amsterdam Institute for Social Science Research (AISSR), University of Amsterdam, Amsterdam, The Netherlands",
+     "International Centre for Ethics in the Sciences and Humanities (IZEW), University of T\u00fcbingen, T\u00fcbingen, Germany"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-3245-056X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Amsterdam Institute for Social Science Research (AISSR), University of Amsterdam, Amsterdam, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I887064364"
+      ]
+     },
+     {
+      "raw_affiliation_string": "International Centre for Ethics in the Sciences and Humanities (IZEW), University of T\u00fcbingen, T\u00fcbingen, Germany",
+      "institution_ids": [
+       "https://openalex.org/I8087733"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1080/1369118x.2025.2516545",
+   "doi": "https://doi.org/10.1080/1369118x.2025.2516545",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1080/1369118x.2025.2516545",
+   "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/1369118X.2025.2516545?needAccess=true",
+   "source": {
+    "id": "https://openalex.org/S70010600",
+    "display_name": "Information Communication & Society",
+    "issn_l": "1369-118X",
+    "issn": [
+     "1369-118X",
+     "1468-4462"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "fnege-3",
+     "jufo-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319847",
+    "host_organization_name": "Routledge",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319847",
+     "https://openalex.org/P4310320547",
+     "https://openalex.org/P4310320449"
+    ],
+    "host_organization_lineage_names": [
+     "Routledge",
+     "Taylor & Francis",
+     "Informa"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Information, Communication &amp; Society",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    66,
+    153
+   ],
+   "Gaia-X": [
+    1,
+    49,
+    67,
+    112,
+    176,
+    188
+   ],
+   "initiative": [
+    2,
+    34
+   ],
+   "was": [
+    3
+   ],
+   "launched": [
+    4
+   ],
+   "to": [
+    5,
+    12,
+    46,
+    51,
+    114,
+    190
+   ],
+   "bolster": [
+    6
+   ],
+   "European": [
+    7
+   ],
+   "digital": [
+    8,
+    53,
+    78,
+    96,
+    106,
+    141,
+    192
+   ],
+   "sovereignty.": [
+    9
+   ],
+   "It": [
+    10,
+    122
+   ],
+   "aims": [
+    11,
+    138,
+    189
+   ],
+   "contest": [
+    13
+   ],
+   "the": [
+    14,
+    33,
+    60,
+    72,
+    99,
+    136,
+    144,
+    168
+   ],
+   "dominance": [
+    15
+   ],
+   "of": [
+    16,
+    93,
+    101,
+    158
+   ],
+   "non-European": [
+    17
+   ],
+   "cloud": [
+    18,
+    21,
+    39,
+    145
+   ],
+   "providers": [
+    19
+   ],
+   "since": [
+    20
+   ],
+   "infrastructures": [
+    22
+   ],
+   "are": [
+    23,
+    59
+   ],
+   "core": [
+    24
+   ],
+   "resources": [
+    25
+   ],
+   "for": [
+    26,
+    95
+   ],
+   "societies": [
+    27
+   ],
+   "and": [
+    28,
+    74,
+    80,
+    98,
+    130,
+    133,
+    150,
+    164,
+    174,
+    199
+   ],
+   "economies.": [
+    29
+   ],
+   "Despite": [
+    30,
+    186
+   ],
+   "this": [
+    31,
+    64
+   ],
+   "aim,": [
+    32
+   ],
+   "paradoxically": [
+    35
+   ],
+   "incorporates": [
+    36
+   ],
+   "these": [
+    37
+   ],
+   "dominant": [
+    38,
+    171
+   ],
+   "providers,": [
+    40
+   ],
+   "prompting": [
+    41
+   ],
+   "scrutiny.": [
+    42
+   ],
+   "This": [
+    43
+   ],
+   "article": [
+    44
+   ],
+   "asks": [
+    45
+   ],
+   "what": [
+    47,
+    58
+   ],
+   "extent": [
+    48
+   ],
+   "contributes": [
+    50
+   ],
+   "advancing": [
+    52
+   ],
+   "sovereignty": [
+    54,
+    79,
+    97,
+    107,
+    142
+   ],
+   "in": [
+    55,
+    62,
+    71,
+    76,
+    82,
+    104,
+    143,
+    195
+   ],
+   "Europe.": [
+    56
+   ],
+   "Moreover,": [
+    57,
+    135
+   ],
+   "challenges": [
+    61,
+    75
+   ],
+   "pursuing": [
+    63
+   ],
+   "goal?": [
+    65
+   ],
+   "case": [
+    68
+   ],
+   "provides": [
+    69
+   ],
+   "insights": [
+    70
+   ],
+   "opportunities": [
+    73
+   ],
+   "achieving": [
+    77,
+    105
+   ],
+   "independence": [
+    81
+   ],
+   "a": [
+    83,
+    118,
+    124,
+    182,
+    196,
+    207
+   ],
+   "world": [
+    84
+   ],
+   "dominated": [
+    85
+   ],
+   "by": [
+    86,
+    180,
+    200,
+    204
+   ],
+   "US": [
+    87
+   ],
+   "technology": [
+    88
+   ],
+   "companies.": [
+    89
+   ],
+   "Taking": [
+    90
+   ],
+   "non-regulatory": [
+    91
+   ],
+   "forms": [
+    92
+   ],
+   "governance": [
+    94,
+    151
+   ],
+   "role": [
+    100
+   ],
+   "private": [
+    102
+   ],
+   "actors": [
+    103
+   ],
+   "seriously,": [
+    108
+   ],
+   "I": [
+    109
+   ],
+   "argue": [
+    110
+   ],
+   "that": [
+    111
+   ],
+   "needs": [
+    113
+   ],
+   "be": [
+    115
+   ],
+   "understood": [
+    116
+   ],
+   "as": [
+    117,
+    206
+   ],
+   "complex": [
+    119
+   ],
+   "infrastructuring": [
+    120,
+    140
+   ],
+   "initiative.": [
+    121
+   ],
+   "has": [
+    123
+   ],
+   "unique": [
+    125
+   ],
+   "character": [
+    126
+   ],
+   "combining": [
+    127
+   ],
+   "both": [
+    128
+   ],
+   "political": [
+    129
+   ],
+   "non-political": [
+    131
+   ],
+   "elements": [
+    132
+   ],
+   "actors.": [
+    134
+   ],
+   "project": [
+    137
+   ],
+   "at": [
+    139
+   ],
+   "sector": [
+    146
+   ],
+   "through": [
+    147
+   ],
+   "infrastructural": [
+    148
+   ],
+   "development": [
+    149,
+    160
+   ],
+   "structures.": [
+    152
+   ],
+   "analysis": [
+    154
+   ],
+   "along": [
+    155
+   ],
+   "three": [
+    156
+   ],
+   "dimensions": [
+    157
+   ],
+   "Gaia-X\u2019s": [
+    159
+   ],
+   "\u2013": [
+    161,
+    166
+   ],
+   "design,": [
+    162
+   ],
+   "dependence,": [
+    163
+   ],
+   "differentiation": [
+    165
+   ],
+   "shows": [
+    167
+   ],
+   "confrontation": [
+    169
+   ],
+   "with": [
+    170
+   ],
+   "infrastructure": [
+    172
+   ],
+   "(providers)": [
+    173
+   ],
+   "how": [
+    175
+   ],
+   "alters": [
+    177
+   ],
+   "its": [
+    178
+   ],
+   "approach": [
+    179
+   ],
+   "developing": [
+    181
+   ],
+   "specific": [
+    183
+   ],
+   "hybrid": [
+    184
+   ],
+   "governance.": [
+    185
+   ],
+   "this,": [
+    187
+   ],
+   "achieve": [
+    191
+   ],
+   "sovereignty,": [
+    193
+   ],
+   "albeit": [
+    194
+   ],
+   "broad": [
+    197
+   ],
+   "understanding": [
+    198
+   ],
+   "focusing": [
+    201
+   ],
+   "on": [
+    202
+   ],
+   "\u2018compliance": [
+    203
+   ],
+   "design\u2019": [
+    205
+   ],
+   "means.": [
+    208
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4390013889",
+  "doi": "https://doi.org/10.1080/13501763.2023.2295520",
+  "title": "Digital sovereignty as control: the regulation of digital finance in the European Union",
+  "display_name": "Digital sovereignty as control: the regulation of digital finance in the European Union",
+  "publication_year": 2023,
+  "publication_date": "2023-12-20",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5080921033",
+     "display_name": "Shawn Donnelly",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2791-6505",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2791-6505"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I121797337",
+      "display_name": "Leiden University",
+      "ror": "https://ror.org/027bh9e22",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I121797337"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I94624287",
+      "display_name": "University of Twente",
+      "ror": "https://ror.org/006hf6230",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I94624287"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shawn Donnelly",
+    "raw_affiliation_strings": [
+     "University of Twente and Leiden University, Enschede, Netherlands"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Twente and Leiden University, Enschede, Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I121797337",
+       "https://openalex.org/I94624287"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5026502657",
+     "display_name": "Elena R\u00edos Camacho",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62916508",
+      "display_name": "Technical University of Munich",
+      "ror": "https://ror.org/02kkvpp62",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62916508"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Elena R\u00edos Camacho",
+    "raw_affiliation_strings": [
+     "Political Science Munchen, Technische Universitat Munchen, Munich, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Political Science Munchen, Technische Universitat Munchen, Munich, Germany",
+      "institution_ids": [
+       "https://openalex.org/I62916508"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5018040459",
+     "display_name": "Sebastian Heidebrecht",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9738-4471",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9738-4471"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I129774422",
+      "display_name": "University of Vienna",
+      "ror": "https://ror.org/03prydq77",
+      "country_code": "AT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I129774422"
+      ]
+     }
+    ],
+    "countries": [
+     "AT"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Sebastian Heidebrecht",
+    "raw_affiliation_strings": [
+     "Political Science Wien, Universit\u00e4t Wien, Vienna, Austria"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Political Science Wien, Universit\u00e4t Wien, Vienna, Austria",
+      "institution_ids": [
+       "https://openalex.org/I129774422"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1080/13501763.2023.2295520",
+   "doi": "https://doi.org/10.1080/13501763.2023.2295520",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1080/13501763.2023.2295520",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S22371039",
+    "display_name": "Journal of European Public Policy",
+    "issn_l": "1350-1763",
+    "issn": [
+     "1350-1763",
+     "1466-4429"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "fnege-2",
+     "jufo-3",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319847",
+    "host_organization_name": "Routledge",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319847",
+     "https://openalex.org/P4310320547",
+     "https://openalex.org/P4310320449"
+    ],
+    "host_organization_lineage_names": [
+     "Routledge",
+     "Taylor & Francis",
+     "Informa"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of European Public Policy",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Crypto-finance": [
+    0
+   ],
+   "is": [
+    1,
+    8
+   ],
+   "becoming": [
+    2
+   ],
+   "increasingly": [
+    3
+   ],
+   "popular,": [
+    4
+   ],
+   "but": [
+    5
+   ],
+   "the": [
+    6,
+    31,
+    38,
+    60,
+    63,
+    74,
+    80
+   ],
+   "area": [
+    7
+   ],
+   "still": [
+    9
+   ],
+   "unregulated": [
+    10
+   ],
+   "in": [
+    11,
+    169,
+    174
+   ],
+   "many": [
+    12
+   ],
+   "ways.": [
+    13
+   ],
+   "Its": [
+    14
+   ],
+   "innovations": [
+    15
+   ],
+   "promise": [
+    16
+   ],
+   "to": [
+    17,
+    87,
+    104,
+    125,
+    155,
+    166
+   ],
+   "bring": [
+    18
+   ],
+   "benefits": [
+    19
+   ],
+   "by": [
+    20,
+    111,
+    138
+   ],
+   "decreasing": [
+    21
+   ],
+   "costs": [
+    22
+   ],
+   "and": [
+    23,
+    28,
+    34,
+    43,
+    55,
+    84,
+    90,
+    108,
+    135,
+    144
+   ],
+   "increasing": [
+    24
+   ],
+   "choices": [
+    25
+   ],
+   "for": [
+    26,
+    51
+   ],
+   "intermediaries": [
+    27
+   ],
+   "customers.": [
+    29
+   ],
+   "At": [
+    30
+   ],
+   "same": [
+    32
+   ],
+   "time,": [
+    33
+   ],
+   "among": [
+    35
+   ],
+   "other": [
+    36
+   ],
+   "things,": [
+    37
+   ],
+   "breakdown": [
+    39
+   ],
+   "of": [
+    40,
+    73,
+    82,
+    163
+   ],
+   "important": [
+    41
+   ],
+   "exchanges": [
+    42
+   ],
+   "lawsuits": [
+    44
+   ],
+   "against": [
+    45
+   ],
+   "prominent": [
+    46
+   ],
+   "figures": [
+    47
+   ],
+   "illustrate": [
+    48
+   ],
+   "potential": [
+    49
+   ],
+   "challenges": [
+    50,
+    151
+   ],
+   "investors,": [
+    52
+   ],
+   "financial": [
+    53,
+    133,
+    145,
+    156
+   ],
+   "stability,": [
+    54
+   ],
+   "monetary": [
+    56
+   ],
+   "sovereignty.": [
+    57
+   ],
+   "How": [
+    58
+   ],
+   "does": [
+    59
+   ],
+   "EU": [
+    61,
+    101,
+    120,
+    158
+   ],
+   "navigate": [
+    62
+   ],
+   "crypto": [
+    64
+   ],
+   "verse?": [
+    65
+   ],
+   "In": [
+    66
+   ],
+   "this": [
+    67
+   ],
+   "article,": [
+    68
+   ],
+   "we": [
+    69
+   ],
+   "analyse": [
+    70
+   ],
+   "three": [
+    71
+   ],
+   "regulations": [
+    72,
+    124
+   ],
+   "EU\u2019s": [
+    75
+   ],
+   "Digital": [
+    76,
+    147
+   ],
+   "Finance": [
+    77
+   ],
+   "Package": [
+    78
+   ],
+   "through": [
+    79
+   ],
+   "lenses": [
+    81
+   ],
+   "discursive": [
+    83
+   ],
+   "historical": [
+    85
+   ],
+   "institutionalism": [
+    86
+   ],
+   "understand": [
+    88
+   ],
+   "when": [
+    89
+   ],
+   "where": [
+    91
+   ],
+   "concerns": [
+    92
+   ],
+   "about": [
+    93
+   ],
+   "digital": [
+    94,
+    106,
+    127
+   ],
+   "sovereignty": [
+    95,
+    110
+   ],
+   "motivate": [
+    96
+   ],
+   "action.": [
+    97
+   ],
+   "We": [
+    98
+   ],
+   "argue": [
+    99
+   ],
+   "that": [
+    100,
+    115,
+    130,
+    152
+   ],
+   "actors": [
+    102,
+    159
+   ],
+   "aim": [
+    103
+   ],
+   "regulate": [
+    105
+   ],
+   "finance": [
+    107,
+    128,
+    148
+   ],
+   "retain": [
+    109
+   ],
+   "employing": [
+    112
+   ],
+   "different": [
+    113
+   ],
+   "narratives": [
+    114
+   ],
+   "justify": [
+    116,
+    136
+   ],
+   "their": [
+    117
+   ],
+   "policy": [
+    118
+   ],
+   "choices.": [
+    119
+   ],
+   "regulators": [
+    121
+   ],
+   "upgrade": [
+    122
+   ],
+   "existing": [
+    123,
+    139
+   ],
+   "cover": [
+    126
+   ],
+   "areas": [
+    129,
+    170
+   ],
+   "resemble": [
+    131
+   ],
+   "traditional": [
+    132
+   ],
+   "services": [
+    134
+   ],
+   "it": [
+    137
+   ],
+   "rationales": [
+    140
+   ],
+   "on": [
+    141
+   ],
+   "investor": [
+    142
+   ],
+   "protection": [
+    143
+   ],
+   "stability.": [
+    146
+   ],
+   "poses": [
+    149
+   ],
+   "security": [
+    150,
+    164
+   ],
+   "are": [
+    153
+   ],
+   "new": [
+    154
+   ],
+   "regulation.": [
+    157
+   ],
+   "employ": [
+    160
+   ],
+   "a": [
+    161
+   ],
+   "narrative": [
+    162
+   ],
+   "threats": [
+    165
+   ],
+   "increase": [
+    167
+   ],
+   "control": [
+    168
+   ],
+   "traditionally": [
+    171
+   ],
+   "dealt": [
+    172
+   ],
+   "with": [
+    173
+   ],
+   "cybersecurity.": [
+    175
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7225818922",
+  "doi": "https://doi.org/10.2760/7132257",
+  "title": "Digital sovereignty metrics",
+  "display_name": "Digital sovereignty metrics",
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5151990565",
+     "display_name": "THABIT GONZALEZ Sara",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "THABIT GONZALEZ Sara",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5084660461",
+     "display_name": "Loreta Isaraj",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8790-1570",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8790-1570"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "ISARAJ Loreta",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5043930682",
+     "display_name": "Alexander Kotsev",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0411-741X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0411-741X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "KOTSEV Alexander",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5158875913",
+     "display_name": "FRIIS-CHRISTENSEN Anders",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "FRIIS-CHRISTENSEN Anders",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5154908955",
+     "display_name": "Alessia Passero",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "PASSERO Alessia",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5055523051",
+     "display_name": "Marco Minghini",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9993-1072",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9993-1072"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "MINGHINI Marco",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5144772236",
+     "display_name": "FABIANI Josefina",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "FABIANI Josefina",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5051677504",
+     "display_name": "Serena Signorelli",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9351-9842",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9351-9842"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "SIGNORELLI Serena",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5074052268",
+     "display_name": "Giovanni Cerulli",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5892-3372",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5892-3372"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "CERULLI Giovanni",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5161455273",
+     "display_name": "ELMALLAKH Nevine",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "ELMALLAKH Nevine",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5120405878",
+     "display_name": "Noemi Walczak",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "WALCZAK Noemi",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100819281",
+     "display_name": "Pagano Andrea",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "PAGANO Andrea",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5087483051",
+     "display_name": "Di Girolamo Francesca",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "DI GIROLAMO Francesca",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5150160381",
+     "display_name": "COSGROVE Judith",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0009-8675-2900",
+     "observed_orcids": [
+      "https://orcid.org/0009-0009-8675-2900"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "COSGROVE Judith",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5124496652",
+     "display_name": "Montserrat L\u00f3pez Cobo",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "LOPEZ COBO Montserrat",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5151991297",
+     "display_name": "DI MARCO Diletta",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "DI MARCO Diletta",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:publications.jrc.ec.europa.eu:JRC148221",
+   "doi": "https://doi.org/10.2760/7132257",
+   "is_oa": true,
+   "landing_page_url": "https://publications.jrc.ec.europa.eu/repository/handle/JRC148221",
+   "pdf_url": "https://publications.jrc.ec.europa.eu/repository/bitstream/JRC148221/JRC148221_01.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306401126",
+    "display_name": "Joint Research Centre (European Commission)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I2800387288",
+    "host_organization_name": "European Commission",
+    "host_organization_lineage": [
+     "https://openalex.org/I2800387288"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": null
+  },
+  "abstract_inverted_index": {
+   "As": [
+    0
+   ],
+   "digital": [
+    1,
+    29,
+    175
+   ],
+   "sovereignty": [
+    2,
+    59,
+    96,
+    176
+   ],
+   "becomes": [
+    3
+   ],
+   "increasingly": [
+    4
+   ],
+   "central": [
+    5
+   ],
+   "to": [
+    6,
+    22,
+    45,
+    153
+   ],
+   "the": [
+    7,
+    47,
+    52,
+    86,
+    108,
+    124,
+    127,
+    130,
+    134,
+    174
+   ],
+   "European": [
+    8,
+    70
+   ],
+   "Union's": [
+    9
+   ],
+   "economic": [
+    10
+   ],
+   "resilience,": [
+    11
+   ],
+   "security,": [
+    12
+   ],
+   "and": [
+    13,
+    34,
+    38,
+    56,
+    76,
+    89
+   ],
+   "democracy,": [
+    14
+   ],
+   "this": [
+    15,
+    162
+   ],
+   "report": [
+    16,
+    53,
+    163
+   ],
+   "introduces": [
+    17
+   ],
+   "a": [
+    18,
+    98,
+    118,
+    165,
+    179
+   ],
+   "holistic": [
+    19
+   ],
+   "empirical": [
+    20,
+    43,
+    167
+   ],
+   "framework": [
+    21
+   ],
+   "measure": [
+    23
+   ],
+   "it": [
+    24
+   ],
+   "across": [
+    25,
+    173
+   ],
+   "four": [
+    26
+   ],
+   "layers:": [
+    27
+   ],
+   "(i)": [
+    28
+   ],
+   "governance,": [
+    30
+   ],
+   "(ii)": [
+    31
+   ],
+   "infrastructures,": [
+    32
+   ],
+   "software": [
+    33,
+    71
+   ],
+   "data,": [
+    35
+   ],
+   "(iii)": [
+    36
+   ],
+   "markets,": [
+    37,
+    123
+   ],
+   "(iv)": [
+    39
+   ],
+   "people.": [
+    40
+   ],
+   "By": [
+    41
+   ],
+   "providing": [
+    42
+   ],
+   "evidence": [
+    44,
+    126
+   ],
+   "overcome": [
+    46
+   ],
+   "lack": [
+    48
+   ],
+   "of": [
+    49,
+    69,
+    81,
+    110,
+    120,
+    129,
+    133
+   ],
+   "unified": [
+    50
+   ],
+   "metrics,": [
+    51
+   ],
+   "supports": [
+    54
+   ],
+   "existing": [
+    55
+   ],
+   "upcoming": [
+    57
+   ],
+   "EU": [
+    58,
+    135
+   ],
+   "initiatives": [
+    60
+   ],
+   "by": [
+    61
+   ],
+   "revealing": [
+    62
+   ],
+   "critical": [
+    63
+   ],
+   "facts,": [
+    64
+   ],
+   "such": [
+    65
+   ],
+   "as": [
+    66
+   ],
+   "only": [
+    67
+   ],
+   "20%": [
+    68
+   ],
+   "alternatives": [
+    72
+   ],
+   "offering": [
+    73
+   ],
+   "exit": [
+    74
+   ],
+   "mechanisms,": [
+    75
+   ],
+   "foreign": [
+    77
+   ],
+   "investors": [
+    78
+   ],
+   "supplying": [
+    79
+   ],
+   "43%": [
+    80
+   ],
+   "late-stage": [
+    82
+   ],
+   "scale-up": [
+    83
+   ],
+   "capital": [
+    84
+   ],
+   "in": [
+    85
+   ],
+   "cloud": [
+    87
+   ],
+   "computing": [
+    88
+   ],
+   "data": [
+    90
+   ],
+   "technologies": [
+    91
+   ],
+   "domain.": [
+    92
+   ],
+   "It": [
+    93
+   ],
+   "demonstrates": [
+    94
+   ],
+   "that": [
+    95,
+    103
+   ],
+   "is": [
+    97
+   ],
+   "highly": [
+    99
+   ],
+   "complex,": [
+    100
+   ],
+   "multidimensional": [
+    101
+   ],
+   "phenomenon": [
+    102
+   ],
+   "extends": [
+    104
+   ],
+   "beyond": [
+    105
+   ],
+   "protectionism,": [
+    106
+   ],
+   "highlighting": [
+    107
+   ],
+   "importance": [
+    109,
+    128
+   ],
+   "an": [
+    111
+   ],
+   "\u201copen": [
+    112
+   ],
+   "but": [
+    113
+   ],
+   "not": [
+    114
+   ],
+   "powerless\u201d": [
+    115
+   ],
+   "approach.": [
+    116
+   ],
+   "In": [
+    117
+   ],
+   "world": [
+    119
+   ],
+   "interconnected": [
+    121
+   ],
+   "production": [
+    122
+   ],
+   "findings": [
+    125
+   ],
+   "collective": [
+    131
+   ],
+   "weight": [
+    132
+   ],
+   "for": [
+    136,
+    182
+   ],
+   "global": [
+    137
+   ],
+   "leverage,": [
+    138
+   ],
+   "balancing": [
+    139
+   ],
+   "concentrated": [
+    140
+   ],
+   "supply-chain": [
+    141
+   ],
+   "vulnerabilities": [
+    142
+   ],
+   "(EUR": [
+    143,
+    150
+   ],
+   "18.6": [
+    144
+   ],
+   "billion)": [
+    145,
+    152
+   ],
+   "with": [
+    146
+   ],
+   "potential": [
+    147
+   ],
+   "asymmetric": [
+    148
+   ],
+   "strengths": [
+    149
+   ],
+   "72.8": [
+    151
+   ],
+   "address": [
+    154
+   ],
+   "dependencies": [
+    155
+   ],
+   "while": [
+    156
+   ],
+   "scaling": [
+    157
+   ],
+   "core": [
+    158
+   ],
+   "competitive": [
+    159
+   ],
+   "advantages.": [
+    160
+   ],
+   "While": [
+    161
+   ],
+   "establishes": [
+    164
+   ],
+   "crucial": [
+    166
+   ],
+   "foundation,": [
+    168
+   ],
+   "significant": [
+    169
+   ],
+   "measurement": [
+    170
+   ],
+   "gaps": [
+    171
+   ],
+   "remain": [
+    172
+   ],
+   "framework,": [
+    177
+   ],
+   "representing": [
+    178
+   ],
+   "key": [
+    180
+   ],
+   "need": [
+    181
+   ],
+   "future": [
+    183
+   ],
+   "research.": [
+    184
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4237134611",
+  "doi": "https://doi.org/10.14763/2020.4.1532",
+  "title": "Digital sovereignty",
+  "display_name": "Digital sovereignty",
+  "publication_year": 2020,
+  "publication_date": "2020-12-17",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5011056088",
+     "display_name": "Julia Pohle",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9442-4626",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9442-4626",
+      "https://orcid.org/0000-0001-8204-4565"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I2801702882",
+      "display_name": "WZB Berlin Social Science Center",
+      "ror": "https://ror.org/03k0z2z93",
+      "country_code": "DE",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I2801702882",
+       "https://openalex.org/I315704651"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Julia Pohle",
+    "raw_affiliation_strings": [
+     "Berlin Social Science Center (WZB)"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Berlin Social Science Center (WZB)",
+      "institution_ids": [
+       "https://openalex.org/I2801702882"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5002184717",
+     "display_name": "Thorsten Thiel",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4261-118X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4261-118X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210117750",
+      "display_name": "Weizenbaum Institute",
+      "ror": "https://ror.org/023kksk09",
+      "country_code": "DE",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I176453806",
+       "https://openalex.org/I2800804238",
+       "https://openalex.org/I2801702882",
+       "https://openalex.org/I315704651",
+       "https://openalex.org/I4210117750",
+       "https://openalex.org/I4577782",
+       "https://openalex.org/I46043019",
+       "https://openalex.org/I4923324",
+       "https://openalex.org/I75951250"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Thorsten Thiel",
+    "raw_affiliation_strings": [
+     "Weizenbaum Institute"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Weizenbaum Institute",
+      "institution_ids": [
+       "https://openalex.org/I4210117750"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.14763/2020.4.1532",
+   "doi": "https://doi.org/10.14763/2020.4.1532",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.14763/2020.4.1532",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210177192",
+    "display_name": "Internet Policy Review",
+    "issn_l": "2197-6775",
+    "issn": [
+     "2197-6775"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "ddh",
+     "doaj",
+     "erih-plus",
+     "jufo-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310313659",
+    "host_organization_name": "Alexander von Humboldt Institute for Internet and Society",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310313659"
+    ],
+    "host_organization_lineage_names": [
+     "Alexander von Humboldt Institute for Internet and Society"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Internet Policy Review",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Over": [
+    0
+   ],
+   "the": [
+    1,
+    29,
+    36,
+    43,
+    60,
+    64,
+    79
+   ],
+   "last": [
+    2
+   ],
+   "decade,": [
+    3
+   ],
+   "digital": [
+    4,
+    15,
+    44,
+    69
+   ],
+   "sovereignty": [
+    5,
+    39,
+    50
+   ],
+   "has": [
+    6,
+    19,
+    51
+   ],
+   "become": [
+    7,
+    20
+   ],
+   "a": [
+    8,
+    54,
+    85,
+    94
+   ],
+   "central": [
+    9
+   ],
+   "element": [
+    10
+   ],
+   "in": [
+    11,
+    22,
+    88
+   ],
+   "policy": [
+    12,
+    91
+   ],
+   "discourses": [
+    13
+   ],
+   "on": [
+    14,
+    74
+   ],
+   "issues.": [
+    16
+   ],
+   "Although": [
+    17
+   ],
+   "it": [
+    18,
+    71
+   ],
+   "popular": [
+    21
+   ],
+   "both": [
+    23
+   ],
+   "centralised/authoritarian": [
+    24
+   ],
+   "and": [
+    25,
+    90
+   ],
+   "democratic": [
+    26
+   ],
+   "countries": [
+    27
+   ],
+   "alike,": [
+    28
+   ],
+   "concept": [
+    30,
+    80
+   ],
+   "remains": [
+    31
+   ],
+   "highly": [
+    32
+   ],
+   "contested.": [
+    33
+   ],
+   "After": [
+    34
+   ],
+   "investigating": [
+    35
+   ],
+   "challenges": [
+    37
+   ],
+   "to": [
+    38,
+    59,
+    68,
+    75
+   ],
+   "apparently": [
+    40
+   ],
+   "posed": [
+    41
+   ],
+   "by": [
+    42
+   ],
+   "transformation,": [
+    45
+   ],
+   "this": [
+    46
+   ],
+   "essay": [
+    47
+   ],
+   "retraces": [
+    48
+   ],
+   "how": [
+    49
+   ],
+   "re-emerged": [
+    52
+   ],
+   "as": [
+    53,
+    84,
+    93
+   ],
+   "key": [
+    55
+   ],
+   "category": [
+    56
+   ],
+   "with": [
+    57
+   ],
+   "regard": [
+    58
+   ],
+   "digital.": [
+    61
+   ],
+   "By": [
+    62
+   ],
+   "systematising": [
+    63
+   ],
+   "various": [
+    65
+   ],
+   "normative": [
+    66
+   ],
+   "claims": [
+    67
+   ],
+   "sovereignty,": [
+    70
+   ],
+   "then": [
+    72
+   ],
+   "goes": [
+    73
+   ],
+   "show": [
+    76
+   ],
+   "how,": [
+    77
+   ],
+   "today,": [
+    78
+   ],
+   "is": [
+    81
+   ],
+   "understood": [
+    82
+   ],
+   "more": [
+    83
+   ],
+   "discursive": [
+    86
+   ],
+   "practice": [
+    87
+   ],
+   "politics": [
+    89
+   ],
+   "than": [
+    92
+   ],
+   "legal": [
+    95
+   ],
+   "or": [
+    96
+   ],
+   "organisational": [
+    97
+   ],
+   "concept.": [
+    98
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4309488912",
+  "doi": "https://doi.org/10.1007/s44206-022-00025-z",
+  "title": "European Digital Sovereignty: A Layered Approach",
+  "display_name": "European Digital Sovereignty: A Layered Approach",
+  "publication_year": 2022,
+  "publication_date": "2022-11-18",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5078715770",
+     "display_name": "Haroon I. Sheikh",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3088-7197",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3088-7197"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I865915315",
+      "display_name": "Vrije Universiteit Amsterdam",
+      "ror": "https://ror.org/008xxew50",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I865915315"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I90303723",
+      "display_name": "Scientific Council for Government Policy",
+      "ror": "https://ror.org/054zz9x25",
+      "country_code": "NL",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I90303723"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Haroon Sheikh",
+    "raw_affiliation_strings": [
+     "Dutch Scientific Council for Government Policy (WRR), VU University, Amsterdam, The Netherlands"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-3088-7197",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Dutch Scientific Council for Government Policy (WRR), VU University, Amsterdam, The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I865915315",
+       "https://openalex.org/I90303723"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/s44206-022-00025-z",
+   "doi": "https://doi.org/10.1007/s44206-022-00025-z",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1007/s44206-022-00025-z",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s44206-022-00025-z.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210180585",
+    "display_name": "Digital Society",
+    "issn_l": "2731-4650",
+    "issn": [
+     "2731-4650",
+     "2731-4669"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Digital Society",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "paper": [
+    1,
+    63
+   ],
+   "uses": [
+    2
+   ],
+   "a": [
+    3,
+    28,
+    65,
+    84
+   ],
+   "stack": [
+    4,
+    54
+   ],
+   "model": [
+    5
+   ],
+   "to": [
+    6,
+    8,
+    24,
+    39,
+    68,
+    82,
+    86,
+    98
+   ],
+   "come": [
+    7
+   ],
+   "an": [
+    9
+   ],
+   "estimation": [
+    10
+   ],
+   "of": [
+    11,
+    31,
+    44,
+    60,
+    103
+   ],
+   "the": [
+    12,
+    17,
+    53,
+    56,
+    74,
+    100
+   ],
+   "EU's": [
+    13,
+    75,
+    101
+   ],
+   "digital": [
+    14,
+    69,
+    91,
+    104
+   ],
+   "capacities": [
+    15,
+    21,
+    76
+   ],
+   "on": [
+    16,
+    52
+   ],
+   "global": [
+    18
+   ],
+   "stage.": [
+    19
+   ],
+   "Digital": [
+    20
+   ],
+   "are": [
+    22
+   ],
+   "hard": [
+    23
+   ],
+   "measure": [
+    25
+   ],
+   "and": [
+    26,
+    36,
+    42,
+    71,
+    93
+   ],
+   "involve": [
+    27
+   ],
+   "wide": [
+    29
+   ],
+   "variety": [
+    30
+   ],
+   "technologies": [
+    32,
+    92
+   ],
+   "ranging": [
+    33
+   ],
+   "from": [
+    34
+   ],
+   "semiconductors": [
+    35
+   ],
+   "network": [
+    37
+   ],
+   "infrastructure": [
+    38
+   ],
+   "artificial": [
+    40
+   ],
+   "intelligence": [
+    41
+   ],
+   "Internet": [
+    43
+   ],
+   "Things-devices.": [
+    45
+   ],
+   "By": [
+    46
+   ],
+   "adopting": [
+    47
+   ],
+   "Benjamin": [
+    48
+   ],
+   "Bratton's": [
+    49
+   ],
+   "speculative": [
+    50
+   ],
+   "work": [
+    51
+   ],
+   "as": [
+    55
+   ],
+   "contemporary": [
+    57
+   ],
+   "organizing": [
+    58
+   ],
+   "principle": [
+    59
+   ],
+   "sovereignty,": [
+    61
+   ],
+   "this": [
+    62
+   ],
+   "presents": [
+    64
+   ],
+   "layered": [
+    66
+   ],
+   "approach": [
+    67
+   ],
+   "technology": [
+    70
+   ],
+   "then": [
+    72
+   ],
+   "assesses": [
+    73
+   ],
+   "across": [
+    77,
+    89
+   ],
+   "those": [
+    78
+   ],
+   "layers.": [
+    79
+   ],
+   "It": [
+    80
+   ],
+   "aims": [
+    81
+   ],
+   "provide": [
+    83
+   ],
+   "framework": [
+    85
+   ],
+   "discern": [
+    87
+   ],
+   "connections": [
+    88
+   ],
+   "different": [
+    90
+   ],
+   "reason": [
+    94
+   ],
+   "about": [
+    95
+   ],
+   "required": [
+    96
+   ],
+   "policies": [
+    97
+   ],
+   "achieve": [
+    99
+   ],
+   "goal": [
+    102
+   ],
+   "sovereignty.": [
+    105
+   ]
+  }
+ }
+]

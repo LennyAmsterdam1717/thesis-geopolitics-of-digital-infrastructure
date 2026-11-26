@@ -1,0 +1,4955 @@
+[
+ {
+  "id": "https://openalex.org/W4386026828",
+  "doi": "https://doi.org/10.3390/socsci12080466",
+  "title": "Semiconductors at the Intersection of Geoeconomics, Technonationalism, and Global Value Chains",
+  "display_name": "Semiconductors at the Intersection of Geoeconomics, Technonationalism, and Global Value Chains",
+  "publication_year": 2023,
+  "publication_date": "2023-08-21",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5061151507",
+     "display_name": "Seohee Ashley Park",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5247-1109",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5247-1109"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I201537933",
+      "display_name": "Tohoku University",
+      "ror": "https://ror.org/01dq60k83",
+      "country_code": "JP",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I201537933"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Seohee Park",
+    "raw_affiliation_strings": [
+     "Department of International Politics and Economy, Graduate School of International Cultural Studies, Tohoku University, Sendai 980-8576, Japan"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-5247-1109",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of International Politics and Economy, Graduate School of International Cultural Studies, Tohoku University, Sendai 980-8576, Japan",
+      "institution_ids": [
+       "https://openalex.org/I201537933"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/socsci12080466",
+   "doi": "https://doi.org/10.3390/socsci12080466",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/socsci12080466",
+   "pdf_url": "https://www.mdpi.com/2076-0760/12/8/466/pdf?version=1692619183",
+   "source": {
+    "id": "https://openalex.org/S4210168464",
+    "display_name": "Social Sciences",
+    "issn_l": "2076-0760",
+    "issn": [
+     "2076-0760"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "erih-plus",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Social Sciences",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    25,
+    118
+   ],
+   "study": [
+    1,
+    26
+   ],
+   "provides": [
+    2
+   ],
+   "a": [
+    3,
+    97
+   ],
+   "historical": [
+    4
+   ],
+   "and": [
+    5,
+    49,
+    72,
+    85,
+    133,
+    141
+   ],
+   "contemporary": [
+    6
+   ],
+   "analysis": [
+    7
+   ],
+   "of": [
+    8,
+    31,
+    75,
+    82,
+    99,
+    114,
+    124,
+    127
+   ],
+   "the": [
+    9,
+    14,
+    28,
+    32,
+    36,
+    39,
+    55,
+    70,
+    79,
+    83,
+    102,
+    110,
+    115,
+    122,
+    125,
+    128,
+    137,
+    145
+   ],
+   "United": [
+    10,
+    33
+   ],
+   "States\u2019": [
+    11
+   ],
+   "strategies": [
+    12
+   ],
+   "in": [
+    13,
+    46,
+    69,
+    101,
+    109,
+    144
+   ],
+   "global": [
+    15,
+    111
+   ],
+   "semiconductor": [
+    16,
+    66,
+    116
+   ],
+   "industry,": [
+    17
+   ],
+   "framed": [
+    18
+   ],
+   "within": [
+    19,
+    130
+   ],
+   "Joseph": [
+    20
+   ],
+   "Nye\u2019s": [
+    21
+   ],
+   "three-dimensional": [
+    22
+   ],
+   "chessboard": [
+    23
+   ],
+   "analysis.": [
+    24
+   ],
+   "examines": [
+    27
+   ],
+   "strategic": [
+    29,
+    142
+   ],
+   "responses": [
+    30
+   ],
+   "States": [
+    34
+   ],
+   "from": [
+    35
+   ],
+   "1980s": [
+    37,
+    71
+   ],
+   "to": [
+    38,
+    44,
+    61,
+    63,
+    96,
+    106,
+    121
+   ],
+   "present,": [
+    40
+   ],
+   "connecting": [
+    41
+   ],
+   "these": [
+    42,
+    91
+   ],
+   "shifts": [
+    43,
+    93
+   ],
+   "changes": [
+    45
+   ],
+   "international": [
+    47,
+    131
+   ],
+   "politics": [
+    48,
+    132
+   ],
+   "geoeconomic": [
+    50
+   ],
+   "alliances.": [
+    51
+   ],
+   "It": [
+    52,
+    87
+   ],
+   "scrutinizes": [
+    53
+   ],
+   "how": [
+    54,
+    90
+   ],
+   "U.S.": [
+    56
+   ],
+   "utilized": [
+    57
+   ],
+   "its": [
+    58,
+    73
+   ],
+   "unipolar": [
+    59
+   ],
+   "power": [
+    60
+   ],
+   "respond": [
+    62
+   ],
+   "Japan\u2019s": [
+    64
+   ],
+   "growing": [
+    65
+   ],
+   "industry": [
+    67,
+    129
+   ],
+   "influence": [
+    68
+   ],
+   "adoption": [
+    74
+   ],
+   "free-market": [
+    76
+   ],
+   "principles": [
+    77
+   ],
+   "during": [
+    78
+   ],
+   "globalization": [
+    80
+   ],
+   "era": [
+    81
+   ],
+   "1990s": [
+    84
+   ],
+   "2000s.": [
+    86
+   ],
+   "further": [
+    88
+   ],
+   "discusses": [
+    89
+   ],
+   "multilateral": [
+    92
+   ],
+   "have": [
+    94
+   ],
+   "led": [
+    95
+   ],
+   "resurgence": [
+    98
+   ],
+   "technonationalism": [
+    100
+   ],
+   "late": [
+    103
+   ],
+   "2010s,": [
+    104
+   ],
+   "responding": [
+    105
+   ],
+   "asymmetric": [
+    107
+   ],
+   "interdependence": [
+    108
+   ],
+   "value": [
+    112
+   ],
+   "chain": [
+    113
+   ],
+   "industry.": [
+    117
+   ],
+   "research": [
+    119
+   ],
+   "contributes": [
+    120
+   ],
+   "comprehension": [
+    123
+   ],
+   "dynamics": [
+    126
+   ],
+   "suggests": [
+    134
+   ],
+   "insights": [
+    135
+   ],
+   "into": [
+    136
+   ],
+   "ongoing": [
+    138
+   ],
+   "Sino\u2013American": [
+    139
+   ],
+   "competition": [
+    140
+   ],
+   "realignment": [
+    143
+   ],
+   "sector.": [
+    146
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W3016484358",
+  "doi": "https://doi.org/10.1016/j.telpol.2020.101959",
+  "title": "China's emerging role in the global semiconductor value chain",
+  "display_name": "China's emerging role in the global semiconductor value chain",
+  "publication_year": 2020,
+  "publication_date": "2020-04-18",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5069659482",
+     "display_name": "Seamus Grimes",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9686-5900",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9686-5900"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I188760350",
+      "display_name": "Ollscoil na Gaillimhe \u2013 University of Galway",
+      "ror": "https://ror.org/03bea9k73",
+      "country_code": "IE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I188760350"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I66867065",
+      "display_name": "East China Normal University",
+      "ror": "https://ror.org/02n96ep67",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ],
+    "countries": [
+     "CN",
+     "IE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Seamus Grimes",
+    "raw_affiliation_strings": [
+     "East China Normal University, China",
+     "Whitaker Institute, National University of Ireland Galway, Ireland"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "East China Normal University, China",
+      "institution_ids": [
+       "https://openalex.org/I66867065"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Whitaker Institute, National University of Ireland Galway, Ireland",
+      "institution_ids": [
+       "https://openalex.org/I188760350"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5031511396",
+     "display_name": "Debin Du",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1903-0608",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1903-0608"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I66867065",
+      "display_name": "East China Normal University",
+      "ror": "https://ror.org/02n96ep67",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Debin Du",
+    "raw_affiliation_strings": [
+     "East China Normal University, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "East China Normal University, China",
+      "institution_ids": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.telpol.2020.101959",
+   "doi": "https://doi.org/10.1016/j.telpol.2020.101959",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1016/j.telpol.2020.101959",
+   "pdf_url": "https://www.sciencedirect.com/science/article/pii/S0308596120300513/pdf",
+   "source": {
+    "id": "https://openalex.org/S120991925",
+    "display_name": "Telecommunications Policy",
+    "issn_l": "0308-5961",
+    "issn": [
+     "0308-5961",
+     "1879-3258"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-c",
+     "fnege-4",
+     "jufo-2",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Telecommunications Policy",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "global": [
+    1
+   ],
+   "model": [
+    2
+   ],
+   "of": [
+    3,
+    44,
+    57,
+    69,
+    79,
+    100,
+    120
+   ],
+   "semiconductor": [
+    4,
+    19,
+    123
+   ],
+   "development": [
+    5,
+    119
+   ],
+   "has": [
+    6,
+    41,
+    64,
+    92
+   ],
+   "resulted": [
+    7
+   ],
+   "in": [
+    8,
+    18,
+    48,
+    52,
+    117,
+    128
+   ],
+   "an": [
+    9
+   ],
+   "asymmetric": [
+    10
+   ],
+   "and": [
+    11,
+    21,
+    63,
+    90
+   ],
+   "interdependent": [
+    12
+   ],
+   "relationship": [
+    13,
+    40
+   ],
+   "between": [
+    14,
+    87
+   ],
+   "China's": [
+    15,
+    111
+   ],
+   "critical": [
+    16
+   ],
+   "role": [
+    17
+   ],
+   "production": [
+    20
+   ],
+   "those": [
+    22
+   ],
+   "regions": [
+    23
+   ],
+   "such": [
+    24
+   ],
+   "as": [
+    25
+   ],
+   "the": [
+    26,
+    30,
+    34,
+    45,
+    49,
+    54,
+    76,
+    84,
+    88,
+    97,
+    118
+   ],
+   "US": [
+    27,
+    89
+   ],
+   "which": [
+    28
+   ],
+   "control": [
+    29
+   ],
+   "key": [
+    31
+   ],
+   "inputs": [
+    32
+   ],
+   "into": [
+    33
+   ],
+   "value": [
+    35,
+    50,
+    102
+   ],
+   "chain.": [
+    36,
+    103
+   ],
+   "While": [
+    37
+   ],
+   "this": [
+    38,
+    101,
+    107,
+    129
+   ],
+   "unbalanced": [
+    39
+   ],
+   "facilitated": [
+    42
+   ],
+   "many": [
+    43
+   ],
+   "companies": [
+    46
+   ],
+   "involved": [
+    47
+   ],
+   "chain": [
+    51
+   ],
+   "exploiting": [
+    53
+   ],
+   "comparative": [
+    55
+   ],
+   "advantage": [
+    56
+   ],
+   "different": [
+    58,
+    61
+   ],
+   "locations": [
+    59
+   ],
+   "for": [
+    60
+   ],
+   "functions": [
+    62
+   ],
+   "allowed": [
+    65
+   ],
+   "a": [
+    66
+   ],
+   "complex": [
+    67
+   ],
+   "ecosystem": [
+    68
+   ],
+   "supplier": [
+    70
+   ],
+   "networks": [
+    71
+   ],
+   "to": [
+    72,
+    113
+   ],
+   "emerge": [
+    73
+   ],
+   "over": [
+    74
+   ],
+   "time,": [
+    75
+   ],
+   "increasing": [
+    77
+   ],
+   "influence": [
+    78
+   ],
+   "geopolitical": [
+    80
+   ],
+   "considerations": [
+    81
+   ],
+   "associated": [
+    82
+   ],
+   "with": [
+    83
+   ],
+   "growing": [
+    85
+   ],
+   "tensions": [
+    86
+   ],
+   "China": [
+    91
+   ],
+   "created": [
+    93
+   ],
+   "considerable": [
+    94
+   ],
+   "uncertainty": [
+    95
+   ],
+   "about": [
+    96
+   ],
+   "future": [
+    98
+   ],
+   "evolution": [
+    99
+   ],
+   "It": [
+    104
+   ],
+   "is": [
+    105
+   ],
+   "within": [
+    106
+   ],
+   "uncertain": [
+    108
+   ],
+   "context": [
+    109
+   ],
+   "that": [
+    110
+   ],
+   "efforts": [
+    112
+   ],
+   "achieve": [
+    114
+   ],
+   "greater": [
+    115
+   ],
+   "autonomy": [
+    116
+   ],
+   "its": [
+    121
+   ],
+   "own": [
+    122
+   ],
+   "sector": [
+    124
+   ],
+   "will": [
+    125
+   ],
+   "be": [
+    126
+   ],
+   "examined": [
+    127
+   ],
+   "paper.": [
+    130
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4402521130",
+  "doi": "https://doi.org/10.1080/23792949.2024.2397973",
+  "title": "China\u2019s interdependent positioning in the semiconductor global value chain",
+  "display_name": "China\u2019s interdependent positioning in the semiconductor global value chain",
+  "publication_year": 2024,
+  "publication_date": "2024-09-13",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5069659482",
+     "display_name": "Seamus Grimes",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9686-5900",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9686-5900"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I188760350",
+      "display_name": "Ollscoil na Gaillimhe \u2013 University of Galway",
+      "ror": "https://ror.org/03bea9k73",
+      "country_code": "IE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I188760350"
+      ]
+     }
+    ],
+    "countries": [
+     "IE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Seamus Grimes",
+    "raw_affiliation_strings": [
+     "University of Galway, Galway, Ireland",
+     "THB 2014 Hardiman Building, University of Galway, Galway, Ireland"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-9686-5900",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Galway, Galway, Ireland",
+      "institution_ids": [
+       "https://openalex.org/I188760350"
+      ]
+     },
+     {
+      "raw_affiliation_string": "THB 2014 Hardiman Building, University of Galway, Galway, Ireland",
+      "institution_ids": [
+       "https://openalex.org/I188760350"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5031511396",
+     "display_name": "Debin Du",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1903-0608",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1903-0608"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I66867065",
+      "display_name": "East China Normal University",
+      "ror": "https://ror.org/02n96ep67",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Debin Du",
+    "raw_affiliation_strings": [
+     "East China Normal University, Shanghai, China",
+     "Institute for Global Innovation & Development, East China Normal University, Shanghai, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-1903-0608",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "East China Normal University, Shanghai, China",
+      "institution_ids": [
+       "https://openalex.org/I66867065"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Institute for Global Innovation & Development, East China Normal University, Shanghai, China",
+      "institution_ids": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1080/23792949.2024.2397973",
+   "doi": "https://doi.org/10.1080/23792949.2024.2397973",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1080/23792949.2024.2397973",
+   "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/23792949.2024.2397973?needAccess=true",
+   "source": {
+    "id": "https://openalex.org/S4210206839",
+    "display_name": "Area Development and Policy",
+    "issn_l": "2379-2949",
+    "issn": [
+     "2379-2949",
+     "2379-2957"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320547",
+    "host_organization_name": "Taylor & Francis",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320547",
+     "https://openalex.org/P4310320449"
+    ],
+    "host_organization_lineage_names": [
+     "Taylor & Francis",
+     "Informa"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Area Development and Policy",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "semiconductor": [
+    1,
+    32,
+    110
+   ],
+   "global": [
+    2,
+    10,
+    59,
+    140
+   ],
+   "value": [
+    3,
+    60,
+    64,
+    141
+   ],
+   "chain": [
+    4,
+    61,
+    142
+   ],
+   "(GVC)": [
+    5
+   ],
+   "which": [
+    6
+   ],
+   "was": [
+    7
+   ],
+   "established": [
+    8
+   ],
+   "by": [
+    9,
+    84
+   ],
+   "lead": [
+    11
+   ],
+   "companies": [
+    12
+   ],
+   "and": [
+    13,
+    29,
+    70,
+    100,
+    117
+   ],
+   "their": [
+    14
+   ],
+   "strategic": [
+    15
+   ],
+   "suppliers": [
+    16
+   ],
+   "is": [
+    17,
+    81,
+    143
+   ],
+   "now": [
+    18
+   ],
+   "facing": [
+    19,
+    144
+   ],
+   "significant": [
+    20,
+    85,
+    145
+   ],
+   "disruption": [
+    21
+   ],
+   "because": [
+    22
+   ],
+   "of": [
+    23,
+    77,
+    87,
+    104,
+    108,
+    114
+   ],
+   "geopolitical": [
+    24
+   ],
+   "tensions": [
+    25
+   ],
+   "between": [
+    26,
+    96
+   ],
+   "the": [
+    27,
+    58,
+    79,
+    105,
+    109,
+    119,
+    139
+   ],
+   "US": [
+    28
+   ],
+   "China.": [
+    30
+   ],
+   "As": [
+    31
+   ],
+   "production": [
+    33
+   ],
+   "became": [
+    34
+   ],
+   "offshored": [
+    35
+   ],
+   "to": [
+    36,
+    126
+   ],
+   "East": [
+    37
+   ],
+   "Asia,": [
+    38
+   ],
+   "China\u2019s": [
+    39
+   ],
+   "growing": [
+    40
+   ],
+   "market": [
+    41
+   ],
+   "for": [
+    42,
+    62
+   ],
+   "semiconductors": [
+    43,
+    131
+   ],
+   "associated": [
+    44
+   ],
+   "with": [
+    45,
+    73
+   ],
+   "its": [
+    46,
+    55,
+    74,
+    136
+   ],
+   "role": [
+    47,
+    107
+   ],
+   "as": [
+    48,
+    68
+   ],
+   "a": [
+    49,
+    133
+   ],
+   "major": [
+    50
+   ],
+   "electronics": [
+    51
+   ],
+   "assembly": [
+    52,
+    69
+   ],
+   "location": [
+    53
+   ],
+   "facilitated": [
+    54
+   ],
+   "integration": [
+    56,
+    137
+   ],
+   "into": [
+    57
+   ],
+   "lower": [
+    63
+   ],
+   "added": [
+    65
+   ],
+   "functions": [
+    66
+   ],
+   "such": [
+    67
+   ],
+   "packaging.": [
+    71
+   ],
+   "Together": [
+    72
+   ],
+   "high": [
+    75
+   ],
+   "level": [
+    76
+   ],
+   "optimisation,": [
+    78
+   ],
+   "GVC": [
+    80
+   ],
+   "also": [
+    82
+   ],
+   "characterised": [
+    83
+   ],
+   "oligopolies": [
+    86
+   ],
+   "intellectual": [
+    88
+   ],
+   "property": [
+    89
+   ],
+   "resulting": [
+    90
+   ],
+   "in": [
+    91,
+    98,
+    112,
+    130,
+    138
+   ],
+   "an": [
+    92
+   ],
+   "overall": [
+    93
+   ],
+   "asymmetric": [
+    94
+   ],
+   "interdependence": [
+    95
+   ],
+   "locations": [
+    97
+   ],
+   "advanced": [
+    99
+   ],
+   "emerging": [
+    101
+   ],
+   "regions.": [
+    102
+   ],
+   "Because": [
+    103
+   ],
+   "vital": [
+    106
+   ],
+   "sector": [
+    111,
+    121
+   ],
+   "areas": [
+    113
+   ],
+   "national": [
+    115
+   ],
+   "security": [
+    116
+   ],
+   "within": [
+    118
+   ],
+   "technology": [
+    120
+   ],
+   "more": [
+    122
+   ],
+   "widely,": [
+    123
+   ],
+   "China": [
+    124
+   ],
+   "seeks": [
+    125
+   ],
+   "develop": [
+    127
+   ],
+   "greater": [
+    128
+   ],
+   "self-reliance": [
+    129
+   ],
+   "at": [
+    132
+   ],
+   "time": [
+    134
+   ],
+   "when": [
+    135
+   ],
+   "threats.": [
+    146
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W3008345757",
+  "doi": "https://doi.org/10.1057/s41267-020-00304-2",
+  "title": "Global value chains: A review of the multi-disciplinary literature",
+  "display_name": "Global value chains: A review of the multi-disciplinary literature",
+  "publication_year": 2020,
+  "publication_date": "2020-02-25",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5073704826",
+     "display_name": "Liena L. Kano",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0006-1121-2916",
+     "observed_orcids": [
+      "https://orcid.org/0009-0006-1121-2916"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I168635309",
+      "display_name": "University of Calgary",
+      "ror": "https://ror.org/03yjb2x39",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I168635309"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Liena Kano",
+    "raw_affiliation_strings": [
+     "Haskayne School of Business, University of Calgary, Calgary, AB, T2N 1N4, Canada"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Haskayne School of Business, University of Calgary, Calgary, AB, T2N 1N4, Canada",
+      "institution_ids": [
+       "https://openalex.org/I168635309"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5006020989",
+     "display_name": "Eric W. K. Tsang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0642-0714",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0642-0714"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162577319",
+      "display_name": "The University of Texas at Dallas",
+      "ror": "https://ror.org/049emcs32",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162577319"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Eric W. K. Tsang",
+    "raw_affiliation_strings": [
+     "Naveen Jindal School of Management, University of Texas at Dallas, 800 W Campbell Rd., SM43, Richardson, TX, 75080-3021, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Naveen Jindal School of Management, University of Texas at Dallas, 800 W Campbell Rd., SM43, Richardson, TX, 75080-3021, USA",
+      "institution_ids": [
+       "https://openalex.org/I162577319"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5087239763",
+     "display_name": "Henry Wai\u2010chung Yeung",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0647-0658",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0647-0658"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I165932596",
+      "display_name": "National University of Singapore",
+      "ror": "https://ror.org/01tgyzw49",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I165932596"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Henry Wai-chung Yeung",
+    "raw_affiliation_strings": [
+     "Department of Geography and GPN@NUS Centre, National University of Singapore, 1 Arts Link, Singapore, 117570, Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Geography and GPN@NUS Centre, National University of Singapore, 1 Arts Link, Singapore, 117570, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I165932596"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1057/s41267-020-00304-2",
+   "doi": "https://doi.org/10.1057/s41267-020-00304-2",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1057/s41267-020-00304-2",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1057/s41267-020-00304-2.pdf",
+   "source": {
+    "id": "https://openalex.org/S38024979",
+    "display_name": "Journal of International Business Studies",
+    "issn_l": "0047-2506",
+    "issn": [
+     "0047-2506",
+     "1478-6990"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-a-star",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "fnege-1-star",
+     "ft50",
+     "jufo-3",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "utd24",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319702",
+    "host_organization_name": "Palgrave Macmillan",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319702",
+     "https://openalex.org/P4310319964"
+    ],
+    "host_organization_lineage_names": [
+     "Palgrave Macmillan",
+     "Macmillan Publishers"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of International Business Studies",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "article": [
+    1
+   ],
+   "reviews": [
+    2
+   ],
+   "the": [
+    3,
+    56,
+    70,
+    123,
+    128
+   ],
+   "rapidly": [
+    4
+   ],
+   "growing": [
+    5
+   ],
+   "domain": [
+    6
+   ],
+   "of": [
+    7,
+    80,
+    100,
+    107,
+    114,
+    125,
+    130
+   ],
+   "global": [
+    8
+   ],
+   "value": [
+    9,
+    117
+   ],
+   "chain": [
+    10,
+    35
+   ],
+   "(GVC)": [
+    11
+   ],
+   "research": [
+    12,
+    95
+   ],
+   "by": [
+    13
+   ],
+   "analyzing": [
+    14
+   ],
+   "several": [
+    15,
+    93
+   ],
+   "highly": [
+    16
+   ],
+   "cited": [
+    17
+   ],
+   "conceptual": [
+    18,
+    52
+   ],
+   "frameworks": [
+    19
+   ],
+   "and": [
+    20,
+    42,
+    45,
+    73,
+    111,
+    119,
+    135
+   ],
+   "then": [
+    21
+   ],
+   "appraising": [
+    22
+   ],
+   "GVC": [
+    23,
+    51,
+    101,
+    103,
+    115
+   ],
+   "studies": [
+    24
+   ],
+   "published": [
+    25
+   ],
+   "in": [
+    26
+   ],
+   "such": [
+    27,
+    97
+   ],
+   "disciplines": [
+    28
+   ],
+   "as": [
+    29,
+    98
+   ],
+   "international": [
+    30,
+    46
+   ],
+   "business,": [
+    31
+   ],
+   "general": [
+    32
+   ],
+   "management,": [
+    33,
+    36,
+    38
+   ],
+   "supply": [
+    34
+   ],
+   "operations": [
+    37
+   ],
+   "economic": [
+    39
+   ],
+   "geography,": [
+    40
+   ],
+   "regional": [
+    41
+   ],
+   "development": [
+    43
+   ],
+   "studies,": [
+    44
+   ],
+   "political": [
+    47
+   ],
+   "economy.": [
+    48
+   ],
+   "Building": [
+    49
+   ],
+   "on": [
+    50,
+    59,
+    132
+   ],
+   "frameworks,": [
+    53
+   ],
+   "we": [
+    54
+   ],
+   "conducted": [
+    55
+   ],
+   "review": [
+    57
+   ],
+   "based": [
+    58
+   ],
+   "a": [
+    60
+   ],
+   "comparative": [
+    61
+   ],
+   "institutional": [
+    62
+   ],
+   "perspective": [
+    63
+   ],
+   "that": [
+    64,
+    78
+   ],
+   "encompasses": [
+    65
+   ],
+   "critical": [
+    66
+   ],
+   "governance": [
+    67
+   ],
+   "issues": [
+    68,
+    82
+   ],
+   "at": [
+    69
+   ],
+   "micro-,": [
+    71
+   ],
+   "GVC,": [
+    72
+   ],
+   "macro-levels.": [
+    74
+   ],
+   "Our": [
+    75
+   ],
+   "results": [
+    76
+   ],
+   "indicate": [
+    77
+   ],
+   "some": [
+    79
+   ],
+   "these": [
+    81
+   ],
+   "have": [
+    83
+   ],
+   "garnered": [
+    84
+   ],
+   "significantly": [
+    85
+   ],
+   "more": [
+    86
+   ],
+   "scholarly": [
+    87
+   ],
+   "attention": [
+    88
+   ],
+   "than": [
+    89
+   ],
+   "others.": [
+    90
+   ],
+   "We": [
+    91
+   ],
+   "suggest": [
+    92
+   ],
+   "future": [
+    94
+   ],
+   "topics": [
+    96
+   ],
+   "microfoundations": [
+    99
+   ],
+   "governance,": [
+    102
+   ],
+   "mapping,": [
+    104
+   ],
+   "learning,": [
+    105
+   ],
+   "impact": [
+    106,
+    124,
+    129
+   ],
+   "lead": [
+    108
+   ],
+   "firm": [
+    109
+   ],
+   "ownership": [
+    110
+   ],
+   "strategy,": [
+    112
+   ],
+   "dynamics": [
+    113
+   ],
+   "arrangements,": [
+    116
+   ],
+   "creation": [
+    118
+   ],
+   "distribution,": [
+    120
+   ],
+   "financialization,": [
+    121
+   ],
+   "digitization,": [
+    122
+   ],
+   "renewed": [
+    126
+   ],
+   "protectionism,": [
+    127
+   ],
+   "GVCs": [
+    131
+   ],
+   "their": [
+    133
+   ],
+   "macro-environment,": [
+    134
+   ],
+   "chain-level": [
+    136
+   ],
+   "performance": [
+    137
+   ],
+   "management.": [
+    138
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W3136839415",
+  "doi": "https://doi.org/10.1057/s42214-021-00102-z",
+  "title": "Trade policies, firm strategies, and adaptive reconfigurations of global value chains",
+  "display_name": "Trade policies, firm strategies, and adaptive reconfigurations of global value chains",
+  "publication_year": 2021,
+  "publication_date": "2021-03-16",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5019265966",
+     "display_name": "Gary Gereffi",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0905-5206",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0905-5206"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I170897317",
+      "display_name": "Duke University",
+      "ror": "https://ror.org/00py81415",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I170897317"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Gary Gereffi",
+    "raw_affiliation_strings": [
+     "Department of Sociology, Duke University, Durham, NC, 27708, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Sociology, Duke University, Durham, NC, 27708, USA",
+      "institution_ids": [
+       "https://openalex.org/I170897317"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5081307547",
+     "display_name": "Hyun\u2010Chin Lim",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I139264467",
+      "display_name": "Seoul National University",
+      "ror": "https://ror.org/04h9pn542",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I139264467"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hyun-Chin Lim",
+    "raw_affiliation_strings": [
+     "Department of Sociology, Seoul National University, Seoul, 08826, Republic of Korea"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Sociology, Seoul National University, Seoul, 08826, Republic of Korea",
+      "institution_ids": [
+       "https://openalex.org/I139264467"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5015160716",
+     "display_name": "Joonkoo Lee",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5772-397X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5772-397X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4575257",
+      "display_name": "Hanyang University",
+      "ror": "https://ror.org/046865y68",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4575257"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Joonkoo Lee",
+    "raw_affiliation_strings": [
+     "School of Business, Hanyang University, Seoul, 04763, Republic of Korea"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-5772-397X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Business, Hanyang University, Seoul, 04763, Republic of Korea",
+      "institution_ids": [
+       "https://openalex.org/I4575257"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1057/s42214-021-00102-z",
+   "doi": "https://doi.org/10.1057/s42214-021-00102-z",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1057/s42214-021-00102-z",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210186510",
+    "display_name": "Journal of International Business Policy",
+    "issn_l": "2522-0691",
+    "issn": [
+     "2522-0691",
+     "2522-0705"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-b",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319702",
+    "host_organization_name": "Palgrave Macmillan",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319702",
+     "https://openalex.org/P4310319964"
+    ],
+    "host_organization_lineage_names": [
+     "Palgrave Macmillan",
+     "Macmillan Publishers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of International Business Policy",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4206404193",
+  "doi": "https://doi.org/10.2139/ssrn.4007756",
+  "title": "Global Value Chains: Measurement, Trends and Drivers",
+  "display_name": "Global Value Chains: Measurement, Trends and Drivers",
+  "publication_year": 2022,
+  "publication_date": "2022-01-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5049657324",
+     "display_name": "Simone Cigna",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I170486558",
+      "display_name": "Universitat Pompeu Fabra",
+      "ror": "https://ror.org/04n0g0b29",
+      "country_code": "ES",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I170486558"
+      ]
+     }
+    ],
+    "countries": [
+     "ES"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Simone Cigna",
+    "raw_affiliation_strings": [
+     "Universitat Pompeu Fabra, Ramon Trias Fargas, 25-27, Barcelona, E-08005, Spain"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universitat Pompeu Fabra, Ramon Trias Fargas, 25-27, Barcelona, E-08005, Spain",
+      "institution_ids": [
+       "https://openalex.org/I170486558"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5005438262",
+     "display_name": "Vanessa Gunnella",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1286-5370",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1286-5370"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I153515283",
+      "display_name": "European Central Bank",
+      "ror": "https://ror.org/00ajckn66",
+      "country_code": "DE",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I1320481043",
+       "https://openalex.org/I153515283"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Vanessa Gunnella",
+    "raw_affiliation_strings": [
+     "European Central Bank (ECB), Sonnemannstrasse 22, Frankfurt am Main, 60314, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "European Central Bank (ECB), Sonnemannstrasse 22, Frankfurt am Main, 60314, Germany",
+      "institution_ids": [
+       "https://openalex.org/I153515283"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5013462306",
+     "display_name": "Lucia Quaglietti",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1334329717",
+      "display_name": "World Bank",
+      "ror": "https://ror.org/00ae7jd04",
+      "country_code": "US",
+      "type": "other",
+      "lineage": [
+       "https://openalex.org/I1334329717",
+       "https://openalex.org/I55633929"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lucia Quaglietti",
+    "raw_affiliation_strings": [
+     "World Bank, 1818 H Street, NW, Washington, DC 20433, United States"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "World Bank, 1818 H Street, NW, Washington, DC 20433, United States",
+      "institution_ids": [
+       "https://openalex.org/I1334329717"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2139/ssrn.4007756",
+   "doi": "https://doi.org/10.2139/ssrn.4007756",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.4007756",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W7160903391",
+  "doi": "https://doi.org/10.33021/aegis.v8i1.5462",
+  "title": "From Global Value Chains to Strategic Autonomy: The Limit of Interdependence in the US-China Semiconductor Rivalry",
+  "display_name": "From Global Value Chains to Strategic Autonomy: The Limit of Interdependence in the US-China Semiconductor Rivalry",
+  "publication_year": 2024,
+  "publication_date": "2024-09-02",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5135950321",
+     "display_name": "Budi Riyanto",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Budi Riyanto",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5095038709",
+     "display_name": "Revy Marlina",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Revy Marlina",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.33021/aegis.v8i1.5462",
+   "doi": "https://doi.org/10.33021/aegis.v8i1.5462",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.33021/aegis.v8i1.5462",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210199149",
+    "display_name": "AEGIS Journal of International Relations",
+    "issn_l": "2541-1373",
+    "issn": [
+     "2541-1373",
+     "2548-4532"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4404669144",
+    "host_organization_name": "President University",
+    "host_organization_lineage": [
+     "https://openalex.org/P4404669144"
+    ],
+    "host_organization_lineage_names": [
+     "President University"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "AEGIS : Journal of International Relations",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    140
+   ],
+   "research": [
+    1,
+    141
+   ],
+   "will": [
+    2,
+    142
+   ],
+   "explore": [
+    3
+   ],
+   "the": [
+    4,
+    9,
+    13,
+    22,
+    26,
+    37,
+    61,
+    120,
+    151,
+    154,
+    162,
+    174,
+    190,
+    193,
+    203,
+    210,
+    213,
+    216,
+    219
+   ],
+   "competition": [
+    5,
+    47,
+    59
+   ],
+   "between": [
+    6,
+    60,
+    119
+   ],
+   "China": [
+    7,
+    125,
+    167
+   ],
+   "and": [
+    8,
+    63,
+    79,
+    93,
+    110,
+    126,
+    185,
+    202,
+    229
+   ],
+   "US,": [
+    10
+   ],
+   "specifically": [
+    11
+   ],
+   "in": [
+    12,
+    31,
+    70,
+    87,
+    104,
+    150
+   ],
+   "context": [
+    14,
+    152
+   ],
+   "of": [
+    15,
+    24,
+    28,
+    45,
+    55,
+    153,
+    166,
+    192,
+    205,
+    212
+   ],
+   "chip": [
+    16,
+    19,
+    38,
+    155,
+    194,
+    214
+   ],
+   "war.": [
+    17
+   ],
+   "The": [
+    18,
+    65,
+    127,
+    148,
+    158,
+    171,
+    231,
+    234
+   ],
+   "war": [
+    20,
+    39,
+    156,
+    195
+   ],
+   "highlights": [
+    21
+   ],
+   "importance": [
+    23,
+    86
+   ],
+   "understanding": [
+    25
+   ],
+   "dynamics": [
+    27
+   ],
+   "economic": [
+    29,
+    46,
+    186,
+    223
+   ],
+   "interdependence": [
+    30,
+    224
+   ],
+   "international": [
+    32,
+    89
+   ],
+   "relations.": [
+    33,
+    90
+   ],
+   "In": [
+    34
+   ],
+   "this": [
+    35,
+    130,
+    177
+   ],
+   "case,": [
+    36
+   ],
+   "is": [
+    40,
+    53
+   ],
+   "not": [
+    41
+   ],
+   "simply": [
+    42
+   ],
+   "a": [
+    43,
+    56,
+    99,
+    132,
+    169
+   ],
+   "matter": [
+    44
+   ],
+   "over": [
+    48,
+    95
+   ],
+   "market": [
+    49
+   ],
+   "share": [
+    50
+   ],
+   "but": [
+    51
+   ],
+   "rather": [
+    52
+   ],
+   "part": [
+    54
+   ],
+   "broader": [
+    57
+   ],
+   "strategic": [
+    58,
+    236
+   ],
+   "US": [
+    62,
+    128,
+    149,
+    159
+   ],
+   "China.": [
+    64
+   ],
+   "increasing": [
+    66
+   ],
+   "reliance": [
+    67
+   ],
+   "on": [
+    68
+   ],
+   "technology": [
+    69,
+    113,
+    239
+   ],
+   "areas": [
+    71,
+    105
+   ],
+   "such": [
+    72,
+    106
+   ],
+   "as": [
+    73,
+    107,
+    131,
+    168
+   ],
+   "supply": [
+    74,
+    198
+   ],
+   "chain": [
+    75
+   ],
+   "management,": [
+    76
+   ],
+   "cyber": [
+    77
+   ],
+   "warfare,": [
+    78
+   ],
+   "military": [
+    80
+   ],
+   "hardware": [
+    81
+   ],
+   "has": [
+    82,
+    114
+   ],
+   "significantly": [
+    83
+   ],
+   "elevated": [
+    84
+   ],
+   "its": [
+    85
+   ],
+   "contemporary": [
+    88
+   ],
+   "Technological": [
+    91
+   ],
+   "leadership": [
+    92
+   ],
+   "control": [
+    94
+   ],
+   "key": [
+    96
+   ],
+   "technologies": [
+    97
+   ],
+   "become": [
+    98
+   ],
+   "crucial": [
+    100
+   ],
+   "geopolitical": [
+    101,
+    200
+   ],
+   "factor,": [
+    102
+   ],
+   "particularly": [
+    103
+   ],
+   "trade,": [
+    108
+   ],
+   "diplomacy,": [
+    109
+   ],
+   "security.": [
+    111
+   ],
+   "Meanwhile,": [
+    112
+   ],
+   "led": [
+    115
+   ],
+   "to": [
+    116,
+    122,
+    146,
+    227
+   ],
+   "new": [
+    117,
+    133
+   ],
+   "opportunities": [
+    118
+   ],
+   "countries": [
+    121
+   ],
+   "create": [
+    123
+   ],
+   "cooperation,": [
+    124
+   ],
+   "see": [
+    129
+   ],
+   "tool": [
+    134
+   ],
+   "for": [
+    135,
+    196
+   ],
+   "political": [
+    136
+   ],
+   "coercion": [
+    137
+   ],
+   "or": [
+    138
+   ],
+   "influence.": [
+    139
+   ],
+   "analyze": [
+    143
+   ],
+   "China\u2019s": [
+    144
+   ],
+   "strategy": [
+    145
+   ],
+   "face": [
+    147
+   ],
+   "since": [
+    157
+   ],
+   "itself": [
+    160
+   ],
+   "sees": [
+    161
+   ],
+   "rapid": [
+    163
+   ],
+   "technological": [
+    164,
+    180,
+    206
+   ],
+   "development": [
+    165
+   ],
+   "challenge.": [
+    170
+   ],
+   "paper": [
+    172,
+    217
+   ],
+   "analyzes": [
+    173
+   ],
+   "factors": [
+    175
+   ],
+   "driving": [
+    176
+   ],
+   "competition,": [
+    178,
+    237
+   ],
+   "including": [
+    179
+   ],
+   "supremacy,": [
+    181
+   ],
+   "national": [
+    182
+   ],
+   "security": [
+    183
+   ],
+   "concerns,": [
+    184
+   ],
+   "nationalism.": [
+    187
+   ],
+   "It": [
+    188
+   ],
+   "explores": [
+    189
+   ],
+   "implications": [
+    191
+   ],
+   "global": [
+    197
+   ],
+   "chains,": [
+    199
+   ],
+   "stability,": [
+    201
+   ],
+   "future": [
+    204
+   ],
+   "innovation.": [
+    207
+   ],
+   "By": [
+    208
+   ],
+   "examining": [
+    209
+   ],
+   "case": [
+    211
+   ],
+   "war,": [
+    215
+   ],
+   "challenges": [
+    218
+   ],
+   "traditional": [
+    220
+   ],
+   "assumption": [
+    221
+   ],
+   "that": [
+    222
+   ],
+   "inevitably": [
+    225
+   ],
+   "leads": [
+    226
+   ],
+   "peace": [
+    228
+   ],
+   "cooperation.Keywords:": [
+    230
+   ],
+   "Chip": [
+    232
+   ],
+   "War,": [
+    233
+   ],
+   "US-China": [
+    235
+   ],
+   "interdependence,": [
+    238
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4403137198",
+  "doi": "https://doi.org/10.3390/su16198617",
+  "title": "A Sustainable Production Segment of Global Value Chain View on Semiconductors in China: Temporal and Spatial Evolution and Investment Network",
+  "display_name": "A Sustainable Production Segment of Global Value Chain View on Semiconductors in China: Temporal and Spatial Evolution and Investment Network",
+  "publication_year": 2024,
+  "publication_date": "2024-10-04",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100345250",
+     "display_name": "Qing Liu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-3014-9503",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-3014-9503",
+      "https://orcid.org/0000-0001-8481-7058"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I157773358",
+      "display_name": "Sun Yat-sen University",
+      "ror": "https://ror.org/0064kty71",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I157773358"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I165932596",
+      "display_name": "National University of Singapore",
+      "ror": "https://ror.org/01tgyzw49",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I165932596"
+      ]
+     }
+    ],
+    "countries": [
+     "CN",
+     "SG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Qing Liu",
+    "raw_affiliation_strings": [
+     "Department of Geography, National University of Singapore, Singapore 117570, Singapore",
+     "School of Geography and Planning, Sun Yat-sen University, Guangzhou 510275, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Geography, National University of Singapore, Singapore 117570, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I165932596"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Geography and Planning, Sun Yat-sen University, Guangzhou 510275, China",
+      "institution_ids": [
+       "https://openalex.org/I157773358"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100706880",
+     "display_name": "Desheng Xue",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5727-9511",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5727-9511"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I157773358",
+      "display_name": "Sun Yat-sen University",
+      "ror": "https://ror.org/0064kty71",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I157773358"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4391012567",
+      "display_name": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai)",
+      "ror": "https://ror.org/03swgqh13",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4391012567"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Desheng Xue",
+    "raw_affiliation_strings": [
+     "School of Geography and Planning, Sun Yat-sen University, Guangzhou 510275, China",
+     "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), Zhuhai 519000, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Geography and Planning, Sun Yat-sen University, Guangzhou 510275, China",
+      "institution_ids": [
+       "https://openalex.org/I157773358"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Southern Marine Science and Engineering Guangdong Laboratory (Zhuhai), Zhuhai 519000, China",
+      "institution_ids": [
+       "https://openalex.org/I4391012567"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5100318132",
+     "display_name": "Wei Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2133-9287",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2133-9287"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I66867065",
+      "display_name": "East China Normal University",
+      "ror": "https://ror.org/02n96ep67",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wei Li",
+    "raw_affiliation_strings": [
+     "School of City and Regional Science, East China Normal University, Shanghai 200062, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of City and Regional Science, East China Normal University, Shanghai 200062, China",
+      "institution_ids": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/su16198617",
+   "doi": "https://doi.org/10.3390/su16198617",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/su16198617",
+   "pdf_url": "https://www.mdpi.com/2071-1050/16/19/8617/pdf?version=1728034550",
+   "source": {
+    "id": "https://openalex.org/S10134376",
+    "display_name": "Sustainability",
+    "issn_l": "2071-1050",
+    "issn": [
+     "2071-1050"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Sustainability",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    120,
+    169,
+    175,
+    222,
+    275,
+    397
+   ],
+   "semiconductor": [
+    1,
+    50,
+    73,
+    111,
+    137,
+    159,
+    267,
+    331,
+    357,
+    385
+   ],
+   "industry": [
+    2,
+    223,
+    268
+   ],
+   "is": [
+    3,
+    27,
+    45,
+    218
+   ],
+   "a": [
+    4,
+    20,
+    87,
+    178,
+    231,
+    327,
+    362,
+    435
+   ],
+   "pivotal": [
+    5
+   ],
+   "hub": [
+    6
+   ],
+   "in": [
+    7,
+    12,
+    65,
+    183,
+    189,
+    239,
+    297,
+    315,
+    339,
+    438
+   ],
+   "the": [
+    8,
+    46,
+    55,
+    93,
+    140,
+    149,
+    164,
+    172,
+    184,
+    199,
+    261,
+    298,
+    323,
+    432,
+    439
+   ],
+   "global": [
+    9,
+    349,
+    377,
+    440
+   ],
+   "information": [
+    10
+   ],
+   "sector,": [
+    11,
+    25,
+    370
+   ],
+   "which": [
+    13
+   ],
+   "superpowers": [
+    14
+   ],
+   "compete": [
+    15
+   ],
+   "for": [
+    16,
+    29,
+    283,
+    309,
+    394,
+    427
+   ],
+   "technological": [
+    17,
+    342
+   ],
+   "dominance.": [
+    18
+   ],
+   "As": [
+    19,
+    63,
+    379
+   ],
+   "strategic,": [
+    21
+   ],
+   "leading,": [
+    22
+   ],
+   "and": [
+    23,
+    39,
+    54,
+    76,
+    86,
+    98,
+    118,
+    132,
+    154,
+    161,
+    193,
+    202,
+    210,
+    248,
+    269,
+    292,
+    307,
+    313,
+    344,
+    366,
+    376,
+    415,
+    430
+   ],
+   "foundational": [
+    24
+   ],
+   "it": [
+    26
+   ],
+   "vital": [
+    28
+   ],
+   "advancing": [
+    30
+   ],
+   "China\u2019s": [
+    31,
+    49,
+    60,
+    72,
+    136,
+    158,
+    266,
+    341,
+    424
+   ],
+   "manufacturing": [
+    32
+   ],
+   "ambitions": [
+    33,
+    426
+   ],
+   "through": [
+    34
+   ],
+   "new": [
+    35
+   ],
+   "waves": [
+    36
+   ],
+   "of": [
+    37,
+    42,
+    101,
+    181,
+    265,
+    301,
+    326,
+    372
+   ],
+   "transformation": [
+    38
+   ],
+   "upgrades.": [
+    40
+   ],
+   "Therefore,": [
+    41
+   ],
+   "particular": [
+    43
+   ],
+   "concern": [
+    44
+   ],
+   "crisis": [
+    47
+   ],
+   "surrounding": [
+    48
+   ],
+   "supply": [
+    51,
+    332
+   ],
+   "chain": [
+    52,
+    105
+   ],
+   "insecurity": [
+    53
+   ],
+   "intensifying": [
+    56
+   ],
+   "U.S.": [
+    57
+   ],
+   "sanctions": [
+    58
+   ],
+   "on": [
+    59,
+    123
+   ],
+   "high-tech": [
+    61
+   ],
+   "companies.": [
+    62
+   ],
+   "such,": [
+    64
+   ],
+   "this": [
+    66,
+    303
+   ],
+   "study,": [
+    67
+   ],
+   "we": [
+    68
+   ],
+   "utilize": [
+    69
+   ],
+   "data": [
+    70
+   ],
+   "from": [
+    71,
+    79,
+    226,
+    234
+   ],
+   "enterprises,": [
+    74
+   ],
+   "investments,": [
+    75
+   ],
+   "related": [
+    77
+   ],
+   "statistics": [
+    78
+   ],
+   "2002": [
+    80,
+    227
+   ],
+   "to": [
+    81,
+    91,
+    129,
+    228,
+    236,
+    259,
+    270,
+    279,
+    317,
+    322,
+    382,
+    417
+   ],
+   "2020;": [
+    82
+   ],
+   "industrial": [
+    83,
+    96,
+    286,
+    290,
+    311,
+    369,
+    410
+   ],
+   "agglomeration": [
+    84
+   ],
+   "indicators;": [
+    85
+   ],
+   "social": [
+    88
+   ],
+   "network": [
+    89
+   ],
+   "analysis": [
+    90
+   ],
+   "examine": [
+    92
+   ],
+   "spatiotemporal": [
+    94
+   ],
+   "pattern,": [
+    95
+   ],
+   "agglomeration,": [
+    97
+   ],
+   "investment": [
+    99,
+    166,
+    273
+   ],
+   "networks": [
+    100
+   ],
+   "six": [
+    102
+   ],
+   "key": [
+    103,
+    436
+   ],
+   "value": [
+    104
+   ],
+   "segments:": [
+    106
+   ],
+   "wafer": [
+    107,
+    207
+   ],
+   "materials,": [
+    108,
+    110,
+    208
+   ],
+   "packaging": [
+    109
+   ],
+   "equipment,": [
+    112
+   ],
+   "integrated": [
+    113
+   ],
+   "circuit": [
+    114
+   ],
+   "(IC)": [
+    115
+   ],
+   "design,": [
+    116
+   ],
+   "manufacturing,": [
+    117,
+    209
+   ],
+   "testing/packaging.": [
+    119
+   ],
+   "research": [
+    121
+   ],
+   "focuses": [
+    122
+   ],
+   "how": [
+    124,
+    162
+   ],
+   "these": [
+    125
+   ],
+   "sectors": [
+    126
+   ],
+   "can": [
+    127,
+    360
+   ],
+   "contribute": [
+    128
+   ],
+   "sustainable": [
+    130,
+    285,
+    289,
+    324,
+    388,
+    398,
+    428
+   ],
+   "growth": [
+    131
+   ],
+   "economic": [
+    133,
+    346
+   ],
+   "responsibility": [
+    134
+   ],
+   "within": [
+    135,
+    157
+   ],
+   "industry.": [
+    138
+   ],
+   "Accordingly,": [
+    139
+   ],
+   "core": [
+    141
+   ],
+   "questions": [
+    142
+   ],
+   "explored": [
+    143
+   ],
+   "were": [
+    144
+   ],
+   "as": [
+    145,
+    206,
+    434
+   ],
+   "follows:": [
+    146
+   ],
+   "what": [
+    147
+   ],
+   "are": [
+    148,
+    212,
+    244,
+    277,
+    336
+   ],
+   "provincial-level": [
+    150
+   ],
+   "spatial": [
+    151
+   ],
+   "production": [
+    152
+   ],
+   "dynamics": [
+    153
+   ],
+   "evolutionary": [
+    155
+   ],
+   "characteristics": [
+    156
+   ],
+   "industry,": [
+    160,
+    358,
+    386
+   ],
+   "do": [
+    163
+   ],
+   "inter-provincial": [
+    165
+   ],
+   "patterns": [
+    167,
+    243,
+    264
+   ],
+   "manifest?": [
+    168
+   ],
+   "findings": [
+    170,
+    176,
+    276
+   ],
+   "reveal": [
+    171,
+    177,
+    260
+   ],
+   "following:": [
+    173
+   ],
+   "(1)": [
+    174
+   ],
+   "strong": [
+    179
+   ],
+   "concentration": [
+    180,
+    263
+   ],
+   "firms": [
+    182
+   ],
+   "Eastern": [
+    185
+   ],
+   "Coastal": [
+    186
+   ],
+   "region,": [
+    187
+   ],
+   "particularly": [
+    188,
+    238,
+    337
+   ],
+   "Jiangsu,": [
+    190
+   ],
+   "Shanghai,": [
+    191
+   ],
+   "Zhejiang,": [
+    192
+   ],
+   "Guangdong.": [
+    194,
+    240
+   ],
+   "Additionally,": [
+    195
+   ],
+   "IC": [
+    196
+   ],
+   "design": [
+    197
+   ],
+   "exhibits": [
+    198
+   ],
+   "highest": [
+    200
+   ],
+   "clustering,": [
+    201
+   ],
+   "other": [
+    203
+   ],
+   "segments": [
+    204
+   ],
+   "such": [
+    205
+   ],
+   "packaging/testing": [
+    211
+   ],
+   "relatively": [
+    213
+   ],
+   "concentrated,": [
+    214
+   ],
+   "whereas": [
+    215
+   ],
+   "equipment": [
+    216
+   ],
+   "distribution": [
+    217
+   ],
+   "more": [
+    219,
+    328,
+    363
+   ],
+   "dispersed.": [
+    220
+   ],
+   "(2)": [
+    221
+   ],
+   "expanded": [
+    224
+   ],
+   "steadily": [
+    225
+   ],
+   "2013,": [
+    229
+   ],
+   "with": [
+    230,
+    404,
+    423
+   ],
+   "rapid": [
+    232
+   ],
+   "expansion": [
+    233
+   ],
+   "2014": [
+    235
+   ],
+   "2020,": [
+    237
+   ],
+   "(3)": [
+    241
+   ],
+   "Investment": [
+    242
+   ],
+   "characterized": [
+    245
+   ],
+   "by": [
+    246,
+    253,
+    352
+   ],
+   "local": [
+    247
+   ],
+   "regional": [
+    249
+   ],
+   "focus,": [
+    250
+   ],
+   "strongly": [
+    251
+   ],
+   "influenced": [
+    252
+   ],
+   "geographical": [
+    254
+   ],
+   "proximity.": [
+    255
+   ],
+   "This": [
+    256,
+    421
+   ],
+   "study": [
+    257,
+    304
+   ],
+   "aims": [
+    258
+   ],
+   "geographic": [
+    262
+   ],
+   "explore": [
+    271
+   ],
+   "its": [
+    272,
+    356,
+    384
+   ],
+   "networks.": [
+    274
+   ],
+   "intended": [
+    278
+   ],
+   "provide": [
+    280
+   ],
+   "theoretical": [
+    281
+   ],
+   "support": [
+    282
+   ],
+   "optimizing": [
+    284
+   ],
+   "layouts,": [
+    287
+   ],
+   "promoting": [
+    288
+   ],
+   "practices,": [
+    291
+   ],
+   "guiding": [
+    293
+   ],
+   "policy": [
+    294
+   ],
+   "formulation.": [
+    295
+   ],
+   "Furthermore,": [
+    296,
+    351
+   ],
+   "broader": [
+    299,
+    418,
+    425
+   ],
+   "context": [
+    300
+   ],
+   "de-globalization,": [
+    302
+   ],
+   "offers": [
+    305
+   ],
+   "insights": [
+    306,
+    335
+   ],
+   "recommendations": [
+    308
+   ],
+   "strengthening": [
+    310
+   ],
+   "autonomy": [
+    312
+   ],
+   "sustainability": [
+    314,
+    354
+   ],
+   "response": [
+    316
+   ],
+   "external": [
+    318
+   ],
+   "challenges,": [
+    319
+   ],
+   "thereby": [
+    320
+   ],
+   "contributing": [
+    321
+   ],
+   "development": [
+    325,
+    389,
+    429
+   ],
+   "robust": [
+    329
+   ],
+   "domestic": [
+    330,
+    375
+   ],
+   "chain.": [
+    333
+   ],
+   "These": [
+    334
+   ],
+   "significant": [
+    338
+   ],
+   "safeguarding": [
+    340
+   ],
+   "independence": [
+    343
+   ],
+   "future": [
+    345
+   ],
+   "stability": [
+    347
+   ],
+   "amid": [
+    348
+   ],
+   "tensions.": [
+    350
+   ],
+   "integrating": [
+    353
+   ],
+   "into": [
+    355
+   ],
+   "China": [
+    359,
+    380
+   ],
+   "create": [
+    361
+   ],
+   "resilient,": [
+    364
+   ],
+   "self-sufficient,": [
+    365
+   ],
+   "environmentally": [
+    367
+   ],
+   "responsible": [
+    368
+   ],
+   "capable": [
+    371
+   ],
+   "meeting": [
+    373
+   ],
+   "both": [
+    374
+   ],
+   "demands.": [
+    378
+   ],
+   "continues": [
+    381
+   ],
+   "expand": [
+    383
+   ],
+   "incorporating": [
+    387
+   ],
+   "principles": [
+    390
+   ],
+   "will": [
+    391
+   ],
+   "be": [
+    392
+   ],
+   "essential": [
+    393
+   ],
+   "long-term": [
+    395
+   ],
+   "success.": [
+    396
+   ],
+   "practices": [
+    399
+   ],
+   "not": [
+    400
+   ],
+   "only": [
+    401
+   ],
+   "ensures": [
+    402
+   ],
+   "compliance": [
+    403
+   ],
+   "environmental": [
+    405
+   ],
+   "regulations": [
+    406
+   ],
+   "but": [
+    407
+   ],
+   "also": [
+    408
+   ],
+   "enhances": [
+    409
+   ],
+   "competitiveness,": [
+    411
+   ],
+   "promotes": [
+    412
+   ],
+   "green": [
+    413,
+    441
+   ],
+   "techniques": [
+    414
+   ],
+   "contributes": [
+    416
+   ],
+   "societal": [
+    419
+   ],
+   "goals.": [
+    420
+   ],
+   "aligns": [
+    422
+   ],
+   "positions": [
+    431
+   ],
+   "country": [
+    433
+   ],
+   "player": [
+    437
+   ],
+   "technology": [
+    442
+   ],
+   "revolution.": [
+    443
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7146507192",
+  "doi": "https://doi.org/10.20561/0000052939",
+  "title": "Global Value Chain Development Report 2019: Technological innovation, supply chain trade, and workers in a globalized world",
+  "display_name": "Global Value Chain Development Report 2019: Technological innovation, supply chain trade, and workers in a globalized world",
+  "publication_year": 2019,
+  "publication_date": "2019-01-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [],
+  "primary_location": {
+   "id": "pmh:oai:irdb.nii.ac.jp:01347:0005211357",
+   "doi": "https://doi.org/10.20561/0000052939",
+   "is_oa": true,
+   "landing_page_url": "https://ir.ide.go.jp/records/52939",
+   "pdf_url": "https://ir.ide.go.jp/record/52939/files/SNT001300_000.pdf",
+   "source": {
+    "id": "https://openalex.org/S7407056385",
+    "display_name": "Institutional Repositories DataBase (IRDB)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I184597095",
+    "host_organization_name": "National Institute of Informatics",
+    "host_organization_lineage": [
+     "https://openalex.org/I184597095"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Global value chain development report 2019 : technological innovation, supply chain trade, and workers in a globalized world",
+   "raw_type": "article"
+  },
+  "abstract_inverted_index": {
+   "to": [
+    0
+   ],
+   "better": [
+    1
+   ],
+   "understand": [
+    2
+   ],
+   "the": [
+    3,
+    29,
+    36,
+    39
+   ],
+   "ongoing": [
+    4
+   ],
+   "development": [
+    5
+   ],
+   "and": [
+    6,
+    12,
+    20,
+    31
+   ],
+   "evolution": [
+    7
+   ],
+   "of": [
+    8,
+    28,
+    38
+   ],
+   "global": [
+    9
+   ],
+   "value": [
+    10
+   ],
+   "chains": [
+    11
+   ],
+   "their": [
+    13
+   ],
+   "implications": [
+    14
+   ],
+   "for": [
+    15
+   ],
+   "economic": [
+    16
+   ],
+   "development.The": [
+    17
+   ],
+   "findings,": [
+    18
+   ],
+   "interpretations,": [
+    19
+   ],
+   "conclusions": [
+    21
+   ],
+   "expressed": [
+    22
+   ],
+   "in": [
+    23
+   ],
+   "this": [
+    24
+   ],
+   "work": [
+    25
+   ],
+   "are": [
+    26
+   ],
+   "those": [
+    27
+   ],
+   "authors": [
+    30
+   ],
+   "do": [
+    32
+   ],
+   "not": [
+    33
+   ],
+   "necessarily": [
+    34
+   ],
+   "reflect": [
+    35
+   ],
+   "views": [
+    37
+   ],
+   "co-": [
+    40
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7131088167",
+  "doi": "https://doi.org/10.1108/jiem-09-2025-0109",
+  "title": "Institutional embeddedness and financial strategy in global value chains: evidence from the semiconductor industry in East Asia",
+  "display_name": "Institutional embeddedness and financial strategy in global value chains: evidence from the semiconductor industry in East Asia",
+  "publication_year": 2026,
+  "publication_date": "2026-02-24",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5111598701",
+     "display_name": "Tsuyoshi Sato",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5285-6327",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5285-6327"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I157090871",
+      "display_name": "Kokugakuin University",
+      "ror": "https://ror.org/05q041y44",
+      "country_code": "JP",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I157090871"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4405254448",
+      "display_name": "Kokugakuin Tochigi Junior College",
+      "ror": "https://ror.org/01tkga408",
+      "country_code": "JP",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4405254448"
+      ]
+     }
+    ],
+    "countries": [
+     "JP"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Tsuyoshi Sato",
+    "raw_affiliation_strings": [
+     "Kokugakuin University Tochigi Junior College, Tochigi, Japan",
+     "The Tokyo Star Bank, Limited, Tokyo, Japan"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-5285-6327",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Kokugakuin University Tochigi Junior College, Tochigi, Japan",
+      "institution_ids": [
+       "https://openalex.org/I157090871",
+       "https://openalex.org/I4405254448"
+      ]
+     },
+     {
+      "raw_affiliation_string": "The Tokyo Star Bank, Limited, Tokyo, Japan",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1108/jiem-09-2025-0109",
+   "doi": "https://doi.org/10.1108/jiem-09-2025-0109",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1108/jiem-09-2025-0109",
+   "pdf_url": "https://www.emerald.com/jiem/article-pdf/doi/10.1108/JIEM-09-2025-0109/11248394/jiem-09-2025-0109en.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210212440",
+    "display_name": "Journal of International Economics and Management",
+    "issn_l": "2615-9856",
+    "issn": [
+     "2615-9856",
+     "2977-6104"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": false,
+    "listed_in": [
+     "doaj"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of International Economics and Management",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Purpose": [
+    0
+   ],
+   "This": [
+    1
+   ],
+   "study": [
+    2,
+    201
+   ],
+   "aims": [
+    3,
+    23
+   ],
+   "to": [
+    4,
+    24,
+    55,
+    86,
+    193
+   ],
+   "investigate": [
+    5
+   ],
+   "how": [
+    6
+   ],
+   "firms\u2019": [
+    7
+   ],
+   "positions": [
+    8
+   ],
+   "within": [
+    9
+   ],
+   "global": [
+    10,
+    206
+   ],
+   "semiconductor": [
+    11,
+    48
+   ],
+   "value": [
+    12,
+    207
+   ],
+   "chains": [
+    13
+   ],
+   "shape": [
+    14
+   ],
+   "their": [
+    15
+   ],
+   "capital-structure": [
+    16
+   ],
+   "decisions": [
+    17
+   ],
+   "under": [
+    18
+   ],
+   "varying": [
+    19
+   ],
+   "institutional": [
+    20,
+    38,
+    165,
+    191,
+    212,
+    229
+   ],
+   "environments.": [
+    21
+   ],
+   "It": [
+    22,
+    222
+   ],
+   "clarify": [
+    25
+   ],
+   "whether": [
+    26
+   ],
+   "leverage": [
+    27,
+    91,
+    102,
+    150,
+    161
+   ],
+   "is": [
+    28,
+    84,
+    151
+   ],
+   "primarily": [
+    29
+   ],
+   "determined": [
+    30
+   ],
+   "by": [
+    31,
+    210
+   ],
+   "supply": [
+    32,
+    225
+   ],
+   "chain": [
+    33,
+    208,
+    226
+   ],
+   "role,": [
+    34
+   ],
+   "integration": [
+    35,
+    119
+   ],
+   "scope": [
+    36
+   ],
+   "or": [
+    37,
+    118,
+    186
+   ],
+   "quality.": [
+    39
+   ],
+   "Design/methodology/approach": [
+    40
+   ],
+   "Using": [
+    41
+   ],
+   "an": [
+    42
+   ],
+   "unbalanced": [
+    43
+   ],
+   "panel": [
+    44,
+    65
+   ],
+   "of": [
+    45,
+    81,
+    126,
+    219
+   ],
+   "496": [
+    46
+   ],
+   "listed": [
+    47
+   ],
+   "firms": [
+    49,
+    129,
+    158
+   ],
+   "across": [
+    50
+   ],
+   "26": [
+    51
+   ],
+   "countries": [
+    52
+   ],
+   "from": [
+    53,
+    90
+   ],
+   "2004": [
+    54
+   ],
+   "2022,": [
+    56
+   ],
+   "we": [
+    57
+   ],
+   "combine": [
+    58
+   ],
+   "fixed-effects,": [
+    59
+   ],
+   "correlated": [
+    60
+   ],
+   "random": [
+    61
+   ],
+   "effects": [
+    62
+   ],
+   "and": [
+    63,
+    73,
+    95,
+    106,
+    142,
+    172,
+    189,
+    196,
+    205,
+    228
+   ],
+   "dynamic": [
+    64,
+    146
+   ],
+   "estimations.": [
+    66
+   ],
+   "The": [
+    67,
+    145,
+    200
+   ],
+   "analysis": [
+    68
+   ],
+   "incorporates": [
+    69
+   ],
+   "firm-level": [
+    70
+   ],
+   "financial": [
+    71,
+    233
+   ],
+   "data": [
+    72
+   ],
+   "sector": [
+    74
+   ],
+   "classifications.": [
+    75
+   ],
+   "A": [
+    76
+   ],
+   "two-step": [
+    77
+   ],
+   "system": [
+    78
+   ],
+   "generalized": [
+    79
+   ],
+   "method": [
+    80
+   ],
+   "moments": [
+    82
+   ],
+   "estimator": [
+    83
+   ],
+   "employed": [
+    85
+   ],
+   "mitigate": [
+    87
+   ],
+   "endogeneity": [
+    88
+   ],
+   "arising": [
+    89
+   ],
+   "persistence,": [
+    92
+   ],
+   "reverse": [
+    93
+   ],
+   "causality": [
+    94
+   ],
+   "omitted": [
+    96
+   ],
+   "variables.": [
+    97
+   ],
+   "Robustness": [
+    98
+   ],
+   "checks": [
+    99
+   ],
+   "include": [
+    100,
+    194
+   ],
+   "alternative": [
+    101
+   ],
+   "definitions,": [
+    103
+   ],
+   "winsorized": [
+    104
+   ],
+   "samples": [
+    105
+   ],
+   "variance": [
+    107
+   ],
+   "inflation": [
+    108
+   ],
+   "factor": [
+    109
+   ],
+   "diagnostics.": [
+    110
+   ],
+   "Findings": [
+    111
+   ],
+   "Functional": [
+    112
+   ],
+   "specialization,": [
+    113
+   ],
+   "rather": [
+    114,
+    175
+   ],
+   "than": [
+    115,
+    135,
+    176
+   ],
+   "regional": [
+    116
+   ],
+   "context": [
+    117
+   ],
+   "level,": [
+    120
+   ],
+   "emerges": [
+    121
+   ],
+   "as": [
+    122
+   ],
+   "the": [
+    123
+   ],
+   "primary": [
+    124
+   ],
+   "determinant": [
+    125
+   ],
+   "leverage.": [
+    127
+   ],
+   "Upstream": [
+    128
+   ],
+   "exhibit": [
+    130
+   ],
+   "significantly": [
+    131
+   ],
+   "higher": [
+    132
+   ],
+   "debt": [
+    133,
+    177
+   ],
+   "ratios": [
+    134
+   ],
+   "midstream": [
+    136
+   ],
+   "counterparts,": [
+    137
+   ],
+   "consistent": [
+    138
+   ],
+   "with": [
+    139
+   ],
+   "trade-off": [
+    140
+   ],
+   "theory": [
+    141
+   ],
+   "capital-intensity": [
+    143
+   ],
+   "arguments.": [
+    144
+   ],
+   "model": [
+    147,
+    218
+   ],
+   "confirms": [
+    148
+   ],
+   "that": [
+    149,
+    164,
+    224
+   ],
+   "persistent": [
+    152
+   ],
+   "over": [
+    153
+   ],
+   "time,": [
+    154
+   ],
+   "while": [
+    155
+   ],
+   "East": [
+    156
+   ],
+   "Asian": [
+    157
+   ],
+   "display": [
+    159
+   ],
+   "lower": [
+    160
+   ],
+   "\u2013": [
+    162
+   ],
+   "suggesting": [
+    163
+   ],
+   "support": [
+    166
+   ],
+   "increasingly": [
+    167
+   ],
+   "operates": [
+    168
+   ],
+   "through": [
+    169
+   ],
+   "equity": [
+    170
+   ],
+   "participation": [
+    171
+   ],
+   "public": [
+    173
+   ],
+   "investment": [
+    174
+   ],
+   "financing.": [
+    178
+   ],
+   "Research": [
+    179
+   ],
+   "limitations/implications": [
+    180
+   ],
+   "Future": [
+    181
+   ],
+   "research": [
+    182,
+    209
+   ],
+   "should": [
+    183
+   ],
+   "explore": [
+    184
+   ],
+   "instrumental-variable": [
+    185
+   ],
+   "matching": [
+    187
+   ],
+   "designs": [
+    188
+   ],
+   "extend": [
+    190
+   ],
+   "measures": [
+    192
+   ],
+   "policy-level": [
+    195
+   ],
+   "subregional": [
+    197
+   ],
+   "indicators.": [
+    198
+   ],
+   "Originality/value": [
+    199
+   ],
+   "bridges": [
+    202
+   ],
+   "corporate": [
+    203
+   ],
+   "finance": [
+    204
+   ],
+   "integrating": [
+    211
+   ],
+   "quality": [
+    213
+   ],
+   "into": [
+    214
+   ],
+   "a": [
+    215
+   ],
+   "dynamic,": [
+    216
+   ],
+   "role-based": [
+    217
+   ],
+   "capital": [
+    220
+   ],
+   "structure.": [
+    221
+   ],
+   "demonstrates": [
+    223
+   ],
+   "position": [
+    227
+   ],
+   "conditions": [
+    230
+   ],
+   "jointly": [
+    231
+   ],
+   "explain": [
+    232
+   ],
+   "heterogeneity": [
+    234
+   ],
+   "in": [
+    235
+   ],
+   "high-technology": [
+    236
+   ],
+   "industries.": [
+    237
+   ]
+  }
+ }
+]

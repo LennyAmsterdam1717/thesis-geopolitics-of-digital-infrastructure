@@ -1,0 +1,648 @@
+BATCH b002 -- 50 records: R00051 .. R00100
+
+### R00051 | 2021 | article | Lang: en
+TI: The 2020 Chinese export control law: a new compliance nightmare on the foreign trade law horizon?
+AB: On 1 December 2020, the Export Control Law of the People’s Republic of China entered into force. The PRC’s first comprehensive piece of
+    legislation on export control had been passed by the Standing Committee of the National People’s Congress on 17 October 2020 after a three-year
+    legislative process. Regarded as one of the PRC’s key responses in the engulfing China-United States trade dispute, the law has attracted wide
+    public attention. It has been described as “a new flashpoint in EU-China relations” posing “substantial challenges for European companies”. The
+    compliance costs of European companies who have a direct or indirect trade relationship with China will likely increase as a consequence of the
+    ECL and so does the legal uncertainty involved in doing business in and with China. The essay will examine the ECL’s background (1) as well as its
+    legislative approach and key provisions (2). It will then attempt to gauge the ECL’s immediate impacts and project its potential future
+    developments (3).
+
+### R00052 | 2023 | article | Lang: en
+TI: Semiconductors at the Intersection of Geoeconomics, Technonationalism, and Global Value Chains
+AB: This study provides a historical and contemporary analysis of the United States’ strategies in the global semiconductor industry, framed within
+    Joseph Nye’s three-dimensional chessboard analysis. This study examines the strategic responses of the United States from the 1980s to the
+    present, connecting these shifts to changes in international politics and geoeconomic alliances. It scrutinizes how the U.S. utilized its unipolar
+    power to respond to Japan’s growing semiconductor industry influence in the 1980s and its adoption of free-market principles during the
+    globalization era of the 1990s and 2000s. It further discusses how these multilateral shifts have led to a resurgence of technonationalism in the
+    late 2010s, responding to asymmetric interdependence in the global value chain of the semiconductor industry. This research contributes to the
+    comprehension of the dynamics of the industry within international politics and suggests insights into the ongoing Sino–American competition and
+    strategic realignment in the sector.
+
+### R00053 | 2020 | article | Lang: en
+TI: China's emerging role in the global semiconductor value chain
+AB: The global model of semiconductor development has resulted in an asymmetric and interdependent relationship between China's critical role in
+    semiconductor production and those regions such as the US which control the key inputs into the value chain. While this unbalanced relationship
+    has facilitated many of the companies involved in the value chain in exploiting the comparative advantage of different locations for different
+    functions and has allowed a complex ecosystem of supplier networks to emerge over time, the increasing influence of geopolitical considerations
+    associated with the growing tensions between the US and China has created considerable uncertainty about the future evolution of this value chain.
+    It is within this uncertain context that China's efforts to achieve greater autonomy in the development of its own semiconductor sector will be
+    examined in this paper.
+
+### R00054 | 2024 | article | Lang: en
+TI: China’s interdependent positioning in the semiconductor global value chain
+AB: The semiconductor global value chain (GVC) which was established by global lead companies and their strategic suppliers is now facing significant
+    disruption because of geopolitical tensions between the US and China. As semiconductor production became offshored to East Asia, China’s growing
+    market for semiconductors associated with its role as a major electronics assembly location facilitated its integration into the global value
+    chain for lower value added functions such as assembly and packaging. Together with its high level of optimisation, the GVC is also characterised
+    by significant oligopolies of intellectual property resulting in an overall asymmetric interdependence between locations in advanced and emerging
+    regions. Because of the vital role of the semiconductor sector in areas of national security and within the technology sector more widely, China
+    seeks to develop greater self-reliance in semiconductors at a time when its integration in the global value chain is facing significant threats.
+
+### R00055 | 2020 | article | Lang: en
+TI: Global value chains: A review of the multi-disciplinary literature
+AB: This article reviews the rapidly growing domain of global value chain (GVC) research by analyzing several highly cited conceptual frameworks and
+    then appraising GVC studies published in such disciplines as international business, general management, supply chain management, operations
+    management, economic geography, regional and development studies, and international political economy. Building on GVC conceptual frameworks, we
+    conducted the review based on a comparative institutional perspective that encompasses critical governance issues at the micro-, GVC, and
+    macro-levels. Our results indicate that some of these issues have garnered significantly more scholarly attention than others. We suggest several
+    future research topics such as microfoundations of GVC governance, GVC mapping, learning, impact of lead firm ownership and strategy, dynamics of
+    GVC arrangements, value creation and distribution, financialization, digitization, the impact of renewed protectionism, the impact of GVCs on
+    their macro-environment, and chain-level performance management.
+
+### R00056 | 2021 | article | Lang: en
+TI: Trade policies, firm strategies, and adaptive reconfigurations of global value chains
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00057 | 2022 | preprint | Lang: en
+TI: Global Value Chains: Measurement, Trends and Drivers
+AB: Global value chains (GVCs) have shaped the dynamics of globalisation in recent years. This paper reviews key concepts and tools to measure
+    countries’ involvement in GVCs, explores recent trends and investigates the underlying drivers of GVC participation empirically. The analysis in
+    the paper finds that in the last decade, GVCs have undergone an important transformation, with participation falling on the back of rising trade
+    costs and the trade integration of some large emerging market economies slowing, while the role of recent technological developments remains
+    unclear. In addition, supply chains appear to have become increasingly regional over time. The paper also offers an insight into the role of
+    production chain linkages in the transmission of recent global shocks across countries, uncovering important amplification effects on trade and
+    activity. Finally, it discusses future prospects for GVCs and global trade, including in the light of developments associated with the coronavirus
+    pandemic. [abstract from Crossref]
+
+### R00058 | 2024 | article | Lang: en
+TI: From Global Value Chains to Strategic Autonomy: The Limit of Interdependence in the US-China Semiconductor Rivalry
+AB: This research will explore the competition between China and the US, specifically in the context of chip war. The chip war highlights the
+    importance of understanding the dynamics of economic interdependence in international relations. In this case, the chip war is not simply a matter
+    of economic competition over market share but rather is part of a broader strategic competition between the US and China. The increasing reliance
+    on technology in areas such as supply chain management, cyber warfare, and military hardware has significantly elevated its importance in
+    contemporary international relations. Technological leadership and control over key technologies become a crucial geopolitical factor,
+    particularly in areas such as trade, diplomacy, and security. Meanwhile, technology has led to new opportunities between the countries to create
+    cooperation, China and The US see this as a new tool for political coercion or influence. This research will analyze China’s strategy to face The
+    US in the context of the chip war since The US itself sees the rapid technological development of China as a challenge. The paper analyzes the
+    factors driving this competition, including technological supremacy, national security concerns, and economic nationalism. It explores the
+    implications of the chip war for global supply chains, geopolitical stability, and the future of technological innovation. By examining the case
+    of the chip war, the paper challenges the traditional assumption that economic interdependence inevitably leads to peace and cooperation.Keywords:
+    The Chip War, The US-China strategic competition, interdependence, technology
+
+### R00059 | 2024 | article | Lang: en
+TI: A Sustainable Production Segment of Global Value Chain View on Semiconductors in China: Temporal and Spatial Evolution and Investment Network
+AB: The semiconductor industry is a pivotal hub in the global information sector, in which superpowers compete for technological dominance. As a
+    strategic, leading, and foundational sector, it is vital for advancing China’s manufacturing ambitions through new waves of transformation and
+    upgrades. Therefore, of particular concern is the crisis surrounding China’s semiconductor supply chain insecurity and the intensifying U.S.
+    sanctions on China’s high-tech companies. As such, in this study, we utilize data from China’s semiconductor enterprises, investments, and related
+    statistics from 2002 to 2020; industrial agglomeration indicators; and a social network analysis to examine the spatiotemporal pattern, industrial
+    agglomeration, and investment networks of six key value chain segments: wafer materials, packaging materials, semiconductor equipment, integrated
+    circuit (IC) design, manufacturing, and testing/packaging. The research focuses on how these sectors can contribute to sustainable growth and
+    economic responsibility within China’s semiconductor industry. Accordingly, the core questions explored were as follows: what are the
+    provincial-level spatial production dynamics and evolutionary characteristics within China’s semiconductor industry, and how do the
+    inter-provincial investment patterns manifest? The findings reveal the following: (1) The findings reveal a strong concentration of firms in the
+    Eastern Coastal region, particularly in Jiangsu, Shanghai, Zhejiang, and Guangdong. Additionally, IC design exhibits the highest clustering, and
+    other segments such as wafer materials, manufacturing, and packaging/testing are relatively concentrated, whereas equipment distribution is more
+    dispersed. (2) The industry expanded steadily from 2002 to 2013, with a rapid expansion from 2014 to 2020, particularly in Guangdong. (3)
+    Investment patterns are characterized by local and regional focus, strongly influenced by geographical proximity. This study aims to reveal the
+    geographic concentration patterns of China’s semiconductor industry and to explore its investment networks. The findings are intended to provide
+    theoretical support for optimizing sustainable industrial layouts, promoting sustainable industrial practices, and guiding policy formulation.
+    Furthermore, in the broader context of de-globalization, this study offers insights and recommendations for strengthening industrial autonomy and
+    sustainability in response to external challenges, thereby contributing to the sustainable development of a more robust domestic semiconductor
+    supply chain. These insights are particularly significant in safeguarding China’s technological independence and future economic stability amid
+    global tensions. Furthermore, by integrating sustainability into its semiconductor industry, China can create a more resilient, self-sufficient,
+    and environmentally responsible industrial sector, capable of meeting both domestic and global demands. As China continues to expand its
+    semiconductor industry, incorporating sustainable development principles will be essential for long-term success. The sustainable practices not
+    only ensures compliance with environmental regulations but also enhances industrial competitiveness, promotes green techniques and contributes to
+    broader societal goals. This aligns with China’s broader ambitions for sustainable development and positions the country as a key player in the
+    global green technology revolution.
+
+### R00060 | 2019 | article | Lang: en
+TI: Global Value Chain Development Report 2019: Technological innovation, supply chain trade, and workers in a globalized world
+AB: to better understand the ongoing development and evolution of global value chains and their implications for economic development.The findings,
+    interpretations, and conclusions expressed in this work are those of the authors and do not necessarily reflect the views of the co-
+
+### R00061 | 2026 | article | Lang: en
+TI: Institutional embeddedness and financial strategy in global value chains: evidence from the semiconductor industry in East Asia
+AB: Purpose This study aims to investigate how firms’ positions within global semiconductor value chains shape their capital-structure decisions under
+    varying institutional environments. It aims to clarify whether leverage is primarily determined by supply chain role, integration scope or
+    institutional quality. Design/methodology/approach Using an unbalanced panel of 496 listed semiconductor firms across 26 countries from 2004 to
+    2022, we combine fixed-effects, correlated random effects and dynamic panel estimations. The analysis incorporates firm-level financial data and
+    sector classifications. A two-step system generalized method of moments estimator is employed to mitigate endogeneity arising from leverage
+    persistence, reverse causality and omitted variables. Robustness checks include alternative leverage definitions, winsorized samples and variance
+    inflation factor diagnostics. Findings Functional specialization, rather than regional context or integration level, emerges as the primary
+    determinant of leverage. Upstream firms exhibit significantly higher debt ratios than midstream counterparts, consistent with trade-off theory and
+    capital-intensity arguments. The dynamic model confirms that leverage is persistent over time, while East Asian firms display lower leverage –
+    suggesting that institutional support increasingly operates through equity participation and public investment rather than debt financing.
+    Research limitations/implications Future research should explore instrumental-variable or matching designs and extend institutional measures to
+    include policy-level and subregional indicators. Originality/value The study bridges corporate finance and global value chain research by
+    integrating institutional quality into a dynamic, role-based model of capital structure. It demonstrates that supply chain position and
+    institutional conditions jointly explain financial heterogeneity in high-technology industries.
+
+### R00062 | 2024 | article | Lang: en
+TI: Big AI: Cloud infrastructure dependence and the industrialisation of artificial intelligence
+AB: Critical scholars contend that ‘There is no AI without Big Tech’. This study delves into the substantial role played by major technology
+    conglomerates, including Amazon, Microsoft, and Google (Alphabet), in the ‘industrialisation of artificial intelligence’. This concept
+    encapsulates the shift of AI technologies from the research and development stage to practical, real-world applications across diverse industry
+    sectors, resulting in new dependencies and associated investments. We employ the term ‘Big AI’ to encapsulate the structural convergence of AI and
+    Big Tech, characterised by the profound interdependence of AI with the infrastructure, resources, and investments of these major technology
+    companies. Using a ‘technographic’ approach, our study scrutinises the infrastructural support and investments of Big Tech in the AI sector,
+    focussing on corporate partnerships, acquisitions, and financial investments. Additionally, we conduct a detailed examination of the complete
+    spectrum of cloud platform products and services offered by Amazon, Microsoft, and Google. We demonstrate that AI is not merely an abstract idea
+    but an actual technology stack encompassing infrastructure, models, applications, and an ecosystem of applications and companies relying on this
+    stack. Significantly, these tech giants have seamlessly integrated all three components of the stack into their cloud offerings. Furthermore, they
+    have developed industry-focussed solutions and marketplaces aimed at attracting third-party developers and businesses, fostering the growth of a
+    broader AI ecosystem. This analysis underscores the intricate interdependence between AI and cloud infrastructure, emphasising the
+    industry-specific aspects of cloud AI.
+
+### R00063 | 2025 | article | Lang: en
+TI: Big-tech Strategic Partnerships in Artificial Intelligence
+AB: Big-tech firms such as Alphabet (Google), Amazon, Apple, Meta (Facebook), Microsoft, NVIDIA, and Tesla are leading the development and
+    commercialization of artificial intelligence (AI) by leveraging their strategic partnerships to access data, talent, and technical resources.
+    These partnerships enable AI innovation and market expansion among big-tech firms, accelerating their dominance. This paper shares the results of
+    a systematic literature review (SLR) of 74 papers to examine the motivations, operational practices, and challenges of big-tech AI partnerships.
+    The findings highlight three key insights: first, AI partnerships are primarily formed to acquire strategic resources, reduce costs, and enhance
+    reputation; second, big-tech firms rely on existing networks and complementary strengths, raising concerns about governance frameworks and power
+    imbalances; and, third, smaller firms face tensions related to dependency, data control, and ethical considerations, requiring careful negotiation
+    and governance mechanisms. Highlighting the understanding of these partnerships using the AI tech-stack frameworks of big-tech firms, and
+    analysing polarities such as dominance versus dependency, this paper advances theoretical perspectives on strategic partnerships in AI ecosystems.
+    It also highlights practical implications for partner managers navigating the changing power dynamics in AI strategic partnerships. The paper
+    concludes with research gaps, including the need for research on decision-making tools for practitioners. We hope these insights support
+    practitioners and academics to better understand the evolving role of big-tech strategic partnerships in shaping their unique AI ecosystems.
+
+### R00064 | 2024 | article | Lang: en
+TI: Platform power in AI: The evolution of cloud infrastructures in the political economy of artificial intelligence
+AB: In recent years, Amazon, Microsoft, and Google have become three of the dominant developers of AI infrastructures and services. The increasing
+    economic and political power of these companies over the data, computing infrastructures, and AI expertise that play a central role in the
+    development of contemporary AI technologies has led to major concerns among academic researchers, critical commentators, and policymakers
+    addressing their market and monopoly power. Picking up on such macro-level political-economic analyses, this paper more specifically investigates
+    the micro-material ways infrastructural power in AI is operated through the respective cloud AI infrastructures and services developed by their
+    cloud platforms: AWS, Microsoft Azure, and Google Cloud. Through an empirical analysis of their evolutionary trajectories in the context of AI
+    between January 2017 and April 2021, this paper argues that these cloud platforms attempt to exercise infrastructural power in three significant
+    ways: through vertical integration, their complementary innovation, and the power of abstraction. Each dynamic is strategically mobilised to
+    strengthen these platforms’ dominant position at the forefront of AI development and implementation. This complicates the critical evaluation and
+    regulation of AI technologies by public authorities. At the same time, these forms of infrastructural power in the cloud provide Amazon,
+    Microsoft, and Google with leverage to set the conditions of possibility for future AI production and deployment.
+
+### R00065 | 2024 | article | Lang: en
+TI: Legal Infrastructure for Inclusive Tech Development: Artificial Intelligence in the Global South
+AB: Artificial intelligence (AI) is impacting economic and legal orders, yet its benefits and burdens remain unevenly distributed. This paper asks
+    whether, and under what institutional and material conditions, the Global South can secure equitable participation in the AI economy. It advances
+    a normative claim grounded in distributive justice, drawing on Rawls, the capabilities approach, and TWAIL critiques, arguing that bridging the AI
+    divide is not a matter of charity but a duty of international cooperation under ICESCR Articles 2(1) and 15. Methodologically, the paper combines
+    doctrinal analysis of international human rights law with comparative assessment across six constraint domains: energy, finance, connectivity and
+    compute, governance, climate risk, and geopolitics. Existing literature privileges principle-level commitments such as fairness, rights, and
+    human-centric AI, yet they underspecify how legal obligations translate into operational mechanisms, standards participation, and
+    capacity-building for low- and middleincome states. The contribution is twofold. First, the paper develops an evaluative framework that
+    operationalizes distributive justice into four tests—benefit allocation, cost-bearance, voice in standards, and capacity building—linked to human
+    rights duties of participation, equity, and progressive realization. Second, it presents a policy toolbox, including renewable-aligned datacentre
+    siting, blended finance, phased compute access, open-weight model strategies, and structured engagement in standards bodies. The result is a
+    prioritized roadmap with legal, institutional, and measurable criteria that enable the Global South to translate justice claims into implementable
+    AI capacity.
+
+### R00066 | 2023 | article | Lang: en
+TI: BIG AI: THE CLOUD AS MARKETPLACE AND INFRASTRUCTURE
+AB: Cloud infrastructure platforms underpin most of today’s internet, functioning as the operating system of the internet and representing the most
+    important source of revenue for Big Tech companies. While most of the current hype around (“generative”) AI is focused on specific successful
+    products and initiatives like OpenAI (ChatGPT, DALL·E 2) and Stability AI (Stable Diffusion), they would not have been possible without the
+    significant infrastructural support and investments from Big Tech companies. This paper critically examines what we call Big AI, or those types
+    and deployments of AI that simply would not be feasible or even possible without the infrastructural support, partnerships, or investments
+    provided by Big Tech companies. To account for this, we articulate the key components of AI and how they are connected. By focusing on Big Tech’s
+    own products and service offerings, third-party applications, and models, we gain a more comprehensive understanding of what Big AI is, or looks
+    like today, and what it may become in the years to come—for which the infrastructure is being made right now. Further, we make a distinction
+    between the cloud platform products and service offerings from Big Tech (i.e. the cloud as an infrastructure for AI) and Big Tech as the host or
+    provided of marketplaces for diverse (AI-based) products and services from third-party businesses and developers (i.e. the cloud as a marketplace
+    for AI). Overall, this research provides the basis for a better understanding of the critical political economy of (Big) AI.
+
+### R00067 | 2026 | article | Lang: en
+TI: Redefining Digital Sovereignty: Infrastructural Dependence, Epistemic Asymmetry, and Governance Challenges in the Age of Big Tech
+AB: This article examines how digital sovereignty is being structurally reconfigured through the privatization of cybersecurity governance. As
+    governments increasingly depend on transnational technology firms for core security functions such as threat detection and cloud infrastructure,
+    they face new constraints in defining, overseeing, and enforcing public authority. The paper develops a framework of three structural dilemmas:
+    infrastructural dependency, epistemic asymmetry, and governance capacity gaps, to analyze how state sovereignty is reshaped through
+    socio-technical entanglements. Through comparative case studies of AWS Sovereign Cloud (European Union), Project Maven (United States), and LG CNS
+    Smart Surveillance (Korea), it shows how critical decisions about risk, classification, and control are embedded in proprietary systems.
+    Reconceptualizing sovereignty as governance capacity rather than exclusive control, the article contributes to emerging debates on algorithmic
+    governance, platform power, and digital constitutionalism. It argues that reclaiming digital sovereignty requires institutional architectures that
+    embed public oversight within the infrastructures and epistemologies of security.
+
+### R00068 | 2021 | article | Lang: en
+TI: Artificial intelligence techniques for enabling Big Data services in distribution networks: A review
+AB: Artificial intelligence techniques lead to data-driven energy services in distribution power systems by extracting value from the data generated
+    by the deployed metering and sensing devices. This paper performs a holistic analysis of artificial intelligence applications to distribution
+    networks, ranging from operation, monitoring and maintenance to planning. The potential artificial intelligence techniques for power system
+    applications and needed data sources are identified and classified. The following data-driven services for distribution networks are analyzed:
+    topology estimation, observability, fraud detection, predictive maintenance, non-technical losses detection, forecasting, energy management
+    systems, aggregated flexibility services and trading. A review of the artificial intelligence methods implemented in each of these services is
+    conducted. Their interdependencies are mapped, proving that multiple services can be offered as a single clustered service to different
+    stakeholders. Furthermore, the dependencies between the AI techniques with each energy service are identified. In recent years there has been a
+    significant rise of deep learning applications for time series prediction tasks. Another finding is that unsupervised learning methods are mainly
+    being applied to customer segmentation, buildings efficiency clustering and consumption profile grouping for non-technical losses detection.
+    Reinforcement learning is being widely applied to energy management systems design, although more testing in real environments is needed.
+    Distribution network sensorization should be enhanced and increased in order to obtain larger amounts of valuable data, enabling better service
+    outcomes. Finally, the future opportunities and challenges for applying artificial intelligence in distribution grids are discussed.
+
+### R00069 | 2020 | article | Lang: en
+TI: Smart Society and Artificial Intelligence: Big Data Scheduling and the Global Standard Method Applied to Smart Maintenance
+AB: The implementation of artificial intelligence (AI) in a smart society, in which the analysis of human habits is mandatory, requires automated data
+    scheduling and analysis using smart applications, a smart infrastructure, smart systems, and a smart network. In this context, which is
+    characterized by a large gap between training and operative processes, a dedicated method is required to manage and extract the massive amount of
+    data and the related information mining. The method presented in this work aims to reduce this gap with near-zero-failure advanced diagnostics
+    (AD) for smart management, which is exploitable in any context of Society 5.0, thus reducing the risk factors at all management levels and
+    ensuring quality and sustainability. We have also developed innovative applications for a human-centered management system to support scheduling
+    in the maintenance of operative processes, for reducing training costs, for improving production yield, and for creating a human–machine
+    cyberspace for smart infrastructure design. The results obtained in 12 international companies demonstrate a possible global standardization of
+    operative processes, leading to the design of a near-zero-failure intelligent system that is able to learn and upgrade itself. Our new method
+    provides guidance for selecting the new generation of intelligent manufacturing and smart systems in order to optimize human–machine interactions,
+    with the related smart maintenance and education.
+
+### R00070 | 2023 | article | Lang: en
+TI: An environment safety monitoring system for agricultural production based on artificial intelligence, cloud computing and big data networks
+AB: Monitoring the agricultural production environment is crucial for optimal crop growth and resource efficiency. Cloud Computing, Artificial
+    Intelligence (AI), and Big Data have revolutionized traditional agriculture, promising improved output and product quality. The popularity of
+    these technologies drives their application in safety monitoring. This system facilitates data collection and transmission among equipment,
+    overcoming challenges of traditional systems like investment, costs, and maintenance. In this paper, cloud computing-based AI optimization
+    technology and big data network were proposed to monitor the safety of the agricultural production environment, and the shortcomings of
+    traditional distance vector hop (DV hop) positioning algorithms were analyzed in depth. RSSI (Received Signal Strength Indication) technology
+    improved the traditional DV Hop location method. The paper analyses direct and indirect transmission for data transmission between WSN and cloud
+    nodes and favors indirect transmission because it consumes less invalid energy. Finally, the article compares several evaluations of alternative
+    algorithms for monitoring system performance, including data transmission reliability, data reception rate, and data delay. The experimental
+    results in this paper showed that in the data reception rate test, the data reception rate of System 2 was 97% at the lowest and 99% at the
+    highest, both exceeding 95%.
+
+### R00071 | 2022 | article | Lang: en
+TI: Our New Artificial Intelligence Infrastructure: Becoming Locked into an Unsustainable Future
+AB: Artificial intelligence (AI) is becoming increasingly important for the infrastructures that support many of society’s functions. Transportation,
+    security, energy, education, the workplace, the government have all incorporated AI into their infrastructures for enhancement and/or protection.
+    In this paper, we argue that not only is AI seen as a tool for augmenting existing infrastructures, but AI itself is becoming an infrastructure
+    that many services of today and tomorrow will depend upon. Considering the vast environmental consequences associated with the development and use
+    of AI, of which the world is only starting to learn, the necessity of addressing AI alongside the concept of infrastructure points toward the
+    phenomenon of carbon lock-in. Carbon lock-in refers to society’s constrained ability to reduce carbon emissions technologically, economically,
+    politically, and socially. These constraints are due to the inherent inertia created by entrenched technological, institutional, and behavioral
+    norms. That is, the drive for AI adoption in virtually every sector of society will create dependencies and interdependencies from which it will
+    be hard to escape. The crux of this paper boils down to this: in conceptualizing AI as infrastructure we can recognize the risk of lock-in, not
+    just carbon lock-in but lock-in as it relates to all the physical needs to achieve the infrastructure of AI. This does not exclude the possibility
+    of solutions arising with the rise of these technologies; however, given these points, it is of the utmost importance that we ask inconvenient
+    questions regarding these environmental costs before becoming locked into this new AI infrastructure.
+
+### R00072 | 2024 | preprint | Lang: en
+TI: Computing Power and the Governance of Artificial Intelligence
+AB: Computing power, or "compute," is crucial for the development and deployment of artificial intelligence (AI) capabilities. As a result,
+    governments and companies have started to leverage compute as a means to govern AI. For example, governments are investing in domestic compute
+    capacity, controlling the flow of compute to competing countries, and subsidizing compute access to certain sectors. However, these efforts only
+    scratch the surface of how compute can be used to govern AI development and deployment. Relative to other key inputs to AI (data and algorithms),
+    AI-relevant compute is a particularly effective point of intervention: it is detectable, excludable, and quantifiable, and is produced via an
+    extremely concentrated supply chain. These characteristics, alongside the singular importance of compute for cutting-edge AI models, suggest that
+    governing compute can contribute to achieving common policy objectives, such as ensuring the safety and beneficial use of AI. More precisely,
+    policymakers could use compute to facilitate regulatory visibility of AI, allocate resources to promote beneficial outcomes, and enforce
+    restrictions against irresponsible or malicious AI development and usage. However, while compute-based policies and technologies have the
+    potential to assist in these areas, there is significant variation in their readiness for implementation. Some ideas are currently being piloted,
+    while others are hindered by the need for fundamental research. Furthermore, naive or poorly scoped approaches to compute governance carry
+    significant risks in areas like privacy, economic impacts, and centralization of power. We end by suggesting guardrails to minimize these risks
+    from compute governance.
+
+### R00073 | 2025 | preprint | Lang: it
+TI: Full-Stack AI Governance
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00074 | 2026 | article | Lang: en
+TI: China’s outbound AI strategy starts with models and governance and ends with chips
+AB: Beijing is strategically planning to export AI rules and models before its chips; how should Europe engage?
+
+### R00075 | 2026 | preprint | Lang: en
+TI: Hardware-Level Governance of AI Compute: A Feasibility Taxonomy for Regulatory Compliance and Treaty Verification
+AB: The governance of frontier AI increasingly relies on controlling access to computational resources, yet the hardware-level mechanisms invoked by
+    policy proposals remain largely unexamined from an engineering perspective. This paper bridges the gap between AI governance and computer
+    engineering by proposing a taxonomy of 20 hardware-level governance mechanisms, organised by function (monitoring, verification, enforcement) and
+    assessed for technical feasibility on a four-point scale from currently deployable to speculative. For each mechanism, we provide a technical
+    description, a feasibility rating, and an identification of adversarial vulnerabilities. We map the taxonomy onto four governance scenarios:
+    domestic regulation, bilateral agreements, multilateral treaty verification, and industry self-regulation. Our analysis reveals a structural
+    mismatch: the mechanisms most needed for treaty verification, including on-chip compute metering, cryptographic proof-of-training, and
+    hardware-embedded enforcement, are also the least mature. We assess principal threats to compute-based governance, including algorithmic
+    efficiency gains, distributed training methods, and sovereignty concerns. We identify a temporal constraint: the window during which semiconductor
+    manufacturing concentration makes hardware-level governance implementable is narrowing, while R&D timelines for critical mechanisms span years. We
+    present an adversary-tiered threat analysis distinguishing commercial, non-state, and nation-state actors, arguing the appropriate security
+    standard is tamper-evident assurance analogous to IAEA verification rather than absolute tamper-proofing. The taxonomy, feasibility
+    classification, and mechanism-to-scenario mapping provide a technical foundation for policymakers and identify the R&D investments required before
+    hardware-level governance can support verifiable international agreements.
+
+### R00076 | 2025 | article | Lang: en
+TI: Open Problems in Technical AI Governance
+AB: AI progress is creating a growing range of risks and opportunities, but it is often unclear how they should be navigated. In many cases, the
+    barriers and uncertainties faced are at least partly technical. Technical AI governance, referring to technical analysis and tools for supporting
+    the effective governance of AI, seeks to address such challenges. It can help to (a) identify areas where intervention is needed, (b) identify and
+    assess the efficacy of potential governance actions, and (c) enhance governance options by designing mechanisms for enforcement, incentivization,
+    or compliance. In this paper, we explain what technical AI governance is, why it is important, and present a taxonomy and incomplete catalog of
+    its open problems. This paper is intended as a resource for technical researchers or research funders looking to contribute to AI governance.
+
+### R00077 | 2026 | article | Lang: en
+TI: AI Chips and the Economics of Computer
+AB: Because chips exhibit large differences in speed, power consumption, and cost across tasks, performance, energy use, and time often involve
+    intricate trade-offs under heterogeneous workloads. As frontier models continue to scale, compute is increasingly becoming a binding constraint,
+    yet the economic meaning of “one additional unit of compute” remains insufficiently well defined. This paper links chip specialization to cost
+    functions, market structure, and industrial policy, and explicitly incorporates the system-level division of labor between training and inference.
+    It further emphasizes that leading-edge process capacity is scarce, so compute tends to concentrate in a small number of firms and countries,
+    raising entry barriers in the compute–chip ecosystem and strengthening the extent to which industrial policy instruments such as subsidies, tax
+    incentives, and export controls can generate salient shocks to the supply of compute.
+
+### R00078 | 2026 | preprint | Lang: en
+TI: Does Distributed Training Undermine Compute Governance?
+AB: Compute governance proposals often rely on the assumption that frontier AI training requires large, detectable computing clusters. However, recent
+    advances in distributed training algorithms could allow developers to conduct frontier-scale training on distributed agglomerations of hardware,
+    rather than needing large datacenter facilities. Developers who prefer not to be constrained by regulations may structure their hardware in a
+    manner that evades the registration and monitoring requirements associated with compute governance. Therefore, regulations must be designed to
+    detect and prevent illicit distributed training operations. This paper evaluates the feasibility of such evasion and outlines recommended
+    countermeasures, including whistleblowing, chip tracking, forensic accounting, and memory and compute thresholds for clusters.
+
+### R00079 | 2026 | preprint | Lang: en
+TI: Timing and Memory Telemetry on GPUs for AI Governance
+AB: The rapid expansion of GPU-accelerated computing has enabled major advances in large-scale artificial intelligence (AI), while heightening
+    concerns about how accelerators are observed or governed once deployed. Governance is essential to ensure that large-scale compute infrastructure
+    is not silently repurposed for training models, circumventing usage policies, or operating outside legal oversight. Because current GPUs expose
+    limited trusted telemetry and can be modified or virtualized by adversaries, we explore whether compute-based measurements can provide actionable
+    signals of utilization when host and device are untrusted. We introduce a measurement framework that leverages architectural characteristics of
+    modern GPUs to generate timing- and memory-based observables that correlate with compute activity. Our design draws on four complementary
+    primitives: (1) a probabilistic, workload-driven mechanism inspired by Proof-of-Work (PoW) to expose parallel effort, (2) sequential,
+    latency-sensitive workloads derived via Verifiable Delay Functions (VDFs) to characterize scalar execution pressure, (3) General Matrix
+    Multiplication (GEMM)-based tensor-core measurements that reflect dense linear-algebra throughput, and (4) a VRAM-residency test that
+    distinguishes on-device memory locality from off-chip access through bandwidth-dependent hashing. These primitives provide statistical and
+    behavioral indicators of GPU engagement that remain observable even without trusted firmware, enclaves, or vendor-controlled counters. We evaluate
+    their responses to contention, architectural alignment, memory pressure, and power overhead, showing that timing shifts and residency latencies
+    reveal meaningful utilization patterns. Our results illustrate why compute-based telemetry can complement future accountability mechanisms by
+    exposing architectural signals relevant to post-deployment GPU governance.
+
+### R00080 | 2025 | preprint | Lang: en
+TI: Toward a Global Regime for Compute Governance: Building the Pause Button
+AB: As AI capabilities rapidly advance, the risk of catastrophic harm from large-scale training runs is growing. Yet the compute infrastructure that
+    enables such development remains largely unregulated. This paper proposes a concrete framework for a global "Compute Pause Button": a governance
+    system designed to prevent dangerously powerful AI systems from being trained by restricting access to computational resources. We identify three
+    key intervention points -- technical, traceability, and regulatory -- and organize them within a Governance--Enforcement--Verification (GEV)
+    framework to ensure rules are clear, violations are detectable, and compliance is independently verifiable. Technical mechanisms include
+    tamper-proof FLOP caps, model locking, and offline licensing. Traceability tools track chips, components, and users across the compute supply
+    chain. Regulatory mechanisms establish constraints through export controls, production caps, and licensing schemes. Unlike post-deployment
+    oversight, this approach targets the material foundations of advanced AI development. Drawing from analogues ranging from nuclear
+    non-proliferation to pandemic-era vaccine coordination, we demonstrate how compute can serve as a practical lever for global cooperation. While
+    technical and political challenges remain, we argue that credible mechanisms already exist, and that the time to build this architecture is now,
+    before the window for effective intervention closes.
+
+### R00081 | 2025 | article | Lang: en
+TI: Optimizing DFT Test Coverage for AI Accelerators and Compute Chips
+AB: The number of transistors, heterogeneous cores, and chiplet-based integrations packed into AI accelerators and compute chips at advanced nodes has
+    steep test and reliability requirements. This paper provides a practical and straightforward design of Design for Test (DFT) coverage optimisation
+    when available resources are limited in terms of cost and time. It begins with the principles of scan, traditional fault models, and access
+    standards (IEEE 1149.1/1500/1687). It proceeds to current developments, including hierarchical DFT, pattern compression, cell-sensitive faults,
+    and power/thermal-sensitive testing. Specific AI silicon issues, such as massive parallel operation, large memory hierarchies, multiple
+    clock/power domains, and 3D packaging, are converted into actual techniques: full/partial scan with at-speed capture, MBIST/LBIST, boundary scan
+    reuse, TSV and micro-bump testing, and stress-controlled scheduling. An overview of the key steps includes the initial plans for RTL/floorplan,
+    coverage target (Example. DPPM), fault model, ML-assisted ATPG, hierarchical IP wrappers, chiplet/3D integration, coverage grading, and production
+    correlation. Cases of improvements in the yield and test time in accelerator and chiplet processors at high volume are seen. In the future,
+    multi-stage access networks will be necessary for heterogeneous integration and wafer-to-wafer stacking. In-field/online DFT will transition to
+    continuous health monitoring and self-repair, and adaptive pattern generation will become possible through AI-based automation of defect
+    analytics. This leads to a practical roadmap for high-yield, reliable, and cost-effective testing of next-generation AI computing.
+
+### R00082 | 2025 | book-chapter | Lang: en
+TI: Supercomputers, AI, and the Public Interest
+AB: This chapter examines how supercomputers and artificial intelligence (AI) have emerged as critical digital public infrastructure, reshaping the
+    landscape of public interest computing. It analyses how the unprecedented computational demands of modern AI systems, particularly large language
+    models, represent a significant departure from previous democratised computing paradigms, raising fundamental questions about participation in AI
+    development and ensuring these powerful resources serve the public interest. The analysis traces the evolution of supercomputers from specialised
+    scientific instruments to essential infrastructure for addressing complex societal challenges, from climate modelling to pandemic response. This
+    transformation has prompted substantial strategic investments by both the European Union (through the EuroHPC Joint Undertaking) and the United
+    Kingdom (including Isambard-AI), reflecting their recognition of advanced computing resources as crucial for maintaining technological sovereignty
+    and fostering innovation. The chapter explores the governance frameworks developed to manage access to these critical resources, comparing the
+    EU's comprehensive regulatory approach with the UK's more facility-specific governance models. These frameworks attempt to balance competing
+    demands—scientific excellence, commercial innovation, public benefit, and environmental sustainability—while ensuring these resources remain
+    accessible to diverse user communities beyond traditional scientific computing domains. The chapter examines how access policies have evolved to
+    accommodate AI workloads, with examples of successful deployments in public interest domains including weather forecasting, healthcare, and
+    education. The analysis concludes by identifying ongoing governance challenges: balancing open scientific access with commercial confidentiality,
+    ensuring equitable resource distribution across different research domains, addressing growing energy demands, and maintaining democratic
+    oversight of increasingly complex technical systems—all while preserving the potential of these powerful resources to serve the public good.
+
+### R00083 | 2026 | review | Lang: en
+TI: Sovereign AI supercomputers: a global landscape review of unprecedented biomedical research infrastructure
+AB: Artificial intelligence (AI) has rapidly become the focal point of global governmental attention and investment. Nations are launching AI for
+    science strategies on a scale comparable to historic endeavors such as Apollo and the Manhattan Project. These coordinated programs carry profound
+    promise for people living with cancer, for those at risk of disease and for transformative public benefit. Central to this transformation is the
+    rise of sovereign AI supercomputers which are fundamentally reshaping biomedical research. These publicly owned systems provide secure,
+    large-scale computational capacity, enabling integration of complex health data and rapid analysis that was previously constrained. This review
+    examines the geographic distribution, technical capabilities, and biomedical applications of these infrastructures. Key computational workloads
+    that now benefit significantly from AI implementations include cancer imaging and diagnosis, personalized treatments, whole-genome and single-cell
+    level analysis, and computational drug discovery. This approach has supercharged our efforts at the United Kingdom's Cancer Vaccine AI &
+    Supercomputing Project, our flagship national initiative to create new AI foundation models to accelerate the development of tools to establish
+    immunity from cancer. In addition, this review evaluates governance models that safeguard patient privacy and intellectual property as well as
+    measures that promote international collaboration while preserving compliance with regional regulations and make safer, more precise and effective
+    treatments for public benefit. Substantial challenges exist, however, including inequitable resource availability, heterogeneous data standards
+    and regulatory frameworks, and unbalanced computational expertise impeding the effective use of sovereign compute. Global collaborations are key
+    to providing equitable access to advanced analytics, shortening the path from bench to bedside, and developing critical innovative tools for
+    people affected by cancer.
+
+### R00084 | 2025 | preprint | Lang: en
+TI: Trends in AI Supercomputers
+AB: Frontier AI development relies on powerful AI supercomputers, yet analysis of these systems is limited. We create a dataset of 500 AI
+    supercomputers from 2019 to 2025 and analyze key trends in performance, power needs, hardware cost, ownership, and global distribution. We find
+    that the computational performance of AI supercomputers has doubled every nine months, while hardware acquisition cost and power needs both
+    doubled every year. The leading system in March 2025, xAI's Colossus, used 200,000 AI chips, had a hardware cost of \$7B, and required 300 MW of
+    power, as much as 250,000 households. As AI supercomputers evolved from tools for science to industrial machines, companies rapidly expanded their
+    share of total AI supercomputer performance, while the share of governments and academia diminished. Globally, the United States accounts for
+    about 75% of total performance in our dataset, with China in second place at 15%. If the observed trends continue, the leading AI supercomputer in
+    2030 will achieve $2\times10^{22}$ 16-bit FLOP/s, use two million AI chips, have a hardware cost of \$200 billion, and require 9 GW of power. Our
+    analysis provides visibility into the AI supercomputer landscape, allowing policymakers to assess key AI trends like resource needs, ownership,
+    and national competitiveness.
+
+### R00085 | 2026 | preprint | Lang: en
+TI: Enclave or Anchor? Tracing Regional Value Capture at Europe's AI Infrastructure Sites
+AB: The build-out of artificial intelligence infrastructure across Europe is routinely justified by the economic value it is expected to bring to host
+    regions. Yet hosting an activity is not the same as capturing its value. Building on the finding that AI compute and AI innovation form two
+    spatially decoupled geographies, this paper turns from the map to the individual site and asks a question that the regional scale leaves open:
+    when a data centre or a public supercomputer is sited in a European region, through what channels, and to what extent, is economic value captured
+    locally rather than exported, and what determines the outcome? The paper makes two contributions. First, it operationalises the
+    enclave-tocapability continuum as a framework of six measurable value-capture dimensions: employment, local procurement, fiscal balance, energy
+    and resource terms, ownership and profit flows, and knowledge linkage. Second, it applies the framework to three contrasting European cases
+    selected for maximum variation, using current public, regulatory and documentary evidence: the saturated hyperscale cluster around Dublin; the
+    engineered waste-heat linkage of the Nordic district-heating sites; and the researchled EuroHPC AI Factory at the Bologna Tecnopolo. The
+    comparison indicates that a host region's position on the continuum is set less by the scale of the infrastructure it accommodates than by the
+    institutions negotiated around it. The analysis is a desk-based assessment on public sources; it establishes a framework and an evidence baseline,
+    and specifies the primary-data agenda, above all sitelevel interviews and access-to-information requests, that would convert illustration into
+    measurement. The argument has direct implications for the siting and design of the compute still to be built, including Europe's planned AI
+    gigafactories. [abstract from Crossref]
+
+### R00086 | 2024 | article | Lang: en
+TI: Super AI, Generative AI, Narrow AI and Chatbots: An Assessment of Artificial Intelligence Technologies for The Public Sector and Public
+    Administration
+AB: Artificial intelligence encompasses a wide range of approaches, methodologies, and techniques aimed at mimicking human intelligence in machines.
+    In recent times, the concepts of Generative Artificial Intelligence (AI), Super AI, and Narrow AI have attracted considerable attention.
+    Undoubtedly, the success of ChatGPT in capturing all attention has played a significant role in this. Artificial intelligence technology has a
+    profound impact on all sectors, and sector representatives are striving to adapt to this technology more quickly. It is projected that artificial
+    intelligence could generate an economic size of 13 trillion American dollars by 2030. Developments in artificial intelligence technologies
+    undoubtedly lead to significant improvements in the functioning of public institutions and access for citizens. Artificial intelligence has the
+    potential to be used in many public services, including security and defense, healthcare services, education, transportation and infrastructure,
+    environmental and natural resource management, law and justice systems, among others. Therefore, evaluating the types of artificial intelligence,
+    Narrow AI applications, and chatbots for public use is seen as highly beneficial from the perspective of public administration and the public
+    sector. In our study, the topics of super artificial intelligence, generative artificial intelligence, narrow artificial intelligence, and
+    chatbots have been extensively evaluated within the context of the public sector and public administration. Utilizing findings from both Turkish
+    and English literature reviews, the importance and potential impacts of artificial intelligence within the public sector, along with current
+    trends, have been comprehensively assessed. This research delves into the concepts of artificial intelligence and its subsets—super AI, generative
+    AI, narrow AI, and chatbots—within the general framework of the public sector. China and the United States are pioneering and leading countries in
+    terms of investment. Although the U.S. stands out in many areas regarding investment, China's integration of artificial intelligence with national
+    strategies and its policies indicate that it may play a more dominant role in the future. There are four main implementation areas of artificial
+    intelligence in the public sector: efficiency and automation, service delivery, data-driven governance, and ethical and regulatory challenges. A
+    review of the literature reveals that the ethical, legal, and social implications of implementing artificial intelligence in the public sector
+    require more careful consideration. The study makes a significant contribution to the field of artificial intelligence discussions in public
+    administration and the public sector, providing a comprehensive assessment of current discussions on artificial intelligence in the literature.
+
+### R00087 | 2026 | preprint | Lang: en
+TI: Enclave or Anchor? Tracing Regional Value Capture at Europe's AI Infrastructure Sites
+AB: The build-out of artificial intelligence infrastructure across Europe is routinely justified by the economic value it is expected to bring to host
+    regions. Yet hosting an activity is not the same as capturing its value. Building on the finding that AI compute and AI innovation form two
+    spatially decoupled geographies, this paper turns from the map to the individual site and asks a question that the regional scale leaves open:
+    when a data centre or a public supercomputer is sited in a European region, through what channels, and to what extent, is economic value captured
+    locally rather than exported, and what determines the outcome? The paper makes two contributions. First, it operationalises the
+    enclave-to-capability continuum as a framework of six measurable value-capture dimensions: employment, local procurement, fiscal balance, energy
+    and resource terms, ownership and profit flows, and knowledge linkage. Second, it applies the framework to three contrasting European cases
+    selected for maximum variation, using current public, regulatory and documentary evidence: the saturated hyperscale cluster around Dublin; the
+    engineered waste-heat linkage of the Nordic district-heating sites; and the research-led EuroHPC AI Factory at the Bologna Tecnopolo. The
+    comparison indicates that a host region’s position on the continuum is set less by the scale of the infrastructure it accommodates than by the
+    institutions negotiated around it. The analysis is a desk-based assessment on public sources; it establishes a framework and an evidence baseline,
+    and specifies the primary-data agenda, above all site-level interviews and access-to-information requests, that would convert illustration into
+    measurement. The argument has direct implications for the siting and design of the compute still to be built, including Europe’s planned AI
+    gigafactories. Keywords: artificial intelligence infrastructure; regional value capture; economic geography; data centres; AI Factories;
+    absorptive capacity; enclaves; Europe
+
+### R00088 | 2024 | article | Lang: en
+TI: LEONARDO: A Pan-European Pre-Exascale Supercomputer for HPC and AI applications
+AB: A new pre-exascale computer cluster has been designed to foster scientific progress and competitive innovation across European research systems,
+    it is called LEONARDO. This paper describes thegeneral architecture of the system and focuses on the technologies adopted for its GPU-accelerated
+    partition. High density processing elements, fast data movement capabilities and mature software stack collections allow the machine to run
+    intensive workloads in a flexible and scalable way. Scientific applications from traditional High Performance Computing (HPC) as well as emerging
+    Artificial Intelligence (AI) domains can benefit from this large apparatus in terms of time and energy to solution.
+
+### R00089 | 2021 | preprint | Lang: en
+TI: JUWELS Booster -- A Supercomputer for Large-Scale AI Research
+AB: In this article, we present JUWELS Booster, a recently commissioned high-performance computing system at the Jülich Supercomputing Center. With
+    its system architecture, most importantly its large number of powerful Graphics Processing Units (GPUs) and its fast interconnect via InfiniBand,
+    it is an ideal machine for large-scale Artificial Intelligence (AI) research and applications. We detail its system architecture, parallel,
+    distributed model training, and benchmarks indicating its outstanding performance. We exemplify its potential for research application by
+    presenting large-scale AI research highlights from various scientific fields that require such a facility.
+
+### R00090 | 2022 | article | Lang: en
+TI: Minding the gap(s): public perceptions of AI and socio-technical imaginaries
+AB: Deepening and digging into the social side of AI is a novel but emerging requirement within the AI community. Future research should invest in an
+    “AI for people”, going beyond the undoubtedly much-needed efforts into ethics, explainability and responsible AI. The article addresses this
+    challenge by problematizing the discussion around AI shifting the attention to individuals and their awareness, knowledge and emotional response
+    to AI. First, we outline our main argument relative to the need for a socio-technical perspective in the study of AI social implications. Then, we
+    illustrate the main existing narratives of hopes and fears associated with AI and robots. As building blocks of broader “sociotechnical
+    imaginaries”, narratives are powerful tools that shape how society sees, interprets and organizes technology. An original empirical study within
+    the University of Bologna collects the data to examine the levels of awareness, knowledge and emotional response towards AI, revealing interesting
+    insights to be carried on in future research. Replete with exaggerations, both utopian and dystopian narratives are analysed with respect to some
+    relevant socio-demographic variables (gender, generation and competence). Finally, focusing on two issues—the state of AI anxiety and the point of
+    view of non-experts—opens the floor to problematizing the discourse around AI, sustaining the need for a sociological perspective in the field of
+    AI and discussing future comparative research.
+
+### R00091 | 2025 | article | Lang: en
+TI: Understanding interrelationships between AI and digital public infrastructure (DPI) in India and Brazil
+AB: The conversation around artificial intelligence (AI) has gained tremendous momentum, especially since the onset of widespread use of generative
+    AI. While certain countries dominate AI’s discourse, development and deployment, others are rushing to see how AI strategies can be built for
+    their economies, in an effort to avoid missing out on potential benefits. To that end, many countries, including the BRICS nations, are seeking to
+    develop their own competencies for AI development and are working towards greater AI sovereignty. In this context, the conversation around digital
+    public infrastructure (DPI) is critical, given that both AI and DPI have the potential, when implemented well, to mutually advance the public
+    good. In this article, we discuss the interrelationships between AI and DPI, with a particular emphasis on how this interrelationship is being
+    operationalised in India and Brazil. We suggest two broad frames—AI for DPI, and DPI for AI—and examine the frameworks that integrate AI and DPI.
+    We also point to some emergent risks and future considerations that countries and their policymakers need to take into account when considering
+    interactions between AI and DPI.
+
+### R00092 | 2023 | article | Lang: en
+TI: The cloud sovereignty nexus: How the European Union seeks to reverse strategic dependencies in its digital ecosystem
+AB: How does the European Union balance the need to migrate data to the cloud with the imperative of reducing its dependence on foreign cloud
+    providers? Cloud computing is a critical technology for the competitiveness of the European Union (EU) in the digital economy. This paper argues
+    that the EU is adopting a host of regulatory requirements and industrial policy tools—which fall under the umbrella term of ‘data sovereignty’—not
+    only to protect the confidentiality of European data, but also to counter the dominance of US vendors in the European cloud market. To demonstrate
+    how data sovereignty principles are woven into current EU policy initiatives, the paper presents two case studies: Gaia‐X and the European
+    Alliance for Industrial Data, Edge, and Cloud. Linking data sovereignty to the lack of a competitive European cloud ecosystem sheds light on the
+    strategic dimension of cloud computing in a way that treating them separately would not do.
+
+### R00093 | 2024 | article | Lang: en
+TI: The Discursive Struggle for Digital Sovereignty: Security, Economy, Rights and the Cloud Project Gaia‐X
+AB: This article explores the struggle for ‘digital sovereignty’ in the European Union (EU). A seeming contradiction – the internet, after all, spans
+    the globe – digital sovereignty is portrayed as the winning geoeconomic formula to keep the EU secure, competitive and democratic in the digital
+    future. Approaching digital sovereignty as a discursive claim and analysing it through a case study of the European cloud project Gaia‐X, we show
+    that there is no singular understanding of digital sovereignty in the EU. Instead, we identify six different conceptions across the domains of
+    security, economy and rights. This article outlines three scenarios for how the digital sovereignty agenda may develop and thus shape the EU's
+    digital policy and its relations with the rest of the world: constitutional tolerance (where the conceptions co‐exist), hegemony (where one
+    conception dominates) or collapse (where the agenda falls apart due to inbuilt conceptual contradictions).
+
+### R00094 | 2025 | preprint | Lang: en
+TI: EuroStack – A European Alternative for Digital Sovereignty
+AB: This report proposes the EuroStack initiative as a mission-driven industrial strategy to reclaim Europe’s digital sovereignty. Confronting a
+    landscape in which more than four-fifths of core digital technologies used in Europe are imported, and foundational AI models, cloud
+    infrastructure and advanced semiconductors are dominated by non-European firms, the authors argue that strategic autonomy is now a prerequisite
+    for competitiveness and democratic resilience. EuroStack sets out a layered technology stack—spanning raw materials, chips, networks, Internet of
+    Things (IoT) and devices, cloud, software, and data &amp; AI—designed to integrate public-interest standards of openness, sustainability and
+    interoperability from end to end. By lowering adoption costs for small and medium-sized enterprises, deepening knowledge spillovers, and
+    rebalancing bargaining power along global value chains, the initiative seeks to reverse the region’s innovation gap and turn a fragmented digital
+    landscape into an ecosystem that creates, rather than merely extracts, value. Crucially, EuroStack rejects autarky: it calls for open, rules-based
+    partnerships that respect European values while safeguarding critical capabilities, positioning the Union to shape—rather than follow—the
+    techno-political order of the 21st century. [abstract from Crossref]
+
+### R00095 | 2022 | article | Lang: en
+TI: Contested Spatialities of Digital Sovereignty
+AB: “Digital sovereignty” has become a buzzword in digital policies. Contrary to the imaginary of digital transformation as preceding an era of
+    limitless global networking in the 1990s, approaches to state regulation and delimitation of data flows as well as programmes for national digital
+    infrastructures are justified with calls for digital sovereignty across very different contexts. This forum brings together contributions from
+    political geography, law, computer science, and ethics that compare and analyse discourses and practices of digital sovereignty. The case studies
+    on Russia and the EU reveal parallels as well as fundamental differences in the conception and implementation of digital sovereignty. Essays on
+    the challenges posed by new forms of cross-border interaction (such as cloud computing) and new actors (such as digital platforms) illustrate that
+    the traditional coupling of concepts of sovereignty, territoriality and the state, of jurisdiction and borders, must be rethought. The essays in
+    this forum thus make it clear that the digital transformation is not simply a socio-technical modernisation process. It is rather shaped in
+    specific ways and should be understood and analysed as (geo)-political discourses and practices. The forum contributes to the development of a
+    political digital geography that analyses how the digital transformation is contested and produced in specific ways and unearths the politics and
+    spatialities conceived and produced in these discourses and practices.
+
+### R00096 | 2026 | book-chapter | Lang: en
+TI: Digital Sovereignty of the European Union
+AB: Past, Pr esent or Is It the Futur e?1 The EU's 2016 Global Strategy puts the security of the Union at the top of its priorities.In this context,
+    it specifically emphasises the strengthening of the Union's strategic autonomy and its role as a security community.This is not without reason, as
+    this is one year after the start of an unprecedented wave of migration, which has had an impact on the European Union the like of which European
+    states have never seen before.On the new features of the migration wave see Vecsey 2019.
+
+### R00097 | 2025 | article | Lang: en
+TI: European ambitions captured by American clouds: digital sovereignty through Gaia-X?
+AB: The Gaia-X initiative was launched to bolster European digital sovereignty. It aims to contest the dominance of non-European cloud providers since
+    cloud infrastructures are core resources for societies and economies. Despite this aim, the initiative paradoxically incorporates these dominant
+    cloud providers, prompting scrutiny. This article asks to what extent Gaia-X contributes to advancing digital sovereignty in Europe. Moreover,
+    what are the challenges in pursuing this goal? The Gaia-X case provides insights in the opportunities and challenges in achieving digital
+    sovereignty and independence in a world dominated by US technology companies. Taking non-regulatory forms of governance for digital sovereignty
+    and the role of private actors in achieving digital sovereignty seriously, I argue that Gaia-X needs to be understood as a complex
+    infrastructuring initiative. It has a unique character combining both political and non-political elements and actors. Moreover, the project aims
+    at infrastructuring digital sovereignty in the cloud sector through infrastructural development and governance structures. The analysis along
+    three dimensions of Gaia-X’s development – design, dependence, and differentiation – shows the confrontation with dominant infrastructure
+    (providers) and how Gaia-X alters its approach by developing a specific hybrid governance. Despite this, Gaia-X aims to achieve digital
+    sovereignty, albeit in a broad understanding and by focusing on ‘compliance by design’ as a means.
+
+### R00098 | 2023 | article | Lang: en
+TI: Digital sovereignty as control: the regulation of digital finance in the European Union
+AB: Crypto-finance is becoming increasingly popular, but the area is still unregulated in many ways. Its innovations promise to bring benefits by
+    decreasing costs and increasing choices for intermediaries and customers. At the same time, and among other things, the breakdown of important
+    exchanges and lawsuits against prominent figures illustrate potential challenges for investors, financial stability, and monetary sovereignty. How
+    does the EU navigate the crypto verse? In this article, we analyse three regulations of the EU’s Digital Finance Package through the lenses of
+    discursive and historical institutionalism to understand when and where concerns about digital sovereignty motivate action. We argue that EU
+    actors aim to regulate digital finance and retain sovereignty by employing different narratives that justify their policy choices. EU regulators
+    upgrade existing regulations to cover digital finance areas that resemble traditional financial services and justify it by existing rationales on
+    investor protection and financial stability. Digital finance poses security challenges that are new to financial regulation. EU actors employ a
+    narrative of security threats to increase control in areas traditionally dealt with in cybersecurity.
+
+### R00099 | 2026 | article | Lang: en
+TI: Digital sovereignty metrics
+AB: As digital sovereignty becomes increasingly central to the European Union's economic resilience, security, and democracy, this report introduces a
+    holistic empirical framework to measure it across four layers: (i) digital governance, (ii) infrastructures, software and data, (iii) markets, and
+    (iv) people. By providing empirical evidence to overcome the lack of unified metrics, the report supports existing and upcoming EU sovereignty
+    initiatives by revealing critical facts, such as only 20% of European software alternatives offering exit mechanisms, and foreign investors
+    supplying 43% of late-stage scale-up capital in the cloud computing and data technologies domain. It demonstrates that sovereignty is a highly
+    complex, multidimensional phenomenon that extends beyond protectionism, highlighting the importance of an “open but not powerless” approach. In a
+    world of interconnected production markets, the findings evidence the importance of the collective weight of the EU for global leverage, balancing
+    concentrated supply-chain vulnerabilities (EUR 18.6 billion) with potential asymmetric strengths (EUR 72.8 billion) to address dependencies while
+    scaling core competitive advantages. While this report establishes a crucial empirical foundation, significant measurement gaps remain across the
+    digital sovereignty framework, representing a key need for future research.
+
+### R00100 | 2020 | article | Lang: en
+TI: Digital sovereignty
+AB: Over the last decade, digital sovereignty has become a central element in policy discourses on digital issues. Although it has become popular in
+    both centralised/authoritarian and democratic countries alike, the concept remains highly contested. After investigating the challenges to
+    sovereignty apparently posed by the digital transformation, this essay retraces how sovereignty has re-emerged as a key category with regard to
+    the digital. By systematising the various normative claims to digital sovereignty, it then goes on to show how, today, the concept is understood
+    more as a discursive practice in politics and policy than as a legal or organisational concept.
+
+=== END OF BATCH b002 (50 records) ===

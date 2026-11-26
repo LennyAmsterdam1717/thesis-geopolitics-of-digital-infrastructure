@@ -1,0 +1,7312 @@
+[
+ {
+  "id": "https://openalex.org/W4407880928",
+  "doi": "https://doi.org/10.3390/fi17030100",
+  "title": "Applying Large Language Model Analysis and Backend Web Services in Regulatory Technologies for Continuous Compliance Checks",
+  "display_name": "Applying Large Language Model Analysis and Backend Web Services in Regulatory Technologies for Continuous Compliance Checks",
+  "publication_year": 2025,
+  "publication_date": "2025-02-22",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5101995901",
+     "display_name": "Jinying Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3233-9514",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3233-9514"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I129801699",
+      "display_name": "University of Tasmania",
+      "ror": "https://ror.org/01nfmeh72",
+      "country_code": "AU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I129801699"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I150609352",
+      "display_name": "Australian Maritime College",
+      "ror": "https://ror.org/05fv9c840",
+      "country_code": "AU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I129801699",
+       "https://openalex.org/I150609352"
+      ]
+     }
+    ],
+    "countries": [
+     "AU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Jinying Li",
+    "raw_affiliation_strings": [
+     "Australian Maritime College, University of Tasmania, Newnham, TAS 7248, Australia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Australian Maritime College, University of Tasmania, Newnham, TAS 7248, Australia",
+      "institution_ids": [
+       "https://openalex.org/I129801699",
+       "https://openalex.org/I150609352"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5003410244",
+     "display_name": "Ananda Maiti",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0785-5282",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0785-5282"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I149704539",
+      "display_name": "Deakin University",
+      "ror": "https://ror.org/02czsnj07",
+      "country_code": "AU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I149704539"
+      ]
+     }
+    ],
+    "countries": [
+     "AU"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Ananda Maiti",
+    "raw_affiliation_strings": [
+     "School of IT, Deakin University, Waurn Ponds, VIC 3216, Australia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-0785-5282",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of IT, Deakin University, Waurn Ponds, VIC 3216, Australia",
+      "institution_ids": [
+       "https://openalex.org/I149704539"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/fi17030100",
+   "doi": "https://doi.org/10.3390/fi17030100",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/fi17030100",
+   "pdf_url": "https://www.mdpi.com/1999-5903/17/3/100/pdf?version=1740215341",
+   "source": {
+    "id": "https://openalex.org/S34838331",
+    "display_name": "Future Internet",
+    "issn_l": "1999-5903",
+    "issn": [
+     "1999-5903"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Future Internet",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Regulatory": [
+    0
+   ],
+   "technologies": [
+    1,
+    10
+   ],
+   "(RegTechs)": [
+    2
+   ],
+   "are": [
+    3,
+    44,
+    89,
+    109,
+    247
+   ],
+   "a": [
+    4,
+    56,
+    75,
+    100,
+    211,
+    223,
+    253
+   ],
+   "set": [
+    5,
+    57
+   ],
+   "of": [
+    6,
+    26,
+    58,
+    78,
+    119,
+    229,
+    276,
+    286
+   ],
+   "electronic": [
+    7
+   ],
+   "and": [
+    8,
+    29,
+    54,
+    114,
+    173,
+    186,
+    218,
+    238,
+    269,
+    284
+   ],
+   "digital": [
+    9
+   ],
+   "applied": [
+    11
+   ],
+   "to": [
+    12,
+    22,
+    32,
+    46,
+    52,
+    80,
+    91,
+    149,
+    162,
+    197,
+    225,
+    243,
+    267,
+    279
+   ],
+   "check": [
+    13,
+    191
+   ],
+   "compliance": [
+    14,
+    152
+   ],
+   "in": [
+    15,
+    178,
+    231,
+    273
+   ],
+   "industrial": [
+    16,
+    107
+   ],
+   "processes.": [
+    17
+   ],
+   "Such": [
+    18,
+    71
+   ],
+   "applications": [
+    19,
+    72
+   ],
+   "also": [
+    20,
+    73,
+    168
+   ],
+   "aim": [
+    21
+   ],
+   "simplify": [
+    23
+   ],
+   "the": [
+    24,
+    33,
+    37,
+    40,
+    67,
+    82,
+    92,
+    106,
+    126,
+    227,
+    263,
+    274,
+    281
+   ],
+   "process": [
+    25
+   ],
+   "data": [
+    27,
+    85,
+    102,
+    120,
+    171
+   ],
+   "collection": [
+    28,
+    121
+   ],
+   "exchange": [
+    30
+   ],
+   "according": [
+    31,
+    51
+   ],
+   "expected": [
+    34
+   ],
+   "format": [
+    35
+   ],
+   "over": [
+    36,
+    132,
+    139
+   ],
+   "cloud": [
+    38
+   ],
+   "or": [
+    39,
+    203
+   ],
+   "internet.": [
+    41
+   ],
+   "Industrial": [
+    42
+   ],
+   "processes": [
+    43,
+    108
+   ],
+   "required": [
+    45
+   ],
+   "meet": [
+    47,
+    163
+   ],
+   "basic": [
+    48,
+    68,
+    250
+   ],
+   "regulatory": [
+    49,
+    69,
+    94,
+    127
+   ],
+   "requirements": [
+    50,
+    128
+   ],
+   "law": [
+    53
+   ],
+   "follow": [
+    55
+   ],
+   "industry": [
+    59
+   ],
+   "practices.": [
+    60
+   ],
+   "Industry": [
+    61
+   ],
+   "practices": [
+    62
+   ],
+   "must": [
+    63
+   ],
+   "be": [
+    64,
+    99,
+    130,
+    137,
+    158
+   ],
+   "compliant": [
+    65
+   ],
+   "with": [
+    66,
+    122,
+    170,
+    195
+   ],
+   "requirements.": [
+    70,
+    165
+   ],
+   "need": [
+    74
+   ],
+   "high": [
+    76
+   ],
+   "level": [
+    77
+   ],
+   "privacy": [
+    79
+   ],
+   "protect": [
+    81
+   ],
+   "individual": [
+    83,
+    112
+   ],
+   "participant\u2019s": [
+    84
+   ],
+   "from": [
+    86
+   ],
+   "competitors": [
+    87
+   ],
+   "but": [
+    88,
+    252
+   ],
+   "revealed": [
+    90
+   ],
+   "relevant": [
+    93
+   ],
+   "agencies.": [
+    95
+   ],
+   "However,": [
+    96
+   ],
+   "there": [
+    97
+   ],
+   "cannot": [
+    98
+   ],
+   "standard": [
+    101
+   ],
+   "procurement": [
+    103
+   ],
+   "method,": [
+    104
+   ],
+   "as": [
+    105,
+    181
+   ],
+   "different": [
+    110,
+    123,
+    176
+   ],
+   "for": [
+    111,
+    175,
+    192,
+    235,
+    249,
+    258
+   ],
+   "businesses": [
+    113
+   ],
+   "often": [
+    115
+   ],
+   "involve": [
+    116
+   ],
+   "various": [
+    117
+   ],
+   "stages": [
+    118
+   ],
+   "aims.": [
+    124
+   ],
+   "Also,": [
+    125
+   ],
+   "may": [
+    129
+   ],
+   "changed": [
+    131
+   ],
+   "time.": [
+    133
+   ],
+   "These": [
+    134
+   ],
+   "challenges": [
+    135
+   ],
+   "can": [
+    136,
+    157,
+    167,
+    190
+   ],
+   "addressed": [
+    138
+   ],
+   "an": [
+    140
+   ],
+   "online": [
+    141
+   ],
+   "system": [
+    142
+   ],
+   "that": [
+    143,
+    245
+   ],
+   "uses": [
+    144
+   ],
+   "large": [
+    145
+   ],
+   "language": [
+    146
+   ],
+   "models": [
+    147
+   ],
+   "(LLM)": [
+    148
+   ],
+   "perform": [
+    150
+   ],
+   "continuous": [
+    151
+   ],
+   "checks.": [
+    153
+   ],
+   "With": [
+    154
+   ],
+   "LLMs,": [
+    155
+   ],
+   "RegTech": [
+    156,
+    198,
+    213,
+    236
+   ],
+   "easily": [
+    159
+   ],
+   "scaled": [
+    160
+   ],
+   "up": [
+    161
+   ],
+   "new": [
+    164
+   ],
+   "It": [
+    166,
+    189
+   ],
+   "help": [
+    169
+   ],
+   "analysis": [
+    172
+   ],
+   "reformatting": [
+    174
+   ],
+   "stakeholders": [
+    177
+   ],
+   "RegTech,": [
+    179
+   ],
+   "such": [
+    180
+   ],
+   "producers,": [
+    182
+   ],
+   "supply": [
+    183
+   ],
+   "chains,": [
+    184
+   ],
+   "regulators,": [
+    185
+   ],
+   "financial": [
+    187
+   ],
+   "institutions.": [
+    188
+   ],
+   "acceptable": [
+    193
+   ],
+   "values": [
+    194
+   ],
+   "regards": [
+    196
+   ],
+   "through": [
+    199
+   ],
+   "either": [
+    200
+   ],
+   "numeric": [
+    201
+   ],
+   "comparisons": [
+    202
+   ],
+   "enumerations": [
+    204
+   ],
+   "matching.": [
+    205
+   ],
+   "In": [
+    206
+   ],
+   "this": [
+    207
+   ],
+   "paper,": [
+    208
+   ],
+   "we": [
+    209,
+    261
+   ],
+   "propose": [
+    210,
+    222
+   ],
+   "comprehensive": [
+    212
+   ],
+   "framework": [
+    214
+   ],
+   "backed": [
+    215
+   ],
+   "by": [
+    216
+   ],
+   "LLM": [
+    217,
+    230,
+    255
+   ],
+   "web": [
+    219,
+    277
+   ],
+   "services.": [
+    220
+   ],
+   "We": [
+    221
+   ],
+   "method": [
+    224
+   ],
+   "measure": [
+    226
+   ],
+   "accuracy": [
+    228,
+    283
+   ],
+   "returning": [
+    232
+   ],
+   "appropriate": [
+    233
+   ],
+   "responses": [
+    234
+   ],
+   "queries": [
+    237
+   ],
+   "herein": [
+    239
+   ],
+   "analyze": [
+    240
+   ],
+   "several": [
+    241
+   ],
+   "LLMs": [
+    242
+   ],
+   "conclude": [
+    244
+   ],
+   "they": [
+    246
+   ],
+   "satisfactory": [
+    248
+   ],
+   "tasks,": [
+    251
+   ],
+   "dedicated": [
+    254,
+    271
+   ],
+   "is": [
+    256
+   ],
+   "needed": [
+    257
+   ],
+   "RegTech.": [
+    259
+   ],
+   "Furthermore,": [
+    260
+   ],
+   "test": [
+    262
+   ],
+   "LLM\u2019s": [
+    264
+   ],
+   "tool-calling": [
+    265
+   ],
+   "capabilities": [
+    266
+   ],
+   "identify": [
+    268
+   ],
+   "use": [
+    270
+   ],
+   "functions": [
+    272
+   ],
+   "form": [
+    275
+   ],
+   "services": [
+    278
+   ],
+   "enhance": [
+    280
+   ],
+   "analytical": [
+    282
+   ],
+   "consistency": [
+    285
+   ],
+   "RegTech-related": [
+    287
+   ],
+   "prompts.": [
+    288
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4413577583",
+  "doi": "https://doi.org/10.1007/978-981-95-8371-3_6",
+  "title": "Regulatory Challenges and Opportunities of Export Controls on Quantum Computing",
+  "display_name": "Regulatory Challenges and Opportunities of Export Controls on Quantum Computing",
+  "publication_year": 2026,
+  "publication_date": "2026-04-20",
+  "type": "book-chapter",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5101920801",
+     "display_name": "Peter Alexander Earls Davis",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7442-1930",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7442-1930"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I124055696",
+      "display_name": "University of Copenhagen",
+      "ror": "https://ror.org/035b05819",
+      "country_code": "DK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124055696"
+      ]
+     }
+    ],
+    "countries": [
+     "DK"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Peter Alexander Earls Davis",
+    "raw_affiliation_strings": [
+     "Center for Advanced Studies in Bioscience Innovation Law (CeBIL), University of Copenhagen, Copenhagen, Denmark"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-7442-1930",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Center for Advanced Studies in Bioscience Innovation Law (CeBIL), University of Copenhagen, Copenhagen, Denmark",
+      "institution_ids": [
+       "https://openalex.org/I124055696"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5067108150",
+     "display_name": "Mateo Aboy",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5168-4321",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5168-4321"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I241749",
+      "display_name": "University of Cambridge",
+      "ror": "https://ror.org/013meh722",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mateo Aboy",
+    "raw_affiliation_strings": [
+     "Centre for Law, Medicine and Life Sciences (LML) & Centre for Intellectual Property & Information Law (CIPIL), University of Cambridge, Cambridge, UK"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Centre for Law, Medicine and Life Sciences (LML) & Centre for Intellectual Property & Information Law (CIPIL), University of Cambridge, Cambridge, UK",
+      "institution_ids": [
+       "https://openalex.org/I241749"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5047818595",
+     "display_name": "Timo Minssen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3286-4888",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3286-4888"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I124055696",
+      "display_name": "University of Copenhagen",
+      "ror": "https://ror.org/035b05819",
+      "country_code": "DK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124055696"
+      ]
+     }
+    ],
+    "countries": [
+     "DK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Timo Minssen",
+    "raw_affiliation_strings": [
+     "Center for Advanced Studies in Bioscience Innovation Law (CeBIL), University of Copenhagen, Copenhagen, Denmark"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Center for Advanced Studies in Bioscience Innovation Law (CeBIL), University of Copenhagen, Copenhagen, Denmark",
+      "institution_ids": [
+       "https://openalex.org/I124055696"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/978-981-95-8371-3_6",
+   "doi": "https://doi.org/10.1007/978-981-95-8371-3_6",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1007/978-981-95-8371-3_6",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-981-95-8371-3_6.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210172765",
+    "display_name": "Perspectives in law, business and innovation",
+    "issn_l": "2520-1875",
+    "issn": [
+     "2520-1875",
+     "2520-1883"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4310319965",
+    "host_organization_name": "Springer Nature",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Nature"
+    ],
+    "type": "book series"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Perspectives in Law, Business and Innovation",
+   "raw_type": "book-chapter"
+  },
+  "abstract_inverted_index": {
+   "Quantum": [
+    0,
+    51
+   ],
+   "technologies": [
+    1,
+    36
+   ],
+   "are": [
+    2,
+    173,
+    246
+   ],
+   "emerging": [
+    3,
+    228
+   ],
+   "as": [
+    4,
+    131
+   ],
+   "strategic": [
+    5,
+    231
+   ],
+   "assets": [
+    6
+   ],
+   "with": [
+    7,
+    254
+   ],
+   "the": [
+    8,
+    84,
+    95,
+    109,
+    115,
+    163,
+    177,
+    184,
+    188,
+    196,
+    208,
+    225,
+    236,
+    270
+   ],
+   "potential": [
+    9,
+    197
+   ],
+   "to": [
+    10,
+    18,
+    60,
+    139,
+    149,
+    160,
+    176,
+    234,
+    256
+   ],
+   "confer": [
+    11
+   ],
+   "significant": [
+    12
+   ],
+   "economic,": [
+    13
+   ],
+   "technological,": [
+    14
+   ],
+   "and": [
+    15,
+    20,
+    40,
+    48,
+    65,
+    87,
+    97,
+    113,
+    137,
+    153,
+    180,
+    191,
+    204,
+    207,
+    230,
+    249,
+    267
+   ],
+   "security": [
+    16
+   ],
+   "advantages": [
+    17
+   ],
+   "governments": [
+    19
+   ],
+   "corporations": [
+    21
+   ],
+   "that": [
+    22,
+    172,
+    213,
+    244,
+    259
+   ],
+   "achieve": [
+    23
+   ],
+   "early": [
+    24
+   ],
+   "leadership.": [
+    25
+   ],
+   "As": [
+    26
+   ],
+   "quantum": [
+    27,
+    80,
+    110,
+    141,
+    239,
+    257
+   ],
+   "innovations": [
+    28
+   ],
+   "become": [
+    29
+   ],
+   "strategically": [
+    30
+   ],
+   "vital,": [
+    31
+   ],
+   "export": [
+    32,
+    76,
+    155,
+    252
+   ],
+   "controls": [
+    33,
+    253
+   ],
+   "on": [
+    34,
+    79
+   ],
+   "these": [
+    35,
+    100
+   ],
+   "introduce": [
+    37
+   ],
+   "complex": [
+    38
+   ],
+   "legal": [
+    39
+   ],
+   "policy": [
+    41
+   ],
+   "dilemmas,": [
+    42
+   ],
+   "including": [
+    43
+   ],
+   "tensions": [
+    44
+   ],
+   "between": [
+    45
+   ],
+   "innovation,": [
+    46
+   ],
+   "collaboration,": [
+    47
+   ],
+   "national": [
+    49
+   ],
+   "security.": [
+    50
+   ],
+   "computing,": [
+    52
+   ],
+   "in": [
+    53,
+    264
+   ],
+   "particular,": [
+    54
+   ],
+   "presents": [
+    55
+   ],
+   "unique": [
+    56
+   ],
+   "regulatory": [
+    57,
+    119,
+    275
+   ],
+   "challenges": [
+    58,
+    250
+   ],
+   "due": [
+    59
+   ],
+   "its": [
+    61
+   ],
+   "layered": [
+    62
+   ],
+   "technological": [
+    63
+   ],
+   "stack": [
+    64
+   ],
+   "dual-use": [
+    66
+   ],
+   "potential.": [
+    67
+   ],
+   "This": [
+    68
+   ],
+   "chapter": [
+    69,
+    164,
+    226
+   ],
+   "offers": [
+    70
+   ],
+   "an": [
+    71
+   ],
+   "in-depth": [
+    72
+   ],
+   "analysis": [
+    73
+   ],
+   "of": [
+    74,
+    99,
+    108,
+    168,
+    183,
+    193,
+    198,
+    211,
+    238,
+    251,
+    272
+   ],
+   "recent": [
+    75
+   ],
+   "control": [
+    77,
+    156
+   ],
+   "measures": [
+    78
+   ],
+   "computing": [
+    81
+   ],
+   "adopted": [
+    82
+   ],
+   "by": [
+    83
+   ],
+   "United": [
+    85
+   ],
+   "States": [
+    86
+   ],
+   "selected": [
+    88
+   ],
+   "European": [
+    89
+   ],
+   "Union": [
+    90
+   ],
+   "Member": [
+    91
+   ],
+   "States.": [
+    92
+   ],
+   "It": [
+    93,
+    242
+   ],
+   "maps": [
+    94
+   ],
+   "scope": [
+    96
+   ],
+   "structure": [
+    98
+   ],
+   "controls,": [
+    101
+   ],
+   "examines": [
+    102
+   ],
+   "how": [
+    103
+   ],
+   "they": [
+    104
+   ],
+   "target": [
+    105
+   ],
+   "specific": [
+    106
+   ],
+   "elements": [
+    107
+   ],
+   "supply": [
+    111
+   ],
+   "chain,": [
+    112
+   ],
+   "highlights": [
+    114
+   ],
+   "shift": [
+    116
+   ],
+   "toward": [
+    117
+   ],
+   "plurilateral": [
+    118
+   ],
+   "approaches": [
+    120
+   ],
+   "outside": [
+    121
+   ],
+   "traditional": [
+    122
+   ],
+   "multilateral": [
+    123
+   ],
+   "frameworks.": [
+    124
+   ],
+   "Furthermore,": [
+    125
+   ],
+   "it": [
+    126
+   ],
+   "identifies": [
+    127,
+    165
+   ],
+   "key": [
+    128
+   ],
+   "governance": [
+    129
+   ],
+   "challenges\u2014such": [
+    130
+   ],
+   "regulating": [
+    132
+   ],
+   "intangible": [
+    133
+   ],
+   "assets,": [
+    134
+   ],
+   "avoiding": [
+    135
+   ],
+   "fragmentation,": [
+    136
+   ],
+   "adapting": [
+    138
+   ],
+   "novel": [
+    140
+   ],
+   "paradigms\u2014and": [
+    142
+   ],
+   "provides": [
+    143
+   ],
+   "a": [
+    144,
+    166,
+    222
+   ],
+   "forward-looking": [
+    145
+   ],
+   "framework": [
+    146
+   ],
+   "for": [
+    147,
+    202,
+    215
+   ],
+   "regulators": [
+    148
+   ],
+   "design": [
+    150,
+    271
+   ],
+   "more": [
+    151
+   ],
+   "coordinated": [
+    152
+   ],
+   "adaptive": [
+    154
+   ],
+   "strategies.": [
+    157
+   ],
+   "In": [
+    158
+   ],
+   "addition": [
+    159
+   ],
+   "analyzing": [
+    161
+   ],
+   "constraints,": [
+    162
+   ],
+   "range": [
+    167
+   ],
+   "quantum-specific": [
+    169
+   ],
+   "enforcement": [
+    170
+   ],
+   "opportunities": [
+    171,
+    248
+   ],
+   "uniquely": [
+    174
+   ],
+   "tied": [
+    175
+   ],
+   "physical,": [
+    178
+   ],
+   "architectural,": [
+    179
+   ],
+   "access-layer": [
+    181
+   ],
+   "characteristics": [
+    182
+   ],
+   "technology.": [
+    185
+   ],
+   "These": [
+    186
+   ],
+   "include": [
+    187
+   ],
+   "physical": [
+    189
+   ],
+   "footprint": [
+    190
+   ],
+   "centralization": [
+    192
+   ],
+   "large-scale": [
+    194
+   ],
+   "infrastructure,": [
+    195
+   ],
+   "cloud-based": [
+    199
+   ],
+   "access": [
+    200
+   ],
+   "models": [
+    201
+   ],
+   "dynamic": [
+    203
+   ],
+   "differentiated": [
+    205
+   ],
+   "control,": [
+    206
+   ],
+   "modular": [
+    209
+   ],
+   "nature": [
+    210
+   ],
+   "hardware": [
+    212
+   ],
+   "allows": [
+    214
+   ],
+   "granular,": [
+    216
+   ],
+   "component-level": [
+    217
+   ],
+   "restrictions.": [
+    218
+   ],
+   "Rather": [
+    219
+   ],
+   "than": [
+    220
+   ],
+   "offering": [
+    221
+   ],
+   "normative": [
+    223
+   ],
+   "assessment,": [
+    224
+   ],
+   "distills": [
+    227
+   ],
+   "patterns": [
+    229
+   ],
+   "considerations": [
+    232
+   ],
+   "likely": [
+    233
+   ],
+   "shape": [
+    235
+   ],
+   "future": [
+    237
+   ],
+   "technology": [
+    240
+   ],
+   "governance.": [
+    241
+   ],
+   "assesses": [
+    243
+   ],
+   "there": [
+    245
+   ],
+   "certain": [
+    247
+   ],
+   "regard": [
+    255
+   ],
+   "computers": [
+    258
+   ],
+   "may": [
+    260
+   ],
+   "inform": [
+    261
+   ],
+   "regulators\u2019": [
+    262
+   ],
+   "strategies": [
+    263
+   ],
+   "this": [
+    265
+   ],
+   "space": [
+    266
+   ],
+   "help": [
+    268
+   ],
+   "guide": [
+    269
+   ],
+   "adaptive,": [
+    273
+   ],
+   "forward-compatible": [
+    274
+   ],
+   "approaches.": [
+    276
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7139974609",
+  "doi": "https://doi.org/10.32628/shisrrj258474",
+  "title": "Explainable Artificial Intelligence Models for Automated Regulatory Compliance and Policy Enforcement",
+  "display_name": "Explainable Artificial Intelligence Models for Automated Regulatory Compliance and Policy Enforcement",
+  "publication_year": 2025,
+  "publication_date": "2025-06-15",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5092303074",
+     "display_name": "Chime Aliliele",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I178169726",
+      "display_name": "Southern Methodist University",
+      "ror": "https://ror.org/042tdr378",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I178169726"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Chime Aliliele",
+    "raw_affiliation_strings": [
+     "Southern Methodist University, Dallas, Tx"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Southern Methodist University, Dallas, Tx",
+      "institution_ids": [
+       "https://openalex.org/I178169726"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5129670074",
+     "display_name": "Ijeoma Stephanie Mbonu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ijeoma Stephanie Mbonu",
+    "raw_affiliation_strings": [
+     "Independent Researcher, United States of America"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Independent Researcher, United States of America",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5129676566",
+     "display_name": "Esther Uzoka",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Esther Uzoka",
+    "raw_affiliation_strings": [
+     "Bitfarms, United States of America"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Bitfarms, United States of America",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5122726652",
+     "display_name": "Uzoamaka Azuka Iwuanyanwu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I52605992",
+      "display_name": "National Open University of Nigeria",
+      "ror": "https://ror.org/009tveq15",
+      "country_code": "NG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I52605992"
+      ]
+     }
+    ],
+    "countries": [
+     "NG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Uzoamaka Iwuanyanwu",
+    "raw_affiliation_strings": [
+     "National Open University of Nigeria, Nigeria"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "National Open University of Nigeria, Nigeria",
+      "institution_ids": [
+       "https://openalex.org/I52605992"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.32628/shisrrj258474",
+   "doi": "https://doi.org/10.32628/shisrrj258474",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.32628/shisrrj258474",
+   "pdf_url": "https://shisrrj.com/paper/SHISRRJ258474.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306529895",
+    "display_name": "Shodhshauryam International Scientific Refereed Research Journal",
+    "issn_l": "2581-6306",
+    "issn": [
+     "2581-6306"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Shodhshauryam International Scientific Refereed Research",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Rapid": [
+    0
+   ],
+   "digital": [
+    1
+   ],
+   "transformation": [
+    2
+   ],
+   "across": [
+    3,
+    272
+   ],
+   "finance,": [
+    4
+   ],
+   "healthcare,": [
+    5
+   ],
+   "energy,": [
+    6
+   ],
+   "and": [
+    7,
+    17,
+    32,
+    45,
+    78,
+    94,
+    111,
+    131,
+    147,
+    169,
+    175,
+    204,
+    222,
+    231,
+    241,
+    268,
+    289,
+    312
+   ],
+   "public": [
+    8
+   ],
+   "administration": [
+    9
+   ],
+   "has": [
+    10,
+    52
+   ],
+   "intensified": [
+    11
+   ],
+   "the": [
+    12,
+    277,
+    301
+   ],
+   "complexity": [
+    13
+   ],
+   "of": [
+    14,
+    192,
+    303
+   ],
+   "regulatory": [
+    15,
+    64,
+    76,
+    182,
+    220,
+    251,
+    266,
+    320
+   ],
+   "compliance": [
+    16,
+    77,
+    170,
+    195,
+    287,
+    305
+   ],
+   "policy": [
+    18,
+    79,
+    315
+   ],
+   "enforcement.": [
+    19
+   ],
+   "Organizations": [
+    20
+   ],
+   "increasingly": [
+    21,
+    323
+   ],
+   "rely": [
+    22
+   ],
+   "on": [
+    23
+   ],
+   "automated": [
+    24,
+    75,
+    164,
+    304
+   ],
+   "decision": [
+    25,
+    106,
+    187
+   ],
+   "systems": [
+    26,
+    136
+   ],
+   "to": [
+    27,
+    59,
+    162,
+    185,
+    245,
+    291
+   ],
+   "monitor": [
+    28
+   ],
+   "transactions,": [
+    29
+   ],
+   "detect": [
+    30
+   ],
+   "anomalies,": [
+    31
+   ],
+   "enforce": [
+    33
+   ],
+   "governance": [
+    34,
+    295
+   ],
+   "rules;": [
+    35
+   ],
+   "however,": [
+    36
+   ],
+   "opaque": [
+    37
+   ],
+   "artificial": [
+    38
+   ],
+   "intelligence": [
+    39
+   ],
+   "(AI)": [
+    40
+   ],
+   "models": [
+    41,
+    72,
+    103
+   ],
+   "introduce": [
+    42
+   ],
+   "accountability,": [
+    43
+   ],
+   "transparency,": [
+    44,
+    228
+   ],
+   "auditability": [
+    46
+   ],
+   "risks.": [
+    47
+   ],
+   "Explainable": [
+    48
+   ],
+   "Artificial": [
+    49
+   ],
+   "Intelligence": [
+    50
+   ],
+   "(XAI)": [
+    51
+   ],
+   "emerged": [
+    53
+   ],
+   "as": [
+    54,
+    105,
+    227
+   ],
+   "a": [
+    55
+   ],
+   "critical": [
+    56,
+    190
+   ],
+   "scientific": [
+    57
+   ],
+   "advancement": [
+    58
+   ],
+   "reconcile": [
+    60
+   ],
+   "predictive": [
+    61,
+    262
+   ],
+   "performance": [
+    62
+   ],
+   "with": [
+    63,
+    158,
+    166,
+    261
+   ],
+   "oversight": [
+    65
+   ],
+   "requirements.": [
+    66
+   ],
+   "This": [
+    67
+   ],
+   "study": [
+    68,
+    212
+   ],
+   "examines": [
+    69
+   ],
+   "contemporary": [
+    70
+   ],
+   "XAI": [
+    71,
+    193,
+    294
+   ],
+   "designed": [
+    73
+   ],
+   "for": [
+    74,
+    134,
+    237,
+    279
+   ],
+   "enforcement,": [
+    80
+   ],
+   "synthesizing": [
+    81
+   ],
+   "methodological": [
+    82
+   ],
+   "developments": [
+    83
+   ],
+   "in": [
+    84,
+    138,
+    194,
+    198,
+    258,
+    322
+   ],
+   "interpretable": [
+    85,
+    102
+   ],
+   "machine": [
+    86
+   ],
+   "learning,": [
+    87
+   ],
+   "rule-based": [
+    88
+   ],
+   "hybrid": [
+    89,
+    152
+   ],
+   "systems,": [
+    90,
+    306
+   ],
+   "causal": [
+    91
+   ],
+   "inference": [
+    92
+   ],
+   "frameworks,": [
+    93
+   ],
+   "post-hoc": [
+    95,
+    123
+   ],
+   "explanation": [
+    96,
+    124,
+    238,
+    270
+   ],
+   "techniques.": [
+    97
+   ],
+   "The": [
+    98,
+    211,
+    274
+   ],
+   "paper": [
+    99
+   ],
+   "analyzes": [
+    100
+   ],
+   "intrinsically": [
+    101
+   ],
+   "such": [
+    104,
+    226
+   ],
+   "trees,": [
+    107
+   ],
+   "generalized": [
+    108
+   ],
+   "additive": [
+    109
+   ],
+   "models,": [
+    110
+   ],
+   "attention-based": [
+    112
+   ],
+   "architectures": [
+    113,
+    153
+   ],
+   "that": [
+    114
+   ],
+   "embed": [
+    115
+   ],
+   "transparency": [
+    116
+   ],
+   "within": [
+    117
+   ],
+   "model": [
+    118,
+    247
+   ],
+   "design.": [
+    119
+   ],
+   "It": [
+    120
+   ],
+   "further": [
+    121
+   ],
+   "evaluates": [
+    122
+   ],
+   "tools": [
+    125
+   ],
+   "including": [
+    126
+   ],
+   "SHAP,": [
+    127
+   ],
+   "LIME,": [
+    128
+   ],
+   "counterfactual": [
+    129
+   ],
+   "reasoning,": [
+    130
+   ],
+   "saliency": [
+    132
+   ],
+   "mapping": [
+    133,
+    181
+   ],
+   "black-box": [
+    135
+   ],
+   "deployed": [
+    137
+   ],
+   "fraud": [
+    139
+   ],
+   "detection,": [
+    140,
+    203
+   ],
+   "anti-money": [
+    141
+   ],
+   "laundering": [
+    142
+   ],
+   "monitoring,": [
+    143
+   ],
+   "data": [
+    144,
+    283
+   ],
+   "privacy": [
+    145
+   ],
+   "compliance,": [
+    146
+   ],
+   "environmental": [
+    148
+   ],
+   "reporting": [
+    149,
+    271
+   ],
+   "verification.": [
+    150
+   ],
+   "Emerging": [
+    151
+   ],
+   "integrate": [
+    154
+   ],
+   "symbolic": [
+    155
+   ],
+   "rule": [
+    156
+   ],
+   "engines": [
+    157
+   ],
+   "deep": [
+    159
+   ],
+   "learning": [
+    160
+   ],
+   "classifiers": [
+    161
+   ],
+   "align": [
+    163
+   ],
+   "outputs": [
+    165
+   ],
+   "statutory": [
+    167
+   ],
+   "language": [
+    168
+   ],
+   "thresholds.": [
+    171
+   ],
+   "Additionally,": [
+    172
+   ],
+   "knowledge": [
+    173
+   ],
+   "graphs": [
+    174
+   ],
+   "ontology-driven": [
+    176
+   ],
+   "reasoning": [
+    177
+   ],
+   "enhance": [
+    178
+   ],
+   "traceability": [
+    179
+   ],
+   "by": [
+    180
+   ],
+   "provisions": [
+    183
+   ],
+   "directly": [
+    184
+   ],
+   "algorithmic": [
+    186,
+    232
+   ],
+   "pathways.": [
+    188
+   ],
+   "A": [
+    189
+   ],
+   "contribution": [
+    191
+   ],
+   "contexts": [
+    196
+   ],
+   "lies": [
+    197
+   ],
+   "enabling": [
+    199
+   ],
+   "audit": [
+    200
+   ],
+   "trails,": [
+    201
+   ],
+   "bias": [
+    202
+   ],
+   "proportional": [
+    205
+   ],
+   "enforcement": [
+    206,
+    316
+   ],
+   "while": [
+    207,
+    317
+   ],
+   "supporting": [
+    208
+   ],
+   "human-in-the-loop": [
+    209
+   ],
+   "governance.": [
+    210
+   ],
+   "highlights": [
+    213
+   ],
+   "how": [
+    214
+   ],
+   "explainability": [
+    215,
+    299
+   ],
+   "strengthens": [
+    216
+   ],
+   "stakeholder": [
+    217
+   ],
+   "trust,": [
+    218
+   ],
+   "facilitates": [
+    219
+   ],
+   "reporting,": [
+    221
+   ],
+   "satisfies": [
+    223
+   ],
+   "legal": [
+    224,
+    285
+   ],
+   "mandates": [
+    225
+   ],
+   "due": [
+    229
+   ],
+   "process,": [
+    230
+   ],
+   "accountability.": [
+    233
+   ],
+   "Quantitative": [
+    234
+   ],
+   "evaluation": [
+    235
+   ],
+   "metrics": [
+    236
+   ],
+   "fidelity,": [
+    239
+   ],
+   "stability,": [
+    240
+   ],
+   "completeness": [
+    242
+   ],
+   "are": [
+    243
+   ],
+   "examined": [
+    244
+   ],
+   "assess": [
+    246
+   ],
+   "robustness": [
+    248
+   ],
+   "under": [
+    249
+   ],
+   "evolving": [
+    250
+   ],
+   "frameworks.": [
+    252
+   ],
+   "Despite": [
+    253
+   ],
+   "significant": [
+    254
+   ],
+   "progress,": [
+    255
+   ],
+   "challenges": [
+    256
+   ],
+   "persist": [
+    257
+   ],
+   "balancing": [
+    259
+   ],
+   "interpretability": [
+    260
+   ],
+   "accuracy,": [
+    263
+   ],
+   "managing": [
+    264
+   ],
+   "domain-specific": [
+    265
+   ],
+   "complexity,": [
+    267
+   ],
+   "standardizing": [
+    269
+   ],
+   "jurisdictions.": [
+    273
+   ],
+   "findings": [
+    275
+   ],
+   "underscore": [
+    276
+   ],
+   "need": [
+    278
+   ],
+   "interdisciplinary": [
+    280
+   ],
+   "collaboration": [
+    281
+   ],
+   "among": [
+    282
+   ],
+   "scientists,": [
+    284
+   ],
+   "scholars,": [
+    286
+   ],
+   "officers,": [
+    288
+   ],
+   "policymakers": [
+    290
+   ],
+   "develop": [
+    292
+   ],
+   "harmonized": [
+    293
+   ],
+   "standards.": [
+    296
+   ],
+   "By": [
+    297
+   ],
+   "embedding": [
+    298
+   ],
+   "at": [
+    300
+   ],
+   "core": [
+    302
+   ],
+   "institutions": [
+    307
+   ],
+   "can": [
+    308
+   ],
+   "achieve": [
+    309
+   ],
+   "scalable,": [
+    310
+   ],
+   "transparent,": [
+    311
+   ],
+   "ethically": [
+    313
+   ],
+   "grounded": [
+    314
+   ],
+   "mitigating": [
+    318
+   ],
+   "systemic": [
+    319
+   ],
+   "risk": [
+    321
+   ],
+   "data-driven": [
+    324
+   ],
+   "environments.": [
+    325
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4411124438",
+  "doi": "https://doi.org/10.30574/gjeta.2025.23.3.0187",
+  "title": "Leveraging natural language processing for automated regulatory compliance in financial reporting",
+  "display_name": "Leveraging natural language processing for automated regulatory compliance in financial reporting",
+  "publication_year": 2025,
+  "publication_date": "2025-06-30",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "Sonali Kothari",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Sonali Kothari",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.30574/gjeta.2025.23.3.0187",
+   "doi": "https://doi.org/10.30574/gjeta.2025.23.3.0187",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.30574/gjeta.2025.23.3.0187",
+   "pdf_url": "https://gjeta.com/sites/default/files/GJETA-2025-0187.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210203041",
+    "display_name": "Global Journal of Engineering and Technology Advances",
+    "issn_l": "2582-5003",
+    "issn": [
+     "2582-5003"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4383735917",
+    "host_organization_name": "GSC Online Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4383735917"
+    ],
+    "host_organization_lineage_names": [
+     "GSC Online Press"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Global Journal of Engineering and Technology Advances",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Natural": [
+    0
+   ],
+   "Language": [
+    1
+   ],
+   "Processing": [
+    2
+   ],
+   "(NLP)": [
+    3
+   ],
+   "is": [
+    4
+   ],
+   "revolutionizing": [
+    5
+   ],
+   "regulatory": [
+    6,
+    20,
+    30,
+    76,
+    118,
+    139,
+    158
+   ],
+   "compliance": [
+    7,
+    55,
+    101
+   ],
+   "in": [
+    8,
+    27,
+    108,
+    154
+   ],
+   "the": [
+    9,
+    14,
+    123
+   ],
+   "financial": [
+    10,
+    45,
+    146
+   ],
+   "sector": [
+    11
+   ],
+   "by": [
+    12
+   ],
+   "automating": [
+    13
+   ],
+   "interpretation": [
+    15
+   ],
+   "and": [
+    16,
+    38,
+    70,
+    94,
+    112,
+    120,
+    132
+   ],
+   "implementation": [
+    17,
+    87,
+    125
+   ],
+   "of": [
+    18,
+    126
+   ],
+   "complex": [
+    19,
+    157
+   ],
+   "frameworks.": [
+    21
+   ],
+   "Financial": [
+    22
+   ],
+   "institutions": [
+    23,
+    46
+   ],
+   "face": [
+    24
+   ],
+   "mounting": [
+    25
+   ],
+   "challenges": [
+    26,
+    116
+   ],
+   "parsing": [
+    28
+   ],
+   "extensive": [
+    29
+   ],
+   "requirements": [
+    31
+   ],
+   "amid": [
+    32
+   ],
+   "continuously": [
+    33
+   ],
+   "evolving": [
+    34
+   ],
+   "Basel": [
+    35
+   ],
+   "III,": [
+    36
+   ],
+   "Dodd-Frank,": [
+    37
+   ],
+   "FASB": [
+    39
+   ],
+   "guidelines.": [
+    40
+   ],
+   "This": [
+    41
+   ],
+   "article": [
+    42
+   ],
+   "explores": [
+    43
+   ],
+   "how": [
+    44
+   ],
+   "can": [
+    47
+   ],
+   "leverage": [
+    48
+   ],
+   "NLP": [
+    49,
+    73,
+    127
+   ],
+   "technologies": [
+    50
+   ],
+   "to": [
+    51,
+    98,
+    149
+   ],
+   "transform": [
+    52
+   ],
+   "traditional": [
+    53
+   ],
+   "manual": [
+    54
+   ],
+   "processes": [
+    56
+   ],
+   "into": [
+    57
+   ],
+   "automated,": [
+    58
+   ],
+   "efficient": [
+    59
+   ],
+   "systems.": [
+    60
+   ],
+   "Through": [
+    61
+   ],
+   "advanced": [
+    62
+   ],
+   "techniques": [
+    63
+   ],
+   "including": [
+    64,
+    117
+   ],
+   "domain-specific": [
+    65
+   ],
+   "language": [
+    66
+   ],
+   "models,": [
+    67
+   ],
+   "semantic": [
+    68
+   ],
+   "analysis,": [
+    69
+   ],
+   "knowledge": [
+    71
+   ],
+   "graphs,": [
+    72
+   ],
+   "systems": [
+    74
+   ],
+   "process": [
+    75
+   ],
+   "documents": [
+    77
+   ],
+   "with": [
+    78,
+    129
+   ],
+   "substantially": [
+    79
+   ],
+   "higher": [
+    80
+   ],
+   "accuracy": [
+    81
+   ],
+   "than": [
+    82
+   ],
+   "conventional": [
+    83
+   ],
+   "review": [
+    84
+   ],
+   "methods.": [
+    85
+   ],
+   "The": [
+    86
+   ],
+   "architecture": [
+    88
+   ],
+   "integrates": [
+    89
+   ],
+   "data": [
+    90
+   ],
+   "acquisition,": [
+    91
+   ],
+   "analytical": [
+    92
+   ],
+   "processing,": [
+    93
+   ],
+   "business": [
+    95
+   ],
+   "integration": [
+    96
+   ],
+   "layers": [
+    97
+   ],
+   "create": [
+    99
+   ],
+   "end-to-end": [
+    100
+   ],
+   "traceability.": [
+    102
+   ],
+   "Real-world": [
+    103
+   ],
+   "implementations": [
+    104
+   ],
+   "demonstrate": [
+    105
+   ],
+   "significant": [
+    106
+   ],
+   "improvements": [
+    107
+   ],
+   "processing": [
+    109
+   ],
+   "time,": [
+    110
+   ],
+   "accuracy,": [
+    111
+   ],
+   "cost": [
+    113
+   ],
+   "savings.": [
+    114
+   ],
+   "Despite": [
+    115
+   ],
+   "ambiguity": [
+    119
+   ],
+   "cross-jurisdictional": [
+    121
+   ],
+   "variations,": [
+    122
+   ],
+   "strategic": [
+    124
+   ],
+   "solutions": [
+    128
+   ],
+   "human-in-the-loop": [
+    130
+   ],
+   "frameworks": [
+    131
+   ],
+   "ethical": [
+    133
+   ],
+   "considerations": [
+    134
+   ],
+   "offers": [
+    135
+   ],
+   "transformative": [
+    136
+   ],
+   "potential": [
+    137
+   ],
+   "for": [
+    138
+   ],
+   "compliance,": [
+    140
+   ],
+   "reducing": [
+    141
+   ],
+   "operational": [
+    142
+   ],
+   "risks": [
+    143
+   ],
+   "while": [
+    144
+   ],
+   "strengthening": [
+    145
+   ],
+   "institutions'": [
+    147
+   ],
+   "ability": [
+    148
+   ],
+   "meet": [
+    150
+   ],
+   "global": [
+    151
+   ],
+   "reporting": [
+    152
+   ],
+   "obligations": [
+    153
+   ],
+   "an": [
+    155
+   ],
+   "increasingly": [
+    156
+   ],
+   "landscape.": [
+    159
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4411115455",
+  "doi": "https://doi.org/10.32628/ijsrst241151217",
+  "title": "A Regulatory Compliance Model for Financial Reporting Across Global Supply Chain Functions",
+  "display_name": "A Regulatory Compliance Model for Financial Reporting Across Global Supply Chain Functions",
+  "publication_year": 2024,
+  "publication_date": "2024-07-13",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5118164164",
+     "display_name": "John Oluwaseun Olajide",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "John Oluwaseun Olajide",
+    "raw_affiliation_strings": [
+     "Lipton, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Lipton, USA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5015809716",
+     "display_name": "Bisayo Oluwatosin Otokiti",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I98243723",
+      "display_name": "Kwara State University",
+      "ror": "https://ror.org/05np2xn95",
+      "country_code": "NG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98243723"
+      ]
+     }
+    ],
+    "countries": [
+     "NG"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bisayo Oluwatosin Otokiti",
+    "raw_affiliation_strings": [
+     "Kwara State University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Kwara State University",
+      "institution_ids": [
+       "https://openalex.org/I98243723"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137021306",
+     "display_name": "Sharon Nwani",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sharon Nwani",
+    "raw_affiliation_strings": [
+     "Independent Researcher, WA, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Independent Researcher, WA, USA",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5116764659",
+     "display_name": "Adebanji Samuel Ogunmokun",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Adebanji Samuel Ogunmokun",
+    "raw_affiliation_strings": [
+     "Vaste Limited, Nigeria"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Vaste Limited, Nigeria",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5116845884",
+     "display_name": "Bolaji Iyanu Adekunle",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I54459138",
+      "display_name": "University of Salford",
+      "ror": "https://ror.org/01tmqtf75",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I54459138"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bolaji Iyanu Adekunle",
+    "raw_affiliation_strings": [
+     "University of Salford"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Salford",
+      "institution_ids": [
+       "https://openalex.org/I54459138"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5116256895",
+     "display_name": "Joyce Efekpogua Fiemotongha",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Joyce Efekpogua Fiemotongha",
+    "raw_affiliation_strings": [
+     "Independent Researcher, Lagos, Nigeria"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Independent Researcher, Lagos, Nigeria",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.32628/ijsrst241151217",
+   "doi": "https://doi.org/10.32628/ijsrst241151217",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.32628/ijsrst241151217",
+   "pdf_url": "https://www.ijsrst.com/index.php/home/article/download/IJSRST241151217/IJSRST241151217",
+   "source": {
+    "id": "https://openalex.org/S2764908356",
+    "display_name": "International Journal of Scientific Research in Science and Technology",
+    "issn_l": "2395-6011",
+    "issn": [
+     "2395-6011",
+     "2395-602X"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4323237734",
+    "host_organization_name": "Technoscience Academy",
+    "host_organization_lineage": [
+     "https://openalex.org/P4323237734"
+    ],
+    "host_organization_lineage_names": [
+     "Technoscience Academy"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Scientific Research in Science and Technology",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Global": [
+    0
+   ],
+   "supply": [
+    1,
+    36,
+    129,
+    223
+   ],
+   "chains": [
+    2
+   ],
+   "are": [
+    3,
+    174
+   ],
+   "increasingly": [
+    4
+   ],
+   "complex,": [
+    5
+   ],
+   "spanning": [
+    6
+   ],
+   "multiple": [
+    7
+   ],
+   "jurisdictions": [
+    8
+   ],
+   "and": [
+    9,
+    19,
+    47,
+    60,
+    62,
+    78,
+    92,
+    98,
+    109,
+    128,
+    148,
+    157,
+    168,
+    196,
+    199,
+    206,
+    226,
+    233
+   ],
+   "regulatory": [
+    10,
+    26,
+    73,
+    158,
+    208
+   ],
+   "environments,": [
+    11
+   ],
+   "which": [
+    12
+   ],
+   "presents": [
+    13
+   ],
+   "significant": [
+    14,
+    214
+   ],
+   "challenges": [
+    15
+   ],
+   "for": [
+    16,
+    165,
+    171,
+    179,
+    191,
+    202
+   ],
+   "financial": [
+    17,
+    31,
+    55,
+    88,
+    96,
+    219,
+    228
+   ],
+   "reporting": [
+    18,
+    32
+   ],
+   "compliance.": [
+    20
+   ],
+   "This": [
+    21,
+    210
+   ],
+   "paper": [
+    22,
+    82,
+    184
+   ],
+   "proposes": [
+    23
+   ],
+   "a": [
+    24,
+    40,
+    120,
+    134,
+    213
+   ],
+   "comprehensive": [
+    25
+   ],
+   "compliance": [
+    27,
+    65,
+    122,
+    181,
+    220
+   ],
+   "model": [
+    28,
+    123,
+    138,
+    211
+   ],
+   "tailored": [
+    29
+   ],
+   "to": [
+    30,
+    113
+   ],
+   "functions": [
+    33,
+    132
+   ],
+   "within": [
+    34,
+    222
+   ],
+   "global": [
+    35,
+    172,
+    218
+   ],
+   "chain": [
+    37,
+    130,
+    224
+   ],
+   "operations.": [
+    38
+   ],
+   "Through": [
+    39
+   ],
+   "combination": [
+    41
+   ],
+   "of": [
+    42,
+    87,
+    95,
+    100,
+    119
+   ],
+   "literature": [
+    43
+   ],
+   "review,": [
+    44
+   ],
+   "theoretical": [
+    45
+   ],
+   "modeling,": [
+    46
+   ],
+   "comparative": [
+    48
+   ],
+   "analysis,": [
+    49
+   ],
+   "the": [
+    50,
+    64,
+    85,
+    114,
+    117,
+    188
+   ],
+   "study": [
+    51,
+    115
+   ],
+   "examines": [
+    52
+   ],
+   "key": [
+    53
+   ],
+   "international": [
+    54
+   ],
+   "regulations,": [
+    56
+   ],
+   "including": [
+    57,
+    143
+   ],
+   "IFRS,": [
+    58
+   ],
+   "GAAP,": [
+    59
+   ],
+   "SOX,": [
+    61
+   ],
+   "highlights": [
+    63
+   ],
+   "difficulties": [
+    66
+   ],
+   "associated": [
+    67
+   ],
+   "with": [
+    68
+   ],
+   "multi-jurisdictional": [
+    69
+   ],
+   "operations": [
+    70
+   ],
+   "such": [
+    71,
+    162
+   ],
+   "as": [
+    72,
+    163,
+    176
+   ],
+   "fragmentation,": [
+    74
+   ],
+   "inconsistent": [
+    75
+   ],
+   "data": [
+    76
+   ],
+   "governance,": [
+    77,
+    193
+   ],
+   "sector-specific": [
+    79
+   ],
+   "obligations.": [
+    80
+   ],
+   "The": [
+    81,
+    137,
+    183
+   ],
+   "also": [
+    83
+   ],
+   "addresses": [
+    84
+   ],
+   "integration": [
+    86,
+    173
+   ],
+   "controls": [
+    89
+   ],
+   "into": [
+    90,
+    133
+   ],
+   "procurement": [
+    91
+   ],
+   "logistics,": [
+    93
+   ],
+   "standardization": [
+    94
+   ],
+   "documentation,": [
+    97
+   ],
+   "implementation": [
+    99
+   ],
+   "risk-based": [
+    101
+   ],
+   "auditing": [
+    102
+   ],
+   "mechanisms": [
+    103
+   ],
+   "using": [
+    104
+   ],
+   "advanced": [
+    105
+   ],
+   "technologies": [
+    106
+   ],
+   "like": [
+    107
+   ],
+   "blockchain": [
+    108
+   ],
+   "ERP": [
+    110
+   ],
+   "systems.": [
+    111
+   ],
+   "Central": [
+    112
+   ],
+   "is": [
+    116
+   ],
+   "development": [
+    118
+   ],
+   "conceptual": [
+    121
+   ],
+   "that": [
+    124
+   ],
+   "incorporates": [
+    125
+   ],
+   "legal,": [
+    126
+   ],
+   "financial,": [
+    127
+   ],
+   "management": [
+    131
+   ],
+   "unified": [
+    135
+   ],
+   "framework.": [
+    136
+   ],
+   "emphasizes": [
+    139
+   ],
+   "core": [
+    140
+   ],
+   "architectural": [
+    141
+   ],
+   "elements": [
+    142
+   ],
+   "governance": [
+    144
+   ],
+   "layers,": [
+    145
+   ],
+   "feedback": [
+    146
+   ],
+   "loops,": [
+    147
+   ],
+   "modular": [
+    149
+   ],
+   "adaptability,": [
+    150
+   ],
+   "enabling": [
+    151
+   ],
+   "scalability": [
+    152
+   ],
+   "across": [
+    153
+   ],
+   "different": [
+    154
+   ],
+   "organizational": [
+    155
+   ],
+   "sizes": [
+    156
+   ],
+   "regimes.": [
+    159
+   ],
+   "Technological": [
+    160
+   ],
+   "enablers": [
+    161
+   ],
+   "AI": [
+    164
+   ],
+   "anomaly": [
+    166
+   ],
+   "detection": [
+    167
+   ],
+   "cloud-based": [
+    169
+   ],
+   "platforms": [
+    170
+   ],
+   "explored": [
+    175
+   ],
+   "critical": [
+    177
+   ],
+   "tools": [
+    178
+   ],
+   "real-time": [
+    180
+   ],
+   "management.": [
+    182
+   ],
+   "concludes": [
+    185
+   ],
+   "by": [
+    186
+   ],
+   "outlining": [
+    187
+   ],
+   "model\u2019s": [
+    189
+   ],
+   "implications": [
+    190
+   ],
+   "corporate": [
+    192,
+    232
+   ],
+   "strategic": [
+    194
+   ],
+   "transparency,": [
+    195
+   ],
+   "ethical": [
+    197
+   ],
+   "operations,": [
+    198
+   ],
+   "offers": [
+    200
+   ],
+   "directions": [
+    201
+   ],
+   "future": [
+    203
+   ],
+   "empirical": [
+    204
+   ],
+   "research": [
+    205
+   ],
+   "AI-enabled": [
+    207
+   ],
+   "forecasting.": [
+    209
+   ],
+   "represents": [
+    212
+   ],
+   "step": [
+    215
+   ],
+   "toward": [
+    216
+   ],
+   "harmonizing": [
+    217
+   ],
+   "standards": [
+    221
+   ],
+   "ecosystems": [
+    225
+   ],
+   "strengthening": [
+    227
+   ],
+   "integrity": [
+    229
+   ],
+   "at": [
+    230
+   ],
+   "both": [
+    231
+   ],
+   "systemic": [
+    234
+   ],
+   "levels.": [
+    235
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7214612648",
+  "doi": "https://doi.org/10.17816/transsyst716698",
+  "title": "Natural-language control of parametric road design based on large language models",
+  "display_name": "Natural-language control of parametric road design based on large language models",
+  "publication_year": 2026,
+  "publication_date": "2026-09-28",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5124977986",
+     "display_name": "Andrey A. Kotov",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6855-0688",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6855-0688"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210113879",
+      "display_name": "Moscow Automobile and Road Construction State Technical University",
+      "ror": "https://ror.org/0257qw677",
+      "country_code": "RU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I4210113879"
+      ]
+     }
+    ],
+    "countries": [
+     "RU"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Andrey A. Kotov",
+    "raw_affiliation_strings": [
+     "Moscow Automobile and Road Construction State Technical University (MADI)"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-6855-0688",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Moscow Automobile and Road Construction State Technical University (MADI)",
+      "institution_ids": [
+       "https://openalex.org/I4210113879"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.17816/transsyst716698",
+   "doi": "https://doi.org/10.17816/transsyst716698",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.17816/transsyst716698",
+   "pdf_url": "https://proceedings.iclr.cc/paper_files/paper/2025/file/81a934cd364e18ea6fdeaf57a93c17d4-Paper-Conference.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210218575",
+    "display_name": "Modern Transportation Systems and Technologies",
+    "issn_l": "2782-3733",
+    "issn": [
+     "2782-3733"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [
+     "russia-white-list-3"
+    ],
+    "host_organization": "https://openalex.org/P4310312788",
+    "host_organization_name": "ECO-vector",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310312788"
+    ],
+    "host_organization_lineage_names": [
+     "ECO-vector"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Modern Transportation Systems and Technologies",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Background.": [
+    0
+   ],
+   "Natural-language": [
+    1
+   ],
+   "control": [
+    2,
+    125,
+    159
+   ],
+   "forms": [
+    3,
+    182
+   ],
+   "a": [
+    4,
+    23,
+    27,
+    81,
+    84,
+    88,
+    92,
+    127,
+    137,
+    162,
+    186
+   ],
+   "new": [
+    5,
+    187
+   ],
+   "direction": [
+    6
+   ],
+   "in": [
+    7
+   ],
+   "the": [
+    8,
+    40,
+    45,
+    52,
+    68,
+    75,
+    78,
+    106,
+    112,
+    173,
+    183
+   ],
+   "development": [
+    9
+   ],
+   "of": [
+    10,
+    18,
+    39,
+    47,
+    54,
+    80,
+    83,
+    91,
+    108,
+    114,
+    123,
+    189
+   ],
+   "road": [
+    11,
+    85,
+    95,
+    129,
+    191
+   ],
+   "computer-aided": [
+    12
+   ],
+   "design": [
+    13,
+    69
+   ],
+   "systems.": [
+    14,
+    193
+   ],
+   "However,": [
+    15
+   ],
+   "direct": [
+    16,
+    138
+   ],
+   "conversion": [
+    17
+   ],
+   "an": [
+    19,
+    61,
+    147
+   ],
+   "engineering": [
+    20,
+    143
+   ],
+   "task": [
+    21
+   ],
+   "into": [
+    22,
+    67
+   ],
+   "program": [
+    24
+   ],
+   "script": [
+    25
+   ],
+   "by": [
+    26
+   ],
+   "large": [
+    28,
+    48
+   ],
+   "language": [
+    29,
+    49,
+    174
+   ],
+   "model": [
+    30,
+    82,
+    130
+   ],
+   "does": [
+    31
+   ],
+   "not": [
+    32
+   ],
+   "guarantee": [
+    33
+   ],
+   "geometric,": [
+    34,
+    152
+   ],
+   "computational,": [
+    35,
+    153
+   ],
+   "or": [
+    36
+   ],
+   "regulatory": [
+    37,
+    155
+   ],
+   "correctness": [
+    38
+   ],
+   "result.": [
+    41
+   ],
+   "Aim:": [
+    42
+   ],
+   "To": [
+    43
+   ],
+   "assess": [
+    44
+   ],
+   "applicability": [
+    46
+   ],
+   "models": [
+    50,
+    57
+   ],
+   "to": [
+    51,
+    59
+   ],
+   "formation": [
+    53
+   ],
+   "parametric": [
+    55
+   ],
+   "road-object": [
+    56
+   ],
+   "and": [
+    58,
+    72,
+    87,
+    111,
+    145,
+    154,
+    161,
+    180
+   ],
+   "substantiate": [
+    60
+   ],
+   "architecture": [
+    62,
+    160
+   ],
+   "for": [
+    63,
+    151,
+    185
+   ],
+   "their": [
+    64
+   ],
+   "safe": [
+    65
+   ],
+   "integration": [
+    66
+   ],
+   "process.": [
+    70
+   ],
+   "Materials": [
+    71
+   ],
+   "methods:": [
+    73
+   ],
+   "In": [
+    74
+   ],
+   "FreeCAD": [
+    76
+   ],
+   "environment,": [
+    77
+   ],
+   "creation": [
+    79
+   ],
+   "sign": [
+    86
+   ],
+   "multicomponent": [
+    89
+   ],
+   "fragment": [
+    90
+   ],
+   "category": [
+    93
+   ],
+   "II": [
+    94
+   ],
+   "based": [
+    96
+   ],
+   "on": [
+    97
+   ],
+   "text": [
+    98
+   ],
+   "prompts": [
+    99
+   ],
+   "was": [
+    100,
+    131,
+    134
+   ],
+   "studied.": [
+    101
+   ],
+   "Script": [
+    102
+   ],
+   "execution,": [
+    103
+   ],
+   "geometry": [
+    104
+   ],
+   "editability,": [
+    105
+   ],
+   "number": [
+    107
+   ],
+   "refinement": [
+    109
+   ],
+   "cycles,": [
+    110
+   ],
+   "volume": [
+    113
+   ],
+   "tokens": [
+    115
+   ],
+   "used": [
+    116
+   ],
+   "were": [
+    117
+   ],
+   "evaluated.": [
+    118
+   ],
+   "Results:": [
+    119
+   ],
+   "The": [
+    120,
+    169
+   ],
+   "fundamental": [
+    121
+   ],
+   "feasibility": [
+    122
+   ],
+   "natural-language": [
+    124
+   ],
+   "over": [
+    126
+   ],
+   "multi-component": [
+    128
+   ],
+   "demonstrated.": [
+    132
+   ],
+   "It": [
+    133
+   ],
+   "established": [
+    135
+   ],
+   "that": [
+    136
+   ],
+   "generative": [
+    139
+   ],
+   "approach": [
+    140
+   ],
+   "retains": [
+    141
+   ],
+   "significant": [
+    142
+   ],
+   "labor": [
+    144
+   ],
+   "requires": [
+    146
+   ],
+   "external": [
+    148
+   ],
+   "validation": [
+    149,
+    178
+   ],
+   "loop": [
+    150
+   ],
+   "compliance.": [
+    156
+   ],
+   "A": [
+    157
+   ],
+   "target": [
+    158
+   ],
+   "reconstruction": [
+    163
+   ],
+   "completeness": [
+    164
+   ],
+   "criterion": [
+    165
+   ],
+   "are": [
+    166
+   ],
+   "proposed.": [
+    167
+   ],
+   "Conclusion:": [
+    168
+   ],
+   "functional": [
+    170
+   ],
+   "separation": [
+    171
+   ],
+   "among": [
+    172
+   ],
+   "model,": [
+    175
+   ],
+   "geometric": [
+    176
+   ],
+   "kernel,": [
+    177
+   ],
+   "tools,": [
+    179
+   ],
+   "engineer": [
+    181
+   ],
+   "foundation": [
+    184
+   ],
+   "generation": [
+    188
+   ],
+   "intelligent": [
+    190
+   ],
+   "CAD": [
+    192
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4408929508",
+  "doi": "https://doi.org/10.3390/fi17040151",
+  "title": "GDPR and Large Language Models: Technical and Legal Obstacles",
+  "display_name": "GDPR and Large Language Models: Technical and Legal Obstacles",
+  "publication_year": 2025,
+  "publication_date": "2025-03-28",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5003484641",
+     "display_name": "Georgios Feretzakis",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3597-1187",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3597-1187"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I231025917",
+      "display_name": "Hellenic Open University",
+      "ror": "https://ror.org/02kq26x23",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I231025917"
+      ]
+     }
+    ],
+    "countries": [
+     "GR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Georgios Feretzakis",
+    "raw_affiliation_strings": [
+     "School of Science and Technology, Hellenic Open University, 26335 Patras, Greece"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-3597-1187",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Science and Technology, Hellenic Open University, 26335 Patras, Greece",
+      "institution_ids": [
+       "https://openalex.org/I231025917"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5060534639",
+     "display_name": "Evangelia Vagena",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9984-3029",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9984-3029"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I73142707",
+      "display_name": "Athens University of Economics and Business",
+      "ror": "https://ror.org/03s262162",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I73142707"
+      ]
+     }
+    ],
+    "countries": [
+     "GR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     }
+    ],
+    "raw_author_name": "Evangelia Vagena",
+    "raw_affiliation_strings": [
+     "Athens University of Economics and Business, 10434 Athens, Greece"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Athens University of Economics and Business, 10434 Athens, Greece",
+      "institution_ids": [
+       "https://openalex.org/I73142707"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5093313000",
+     "display_name": "Konstantinos Kalodanis",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2456-9261",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2456-9261"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I32762134",
+      "display_name": "Harokopio University of Athens",
+      "ror": "https://ror.org/02k5gp281",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I32762134"
+      ]
+     }
+    ],
+    "countries": [
+     "GR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     }
+    ],
+    "raw_author_name": "Konstantinos Kalodanis",
+    "raw_affiliation_strings": [
+     "Department of Informatics and Telematics, Harokopio University of Athens, 17676 Kallithea, Greece"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-2456-9261",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Informatics and Telematics, Harokopio University of Athens, 17676 Kallithea, Greece",
+      "institution_ids": [
+       "https://openalex.org/I32762134"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5066725138",
+     "display_name": "Paraskevi Peristera",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9910-1132",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9910-1132"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I161593684",
+      "display_name": "Stockholm University",
+      "ror": "https://ror.org/05f0yaq80",
+      "country_code": "SE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I161593684"
+      ]
+     }
+    ],
+    "countries": [
+     "SE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     }
+    ],
+    "raw_author_name": "Paraskevi Peristera",
+    "raw_affiliation_strings": [
+     "Division of Psychobiology and Epidemiology, Department of Psychology, Stockholm University, 10691 Stockholm, Sweden"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9910-1132",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Division of Psychobiology and Epidemiology, Department of Psychology, Stockholm University, 10691 Stockholm, Sweden",
+      "institution_ids": [
+       "https://openalex.org/I161593684"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5068179203",
+     "display_name": "Dimitris Kalles",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0364-5966",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0364-5966"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I231025917",
+      "display_name": "Hellenic Open University",
+      "ror": "https://ror.org/02kq26x23",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I231025917"
+      ]
+     }
+    ],
+    "countries": [
+     "GR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Dimitris Kalles",
+    "raw_affiliation_strings": [
+     "School of Science and Technology, Hellenic Open University, 26335 Patras, Greece"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0003-0364-5966",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "School of Science and Technology, Hellenic Open University, 26335 Patras, Greece",
+      "institution_ids": [
+       "https://openalex.org/I231025917"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5042811941",
+     "display_name": "\u0391\u03b8\u03b1\u03bd\u03ac\u03c3\u03b9\u03bf\u03c2 \u0391\u03bd\u03b1\u03c3\u03c4\u03b1\u03c3\u03af\u03bf\u03c5",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6679-3590",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6679-3590",
+      "https://orcid.org/0000-0002-3504-9969"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I174458059",
+      "display_name": "National Technical University of Athens",
+      "ror": "https://ror.org/03cx6bg69",
+      "country_code": "GR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I174458059"
+      ]
+     }
+    ],
+    "countries": [
+     "GR"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Athanasios Anastasiou",
+    "raw_affiliation_strings": [
+     "Biomedical Engineering Laboratory, National Technical University of Athens, 15780 Athens, Greece"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-6679-3590",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Biomedical Engineering Laboratory, National Technical University of Athens, 15780 Athens, Greece",
+      "institution_ids": [
+       "https://openalex.org/I174458059"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.3390/fi17040151",
+   "doi": "https://doi.org/10.3390/fi17040151",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.3390/fi17040151",
+   "pdf_url": "https://www.mdpi.com/1999-5903/17/4/151/pdf?version=1743167903",
+   "source": {
+    "id": "https://openalex.org/S34838331",
+    "display_name": "Future Internet",
+    "issn_l": "1999-5903",
+    "issn": [
+     "1999-5903"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-2",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310310987",
+    "host_organization_name": "Multidisciplinary Digital Publishing Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310310987"
+    ],
+    "host_organization_lineage_names": [
+     "Multidisciplinary Digital Publishing Institute"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Future Internet",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Large": [
+    0
+   ],
+   "Language": [
+    1
+   ],
+   "Models": [
+    2
+   ],
+   "(LLMs)": [
+    3
+   ],
+   "have": [
+    4
+   ],
+   "revolutionized": [
+    5
+   ],
+   "natural": [
+    6
+   ],
+   "language": [
+    7
+   ],
+   "processing": [
+    8
+   ],
+   "but": [
+    9
+   ],
+   "present": [
+    10
+   ],
+   "significant": [
+    11
+   ],
+   "technical": [
+    12,
+    107,
+    164,
+    197
+   ],
+   "and": [
+    13,
+    35,
+    60,
+    69,
+    92,
+    94,
+    99,
+    118,
+    127,
+    170,
+    172,
+    201,
+    215
+   ],
+   "legal": [
+    14
+   ],
+   "challenges": [
+    15
+   ],
+   "when": [
+    16
+   ],
+   "confronted": [
+    17
+   ],
+   "with": [
+    18,
+    39
+   ],
+   "the": [
+    19,
+    28,
+    33,
+    50,
+    67,
+    79,
+    95,
+    103,
+    141,
+    147,
+    193,
+    196,
+    202
+   ],
+   "General": [
+    20
+   ],
+   "Data": [
+    21
+   ],
+   "Protection": [
+    22
+   ],
+   "Regulation": [
+    23
+   ],
+   "(GDPR).": [
+    24
+   ],
+   "This": [
+    25
+   ],
+   "paper": [
+    26,
+    104
+   ],
+   "examines": [
+    27
+   ],
+   "complexities": [
+    29
+   ],
+   "involved": [
+    30
+   ],
+   "in": [
+    31,
+    89,
+    182
+   ],
+   "reconciling": [
+    32
+   ],
+   "design": [
+    34
+   ],
+   "operation": [
+    36
+   ],
+   "of": [
+    37,
+    55,
+    72,
+    81,
+    97,
+    143,
+    199
+   ],
+   "LLMs": [
+    38,
+    200
+   ],
+   "GDPR": [
+    40,
+    48,
+    180
+   ],
+   "requirements.": [
+    41
+   ],
+   "In": [
+    42,
+    152
+   ],
+   "particular,": [
+    43
+   ],
+   "we": [
+    44,
+    154,
+    189
+   ],
+   "analyze": [
+    45
+   ],
+   "how": [
+    46
+   ],
+   "key": [
+    47
+   ],
+   "provisions\u2014including": [
+    49
+   ],
+   "Right": [
+    51,
+    54,
+    57
+   ],
+   "to": [
+    52,
+    58,
+    191,
+    212
+   ],
+   "Erasure,": [
+    53
+   ],
+   "Access,": [
+    56
+   ],
+   "Rectification,": [
+    59
+   ],
+   "restrictions": [
+    61
+   ],
+   "on": [
+    62
+   ],
+   "Automated": [
+    63
+   ],
+   "Decision-Making\u2014are": [
+    64
+   ],
+   "challenged": [
+    65
+   ],
+   "by": [
+    66,
+    139,
+    208
+   ],
+   "opaque": [
+    68
+   ],
+   "distributed": [
+    70
+   ],
+   "nature": [
+    71
+   ],
+   "LLMs.": [
+    73
+   ],
+   "We": [
+    74
+   ],
+   "discuss": [
+    75
+   ],
+   "issues": [
+    76
+   ],
+   "such": [
+    77,
+    109
+   ],
+   "as": [
+    78,
+    110
+   ],
+   "transformation": [
+    80
+   ],
+   "personal": [
+    82
+   ],
+   "data": [
+    83,
+    100,
+    162,
+    204
+   ],
+   "into": [
+    84,
+    131
+   ],
+   "non-interpretable": [
+    85
+   ],
+   "model": [
+    86
+   ],
+   "parameters,": [
+    87
+   ],
+   "difficulties": [
+    88
+   ],
+   "ensuring": [
+    90
+   ],
+   "transparency": [
+    91
+   ],
+   "accountability,": [
+    93
+   ],
+   "risks": [
+    96
+   ],
+   "bias": [
+    98
+   ],
+   "over-collection.": [
+    101
+   ],
+   "Moreover,": [
+    102
+   ],
+   "explores": [
+    105
+   ],
+   "potential": [
+    106
+   ],
+   "solutions": [
+    108
+   ],
+   "machine": [
+    111
+   ],
+   "unlearning,": [
+    112
+   ],
+   "explainable": [
+    113
+   ],
+   "AI": [
+    114,
+    217
+   ],
+   "(XAI),": [
+    115
+   ],
+   "differential": [
+    116
+   ],
+   "privacy,": [
+    117
+   ],
+   "federated": [
+    119
+   ],
+   "learning,": [
+    120
+   ],
+   "alongside": [
+    121
+   ],
+   "strategies": [
+    122
+   ],
+   "for": [
+    123,
+    179
+   ],
+   "embedding": [
+    124
+   ],
+   "privacy-by-design": [
+    125
+   ],
+   "principles": [
+    126
+   ],
+   "automated": [
+    128
+   ],
+   "compliance": [
+    129,
+    168
+   ],
+   "tools": [
+    130
+   ],
+   "LLM": [
+    132,
+    183
+   ],
+   "development.": [
+    133
+   ],
+   "The": [
+    134
+   ],
+   "analysis": [
+    135
+   ],
+   "is": [
+    136
+   ],
+   "further": [
+    137
+   ],
+   "enriched": [
+    138
+   ],
+   "considering": [
+    140
+   ],
+   "implications": [
+    142
+   ],
+   "emerging": [
+    144
+   ],
+   "regulations": [
+    145
+   ],
+   "like": [
+    146
+   ],
+   "EU\u2019s": [
+    148
+   ],
+   "Artificial": [
+    149
+   ],
+   "Intelligence": [
+    150
+   ],
+   "Act.": [
+    151
+   ],
+   "addition,": [
+    153
+   ],
+   "propose": [
+    155
+   ],
+   "a": [
+    156,
+    176
+   ],
+   "four-layer": [
+    157
+   ],
+   "governance": [
+    158
+   ],
+   "framework": [
+    159
+   ],
+   "that": [
+    160
+   ],
+   "addresses": [
+    161
+   ],
+   "governance,": [
+    163
+   ],
+   "privacy": [
+    165
+   ],
+   "enhancements,": [
+    166
+   ],
+   "continuous": [
+    167
+   ],
+   "monitoring,": [
+    169
+   ],
+   "explainability": [
+    171
+   ],
+   "oversight,": [
+    173
+   ],
+   "thereby": [
+    174
+   ],
+   "offering": [
+    175
+   ],
+   "practical": [
+    177
+   ],
+   "roadmap": [
+    178
+   ],
+   "alignment": [
+    181
+   ],
+   "systems.": [
+    184
+   ],
+   "Through": [
+    185
+   ],
+   "this": [
+    186
+   ],
+   "comprehensive": [
+    187
+   ],
+   "examination,": [
+    188
+   ],
+   "aim": [
+    190
+   ],
+   "bridge": [
+    192
+   ],
+   "gap": [
+    194
+   ],
+   "between": [
+    195
+   ],
+   "capabilities": [
+    198
+   ],
+   "stringent": [
+    203
+   ],
+   "protection": [
+    205
+   ],
+   "standards": [
+    206
+   ],
+   "mandated": [
+    207
+   ],
+   "GDPR,": [
+    209
+   ],
+   "ultimately": [
+    210
+   ],
+   "contributing": [
+    211
+   ],
+   "more": [
+    213
+   ],
+   "responsible": [
+    214
+   ],
+   "ethical": [
+    216
+   ],
+   "practices.": [
+    218
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7205008018",
+  "doi": "https://doi.org/10.33545/26633140.2026.v8.i5a.276",
+  "title": "Generative artificial intelligence in international trade documentation: Efficiency gains, hallucination risks, and compliance liability for export-import enterprises",
+  "display_name": "Generative artificial intelligence in international trade documentation: Efficiency gains, hallucination risks, and compliance liability for export-import enterprises",
+  "publication_year": 2026,
+  "publication_date": "2026-05-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5149066949",
+     "display_name": "Chanida Mingkwan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Chanida Mingkwan",
+    "raw_affiliation_strings": [
+     "Department of International Trade , Eastern Seaboard College of Trade Studies , Chonburi , Thailand"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of International Trade , Eastern Seaboard College of Trade Studies , Chonburi , Thailand",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.33545/26633140.2026.v8.i5a.276",
+   "doi": "https://doi.org/10.33545/26633140.2026.v8.i5a.276",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.33545/26633140.2026.v8.i5a.276",
+   "pdf_url": "https://www.foreigntradejournal.com/archives/2026/vol8issue5/PartA/8-8-13-243.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210218732",
+    "display_name": "International Journal of Foreign Trade and International Business",
+    "issn_l": "2663-3140",
+    "issn": [
+     "2663-3140",
+     "2663-3159"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Foreign Trade and International Business",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Generative": [
+    0,
+    59
+   ],
+   "artificial": [
+    1
+   ],
+   "intelligence": [
+    2
+   ],
+   "\u2014": [
+    3,
+    16,
+    66,
+    76
+   ],
+   "large": [
+    4
+   ],
+   "language": [
+    5,
+    14
+   ],
+   "models": [
+    6
+   ],
+   "capable": [
+    7
+   ],
+   "of": [
+    8,
+    29,
+    32,
+    70,
+    114,
+    124,
+    223,
+    269,
+    292,
+    299,
+    312
+   ],
+   "producing": [
+    9
+   ],
+   "human-like": [
+    10
+   ],
+   "text": [
+    11
+   ],
+   "from": [
+    12
+   ],
+   "natural": [
+    13
+   ],
+   "prompts": [
+    15
+   ],
+   "is": [
+    17,
+    326,
+    331
+   ],
+   "being": [
+    18
+   ],
+   "adopted": [
+    19
+   ],
+   "by": [
+    20,
+    133,
+    159,
+    163,
+    199,
+    209
+   ],
+   "export-import": [
+    21,
+    134
+   ],
+   "enterprises": [
+    22,
+    135
+   ],
+   "to": [
+    23,
+    64,
+    203,
+    226
+   ],
+   "draft": [
+    24
+   ],
+   "trade": [
+    25,
+    79,
+    129,
+    148,
+    168,
+    307
+   ],
+   "documents": [
+    26,
+    149
+   ],
+   "including": [
+    27
+   ],
+   "bills": [
+    28
+   ],
+   "lading,": [
+    30
+   ],
+   "certificates": [
+    31
+   ],
+   "origin,": [
+    33
+   ],
+   "packing": [
+    34
+   ],
+   "lists,": [
+    35
+   ],
+   "and": [
+    36,
+    50,
+    77,
+    101,
+    120,
+    157,
+    176,
+    206,
+    232,
+    252,
+    296,
+    328
+   ],
+   "customs": [
+    37,
+    97
+   ],
+   "declarations.": [
+    38
+   ],
+   "The": [
+    39,
+    334
+   ],
+   "efficiency": [
+    40,
+    118
+   ],
+   "gains": [
+    41
+   ],
+   "are": [
+    42,
+    56,
+    62
+   ],
+   "real:": [
+    43
+   ],
+   "processing": [
+    44,
+    172,
+    193,
+    208
+   ],
+   "times": [
+    45,
+    173
+   ],
+   "fall,": [
+    46
+   ],
+   "labour": [
+    47
+   ],
+   "costs": [
+    48
+   ],
+   "shrink,": [
+    49
+   ],
+   "document": [
+    51,
+    196,
+    263
+   ],
+   "turnaround": [
+    52
+   ],
+   "accelerates.": [
+    53
+   ],
+   "But": [
+    54
+   ],
+   "so": [
+    55
+   ],
+   "the": [
+    57,
+    67,
+    106,
+    115,
+    117,
+    121,
+    215,
+    229,
+    235,
+    266,
+    297,
+    313,
+    320
+   ],
+   "risks.": [
+    58
+   ],
+   "AI": [
+    60,
+    126,
+    155,
+    160,
+    303,
+    314
+   ],
+   "systems": [
+    61
+   ],
+   "prone": [
+    63
+   ],
+   "hallucination": [
+    65,
+    122,
+    270,
+    324
+   ],
+   "confident": [
+    68
+   ],
+   "generation": [
+    69
+   ],
+   "plausible-sounding": [
+    71
+   ],
+   "but": [
+    72
+   ],
+   "factually": [
+    73
+   ],
+   "incorrect": [
+    74,
+    247
+   ],
+   "content": [
+    75
+   ],
+   "in": [
+    78,
+    127,
+    136,
+    221,
+    228,
+    234,
+    305
+   ],
+   "documentation,": [
+    80,
+    130
+   ],
+   "a": [
+    81,
+    90,
+    142,
+    337
+   ],
+   "hallucinated": [
+    82
+   ],
+   "port": [
+    83,
+    248
+   ],
+   "code,": [
+    84
+   ],
+   "an": [
+    85
+   ],
+   "invented": [
+    86,
+    253
+   ],
+   "tariff": [
+    87,
+    243
+   ],
+   "classification,": [
+    88
+   ],
+   "or": [
+    89
+   ],
+   "fabricated": [
+    91,
+    241
+   ],
+   "regulatory": [
+    92,
+    286
+   ],
+   "approval": [
+    93
+   ],
+   "number": [
+    94
+   ],
+   "can": [
+    95
+   ],
+   "trigger": [
+    96
+   ],
+   "delays,": [
+    98
+   ],
+   "financial": [
+    99
+   ],
+   "penalties,": [
+    100
+   ],
+   "compliance": [
+    102,
+    169,
+    280,
+    294
+   ],
+   "liability": [
+    103,
+    284
+   ],
+   "cascading": [
+    104
+   ],
+   "through": [
+    105
+   ],
+   "supply": [
+    107
+   ],
+   "chain.": [
+    108
+   ],
+   "This": [
+    109
+   ],
+   "research": [
+    110,
+    335
+   ],
+   "examined": [
+    111
+   ],
+   "both": [
+    112
+   ],
+   "sides": [
+    113
+   ],
+   "ledger:": [
+    116
+   ],
+   "benefits": [
+    119
+   ],
+   "risks": [
+    123
+   ],
+   "generative": [
+    125
+   ],
+   "international": [
+    128
+   ],
+   "as": [
+    131
+   ],
+   "experienced": [
+    132
+   ],
+   "Thailand.": [
+    137
+   ],
+   "A": [
+    138,
+    258,
+    309
+   ],
+   "mixed-methods": [
+    139
+   ],
+   "design": [
+    140
+   ],
+   "combined": [
+    141
+   ],
+   "controlled": [
+    143
+   ],
+   "document-processing": [
+    144
+   ],
+   "experiment": [
+    145
+   ],
+   "with": [
+    146,
+    154,
+    166,
+    279
+   ],
+   "192": [
+    147
+   ],
+   "(64": [
+    150
+   ],
+   "processed": [
+    151
+   ],
+   "manually,": [
+    152
+   ],
+   "64": [
+    153,
+    158
+   ],
+   "assistance,": [
+    156
+   ],
+   "alone),": [
+    161
+   ],
+   "supplemented": [
+    162
+   ],
+   "semi-structured": [
+    164
+   ],
+   "interviews": [
+    165
+   ],
+   "16": [
+    167
+   ],
+   "officers.": [
+    170
+   ],
+   "Document": [
+    171
+   ],
+   "were": [
+    174,
+    180
+   ],
+   "measured,": [
+    175
+   ],
+   "all": [
+    177
+   ],
+   "AI-generated": [
+    178,
+    289
+   ],
+   "outputs": [
+    179
+   ],
+   "audited": [
+    181
+   ],
+   "for": [
+    182,
+    288,
+    302
+   ],
+   "factual": [
+    183,
+    219
+   ],
+   "accuracy": [
+    184
+   ],
+   "against": [
+    185
+   ],
+   "source": [
+    186
+   ],
+   "shipping": [
+    187
+   ],
+   "data.": [
+    188
+   ],
+   "Results": [
+    189
+   ],
+   "showed": [
+    190
+   ],
+   "that": [
+    191,
+    262
+   ],
+   "AI-assisted": [
+    192,
+    230
+   ],
+   "reduced": [
+    194
+   ],
+   "median": [
+    195
+   ],
+   "completion": [
+    197
+   ],
+   "time": [
+    198
+   ],
+   "67.6%": [
+    200
+   ],
+   "(from": [
+    201
+   ],
+   "42.6": [
+    202
+   ],
+   "13.8": [
+    204
+   ],
+   "minutes)": [
+    205
+   ],
+   "AI-only": [
+    207,
+    216
+   ],
+   "83.6%": [
+    210
+   ],
+   "(to": [
+    211
+   ],
+   "7.0": [
+    212
+   ],
+   "minutes).": [
+    213
+   ],
+   "However,": [
+    214
+   ],
+   "group": [
+    217,
+    231
+   ],
+   "contained": [
+    218
+   ],
+   "errors": [
+    220
+   ],
+   "23.4%": [
+    222
+   ],
+   "documents,": [
+    224
+   ],
+   "compared": [
+    225
+   ],
+   "4.7%": [
+    227
+   ],
+   "6.3%": [
+    233
+   ],
+   "manual": [
+    236
+   ],
+   "group.": [
+    237
+   ],
+   "Hallucination": [
+    238
+   ],
+   "types": [
+    239
+   ],
+   "included": [
+    240
+   ],
+   "HS": [
+    242
+   ],
+   "codes": [
+    244
+   ],
+   "(8": [
+    245
+   ],
+   "instances),": [
+    246,
+    251
+   ],
+   "designations": [
+    249
+   ],
+   "(6": [
+    250
+   ],
+   "certificate": [
+    254
+   ],
+   "numbers": [
+    255
+   ],
+   "(4": [
+    256
+   ],
+   "instances).": [
+    257
+   ],
+   "correlation": [
+    259
+   ],
+   "matrix": [
+    260
+   ],
+   "revealed": [
+    261
+   ],
+   "complexity": [
+    264
+   ],
+   "was": [
+    265,
+    317
+   ],
+   "strongest": [
+    267
+   ],
+   "predictor": [
+    268
+   ],
+   "frequency": [
+    271
+   ],
+   "(r": [
+    272
+   ],
+   "=": [
+    273
+   ],
+   "0.74,": [
+    274
+   ],
+   "p": [
+    275
+   ],
+   "<": [
+    276
+   ],
+   "0.001).": [
+    277
+   ],
+   "Interviews": [
+    278
+   ],
+   "officers": [
+    281
+   ],
+   "identified": [
+    282
+   ],
+   "three": [
+    283
+   ],
+   "concerns:": [
+    285
+   ],
+   "accountability": [
+    287
+   ],
+   "errors,": [
+    290
+   ],
+   "insurability": [
+    291
+   ],
+   "AI-related": [
+    293
+   ],
+   "failures,": [
+    295
+   ],
+   "absence": [
+    298
+   ],
+   "industry": [
+    300
+   ],
+   "standards": [
+    301
+   ],
+   "use": [
+    304
+   ],
+   "statutory": [
+    306
+   ],
+   "documents.": [
+    308
+   ],
+   "cycle": [
+    310
+   ],
+   "diagram": [
+    311
+   ],
+   "documentation": [
+    315
+   ],
+   "workflow": [
+    316
+   ],
+   "developed,": [
+    318
+   ],
+   "marking": [
+    319
+   ],
+   "points": [
+    321
+   ],
+   "at": [
+    322
+   ],
+   "which": [
+    323
+   ],
+   "risk": [
+    325
+   ],
+   "highest": [
+    327
+   ],
+   "human": [
+    329
+   ],
+   "verification": [
+    330
+   ],
+   "most": [
+    332
+   ],
+   "needed.": [
+    333
+   ],
+   "proposes": [
+    336
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4417359934",
+  "doi": "https://doi.org/10.31181/ijes1512026255",
+  "title": "Artificial Intelligence and Enterprise Export Price Markup in China\u2019s Economy: Based on Large Language Models",
+  "display_name": "Artificial Intelligence and Enterprise Export Price Markup in China\u2019s Economy: Based on Large Language Models",
+  "publication_year": 2025,
+  "publication_date": "2025-12-16",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5033480969",
+     "display_name": "Zhirou Li",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0006-2648-536X",
+     "observed_orcids": [
+      "https://orcid.org/0009-0006-2648-536X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I202697423",
+      "display_name": "University of Zurich",
+      "ror": "https://ror.org/02crff812",
+      "country_code": "CH",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I202697423"
+      ]
+     }
+    ],
+    "countries": [
+     "CH"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhaosong Li",
+    "raw_affiliation_strings": [
+     "Faculty of Business, Economics and Informatics, University of Z\u00fcrich, Zurich, Switzerland"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0006-2648-536X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Business, Economics and Informatics, University of Z\u00fcrich, Zurich, Switzerland",
+      "institution_ids": [
+       "https://openalex.org/I202697423"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5073233189",
+     "display_name": "Weiwen Qian",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0735-6881",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0735-6881"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I148128674",
+      "display_name": "University of Shanghai for Science and Technology",
+      "ror": "https://ror.org/00ay9v204",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I148128674"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Weiwen Qian",
+    "raw_affiliation_strings": [
+     "Business School, University of Shanghai for Science and Technology, Shanghai, China"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-0735-6881",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Business School, University of Shanghai for Science and Technology, Shanghai, China",
+      "institution_ids": [
+       "https://openalex.org/I148128674"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.31181/ijes1512026255",
+   "doi": "https://doi.org/10.31181/ijes1512026255",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.31181/ijes1512026255",
+   "pdf_url": "https://ijes-journal.org/journal/article/download/255/200",
+   "source": {
+    "id": "https://openalex.org/S4210219127",
+    "display_name": "International Journal of Economic Sciences",
+    "issn_l": "1804-9796",
+    "issn": [
+     "1804-9796"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "erih-plus",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-3"
+    ],
+    "host_organization": "https://openalex.org/P4310314249",
+    "host_organization_name": "International Institute of Social and Economic Sciences",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310314249"
+    ],
+    "host_organization_lineage_names": [
+     "International Institute of Social and Economic Sciences"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Economic Sciences",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "China\u2019s": [
+    0,
+    60,
+    176
+   ],
+   "exports": [
+    1
+   ],
+   "face": [
+    2
+   ],
+   "long-standing": [
+    3
+   ],
+   "challenges": [
+    4
+   ],
+   "of": [
+    5
+   ],
+   "low": [
+    6,
+    8,
+    11
+   ],
+   "quality,": [
+    7
+   ],
+   "price,": [
+    9
+   ],
+   "and": [
+    10,
+    19,
+    48,
+    63,
+    65,
+    119,
+    122,
+    129,
+    144,
+    156,
+    173
+   ],
+   "profit": [
+    12,
+    31
+   ],
+   "margins.": [
+    13
+   ],
+   "Amid": [
+    14
+   ],
+   "intensifying": [
+    15
+   ],
+   "global": [
+    16
+   ],
+   "economic": [
+    17
+   ],
+   "competition": [
+    18,
+    128
+   ],
+   "deeper": [
+    20
+   ],
+   "value": [
+    21
+   ],
+   "chains,": [
+    22
+   ],
+   "breaking": [
+    23
+   ],
+   "the": [
+    24,
+    95
+   ],
+   "\u2018low-value-added": [
+    25
+   ],
+   "lock-in\u2019": [
+    26
+   ],
+   "to": [
+    27,
+    147,
+    166
+   ],
+   "boost": [
+    28,
+    175
+   ],
+   "export": [
+    29,
+    51,
+    90,
+    164,
+    177
+   ],
+   "enterprises\u2019": [
+    30,
+    52,
+    91
+   ],
+   "margins": [
+    32
+   ],
+   "is": [
+    33
+   ],
+   "urgent": [
+    34
+   ],
+   "for": [
+    35
+   ],
+   "addressing": [
+    36
+   ],
+   "foreign": [
+    37
+   ],
+   "trade": [
+    38
+   ],
+   "bottlenecks.": [
+    39
+   ],
+   "This": [
+    40
+   ],
+   "study": [
+    41
+   ],
+   "systematically": [
+    42
+   ],
+   "examines": [
+    43
+   ],
+   "artificial": [
+    44
+   ],
+   "intelligence": [
+    45
+   ],
+   "(AI)\u2019s": [
+    46
+   ],
+   "effect": [
+    47,
+    103
+   ],
+   "mechanism": [
+    49
+   ],
+   "on": [
+    50
+   ],
+   "price": [
+    53,
+    92
+   ],
+   "markup.": [
+    54
+   ],
+   "It": [
+    55
+   ],
+   "integrates": [
+    56
+   ],
+   "2007\u20132016": [
+    57
+   ],
+   "data": [
+    58
+   ],
+   "from": [
+    59,
+    116,
+    125
+   ],
+   "Customs": [
+    61
+   ],
+   "Database": [
+    62
+   ],
+   "Shanghai": [
+    64
+   ],
+   "Shenzhen": [
+    66
+   ],
+   "A-share": [
+    67
+   ],
+   "manufacturing": [
+    68
+   ],
+   "listed": [
+    69
+   ],
+   "companies,": [
+    70
+   ],
+   "combined": [
+    71
+   ],
+   "with": [
+    72,
+    94
+   ],
+   "AI": [
+    73,
+    87,
+    136,
+    162
+   ],
+   "indicators": [
+    74
+   ],
+   "built": [
+    75
+   ],
+   "by": [
+    76
+   ],
+   "extracting": [
+    77
+   ],
+   "annual": [
+    78
+   ],
+   "report": [
+    79
+   ],
+   "text": [
+    80
+   ],
+   "via": [
+    81
+   ],
+   "large": [
+    82
+   ],
+   "language": [
+    83
+   ],
+   "models.": [
+    84
+   ],
+   "Results": [
+    85
+   ],
+   "show": [
+    86
+   ],
+   "significantly": [
+    88
+   ],
+   "raises": [
+    89
+   ],
+   "markup,": [
+    93
+   ],
+   "\u2018intelligent": [
+    96
+   ],
+   "empowerment\u2019": [
+    97
+   ],
+   "model": [
+    98
+   ],
+   "having": [
+    99
+   ],
+   "a": [
+    100
+   ],
+   "stronger": [
+    101
+   ],
+   "promotional": [
+    102
+   ],
+   "than": [
+    104
+   ],
+   "\u2018machine": [
+    105
+   ],
+   "replacing": [
+    106
+   ],
+   "human\u2019.": [
+    107
+   ],
+   "Mechanism": [
+    108
+   ],
+   "analysis": [
+    109,
+    134
+   ],
+   "reveals": [
+    110
+   ],
+   "AI\u2019s": [
+    111
+   ],
+   "dual": [
+    112
+   ],
+   "impacts:": [
+    113
+   ],
+   "positive": [
+    114
+   ],
+   "effects": [
+    115,
+    124
+   ],
+   "efficiency": [
+    117
+   ],
+   "improvement": [
+    118
+   ],
+   "technological": [
+    120
+   ],
+   "innovation,": [
+    121
+   ],
+   "negative": [
+    123
+   ],
+   "intensified": [
+    126
+   ],
+   "market": [
+    127
+   ],
+   "higher": [
+    130
+   ],
+   "information": [
+    131
+   ],
+   "transparency.": [
+    132
+   ],
+   "Heterogeneity": [
+    133
+   ],
+   "finds": [
+    135
+   ],
+   "benefits": [
+    137
+   ],
+   "state-owned": [
+    138
+   ],
+   "enterprises,": [
+    139,
+    141,
+    143
+   ],
+   "high-productivity": [
+    140
+   ],
+   "quality-competitive": [
+    142
+   ],
+   "those": [
+    145
+   ],
+   "exporting": [
+    146
+   ],
+   "developed": [
+    148
+   ],
+   "countries": [
+    149
+   ],
+   "more.": [
+    150
+   ],
+   "Additionally,": [
+    151
+   ],
+   "it": [
+    152
+   ],
+   "reduces": [
+    153
+   ],
+   "markup": [
+    154
+   ],
+   "dispersion": [
+    155
+   ],
+   "improves": [
+    157
+   ],
+   "resource": [
+    158,
+    171
+   ],
+   "allocation": [
+    159
+   ],
+   "efficiency.": [
+    160
+   ],
+   "Overall,": [
+    161
+   ],
+   "drives": [
+    163
+   ],
+   "enterprises": [
+    165
+   ],
+   "break": [
+    167
+   ],
+   "low-value-added": [
+    168
+   ],
+   "dilemmas,": [
+    169
+   ],
+   "optimise": [
+    170
+   ],
+   "allocation,": [
+    172
+   ],
+   "further": [
+    174
+   ],
+   "economy.": [
+    178
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4411751018",
+  "doi": "https://doi.org/10.36948/ijfmr.2025.v07i03.48372",
+  "title": "AI IN FRAUD DETECTION AND REGULATORY COMPLIANCE",
+  "display_name": "AI IN FRAUD DETECTION AND REGULATORY COMPLIANCE",
+  "publication_year": 2025,
+  "publication_date": "2025-06-22",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "Svastika Pandey",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Svastika Pandey",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.36948/ijfmr.2025.v07i03.48372",
+   "doi": "https://doi.org/10.36948/ijfmr.2025.v07i03.48372",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.36948/ijfmr.2025.v07i03.48372",
+   "pdf_url": "https://www.ijfmr.com/papers/2025/3/48372.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210207214",
+    "display_name": "International Journal For Multidisciplinary Research",
+    "issn_l": "2582-2160",
+    "issn": [
+     "2582-2160"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by-sa",
+   "license_id": "https://openalex.org/licenses/cc-by-sa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal For Multidisciplinary Research",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    72
+   ],
+   "increasing": [
+    1
+   ],
+   "sophistication": [
+    2
+   ],
+   "of": [
+    3,
+    9,
+    31,
+    83,
+    93,
+    107
+   ],
+   "financial": [
+    4
+   ],
+   "fraud": [
+    5,
+    21,
+    117
+   ],
+   "and": [
+    6,
+    23,
+    36,
+    50,
+    55,
+    62,
+    85,
+    101,
+    110,
+    119
+   ],
+   "the": [
+    7,
+    29,
+    105
+   ],
+   "complexity": [
+    8
+   ],
+   "regulatory": [
+    10,
+    120
+   ],
+   "requirements": [
+    11
+   ],
+   "have": [
+    12
+   ],
+   "driven": [
+    13
+   ],
+   "organizations": [
+    14
+   ],
+   "to": [
+    15
+   ],
+   "integrate": [
+    16
+   ],
+   "artificial": [
+    17
+   ],
+   "intelligence": [
+    18
+   ],
+   "(AI)": [
+    19
+   ],
+   "into": [
+    20
+   ],
+   "detection": [
+    22,
+    60
+   ],
+   "compliance": [
+    24
+   ],
+   "systems.": [
+    25
+   ],
+   "This": [
+    26
+   ],
+   "research": [
+    27
+   ],
+   "explores": [
+    28
+   ],
+   "application": [
+    30
+   ],
+   "AI,": [
+    32
+   ],
+   "particularly": [
+    33
+   ],
+   "machine": [
+    34
+   ],
+   "learning": [
+    35,
+    57
+   ],
+   "natural": [
+    37
+   ],
+   "language": [
+    38
+   ],
+   "processing,": [
+    39
+   ],
+   "in": [
+    40,
+    114
+   ],
+   "identifying": [
+    41
+   ],
+   "fraudulent": [
+    42
+   ],
+   "activities": [
+    43
+   ],
+   "across": [
+    44
+   ],
+   "domains": [
+    45
+   ],
+   "such": [
+    46,
+    96
+   ],
+   "as": [
+    47,
+    97
+   ],
+   "finance,": [
+    48
+   ],
+   "healthcare,": [
+    49
+   ],
+   "cybersecurity.": [
+    51
+   ],
+   "It": [
+    52,
+    88
+   ],
+   "examines": [
+    53
+   ],
+   "rule-based": [
+    54
+   ],
+   "deep": [
+    56
+   ],
+   "models,": [
+    58
+   ],
+   "real-time": [
+    59
+   ],
+   "capabilities,": [
+    61
+   ],
+   "human-in-the-loop": [
+    63
+   ],
+   "systems,": [
+    64
+   ],
+   "supported": [
+    65
+   ],
+   "by": [
+    66
+   ],
+   "case": [
+    67
+   ],
+   "studies": [
+    68
+   ],
+   "from": [
+    69
+   ],
+   "leading": [
+    70
+   ],
+   "institutions.": [
+    71
+   ],
+   "study": [
+    73
+   ],
+   "also": [
+    74
+   ],
+   "addresses": [
+    75
+   ],
+   "key": [
+    76
+   ],
+   "ethical": [
+    77
+   ],
+   "challenges": [
+    78
+   ],
+   "including": [
+    79
+   ],
+   "data": [
+    80
+   ],
+   "bias,": [
+    81
+   ],
+   "lack": [
+    82
+   ],
+   "explainability,": [
+    84
+   ],
+   "privacy": [
+    86
+   ],
+   "risks.": [
+    87
+   ],
+   "concludes": [
+    89
+   ],
+   "with": [
+    90
+   ],
+   "an": [
+    91
+   ],
+   "overview": [
+    92
+   ],
+   "emerging": [
+    94
+   ],
+   "trends": [
+    95
+   ],
+   "Explainable": [
+    98
+   ],
+   "AI": [
+    99,
+    112
+   ],
+   "(XAI)": [
+    100
+   ],
+   "federated": [
+    102
+   ],
+   "learning,": [
+    103
+   ],
+   "emphasizing": [
+    104
+   ],
+   "importance": [
+    106
+   ],
+   "transparent,": [
+    108
+   ],
+   "scalable,": [
+    109
+   ],
+   "adaptive": [
+    111
+   ],
+   "solutions": [
+    113
+   ],
+   "ensuring": [
+    115
+   ],
+   "both": [
+    116
+   ],
+   "prevention": [
+    118
+   ],
+   "adherence.": [
+    121
+   ]
+  }
+ }
+]

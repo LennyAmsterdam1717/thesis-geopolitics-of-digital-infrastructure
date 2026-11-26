@@ -1,0 +1,7 @@
+[
+ {
+  "reason": "No human calibration pilot: Frank chose to skip it because of the 2 Dec 2026 supervisor-meeting deadline ('go light' brief, 26 Nov 2026)",
+  "problem": "full run started without a passing pilot (no human-labelled pilot: label the pilot records yourselves (pilot_labels.csv: id,d,code,why,by), then run merge_decisions.py --pilot-labels pilot_labels.csv)",
+  "context_id": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ }
+]

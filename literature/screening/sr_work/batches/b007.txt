@@ -1,0 +1,627 @@
+BATCH b007 -- 50 records: R00301 .. R00350
+
+### R00301 | 2024 | preprint | Lang: en
+TI: Data Interpreter: An LLM Agent For Data Science
+AB: Large Language Model (LLM)-based agents have shown effectiveness across many applications. However, their use in data science scenarios requiring
+    solving long-term interconnected tasks, dynamic data adjustments and domain expertise remains challenging. Previous approaches primarily focus on
+    individual tasks, making it difficult to assess the complete data science workflow. Moreover, they struggle to handle real-time changes in
+    intermediate data and fail to adapt dynamically to evolving task dependencies inherent to data science problems. In this paper, we present Data
+    Interpreter, an LLM-based agent designed to automatically solve various data science problems end-to-end. Our Data Interpreter incorporates two
+    key modules: 1) Hierarchical Graph Modeling, which breaks down complex problems into manageable subproblems, enabling dynamic node generation and
+    graph optimization; and 2) Programmable Node Generation, a technique that refines and verifies each subproblem to iteratively improve code
+    generation results and robustness. Extensive experiments consistently demonstrate the superiority of Data Interpreter. On InfiAgent-DABench, it
+    achieves a 25% performance boost, raising accuracy from 75.9% to 94.9%. For machine learning and open-ended tasks, it improves performance from
+    88% to 95%, and from 60% to 97%, respectively. Moreover, on the MATH dataset, Data Interpreter achieves remarkable performance with a 26%
+    improvement compared to state-of-the-art baselines. The code is available at https://github.com/geekan/MetaGPT.
+
+### R00302 | 2024 | preprint | Lang: en
+TI: LLM Agents can Autonomously Hack Websites
+AB: In recent years, large language models (LLMs) have become increasingly capable and can now interact with tools (i.e., call functions), read
+    documents, and recursively call themselves. As a result, these LLMs can now function autonomously as agents. With the rise in capabilities of
+    these agents, recent work has speculated on how LLM agents would affect cybersecurity. However, not much is known about the offensive capabilities
+    of LLM agents. In this work, we show that LLM agents can autonomously hack websites, performing tasks as complex as blind database schema
+    extraction and SQL injections without human feedback. Importantly, the agent does not need to know the vulnerability beforehand. This capability
+    is uniquely enabled by frontier models that are highly capable of tool use and leveraging extended context. Namely, we show that GPT-4 is capable
+    of such hacks, but existing open-source models are not. Finally, we show that GPT-4 is capable of autonomously finding vulnerabilities in websites
+    in the wild. Our findings raise questions about the widespread deployment of LLMs.
+
+### R00303 | 2025 | preprint | Lang: en
+TI: LLM-ABM for Transportation: Assessing the Potential of LLM Agents in System Analysis
+AB: Agent-based modeling approaches represent the state-of-art in modeling travel demand and transportation system dynamics and are valuable tools for
+    transportation planning. However, established agent-based approaches in transportation rely on multi-hierarchical mathematical models to simulate
+    travel behavior, which faces theoretical and practical limitations. The advent of large language models (LLM) provides a new opportunity to refine
+    agent-based modeling in transportation. LLM agents, which have impressive reasoning and planning abilities, can serve as a proxy of human
+    travelers and be integrated into the modeling framework. However, despite evidence of their behavioral soundness, no existing studies have
+    assessed the impact and validity of LLM-agent-based simulations from a system perspective in transportation. This paper aims to address this issue
+    by designing and integrating LLM agents with human-traveler-like characteristics into a simulation of a transportation system and assessing its
+    performance based on existing benchmarks. Using the classical transportation setting of the morning commute, we find that not only do the agents
+    exhibit fine behavioral soundness, but also produce system dynamics that align well with standard benchmarks. Our analysis first verifies the
+    effectiveness and potential of LLM-agent-based modeling for transportation planning on the system level.
+
+### R00304 | 2024 | article | Lang: en
+TI: Agent-OM: Leveraging LLM Agents for Ontology Matching
+AB: Ontology matching (OM) enables semantic interoperability between different ontologies and resolves their conceptual heterogeneity by aligning
+    related entities. OM systems currently have two prevailing design paradigms: conventional knowledge-based expert systems and newer machine
+    learning-based predictive systems. While large language models (LLMs) and LLM agents have revolutionised data engineering and have been applied
+    creatively in many domains, their potential for OM remains underexplored. This study introduces a novel agent-powered LLM-based design paradigm
+    for OM systems. With consideration of several specific challenges in leveraging LLM agents for OM, we propose a generic framework, namely Agent-OM
+    (Agent for Ontology Matching), consisting of two Siamese agents for retrieval and matching, with a set of OM tools. Our framework is implemented
+    in a proof-of-concept system. Evaluations of three Ontology Alignment Evaluation Initiative (OAEI) tracks over state-of-the-art OM systems show
+    that our system can achieve results very close to the long-standing best performance on simple OM tasks and can significantly improve the
+    performance on complex and few-shot OM tasks.
+
+### R00305 | 2026 | article | Lang: en
+TI: General-Purpose Cloud Compute For Agentic AI: Architectural Evolution For Scalable Inference, Reasoning, and Orchestration
+AB: The rapid evolution of generative artificial intelligence is transforming the requirements placed on cloud infrastructure. While graphics
+    processing units (GPUs) remain central to accelerating large language model (LLM) inference, the emergence of Agentic AI systems introduces
+    demands that extend well beyond accelerator throughput. Agentic AI performs iterative reasoning, long-horizon planning, memory retrieval, tool
+    invocation, and multi-agent collaboration, requiring continuous coordination across compute, networking, storage, and virtualization layers that
+    traditional inference-only workloads never exercised. This paper examines how general-purpose cloud compute has architecturally evolved to support
+    these coordination demands. It synthesizes recent literature on agentic reasoning frameworks, LLM inference-serving systems, memory-augmented
+    agent architectures, and composable infrastructure technologies such as Compute Express Link (CXL) to develop the Agentic AI Compute Stack, a
+    five-layer conceptual framework describing how general-purpose compute operates as the orchestration backbone connecting enterprise applications
+    to AI accelerators. The paper further analyzes workload-aware scheduling, heterogeneous CPU-GPU coordination, and memory-management techniques as
+    the specific architectural mechanisms that determine whether agentic workloads scale efficiently. It argues that the future scalability of Agentic
+    AI depends on optimizing the complete infrastructure stack rather than accelerator performance in isolation, and that this reframing carries
+    direct implications for how cloud providers architect, schedule, and provision the infrastructure underneath autonomous AI systems. The discussion
+    concludes by identifying open architectural questions for infrastructure research as agentic workloads continue to grow in scale and autonomy.
+
+### R00306 | 2025 | article | Lang: en
+TI: Infrastructure for AI Agents
+AB: AI agents plan and execute interactions in open-ended environments. For example, OpenAI's Operator can use a web browser to do product comparisons
+    and buy online goods. Much research on making agents useful and safe focuses on directly modifying their behaviour, such as by training them to
+    follow user instructions. Direct behavioural modifications are useful, but do not fully address how heterogeneous agents will interact with each
+    other and other actors. Rather, we will need external protocols and systems to shape such interactions. For instance, agents will need more
+    efficient protocols to communicate with each other and form agreements. Attributing an agent's actions to a particular human or other legal entity
+    can help to establish trust, and also disincentivize misuse. Given this motivation, we propose the concept of \textbf{agent infrastructure}:
+    technical systems and shared protocols external to agents that are designed to mediate and influence their interactions with and impacts on their
+    environments. Just as the Internet relies on protocols like HTTPS, our work argues that agent infrastructure will be similarly indispensable to
+    ecosystems of agents. We identify three functions for agent infrastructure: 1) attributing actions, properties, and other information to specific
+    agents, their users, or other actors; 2) shaping agents' interactions; and 3) detecting and remedying harmful actions from agents. We provide an
+    incomplete catalog of research directions for such functions. For each direction, we include analysis of use cases, infrastructure adoption,
+    relationships to existing (internet) infrastructure, limitations, and open questions. Making progress on agent infrastructure can prepare society
+    for the adoption of more advanced agents.
+
+### R00307 | 2026 | preprint | Lang: en
+TI: AI Infrastructure Sovereignty
+AB: Artificial intelligence has shifted from a software-centric discipline to an infrastructure-driven system. Training and inference at scale now
+    depend on tightly connected data centers, high-capacity optical networks, and energy systems operating close to their physical and environmental
+    limits. In this context, control over data and algorithms is not enough. Real AI sovereignty depends on the ability to deploy, operate, and adapt
+    infrastructure under constraints such as energy availability, sustainability requirements, and network reach. This tutorial-survey introduces the
+    concept of AI infrastructure sovereignty, defined as the ability of a region, operator, or nation to maintain operational control over AI systems
+    within these constraints. The central idea is that sovereignty emerges from the joint design of three layers: AI-oriented data centers, optical
+    transport networks, and control frameworks that provide real-time visibility and coordination across them. We first examine how AI workloads are
+    reshaping data center design, pushing power densities higher, increasing cooling demands, and tightening the relationship with local energy
+    systems. In this setting, factors such as carbon intensity and water usage become hard limits on where and how AI can be deployed. We then look at
+    optical networks as the backbone of distributed AI, showing how latency, capacity, failure domains, and jurisdictional boundaries directly
+    influence what can be achieved in practice. Building on this foundation, the paper highlights the role of telemetry, agentic AI, and digital twins
+    as key enablers of operational sovereignty. Together, they make it possible to monitor, coordinate, and validate system behavior across compute,
+    network, and energy domains in a closed loop.
+
+### R00308 | 2026 | article | Lang: en
+TI: Heterogeneous Computing: The Key to Powering the Future of AI Agent Inference
+AB: The use of artificial intelligence (AI) agents has rapidly increased to meet the demands of today’s AI workloads. Heterogeneity will be the key to
+    unlocking efficient performance and meeting the demands of the next generation of AI systems.
+
+### R00309 | 2025 | article | Lang: en
+TI: AI-RAN: Transforming RAN with AI-Driven Computing Infrastructure
+AB: The radio access network (RAN) landscape is undergoing a transformative shift from traditional, communication-centric infrastructures towards
+    converged compute-communication platforms. This article introduces AI-RAN which integrates both RAN and artificial intelligence (AI) workloads on
+    the same infrastructure. By doing so, AI-RAN not only meets the performance demands of future networks but also improves asset utilization. We
+    begin by examining how RANs have evolved beyond mobile broadband towards AI-RAN and articulating manifestations of AI-RAN into three forms:
+    AI-for-RAN, AI-on-RAN, and AI-and-RAN. Next, we identify the key requirements and enablers for the convergence of communication and computing in
+    AI-RAN. We then provide a reference architecture for advancing AI-RAN from concept to practice. To illustrate the practical potential of AI-RAN,
+    we present a proofof- concept that concurrently processes RAN and AI workloads utilizing NVIDIA Grace-Hopper GH200 servers. Finally, we conclude
+    the article by outlining future work directions to guide further developments of AI-RAN.
+
+### R00310 | 2025 | article | Lang: en
+TI: AI Agents vs. Agentic AI: A Conceptual taxonomy, applications and challenges
+AB: Information fusion, in the context of the Generative AI era, must distinguish AI Agents from Agentic AI. This review critically distinguishes
+    between AI Agents and Agentic AI, offering a structured, conceptual taxonomy, application mapping, and analysis of opportunities and challenges to
+    clarify their divergent design philosophies and capabilities. We begin by outlining the search strategy and foundational definitions,
+    characterizing AI Agents as modular systems driven and enabled by LLMs and LIMs for task-specific automation. Generative AI is positioned as a
+    precursor providing the foundation, with AI agents advancing through tool integration, prompt engineering, and reasoning enhancements. We then
+    characterize Agentic AI systems, which, in contrast to AI Agents, represent a paradigm shift marked by multi-agent collaboration, dynamic task
+    decomposition, persistent memory, and coordinated autonomy. Through a chronological evaluation of architectural evolution, operational mechanisms,
+    interaction styles, and autonomy levels, we present a comparative analysis across both AI agents and agentic AI paradigms. Application domains
+    enabled by AI Agents such as customer support, scheduling, and data summarization are then contrasted with Agentic AI deployments in research
+    automation, robotic coordination, and medical decision support. We further examine unique challenges in each paradigm including hallucination,
+    brittleness, emergent behavior, and coordination failure, and propose targeted solutions such as ReAct loops, retrieval-augmented generation
+    (RAG), automation coordination layers, and causal modeling. This work aims to provide a roadmap for developing robust, scalable, and explainable
+    AI-driven systems.
+
+### R00311 | 2025 | article | Lang: en
+TI: Generative AI and LLMs for Critical Infrastructure Protection: Evaluation Benchmarks, Agentic AI, Challenges, and Opportunities
+AB: Critical National Infrastructures (CNIs)-including energy grids, water systems, transportation networks, and communication frameworks-are
+    essential to modern society yet face escalating cybersecurity threats. This review paper comprehensively analyzes AI-driven approaches for
+    Critical Infrastructure Protection (CIP). We begin by examining the reliability of CNIs and introduce established benchmarks for evaluating Large
+    Language Models (LLMs) within cybersecurity contexts. Next, we explore core cybersecurity issues, focusing on trust, privacy, resilience, and
+    securability in these vital systems. Building on this foundation, we assess the role of Generative AI and LLMs in enhancing CIP and present
+    insights on applying Agentic AI for proactive defense mechanisms. Finally, we outline future directions to guide the integration of advanced AI
+    methodologies into protecting critical infrastructures. Our paper provides a strategic roadmap for researchers and practitioners committed to
+    fortifying national infrastructures against emerging cyber threats through this synthesis of current challenges, benchmarking strategies, and
+    innovative AI applications.
+
+### R00312 | 2025 | article | Lang: en
+TI: AI Agents vs. Agentic AI: A Conceptual Taxonomy, Applications and Challenges
+AB: This review critically distinguishes between AI Agents and Agentic AI, offering a structured, conceptual taxonomy, application mapping, and
+    analysis of opportunities and challenges to clarify their divergent design philosophies and capabilities. We begin by outlining the search
+    strategy and foundational definitions, characterizing AI Agents as modular systems driven and enabled by LLMs and LIMs for taskspecific
+    automation. Generative AI is positioned as a precursor providing the foundation, with AI agents advancing through tool integration, prompt
+    engineering, and reasoning enhancements. We then characterize Agentic AI systems, which, in contrast to AI Agents, represent a paradigm shift
+    marked by multi-agent collaboration, dynamic task decomposition, persistent memory, and coordinated autonomy. Through a chronological evaluation
+    of architectural evolution, operational mechanisms, interaction styles, and autonomy levels, we present a comparative analysis across both AI
+    agents and agentic AI paradigms. Application domains enabled by AI Agents such as customer support, scheduling, and data summarization are then
+    contrasted with Agentic AI deployments in research automation, robotic coordination, and medical decision support. We further examine unique
+    challenges in each paradigm including hallucination, brittleness, emergent behavior, and coordination failure, and propose targeted solutions such
+    as ReAct loops, retrieval-augmented generation (RAG), automation coordination layers, and causal modeling. This work aims to provide a roadmap for
+    developing robust, scalable, and explainable AI-driven systems.
+
+### R00313 | 2026 | article | Lang: en
+TI: When Intelligence Overloads Infrastructure: A Forecast Model for AI-Driven Bottlenecks
+AB: The exponential growth of AI agents and connected devices fundamentally transforms the structure and capacity demands of global digital
+    infrastructure. This paper introduces a unified forecasting model that projects AI agent populations to increase up to 100 between 2026 and
+    2036+, reaching trillions of instances globally. In parallel, bandwidth demand is expected to surge from 100 EB/day in 2026 to ~ 8,000 EB/day by
+    2036 (~81x) in a single decade. Through this growth model, we identify critical bottleneck domains across access networks, edge gateways,
+    interconnection exchanges, and cloud infrastructures. Simulations reveal that edge and peering systems will experience saturation as early as
+    2030, with more than 70% utilization of projected maximum capacity by 2033. To address these constraints, we propose a coevolutionary shift in
+    compute-network design, emphasizing distributed inference, AI-native traffic engineering, and intent-aware orchestration. Security, scalability,
+    and coordination challenges are examined with a focus on sustaining intelligent connectivity throughout the next digital decade.
+
+### R00314 | 2026 | preprint | Lang: en
+TI: OpenAI API compatible AI Inference Service support in HPC environment
+AB: Driven by the rise of Artificial Intelligence (AI) and Large Language Models (LLMs), the demand for high-density GPU resources has escalated
+    significantly. High-Performance Computing (HPC) centers possess the necessary hardware, yet their conventional infrastructure and software
+    ecosystems make hosting user-friendly AI services highly complex. This paper presents an innovative inference service designed specifically for
+    HPC environments. By integrating batch scheduling, strategic project pre-allocations, and the High-End Application Environment (HEAppE)
+    middleware, the service exposes a seamless, cloud-like Application Programming Interface (API) for LLMs, which can also be extended for broader AI
+    inference tasks including agentic AI. To support common generative use-cases, such as text-to-text or image-to-text tasks, the service is designed
+    to be fully compatible with the industry-standard OpenAI API. We evaluate the performance of this solution using standardized benchmarks against a
+    bare-metal baseline to demonstrate its minimal orchestration overhead. This service has been developed within the scope of the Horizon Europe
+    project EXA4MIND. [abstract from Crossref]
+
+### R00315 | 2019 | article | Lang: en
+TI: Facebook’s evolution: development of a platform-as-infrastructure
+AB: The purpose of this article is to operationalise an evolutionary perspective on the history of social media and to trace Facebook’s evolution from
+    a social networking site to a “platform-as-infrastructure”. Social media platforms such as Facebook change constantly on the level of their
+    platform architectures, interfaces, governance frameworks, and control mechanisms, all while responding to their larger environments. By examining
+    the evolution of Facebook’s programmability and corporate partnerships, we develop an empirical historical analysis of the platform’s boundary
+    dynamics that ultimately determine its operational scale and scope. Based on our analysis of a unique set of archived primary sources, we discern
+    four main stages in Facebook’s long-term evolution and discuss the interplay between ongoing processes of “platformisation” and
+    “infrastructuralisation”. We argue that these terms foreground complementary aspects of the platform’s efforts in balancing its expansion and
+    adaptability to changing user needs and other “environmental dynamics” without risking its integrations and embedding in other domains, such as
+    advertising, marketing, and publishing. Ultimately, our contribution illustrates how empirical platform histories can denaturalise the current
+    dominant position of social media platforms, such as Facebook, revealing over a decade of incremental evolution rather than revolution.
+
+### R00316 | 2022 | book | Lang: en
+TI: Cloud Empires: How Digital Platforms Are Overtaking the State and How We Can Regain Control
+AB: The rise of the platform economy into statelike dominance over the lives of entrepreneurs, users, and workers. The early Internet was a lawless
+    place, populated by scam artists who made buying or selling anything online risky business. Then Amazon, eBay, Upwork, and Apple established
+    secure digital platforms for selling physical goods, crowdsourcing labor, and downloading apps. These tech giants have gone on to rule the
+    Internet like autocrats. How did this happen? How did users and workers become the hapless subjects of online economic empires? The Internet was
+    supposed to liberate us from powerful institutions. In Cloud Empires, digital economy expert Vili Lehdonvirta explores the rise of the platform
+    economy into statelike dominance over our lives and proposes a new way forward. Digital platforms create new marketplaces and prosperity on the
+    Internet, Lehdonvirta explains, but they are ruled by Silicon Valley despots with little or no accountability. Neither workers nor users can “vote
+    with their feet” and find another platform because in most cases there isn't one. And yet using antitrust law and decentralization to rein in the
+    big tech companies has proven difficult. Lehdonvirta tells the stories of pioneers who helped create—or resist—the new social order established by
+    digital platform companies. The protagonists include the usual suspects—Amazon founder Jeff Bezos, Travis Kalanick of Uber, and Bitcoin's inventor
+    Satoshi Nakamoto—as well as Kristy Milland, labor organizer of Amazon's Mechanical Turk, and GoFundMe, a crowdfunding platform that has emerged as
+    an ersatz stand-in for the welfare state. Only if we understand digital platforms for what they are—institutions as powerful as the state—can we
+    begin the work of democratizing them.
+
+### R00317 | 2022 | article | Lang: en
+TI: Platform capitalism and cloud infrastructure: Theorizing a hyper-scalable computing regime
+AB: There has been an explosion of scholarship on platform capitalism, with scholars identifying emergent labor practices, organizational forms, and
+    business models. There is broad agreement that successful platform companies quickly dominate their markets, and winner-takes-all scenarios are
+    common. However, market domination should not only be viewed as a condition but also as a process that is defined by specific drivers and
+    practices. With regard to rapid expansion, much is said about network effects and data-intensive business models that are fueled by speculative
+    logics as well as weak regulatory mechanisms. I advance the discussion on expansion and hyper-scalability by focusing on the transformation in
+    underlying computing arrangements that shape the growth of platform-based companies. This article establishes cloud computing arrangements as
+    setting the foundational sociotechnical infrastructure that drives rapid expansion.
+
+### R00318 | 2021 | article | Lang: en
+TI: How partners mediate platform power: Mapping business and data partnerships in the social media ecosystem
+AB: Social media platforms’ digital advertising revenues depend considerably on partnerships. Business partnerships are endemic and essential to the
+    business of platforms, yet their role remains relatively underexplored in the literature on platformisation and platform power. This article
+    considers the significance of partnerships in the social media ecosystem to better understand how industry platforms, and the infrastructure they
+    build, mediate and shape platform power and governance. We argue that partners contribute to ‘platformisation’ through their collective
+    development of business-to-business platform infrastructures. Specifically, we examine how partners have integrated social media platforms with
+    what we call the audience economy – an exceptionally complex global and interconnected marketplace of intermediaries involved in the creation,
+    commodification, analysis, and circulation of data audiences for purposes including but not limited to digital advertising and marketing. We
+    determined which relationships are involved, which are exclusive or shared, and identified key ecosystem partners. Further, we found that partners
+    build and integrate extensive infrastructures for data-sourcing and media distribution, surfacing infrastructural and strategic sources and
+    locations, or ‘nodes’, of power in this ecosystem. The empirical findings thus highlight the significance of partnerships and partner integrations
+    and draw attention to the powerful industry players and intermediaries that remain largely invisible.
+
+### R00319 | 2020 | article | Lang: en
+TI: The Material Conditions of Platforms: Monopolization Through Decentralization
+AB: In this article, we add research on technical integration and dependency to the theories of platformization. Our research seeks to understand how
+    platforms have been able to technically integrate themselves into the fabric of the mobile ecosystem, transforming the economic dynamics that
+    allow these largely enclosed entities to compete. We therefore want to consider platforms as service assemblages to account for the material ways
+    in which they have decomposed and recomposed themselves for developers, enabling them to shift the economic dynamics of competition and
+    monopolization in their favor. This article will argue that this shift in the formation of platform monopolies is being brought about by the
+    decentralization of these services, leading to an overall technical integration of the largest digital platform such as Facebook and Google into
+    the source code of almost all apps. We present new digital methodologies to surface these relations and material conditions of platforms. These
+    methodologies offer us a whole new toolkit to investigate how decentralized services depend on each other and how new power relations are formed.
+
+### R00320 | 2023 | article | Lang: en
+TI: Monopolization and competition under platform capitalism: Analyzing transformations in the computing industry
+AB: Cross-disciplinary scholarship on platform-mediated transformations is growing rapidly. Large-scale data centers that aggregate hardware resources
+    are an important element shaping the expansion of platform economies. The impact of this configuration of hardware on the dynamics of software
+    development is still unclear. Data centers aggregate and centralize computing capacity and in turn enable the growth of globally distributed and
+    organizationally decentralized corporate ecosystems. Scholarship in this area is beginning to examine the relations between dominant technology
+    corporations and their networks of users and third-party companies. I contribute to literature on platform ecosystems by examining changing
+    organizational and market dynamics introduced by cloud computing within the corporate computing sector. Drawing on qualitative interviews with
+    managers of software startups in India, I focus on falling barriers to entry, new organizational forms, and emergent transnational dimensions.
+    Using this case, I theorize monopolization as being embedded in competitive ecosystem dynamics.
+
+### R00321 | 2023 | article | Lang: en
+TI: Neural production networks: AI’s infrastructural geographies
+AB: It is commonly argued that a handful of technology firms own the infrastructure that underpins the proliferation of artificial neural networks.
+    But little is known about how this concentration of computational resources manifests itself in new geographies of production. To address this
+    disparity, this article introduces the theoretical framework of neural production networks: geographically dispersed but computationally enveloped
+    production arrangements powered by artificial neural networks. The article substantiates this framework by probing the role of Amazon, Google and
+    Microsoft as lead firms in neural production networks. By reconsidering three key categories of production network scholarship – value,
+    embeddedness and power – in light of those lead firms, the article opens a space for economic–geographical research on artificial neural networks.
+
+### R00322 | 2022 | dissertation | Lang: en
+TI: The platform as ecosystem: Configurations and dynamics of governance and power
+AB: Digital ‘platforms’ owned and operated by powerful Big Tech companies have shaped and impacted social, economic, and political life in significant
+    ways. Yet, platforms remain an ambiguous phenomenon. What exactly are these platforms? How can we identify and understand the features of their
+    power? The platform as ecosystem explains how not merely the platforms themselves but especially their larger ‘ecosystems’ are important for
+    understanding the unique features of platform governance and power. Platform ecosystems have become the dominant technological, organisational,
+    and governance model for digital platforms over the past fifteen years. These ecosystems comprise many different types of users including
+    end-consumers, software developers, marketers and advertisers, and business partners who build software tools, products, and services of their own
+    ‘on top’ of the interfaces provided and controlled by leading platforms. These users each help build and expand platform ecosystems while
+    negotiating governance and control by central platforms. This dissertation examines different aspects of platform ecosystems to determine how
+    platforms’ material foundations or infrastructures relate to governance and power. It develops several novel empirical and historical approaches
+    for studying the distinct material and relational features of digital platform ecosystems. This reveals how platforms derive considerable power
+    from their ecosystems and provides unique empirical and historical insights into the technological, organisational, and evolutionary features of
+    platform (and mobile app) ecosystems. These approaches and insights are relevant to digital media and platform researchers and help policymakers,
+    regulators, and authorities worldwide dealing with the challenges of governing digital economies and societies.
+
+### R00323 | 2026 | article | Lang: en
+TI: Cloud assets and the “unit of compute”: Market dominance in commercial computing
+AB: We offer a genealogy of recent artificial intelligence infrastructure investment, situating it within a longer-term strategy by Big Cloud firms to
+    construct and dominate the cloud computing market. Based on an analysis of 12 years of financial data and earnings calls from Amazon, Microsoft,
+    and Google, we introduce the concept of “cloud assets” to help elucidate their dominance. Neither strictly tangible nor intangible, this is a new
+    hybrid asset form wherein digital infrastructure gets configured through accounting practices and market devices to generate what we call the
+    “unit of compute.” Our constructivist perspective seeks to avoid the binary framing within current debates on whether Big Cloud's dominance
+    derives from their control of physical infrastructure, or of data and platforms. Instead, we trace the techno-economic procedures that define and
+    quantify the temporality of access, pricing structures, and processor types that generate revenue streams from endlessly resellable “units of
+    compute.” We describe a “digital Jevons effect” which further consolidates control over compute, with implications for the future of algorithmic
+    innovation and regulation.
+
+### R00324 | 2026 | article | Lang: en
+TI: The making of cloud computing: an antecedent of scalability
+AB: This paper offers a historically situated analysis of cloud computing. Cloud computing is a paradigm for provisioning computing infrastructure
+    that now has enormous reach. It is defined by its unique scalability. This unique scalability has proven to be enormously impactful in the digital
+    economy and beyond, shaping the emergence of platform ecosystems, the development of AI, and the process of digitalization in the 21st century. As
+    important as it is to grapple with this scalability, it is easy to reify. This paper examines emergent sociotechnical practices that sought to
+    make the computer more flexible. The study focuses on specific efforts within the Research Department of a major US technology company. The
+    analysis of scalability I offer is based on interviews with former engineers in this Lab as well as archival material. I trace projects and
+    practices as teams forayed into making a relatively fixed machine more dynamic and more scalable. This paper advances emerging literatures on
+    cloud computing and digital infrastructure by offering a grounded analysis of scalability-in-the-making.
+
+### R00325 | 2026 | report | Lang: en
+TI: From supply chains to interdependent logistics infrastructure
+AB: Background: High-technology supply chains are interdependent logistics infrastructures in which digital, energy, manufacturing, cloud and orbital
+    layers are tightly coupled. This paper examines how such layering changes supply chain resilience and systemic vulnerability. Methods: The paper
+    develops an analytical–conceptual framework linking supply chain resilience, interdependent infrastructure theory and network topology. It
+    introduces Topological Phase Vulnerability (TPV), capturing proximity to structural fragility thresholds, and the Shock Amplification Coefficient
+    (SAC), conceptualizing disruption amplification as a function of centrality concentration, cross-layer coupling and reconfiguration capacity. The
+    framework is supported by a fuzzy-inspired diagnostic scorecard and stylized assessment of alternative infrastructure configurations. Orbital
+    computing is an extreme illustrative context because it combines dependence on advanced semiconductor fabrication, hyperscale cloud orchestration,
+    energy systems, launch capacity and logistics coordination. Results: Highly centralized configurations are more likely to transform local
+    disruptions into cross-layer cascades, whereas modular and distributed configurations are more likely to contain disruption through redundancy,
+    substitutability and rerouting. Conclusions: Resilience in next-generation logistics infrastructure depends not only on capacity or component
+    reliability, but also on topology. Centrality dispersion, modularity and reconfiguration capacity are critical design principles for reducing
+    shock amplification in high-technology supply chains.
+
+### R00326 | 2024 | article | Lang: en
+TI: Formatting work: Cloud platforms and the infrastructuring of capitalist asymmetries in software work
+AB: Since the 2000s, so-called cloud computing infrastructures have had a profound impact on the capitalist relationship among labor, software, and
+    organizations. This infrastructuring did not only affect the outsourcing of servers and databases but extends to the on-demand delivery of
+    middleware and operating systems through so-called platforms-as-a-service (PaaS). As a result, the capitalist relationship between labor,
+    organization, power, and software has shifted – both regarding the ways in which software development is organized and the ways in which work
+    processes are organized through software. Such a shift is particularly evident in the development and application of so-called customer
+    relationship management (CRM) software, which is used to plan and record sales and work processes. No longer limited to performance measurement
+    and automated management within sales processes, the widely used Salesforce CRM software is leveraged to document and assess the work performance
+    of employees meticulously, among other applications. To demonstrate how PaaS became central organizational media by reformatting labor and power
+    asymmetries, the paper provides a critical analysis of the CRM software of Salesforce and the various actors and interfaces entangled with its
+    PaaS. Thereby, the paper develops a critical media theoretical framework to analyze how the political economy of adapting PaaS is entangled with
+    power dependencies between organizations and the labor of coding and implementing. Drawing on a platform historiographical analysis of Salesforce
+    developer interfaces, the paper shows how organizational hierarchies and asymmetries manifest in the work of implementing specific sets of
+    operational rules in software development (the work of formatting) and the platform capitalist standardization of work coordination in existing
+    organizations (the formatting of work).
+
+### R00327 | 2026 | book-chapter | Lang: en
+TI: The Data Center Economy: Infrastructure Power in the Age of Artificial Intelligence
+AB: This study examines the development and thematic structure of research on the data center economy, focusing on computational infrastructure,
+    resource use, and governance. A bibliometric analysis of 372 Scopus-indexed publications (2010–2026) examines publication trends, keyword
+    frequencies, co-occurrence networks, thematic structures, and citation patterns. Findings indicate increased publication activity since 2021,
+    particularly during 2024-2025. Cloud computing and artificial intelligence are prominent research themes, alongside data centers, sustainability,
+    and energy efficiency. Governance, digital sovereignty, and political economy form distinct thematic groupings within the literature. The study
+    situates these research areas within a common analytical framework, emphasizing the relationships among computational capacity, service provision,
+    resource dependencies, and institutional governance.
+
+### R00328 | 2025 | conference-paper | Lang: en
+TI: Leveraging AI and Big Data in Cloud Computing: Case Study of Netflix
+AB: The integration of Artificial Intelligence (AI), Big Data, and cloud computing has changed digital content delivery, enabling smarter, more
+    efficient, and highly personalized user experiences. This paper explores how these technologies intersect to power modern streaming platforms,
+    with a specific focus on Netflix. AI-driven recommendation systems enhance content discovery, Big Data analytics decide meaningful insights from
+    massive user interactions, and cloud computing assures scalable infrastructure for flawless content delivery. The study emphasizes Netflix as a
+    leading example of AI and Big Data merging in cloud computing, showing how these technologies enhance user engagement, video quality, and content
+    strategy. Moreover, the paper reviews the challenges of algorithmic bias, Data privacy, and the ethical implications of AI-powered
+    personalization. As streaming services continue to develop, the adaptability of AI, Big Data, and cloud computing will remain essential in shaping
+    the future of digital entertainment.
+
+### R00329 | 2025 | book-chapter | Lang: en
+TI: Cloud Computing's Role in Digital Transformation
+AB: Cloud computing is a primary driver for digital transformation, driving agility, scalability, and efficiency enhancements across industries. This
+    chapter introduces cloud computing benefits such as flexibility, cost reduction, and accelerated innovation. Cloud strategies such as Hybrid,
+    Multi-Cloud, and a Cloud-Native approach to fit the business needs will be explored. Some industry-specific impacts concerning healthcare,
+    finance, and manufacturing processes will be vividly brought forth. While cloud adoption is a beneficial decision, it can also pose threats such
+    as security, compliance, and integration challenges that will be addressed through mitigation strategies. The future trends in cloud computing
+    that will be discussed include AI-driven cloud services, Edge computing, and Serverless architectures. Real-world case studies will fortify the
+    argument on successful practical applications as effective references for businesses to leverage cloud computing.
+
+### R00330 | 2026 | article | Lang: en
+TI: Hyper-scaling from the cloud to the tower: platform enclosure and GenAI capture in higher education
+AB: The recent adoption of artificial intelligence (AI) platform services in higher education is notable not just for its speed of implementation but
+    for how it is reshaping academic activities on campuses that are often slow to change. This article examines how cloud computing platforms are
+    impacting knowledge production practices and scholarly infrastructure in US research universities through an analysis of academic cloud storage
+    policy updates, AI feature rollouts, and institutional responses to AI service adoption. Drawing on critical university studies and critical
+    informatics perspectives, we argue that cloud providers' functional sovereignty over academic data infrastructure is reshaping how universities
+    produce, store, and share knowledge with platforms. Through critical case studies of major research universities' responses to Google Workspace's
+    storage policy changes and Microsoft's Copilot expanding AI integration in campus enterprise software offerings, we demonstrate how cloud
+    providers leverage scaling strategies, network effects, and institutional dependencies to extend their control over knowledge production and
+    higher education. Our analysis shows how cloud infrastructure reinforces the neoliberal university's reliance on corporate computing systems, now
+    subject to forces of hyper-scaling. As universities increasingly adopt AI tools for data-driven research and teaching methods, their dependence on
+    commercial cloud services and big tech platforms deepens, strengthening firms' ability to exercise power through control of information
+    infrastructure.
+
+### R00331 | 2019 | article | Lang: en
+TI: The Rise of the Platform Business Model and the Transformation of Twenty-First-Century Capitalism
+AB: This article explores the changing nature of twenty-first-century capitalism with an emphasis on illuminating the political coalitions and
+    institutional conditions that support and sustain it. Most of the existing literature attributes the changing nature of the firm to developments
+    in markets and technology. By contrast, this article emphasizes the political forces that have driven the transformation of the twentieth-century
+    consolidated firm through the firm as a “network of contracts” and toward the platform firm. Moreover, situating the United States in a
+    comparative perspective highlights the distinctive ways US political-economic institutions have facilitated that transformation and exacerbated
+    the associated inequalities.
+
+### R00332 | 2020 | article | Lang: en
+TI: The Internet of Landlords: Digital Platforms and New Mechanisms of Rentier Capitalism
+AB: Digital platforms are a nearly ubiquitous form of intermediary and infrastructure in society. By positioning platforms in the geographical
+    political economy/ecology literature, this paper provides a critical analysis of platforms as a dominant form of rentier in contemporary
+    capitalism. In doing so, I extend this work on rent theory beyond applications to land and nature so that it also includes platforms and data. I
+    argue that the rapid rise of the “X‐as‐a‐service” business model across nearly all sectors of the economy is creating rentier relations by another
+    name. This model is premised on the platform latching onto and inserting itself into the production, circulation, or consumption process, thus
+    creating opportunities to capture value. To better understand the operations and implications of platforms, I outline three key mechanisms: data
+    extraction, digital enclosure, and capital convergence.
+
+### R00333 | 2020 | article | Lang: en
+TI: Seeing the forest for the trees: Visualizing platformization and its governance
+AB: The complexities of platforms are increasingly at odds with the narrow legal and economic concepts in which their governance is grounded. This
+    article aims to analyze platformization through the metaphorical lens of a tree to make sense of information ecosystems as hierarchical and
+    interdependent structures. The layered shape of the tree draws attention to the dynamics of power concentration: vertical integration,
+    infrastructuralization, and cross-sectorization. Next, the metaphor helps to revision the current patchwork of European regulatory frameworks,
+    addressing the power asymmetry between citizens and the data-driven systems through which their daily practices are governed. Finally, the
+    platformization tree serves to identify points of intervention that may inform European regulatory bodies and policy-makers to act as agents of
+    change. Taking a holistic approach to platformization, this visual metaphor may inspire a set of principles that reshapes the platform ecosystem
+    in the interest of society and the common good.
+
+### R00334 | 2020 | article | Lang: en
+TI: Uber -production: From global networks to digital platforms
+AB: Uber and Airbnb have advanced into emblematic cases in debates in which the new digital capitalism is framed in terms of the so-called sharing
+    economy. While this strand of inquiry has produced a wealth of insights into the workings and impacts of peer-to-peer platforms, the digital
+    transformation of business-to-business interactions has so far attracted less attention. The present Exchange confronts this challenge by
+    juxtaposing platform conceptions with a pre-eminent framework to conceptualize business-to-business relations: global production networks (GPN).
+    Specifically, this Exchange addresses challenges posed by the platform approach for the GPN framework in the four dimensions: value (from owning
+    assets to granting access), governance (from make-or-buy to employ-or-enable), management (from back-end to front-end) and labour (from jobs to
+    gigs).
+
+### R00335 | 2021 | article | Lang: en
+TI: Driving the digital value network: Economic geographies of global platform capitalism
+AB: This paper applies insights from global value chains (GVC)/global production networks (GPN) frameworks to explore the economic geographies brought
+    into being by digital labour platforms. In particular, these perspectives facilitate analyses of power imbalances and value extraction across
+    territories—an under‐theorized aspect within platform studies. We theorize this dynamic by introducing the descriptor ‘digital value network’
+    (DVN): a digitally mediated nexus of platform operations that produce and distribute value between territories, on the basis of labour
+    transactions. Empirically, we draw on a multi‐year action research project, assessing the operations of platforms and the experiences of platform
+    workers in 54 countries. Our analysis highlights that platforms as lead firms extend GVC/GPN logics of coordination and drivenness in DVN to (i)
+    optimize production capabilities while externalizing ownership and costs, (ii) accumulate both monetary and non‐monetary forms of value, and (iii)
+    concentrate power at the global scale in both existing and new sectors.
+
+### R00336 | 2020 | report | Lang: en
+TI: Platforming Equality: Policy Challenges for the Digital Economy
+AB: This is the final version. Available from Autonomy via the link in this record
+
+### R00337 | 2026 | article | Lang: en
+TI: Theorizing “compute” as the organizing asset of digital capitalism
+AB: The outsourcing of digital infrastructure and computing capacity is a defining characteristic of digital capitalism, epitomized by the emergence
+    of cloud computing markets. Cloud computing is dominated by three corporations: Amazon, Microsoft, and Alphabet/Google, collectively known as “Big
+    Cloud.” Contributing to ongoing debates in organization studies and cognate fields, our objective in this paper is to theorize and illustrate how
+    emergence and extension of cloud computing led to the dominance of Big Cloud. We develop the concept of “compute” – representing the components of
+    distributed computation, such as processors, memory, networks, and storage – as a way to understand the contingent nature, dynamics, and
+    strategies that define the cloud computing market today. We first theorize compute as an organizing asset that enables Big Cloud to not only
+    dominate the cloud computing market but also influence and shape wider digital capitalism; and then, second, we empirically illustrate the
+    conceptual relevance of compute as an organizing asset which explains the rise of Big Cloud and their dominance of cloud computing.
+
+### R00338 | 2026 | article | Lang: en
+TI: Orchestrating scalability: how patents render cloud imaginaries in CAV innovation
+AB: This article explores how cloud computing enables and shapes the scaling of connected and autonomous vehicles (CAVs), positioning cloud
+    infrastructure as a technology, strategy, and imaginary central to the scaling of AI. Using a dataset of 69,421 global patent families, we analyse
+    how diverse actors – including automotive manufacturers, chipmakers, electronics companies, autonomous vehicle firms, and telecom/mapping
+    providers – mobilise cloud technologies to expand AI capabilities, manage resources, and coordinate complex socio-technical systems. Approaching
+    patents through ‘sociotechnical imaginaries’, we show how they simultaneously codify technical innovations while projecting visions of scalable,
+    cloud-enabled CAV futures. Our analysis identifies four thematic clusters – vehicle communication, machine vision, network architectures, and edge
+    computing – through which cloud technologies are operationalised and imagined. We argue that the cloud functions as a technology of orchestration,
+    with cloudification exemplifying AI’s industrialisation as it moves from laboratory research to globally scalable systems. The article contributes
+    to debates on scale by highlighting the interplay between technical, organisational, and imaginative dimensions in shaping AI-enabled mobility.
+
+### R00339 | 2026 | article | Lang: en
+TI: SCALING AI IN THE CLOUD: THE DISRUPTION OF “CLOUDIFICATION” IN CONNECTED AND AUTONOMOUS VEHICLES
+AB: This paper examines the case of Connected and Autonomous Vehicles (CAVs)—cars integrating “smart” digital components—to explore how
+    “cloudification” has emerged as a key infrastructural transformation in the industrialization of AI. CAVs illustrate the “industrialization” of AI
+    as it moves beyond specialized applications to acquire infrastructural characteristics across multiple industries. The paper builds upon insights
+    from three fields: platform studies, science and technology studies (STS), and innovation studies. We conducted a large-scale analysis of patents
+    related to CAVs, using both topic modelling and a large language model to inductively identify and explore patterns in a vast material. The
+    mixed-methods analysis of patent documents enables us to understand both the strategies and imaginaries of cloudification in CAV technology and
+    innovation discourse. The paper offers evidence of the cloudification of the automotive sector across two levels. First, on a high-level, we offer
+    a mapping of this evolving ecosystem, identifying key connections between industry players, emerging cloud-based innovations, and the research
+    hubs driving these developments. Second, on a granular level, the patents reveal distinct cloud business strategies among leading CAV firms, for
+    example in how the cloud is enacted in practice. Ultimately, the paper contributes an in-depth analysis of the cloudification of CAVs, which
+    exemplifies the broader industrialization of AI—an expansion of computational infrastructures that extends beyond traditional technology sectors
+    to transform mobility and global economies.
+
+### R00340 | 2023 | article | Lang: en
+TI: State roles in platform governance: AI’s regulatory geographies
+AB: Platform governance scholarship commonly derives the role of the state from its actions as a regulator of platforms: a rule-setter that sets
+    limits and restricts their activities. This article argues that three additional state roles enable and constrain the agency of states to regulate
+    platforms: facilitator, buyer, and producer. Using the EU’s Artificial Intelligence Act as a case study, the article asks: How do different state
+    roles in platform governance shape AI’s regulatory geographies? It answers this research question by outlining two policy dilemmas between those
+    four state roles. First, the EU’s ambition to act as a facilitator of digital markets constrains its scope of interventions as a regulator of
+    platforms. Second, the EU’s deficits in acting as a producer of AI infrastructure exacerbate its dependency as a buyer of Big Tech offerings,
+    especially cloud computing services. The article contends that dilemmas between state roles are not anomalies but defining features of
+    state-platform relations. As generative AI systems gain sophistication, an understanding of how state roles relate to each other helps to navigate
+    their complex governance regimes.
+
+### R00341 | 2026 | article | Lang: en
+TI: Cloud capitalism and the rise of scalable digital assets
+AB: This article conceptualizes the nature, form, and organization of digital assets – the algorithms, data, and computing infrastructure used by
+    capitalist firms toward various ends. Historically, creating or using machines has involved long-term fixed investments and fixed organizational
+    practices of asset use. This article argues that the rise of Big Cloud introduces hyper-flexibility in the domain of assets and upends this source
+    of fixity for the rest of the capitalist economy. Scalable digital assets act as a fix to various firm-level constraints and rigidities. The
+    discussion is organized around three core questions. 1) What is distinctive about digital assets? 2) How is this asset regime structured? 3) What
+    are the impacts of this scalable asset regime? The point is this: scalable digital assets leased from Big Cloud signal the potential liquification
+    of fixed capital relations. This threatens to undo an important mechanism of stabilization, equally intensifying volatilities, and activating new
+    tensions. Instability and flux thus become the defining features of “cloud capitalism.”
+
+### R00342 | 2025 | article | Lang: en
+TI: THE POLITICAL ECONOMY OF AI AS PLATFORM: INFRASTRUCTURES, POWER, AND THE AI INDUSTRY
+AB: The artificial intelligence (AI) sector is experiencing rapid growth, with a projected market size of $1.3 trillion by 2032 according to industry
+    reports. The landscape shifted significantly with the launch of ChatGPT in late 2022, prompting major players like Google, Amazon, Microsoft, and
+    Meta, alongside popular apps such as TikTok and Snapchat, to make substantial investments in AI. There has been an influx of new AI products and
+    updates, reshaping the industry’s structure and scale. Additionally, there has been a surge in acquisitions and investments in AI startups,
+    particularly by Big Tech firms. Furthermore, partnerships between AI and major tech companies have proliferated, solidifying their dominant
+    positions. In fact, as Kak and Myers West succinctly state, ‘There is no AI without Big Tech’, raising critical issues around industry
+    concentration and the political economy of AI. This panel posits that the driving force behind these transformative shifts is the evolution of AI
+    as a platform. This evolution effectively propels the platformisation of AI, facilitating the integration of AI across diverse industry sectors.
+    The resultant ‘industrialisation’ of AI marks the expansion of AI systems across various sectors and industries, triggering investments in
+    necessary computational resources and posing challenges for governing AI. In short, this underscores that AI is much more than just a standalone
+    application or tool, such as ChatGPT; it is a foundational technical system that underpins a broad array of apps and services. In this context,
+    the panel recognises the recent ‘infrastructural turn’ in media and internet studies, deliberately steering away from speculative discussions
+    about the future impacts of AI. Instead, the emphasis shifts towards a focus on the ‘mundanity and ordinariness of existing systems’. This
+    highlights the importance of studying the foundational infrastructure, tools, and frameworks that shape AI development. Furthermore, it requires
+    an understanding of the associated supply chains, investments, acquisitions, forms of ownership and support, control mechanisms, and the broader
+    political economy surrounding AI. Such perspectives have been developed, for example, to study AI’s industry relations in healthcare, the global
+    digital marketing and advertising industries, journalism, or the automotive industry. The panellists examine how AI may be viewed as a platform,
+    presenting critical perspectives on the platformisation of AI and its implications for industry relations and the media landscape. Through four
+    distinct studies, they highlight: (1) the influence of platforms on the emerging AI ecosystem and their consolidation of power through reliance on
+    cloud infrastructure, (2) the evolution of cloud infrastructure in the political economy of AI, (3) the actualisation of AI as a platform with
+    ‘general-purpose’ applications, and (4) how challenges in machine vision shape innovation in AI. Each contribution revolves around a central
+    question: How is AI, particularly within the AI sector, evolving under the influence of platform logic? In doing so, the panellists offer valuable
+    insights informed by platform theory and methodologies, exploring their relevance for a comprehensive examination of AI and the broader AI sector.
+    Furthermore, their perspectives provide methodological insights into understanding the material conditions and critical political economy of AI as
+    a platform. Collectively, these studies seek to advance the critical discourse on AI and its political economy, with a specific emphasis on the AI
+    industry. They shed light on the evolving landscape of AI industry relations and dependencies within the platform ecosystem, tracing how these
+    relationships have transformed over time.
+
+### R00343 | 2019 | article | Lang: en
+TI: What is platform governance?
+AB: Following a host of high-profile scandals, the political influence of platform companies (the global corporations that that operate online
+    ‘platforms’ such as Facebook, WhatsApp, YouTube, and many other online services) is slowly being re-evaluated. Amidst growing calls to regulate
+    these companies and make them more democratically accountable, and a host of policy interventions that are actively being pursued in Europe and
+    beyond, a better understanding of how platform practices, policies, and affordances (in effect, how platforms govern) interact with the external
+    political forces trying to shape those practices and policies is needed. Building on digital media and communication scholarship as well as
+    governance literature from political science and international relations, the aim of this article is to map an interdisciplinary research agenda
+    for platform governance, a concept intended to capture the layers of governance relationships structuring interactions between key parties in
+    today's platform society, including platform companies, users, advertisers, governments, and other political actors.
+
+### R00344 | 2020 | article | Lang: en
+TI: Making markets through digital platforms: Pearson, edu-business, and the (e)valuation of higher education
+AB: ‘Platform capitalism’ and ‘surveillance capitalism’ describe the new business model and market form of the web. These forms of digital capitalism
+    have begun to infuse the higher education landscape by merging with existing political demands for universities to become more data-driven,
+    competitive, and market-focused. This article presents a case study of the education business Pearson and its expansion of the digital platform as
+    a model for global higher education reform. A key ‘edu-business’ in the ‘global education industry’, Pearson has pivoted to online program
+    management platforms, on-demand digital learning platforms, and intensive mobilization of data analytics to enact its strategic business
+    priorities. These developments position Pearson as an authoritative source for both the evaluation and valuation of HE as a market. The analysis
+    foregrounds the micro-processes involved as Pearson has sought to make, exploit, and maintain market opportunities in HE, demonstrating how the
+    market form of digital capitalism is being reproduced by commercial power-players in the global higher education industry. As an actor in the
+    sociotechnical arrangement of markets, the digital platform is a key participant in HE reforms that are intended to align the public mission of
+    universities with the private interests of digital capitalism.
+
+### R00345 | 2019 | article | Lang: en
+TI: Internet regulation as media policy: Rethinking the question of digital communication platform governance
+AB: This article identifies the current global ‘techlash’ towards the major digital and social media platforms as providing the context for a renewed
+    debate about whether these digital platform companies are effectively media companies (publishers and broadcasters of media content), and
+    implications this has for twenty-first-century media policy. It identifies content moderation as a critical site around which such debates are
+    being played out, and considers the challenges arising as national and regionally based regulatory options are considered for digital platforms
+    that are ‘born global’. It considers the shifting balance between the ‘social contract’ of public interest obligations and democratic rights of
+    free speech and freedom of expression.
+
+### R00346 | 2020 | article | Lang: en
+TI: Fragmentation and the Future: Investigating Architectures for International AI Governance
+AB: The international governance of artificial intelligence (AI) is at a crossroads: should it remain fragmented or be centralised? We draw on the
+    history of environment, trade, and security regimes to identify advantages and disadvantages in centralising AI governance. Some considerations,
+    such as efficiency and political power, speak for centralisation. The risk of creating a slow and brittle institution, and the difficulty of
+    pairing deep rules with adequate participation, speak against it. Other considerations depend on the specific design. A centralised body may be
+    able to deter forum shopping and ensure policy coordination. However, forum shopping can be beneficial, and fragmented institutions could
+    self‐organise. In sum, these trade‐offs should inform development of the AI governance architecture, which is only now emerging. We apply the
+    trade‐offs to the case of the potential development of high‐level machine intelligence. We conclude with two recommendations. First, the outcome
+    will depend on the exact design of a central institution. A well‐designed centralised regime covering a set of coherent issues could be
+    beneficial. But locking‐in an inadequate structure may pose a fate worse than fragmentation. Second, fragmentation will likely persist for now.
+    The developing landscape should be monitored to see if it is self‐organising or simply inadequate.
+
+### R00347 | 2021 | article | Lang: en
+TI: The Platform Conjuncture
+AB: The paper engages the problematic of platform capitalism in the company of Fernand Braudel. Platform capitalism is accordingly located in the
+    opaque zone of the so-called antimarket, “where the great predators roam,” with its characteristic conditions of monopolization, concentrated
+    economic and political power, and cultures of systematic regulatory evasion. The Braudelian schema requires that platform capitalism is situated,
+    both historically and geographically, in this case both as a distinctive conjunctural moment and as an epiphenomenon of variegated and globalizing
+    processes of financialization and neoliberalization. The paper offers an antidote to the mainstream treatment of platforms, with its technological
+    exuberance, its preoccupation with internally generated dynamics, and its exaggerated claims to novelty and indeed revolutionary significance.
+    Thinking conjuncturally about platform capitalism qua Braudelian capitalism does not just counter these problems, it represents a constructive
+    supplement to extant political-economy accounts. It accentuates and problematizes non-repeating historical continuities (against presumptions of a
+    radical technological-organizational break). And it points to constitutive conditions of coexistence (against the imaginary of a separate,
+    self-propelling, and distinct innovation economy). To pose the platform question along with Braudel is to begin with problematics of monopoly
+    power and antimarket behavior, rather than with technological affordances, network capacities, or the market.
+
+### R00348 | 2021 | article | Lang: en
+TI: Mobile Gaming Production Networks, Platform Business Groups, and the Market Power of China’s Tencent
+AB: The games industry is one of many that have undergone significant restructuring due to the emergence of digital platforms. Since the early 2010s,
+    the industry has shifted rapidly to focus on mobile games as opposed to console and personal computer games. Mobile platforms, particularly
+    application (app) stores that serve as digital distribution platforms for mobile content such as games, have become central to the organization of
+    the industry. Although the existing literature on mobile platforms has tended to focus on the dominant distribution platforms such as Apple’s App
+    Store and Google’s Play Store that prevail in the United States and European countries, the shift to mobile gaming is arguably being led by the
+    Chinese market, where domestic third-party app stores predominate. China is also home to the world’s largest gaming company, Tencent. This article
+    explores the evolving nature of games industry production networks, with a specific focus on the Chinese market and Tencent’s rise to a dominant
+    position in particular. Conceptually, the article combines insights from the platform ecosystem and global production network literatures to
+    demonstrate how Tencent has used strategies of vertical and horizontal integration to create a specific organizational form—the platform business
+    group. This bestows competitive advantages to Tencent that in turn underpin its market power, high levels of value capture, and the wider trend
+    toward duopoly or oligopoly in the sector. The conceptual framing also explains how these developments are heavily shaped by the distinctive
+    regulatory and market characteristics of the Chinese games industry.
+
+### R00349 | 2024 | conference-paper | Lang: en
+TI: Compute North vs. Compute South: The Uneven Possibilities of Compute-based AI Governance Around the Globe
+AB: Governments have begun to view AI compute infrastructures, including advanced AI chips, as a geostrategic resource. This is partly because
+    “compute governance” is believed to be emerging as an important tool for governing AI systems. In this governance model, states that host AI
+    compute capacity within their territorial jurisdictions are likely to be better placed to impose their rules on AI systems than states that do
+    not. In this study, we provide the first attempt at mapping the global geography of public cloud GPU compute, one particularly important category
+    of AI compute infrastructure. Using a census of hyperscale cloud providers’ cloud regions, we observe that the world is divided into “Compute
+    North” countries that host AI compute relevant for AI development (ie. training), “Compute South” countries whose AI compute is more relevant for
+    AI deployment (ie. running inferencing), and “Compute Desert” countries that host no public cloud AI compute at all. We generate potential
+    explanations for the results using expert interviews, discuss the implications to AI governance and technology geopolitics, and consider possible
+    future trajectories.
+
+### R00350 | 2026 | article | Lang: en
+TI: Capital ecosystem of European AI: Patriotic billionaires, development banks, and the evolution of state-finance nexus
+AB: The European Union’s strategy for technological sovereignty relies on private capital to fund key sectors like artificial intelligence (AI).
+    However, the structure and composition of this capital ecosystem remain unclear. Using a novel dataset of 110 European AI startups and their 826
+    funders, this paper maps meso-level investment patterns and identifies the key financial actors underpinning European AI development. Beyond a
+    descriptive mapping, I argue that the EU’s market-based industrial policy empowers a select group of aligned financiers including ‘patriotic
+    billionaires’ as crucial intermediaries in the pursuit of technological sovereignty. This dynamic grants these actors structural potential to
+    shape policy, altering the traditional state-finance relationship. The research suggests a distinctive European model of techno-financing, and
+    analyzes its implications for state power and economic governance in a period of intense geopolitical transformation.
+
+=== END OF BATCH b007 (50 records) ===

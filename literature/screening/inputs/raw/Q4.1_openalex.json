@@ -1,0 +1,6985 @@
+[
+ {
+  "id": "https://openalex.org/W7221472356",
+  "doi": "https://doi.org/10.3969/j.issn.1673-3819.2026.05.016",
+  "title": "\u201cSnow Globe\u201d: a wargaming system based on large language models",
+  "display_name": "\u201cSnow Globe\u201d: a wargaming system based on large language models",
+  "publication_year": 2026,
+  "publication_date": "2026-10-01",
+  "type": "article",
+  "language": "zh",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5158397220",
+     "display_name": "Zhang  Na, Sun  Lu, Zhou  Jun",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhang Na",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5162167135",
+     "display_name": "Sun Lu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sun Lu",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5162200171",
+     "display_name": "ZHOU Jun",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhou Jun",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:doaj.org/article:8997ea03e6e54d74ac46e28472a892d9",
+   "doi": "https://doi.org/10.3969/j.issn.1673-3819.2026.05.016",
+   "is_oa": true,
+   "landing_page_url": "https://doaj.org/article/8997ea03e6e54d74ac46e28472a892d9",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S2764528665",
+    "display_name": "Command Control & Simulation",
+    "issn_l": "1673-3819",
+    "issn": [
+     "1673-3819"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": false,
+    "listed_in": [
+     "doaj"
+    ],
+    "host_organization": "https://openalex.org/P4363603788",
+    "host_organization_name": "Command Control and Simulation",
+    "host_organization_lineage": [
+     "https://openalex.org/P4363603788"
+    ],
+    "host_organization_lineage_names": [
+     "Command Control and Simulation"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Zhihui kongzhi yu fangzhen, Vol 48, Iss 5, Pp 115-120 (2026)",
+   "raw_type": "article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    133
+   ],
+   "automation": [
+    1
+   ],
+   "of": [
+    2,
+    15,
+    51,
+    76,
+    97,
+    117,
+    135,
+    148,
+    165
+   ],
+   "open-ended": [
+    3
+   ],
+   "(qualitative)": [
+    4
+   ],
+   "wargaming": [
+    5,
+    120,
+    151
+   ],
+   "has": [
+    6,
+    20
+   ],
+   "long": [
+    7
+   ],
+   "faced": [
+    8
+   ],
+   "technical": [
+    9,
+    72,
+    99
+   ],
+   "bottlenecks,": [
+    10
+   ],
+   "while": [
+    11
+   ],
+   "the": [
+    12,
+    35,
+    42,
+    71,
+    77,
+    85,
+    92,
+    107,
+    115,
+    144,
+    159
+   ],
+   "rapid": [
+    13
+   ],
+   "development": [
+    14,
+    116,
+    147
+   ],
+   "large": [
+    16,
+    155
+   ],
+   "language": [
+    17,
+    156
+   ],
+   "model": [
+    18
+   ],
+   "technology": [
+    19,
+    121,
+    152
+   ],
+   "provided": [
+    21
+   ],
+   "crucial": [
+    22
+   ],
+   "support": [
+    23
+   ],
+   "for": [
+    24,
+    143
+   ],
+   "multi-agent": [
+    25,
+    53,
+    149
+   ],
+   "systems": [
+    26
+   ],
+   "to": [
+    27,
+    113,
+    139
+   ],
+   "overcome": [
+    28
+   ],
+   "these": [
+    29
+   ],
+   "challenges.": [
+    30
+   ],
+   "This": [
+    31
+   ],
+   "paper": [
+    32,
+    108,
+    137
+   ],
+   "focuses": [
+    33
+   ],
+   "on": [
+    34,
+    105,
+    154
+   ],
+   "open-source": [
+    36
+   ],
+   "system": [
+    37,
+    54,
+    78,
+    94
+   ],
+   "\u201cSnow": [
+    38
+   ],
+   "Globe\u201d": [
+    39
+   ],
+   "released": [
+    40
+   ],
+   "by": [
+    41
+   ],
+   "IQT": [
+    43
+   ],
+   "Lab": [
+    44
+   ],
+   "in": [
+    45,
+    61,
+    95,
+    127
+   ],
+   "2024,": [
+    46
+   ],
+   "providing": [
+    47
+   ],
+   "a": [
+    48,
+    81
+   ],
+   "comprehensive": [
+    49
+   ],
+   "analysis": [
+    50,
+    83
+   ],
+   "its": [
+    52,
+    59,
+    124
+   ],
+   "architecture,": [
+    55
+   ],
+   "operational": [
+    56
+   ],
+   "mechanisms,": [
+    57
+   ],
+   "and": [
+    58,
+    65,
+    74,
+    79,
+    91,
+    101,
+    122,
+    146,
+    162
+   ],
+   "applications": [
+    60,
+    126
+   ],
+   "AI": [
+    62
+   ],
+   "event": [
+    63
+   ],
+   "response": [
+    64
+   ],
+   "geopolitical": [
+    66
+   ],
+   "crisis": [
+    67
+   ],
+   "simulation.": [
+    68
+   ],
+   "It": [
+    69
+   ],
+   "summarizes": [
+    70
+   ],
+   "advantages": [
+    73
+   ],
+   "limitations": [
+    75
+   ],
+   "conducts": [
+    80
+   ],
+   "comparative": [
+    82
+   ],
+   "with": [
+    84
+   ],
+   "U.S.": [
+    86
+   ],
+   "RAND": [
+    87
+   ],
+   "Strategy": [
+    88
+   ],
+   "Assessment": [
+    89
+   ],
+   "System": [
+    90
+   ],
+   "WarAgent": [
+    93
+   ],
+   "terms": [
+    96
+   ],
+   "positioning,": [
+    98
+   ],
+   "approaches,": [
+    100
+   ],
+   "application": [
+    102
+   ],
+   "scenarios.": [
+    103
+   ],
+   "Building": [
+    104
+   ],
+   "this,": [
+    106
+   ],
+   "further": [
+    109
+   ],
+   "proposes": [
+    110
+   ],
+   "feasible": [
+    111
+   ],
+   "pathways": [
+    112
+   ],
+   "advance": [
+    114
+   ],
+   "domestic": [
+    118
+   ],
+   "qualitative": [
+    119,
+    150
+   ],
+   "explores": [
+    123
+   ],
+   "potential": [
+    125
+   ],
+   "areas": [
+    128
+   ],
+   "such": [
+    129
+   ],
+   "as": [
+    130
+   ],
+   "military": [
+    131
+   ],
+   "training.": [
+    132
+   ],
+   "aim": [
+    134
+   ],
+   "this": [
+    136
+   ],
+   "is": [
+    138
+   ],
+   "offer": [
+    140
+   ],
+   "theoretical": [
+    141
+   ],
+   "insights": [
+    142
+   ],
+   "research": [
+    145
+   ],
+   "based": [
+    153
+   ],
+   "models,": [
+    157
+   ],
+   "promoting": [
+    158
+   ],
+   "practical,": [
+    160
+   ],
+   "iterative,": [
+    161
+   ],
+   "mature": [
+    163
+   ],
+   "evolution": [
+    164
+   ],
+   "related": [
+    166
+   ],
+   "technologies.": [
+    167
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4394947783",
+  "doi": "https://doi.org/10.48550/arxiv.2404.11446",
+  "title": "Open-Ended Wargames with Large Language Models",
+  "display_name": "Open-Ended Wargames with Large Language Models",
+  "publication_year": 2024,
+  "publication_date": "2024-04-17",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "Hogan, Daniel P.",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hogan, Daniel P.",
+    "raw_affiliation_strings": [
+     "Labs"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Labs",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5091125067",
+     "display_name": "Andrea Brennen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Brennen, Andrea",
+    "raw_affiliation_strings": [
+     "Labs"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Labs",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2404.11446",
+   "doi": "https://doi.org/10.48550/arxiv.2404.11446",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2404.11446",
+   "pdf_url": "https://arxiv.org/pdf/2404.11446",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-sa",
+   "license_id": "https://openalex.org/licenses/cc-by-sa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "Wargames": [
+    0
+   ],
+   "are": [
+    1,
+    43
+   ],
+   "a": [
+    2,
+    37,
+    101,
+    120,
+    142,
+    151,
+    155
+   ],
+   "powerful": [
+    3
+   ],
+   "tool": [
+    4
+   ],
+   "for": [
+    5,
+    91
+   ],
+   "understanding": [
+    6
+   ],
+   "and": [
+    7,
+    55,
+    129,
+    150,
+    165
+   ],
+   "rehearsing": [
+    8
+   ],
+   "real-world": [
+    9
+   ],
+   "decision": [
+    10
+   ],
+   "making.": [
+    11
+   ],
+   "Automated": [
+    12
+   ],
+   "play": [
+    13
+   ],
+   "of": [
+    14,
+    24,
+    39,
+    46,
+    53,
+    100,
+    162
+   ],
+   "wargames": [
+    15
+   ],
+   "using": [
+    16
+   ],
+   "artificial": [
+    17
+   ],
+   "intelligence": [
+    18
+   ],
+   "(AI)": [
+    19
+   ],
+   "enables": [
+    20
+   ],
+   "possibilities": [
+    21
+   ],
+   "beyond": [
+    22
+   ],
+   "those": [
+    23
+   ],
+   "human-conducted": [
+    25
+   ],
+   "games,": [
+    26,
+    49,
+    57,
+    70
+   ],
+   "such": [
+    27
+   ],
+   "as": [
+    28
+   ],
+   "playing": [
+    29,
+    92
+   ],
+   "the": [
+    30,
+    163,
+    170
+   ],
+   "game": [
+    31
+   ],
+   "many": [
+    32
+   ],
+   "times": [
+    33
+   ],
+   "over": [
+    34
+   ],
+   "to": [
+    35,
+    79,
+    108
+   ],
+   "see": [
+    36
+   ],
+   "range": [
+    38
+   ],
+   "possible": [
+    40,
+    78
+   ],
+   "outcomes.": [
+    41
+   ],
+   "There": [
+    42
+   ],
+   "two": [
+    44
+   ],
+   "categories": [
+    45
+   ],
+   "wargames:": [
+    47
+   ],
+   "quantitative": [
+    48,
+    69
+   ],
+   "with": [
+    50
+   ],
+   "discrete": [
+    51
+   ],
+   "types": [
+    52
+   ],
+   "moves,": [
+    54
+   ],
+   "qualitative": [
+    56,
+    81,
+    93,
+    103
+   ],
+   "which": [
+    58
+   ],
+   "revolve": [
+    59
+   ],
+   "around": [
+    60
+   ],
+   "open-ended": [
+    61
+   ],
+   "responses.": [
+    62
+   ],
+   "Historically,": [
+    63
+   ],
+   "automation": [
+    64
+   ],
+   "efforts": [
+    65
+   ],
+   "have": [
+    66
+   ],
+   "focused": [
+    67
+   ],
+   "on": [
+    68
+   ],
+   "but": [
+    71
+   ],
+   "large": [
+    72
+   ],
+   "language": [
+    73
+   ],
+   "models": [
+    74
+   ],
+   "(LLMs)": [
+    75
+   ],
+   "make": [
+    76
+   ],
+   "it": [
+    77,
+    167
+   ],
+   "automate": [
+    80
+   ],
+   "wargames.": [
+    82,
+    94
+   ],
+   "We": [
+    83,
+    123,
+    158
+   ],
+   "introduce": [
+    84
+   ],
+   "\"Snow": [
+    85
+   ],
+   "Globe,\"": [
+    86
+   ],
+   "an": [
+    87,
+    131,
+    146
+   ],
+   "LLM-powered": [
+    88
+   ],
+   "multi-agent": [
+    89
+   ],
+   "system": [
+    90
+   ],
+   "With": [
+    95
+   ],
+   "Snow": [
+    96
+   ],
+   "Globe,": [
+    97
+   ],
+   "every": [
+    98
+   ],
+   "stage": [
+    99
+   ],
+   "text-based": [
+    102
+   ],
+   "wargame": [
+    104,
+    153
+   ],
+   "from": [
+    105
+   ],
+   "scenario": [
+    106
+   ],
+   "preparation": [
+    107
+   ],
+   "post-game": [
+    109
+   ],
+   "analysis": [
+    110
+   ],
+   "can": [
+    111
+   ],
+   "be": [
+    112
+   ],
+   "optionally": [
+    113
+   ],
+   "carried": [
+    114
+   ],
+   "out": [
+    115
+   ],
+   "by": [
+    116
+   ],
+   "AI,": [
+    117
+   ],
+   "humans,": [
+    118
+   ],
+   "or": [
+    119
+   ],
+   "combination": [
+    121
+   ],
+   "thereof.": [
+    122
+   ],
+   "describe": [
+    124
+   ],
+   "its": [
+    125
+   ],
+   "software": [
+    126
+   ],
+   "architecture": [
+    127
+   ],
+   "conceptually": [
+    128
+   ],
+   "release": [
+    130
+   ],
+   "open-source": [
+    132
+   ],
+   "implementation": [
+    133
+   ],
+   "alongside": [
+    134
+   ],
+   "this": [
+    135
+   ],
+   "publication.": [
+    136
+   ],
+   "As": [
+    137
+   ],
+   "case": [
+    138
+   ],
+   "studies,": [
+    139
+   ],
+   "we": [
+    140
+   ],
+   "simulate": [
+    141
+   ],
+   "tabletop": [
+    143
+   ],
+   "exercise": [
+    144
+   ],
+   "about": [
+    145,
+    154
+   ],
+   "AI": [
+    147
+   ],
+   "incident": [
+    148
+   ],
+   "response": [
+    149
+   ],
+   "political": [
+    152
+   ],
+   "geopolitical": [
+    156
+   ],
+   "crisis.": [
+    157
+   ],
+   "discuss": [
+    159
+   ],
+   "potential": [
+    160
+   ],
+   "applications": [
+    161
+   ],
+   "approach": [
+    164
+   ],
+   "how": [
+    166
+   ],
+   "fits": [
+    168
+   ],
+   "into": [
+    169
+   ],
+   "broader": [
+    171
+   ],
+   "wargaming": [
+    172
+   ],
+   "ecosystem.": [
+    173
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4414746137",
+  "doi": "https://doi.org/10.48550/arxiv.2509.17192",
+  "title": "Shall We Play a Game? Language Models for Open-ended Wargames",
+  "display_name": "Shall We Play a Game? Language Models for Open-ended Wargames",
+  "publication_year": 2025,
+  "publication_date": "2025-09-21",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5119181254",
+     "display_name": "Glenn Matlin",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Matlin, Glenn",
+    "raw_affiliation_strings": [
+     "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5119813062",
+     "display_name": "Isaac Song",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Song, Isaac",
+    "raw_affiliation_strings": [
+     "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5119813063",
+     "display_name": "Yixiong Hao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Hao, Yixiong",
+    "raw_affiliation_strings": [
+     "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5137871250",
+     "display_name": "Parv Mahajan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mahajan, Parv",
+    "raw_affiliation_strings": [
+     "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5012861592",
+     "display_name": "Evan Montoya",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Montoya, Evan",
+    "raw_affiliation_strings": [
+     "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5119813064",
+     "display_name": "Ryan Bard",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Bard, Ryan",
+    "raw_affiliation_strings": [
+     "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5144287434",
+     "display_name": "Stuart R. Topp",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Topp, Stuart R.",
+    "raw_affiliation_strings": [
+     "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5144322678",
+     "display_name": "Anthony Wen-Ming Zang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zang, Anthony Wen-Ming",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5144350764",
+     "display_name": "Mohammed Rehan Parwani",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Parwani, Mohammed Rehan",
+    "raw_affiliation_strings": [
+     "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5119813068",
+     "display_name": "Soham Shetty",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shetty, Soham",
+    "raw_affiliation_strings": [
+     "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5061883150",
+     "display_name": "Mark Owen Riedl",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-5283-6588",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-5283-6588"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130701444",
+      "display_name": "Georgia Institute of Technology",
+      "ror": "https://ror.org/01zkghx44",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Riedl, Mark",
+    "raw_affiliation_strings": [
+     "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "College of Computing , Georgia Institute of Technology Georgia Tech AI Safety Initiative MATS Program",
+      "institution_ids": [
+       "https://openalex.org/I130701444"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2509.17192",
+   "doi": "https://doi.org/10.48550/arxiv.2509.17192",
+   "is_oa": true,
+   "landing_page_url": "https://arxiv.org/abs/2509.17192",
+   "pdf_url": "https://arxiv.org/pdf/2509.17192",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "LLM-based": [
+    0
+   ],
+   "social": [
+    1,
+    112
+   ],
+   "simulations": [
+    2
+   ],
+   "can": [
+    3,
+    147
+   ],
+   "make": [
+    4
+   ],
+   "a": [
+    5,
+    10,
+    61
+   ],
+   "generated": [
+    6
+   ],
+   "transcript": [
+    7,
+    19
+   ],
+   "look": [
+    8
+   ],
+   "like": [
+    9
+   ],
+   "single": [
+    11
+   ],
+   "behavioral": [
+    12
+   ],
+   "signal,": [
+    13
+   ],
+   "but": [
+    14,
+    141
+   ],
+   "the": [
+    15,
+    84,
+    122
+   ],
+   "model": [
+    16,
+    86,
+    123
+   ],
+   "behind": [
+    17
+   ],
+   "that": [
+    18
+   ],
+   "may": [
+    20
+   ],
+   "be": [
+    21
+   ],
+   "doing": [
+    22
+   ],
+   "several": [
+    23
+   ],
+   "different": [
+    24
+   ],
+   "jobs:": [
+    25
+   ],
+   "choosing": [
+    26
+   ],
+   "what": [
+    27,
+    34
+   ],
+   "an": [
+    28,
+    37
+   ],
+   "actor": [
+    29
+   ],
+   "says": [
+    30
+   ],
+   "or": [
+    31,
+    39,
+    94,
+    152
+   ],
+   "does,": [
+    32
+   ],
+   "deciding": [
+    33
+   ],
+   "happens": [
+    35
+   ],
+   "after": [
+    36
+   ],
+   "action,": [
+    38
+   ],
+   "both.": [
+    40,
+    95
+   ],
+   "The": [
+    41
+   ],
+   "difference": [
+    42
+   ],
+   "matters": [
+    43
+   ],
+   "especially": [
+    44
+   ],
+   "in": [
+    45
+   ],
+   "open-ended": [
+    46,
+    88,
+    130
+   ],
+   "wargames,": [
+    47
+   ],
+   "where": [
+    48
+   ],
+   "models": [
+    49,
+    104,
+    146
+   ],
+   "are": [
+    50
+   ],
+   "prized": [
+    51
+   ],
+   "for": [
+    52
+   ],
+   "handling": [
+    53
+   ],
+   "unusual": [
+    54
+   ],
+   "actions": [
+    55,
+    126
+   ],
+   "and": [
+    56,
+    68,
+    127
+   ],
+   "ambiguous": [
+    57
+   ],
+   "consequences.": [
+    58,
+    128
+   ],
+   "We": [
+    59
+   ],
+   "report": [
+    60
+   ],
+   "scoping": [
+    62
+   ],
+   "review": [
+    63
+   ],
+   "of": [
+    64,
+    98
+   ],
+   "223": [
+    65,
+    99
+   ],
+   "de-duplicated": [
+    66
+   ],
+   "AI-in-wargames": [
+    67
+   ],
+   "strategic-simulation": [
+    69
+   ],
+   "papers": [
+    70
+   ],
+   "retrieved": [
+    71
+   ],
+   "through": [
+    72
+   ],
+   "May": [
+    73
+   ],
+   "1,": [
+    74
+   ],
+   "2026,": [
+    75
+   ],
+   "describing": [
+    76
+   ],
+   "each": [
+    77
+   ],
+   "simulation": [
+    78
+   ],
+   "by": [
+    79
+   ],
+   "its": [
+    80
+   ],
+   "model-control": [
+    81
+   ],
+   "profile:": [
+    82
+   ],
+   "whether": [
+    83,
+    137,
+    144
+   ],
+   "language": [
+    85,
+    103,
+    145
+   ],
+   "has": [
+    87,
+    124
+   ],
+   "control": [
+    89,
+    121
+   ],
+   "over": [
+    90,
+    125
+   ],
+   "player": [
+    91
+   ],
+   "actions,": [
+    92
+   ],
+   "adjudication,": [
+    93
+   ],
+   "Only": [
+    96
+   ],
+   "20": [
+    97
+   ],
+   "studies": [
+    100
+   ],
+   "(~9%)": [
+    101
+   ],
+   "give": [
+    102
+   ],
+   "both": [
+    105
+   ],
+   "roles.": [
+    106
+   ],
+   "Before": [
+    107
+   ],
+   "treating": [
+    108
+   ],
+   "LM": [
+    109
+   ],
+   "outputs": [
+    110
+   ],
+   "as": [
+    111,
+    150
+   ],
+   "simulations,": [
+    113,
+    131
+   ],
+   "researchers": [
+    114
+   ],
+   "need": [
+    115
+   ],
+   "to": [
+    116
+   ],
+   "know": [
+    117
+   ],
+   "how": [
+    118
+   ],
+   "much": [
+    119
+   ],
+   "creative": [
+    120
+   ],
+   "For": [
+    129
+   ],
+   "fidelity": [
+    132
+   ],
+   "depends": [
+    133
+   ],
+   "not": [
+    134
+   ],
+   "only": [
+    135
+   ],
+   "on": [
+    136,
+    143
+   ],
+   "agents": [
+    138
+   ],
+   "behave": [
+    139
+   ],
+   "plausibly,": [
+    140
+   ],
+   "also": [
+    142
+   ],
+   "reliably": [
+    148
+   ],
+   "act": [
+    149
+   ],
+   "adjudicators": [
+    151
+   ],
+   "world": [
+    153
+   ],
+   "models.": [
+    154
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4417349474",
+  "doi": "https://doi.org/10.48550/arxiv.2506.10264",
+  "title": "WGSR-Bench: Wargame-based Game-theoretic Strategic Reasoning Benchmark for Large Language Models",
+  "display_name": "WGSR-Bench: Wargame-based Game-theoretic Strategic Reasoning Benchmark for Large Language Models",
+  "publication_year": 2025,
+  "publication_date": "2025-06-12",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5083652259",
+     "display_name": "Qiyue Yin",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3442-6275",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3442-6275"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yin, Qiyue",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101814011",
+     "display_name": "Pei Xu",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1766-5634",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1766-5634"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xu, Pei",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5057637357",
+     "display_name": "Qiaozhe Li",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Li, Qiaozhe",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Liu, Shengda",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Liu, Shengda",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5004671129",
+     "display_name": "Shengqi Shen",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-4422-2636",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-4422-2636"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Shen, Shengqi",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100450998",
+     "display_name": "Tong Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5062-6103",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5062-6103"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wang, Tong",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Han, Yihong",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Han, Yihong",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5039479036",
+     "display_name": "Xiaonan Zhao",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2003-6177",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2003-6177"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhao, Xiaonan",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101553573",
+     "display_name": "Likun Yang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-9507-447X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-9507-447X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yang, Likun",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5052044793",
+     "display_name": "Shiyue Cao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Cao, Shiyue",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Qiu, Shiyu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Qiu, Shiyu",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5114734508",
+     "display_name": "Yuxuan Liu",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-2154-7215",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-2154-7215",
+      "https://orcid.org/0009-0008-2253-0447"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Liu, Yuxuan",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5135897179",
+     "display_name": "Shizhao Yu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yu, Shizhao",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Cui, Lei",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Cui, Lei",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5110837502",
+     "display_name": "Chengxin Yan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yan, Chengxin",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100930326",
+     "display_name": "Jie Sun",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Sun, Jie",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Tang, Xiangquan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Tang, Xiangquan",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5089545988",
+     "display_name": "Kaiqi Huang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-6834-6604",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-6834-6604"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Huang, Kaiqi",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2506.10264",
+   "doi": "https://doi.org/10.48550/arxiv.2506.10264",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2506.10264",
+   "pdf_url": "https://arxiv.org/pdf/2506.10264",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "Recent": [
+    0
+   ],
+   "breakthroughs": [
+    1
+   ],
+   "in": [
+    2,
+    13,
+    25,
+    49,
+    111,
+    182,
+    190
+   ],
+   "Large": [
+    3
+   ],
+   "Language": [
+    4
+   ],
+   "Models": [
+    5
+   ],
+   "(LLMs)": [
+    6
+   ],
+   "have": [
+    7
+   ],
+   "led": [
+    8
+   ],
+   "to": [
+    9,
+    45,
+    60,
+    144,
+    159,
+    173,
+    187
+   ],
+   "a": [
+    10,
+    33,
+    88,
+    164
+   ],
+   "qualitative": [
+    11
+   ],
+   "leap": [
+    12
+   ],
+   "artificial": [
+    14
+   ],
+   "intelligence'": [
+    15
+   ],
+   "s": [
+    16
+   ],
+   "performance": [
+    17
+   ],
+   "on": [
+    18
+   ],
+   "reasoning": [
+    19,
+    77,
+    167,
+    185
+   ],
+   "tasks,": [
+    20,
+    126
+   ],
+   "particularly": [
+    21
+   ],
+   "demonstrating": [
+    22
+   ],
+   "remarkable": [
+    23
+   ],
+   "capabilities": [
+    24,
+    110
+   ],
+   "mathematical,": [
+    26
+   ],
+   "symbolic,": [
+    27
+   ],
+   "and": [
+    28,
+    55,
+    98,
+    116,
+    134,
+    177,
+    186
+   ],
+   "commonsense": [
+    29
+   ],
+   "reasoning.": [
+    30,
+    118,
+    151
+   ],
+   "However,": [
+    31
+   ],
+   "as": [
+    32,
+    83,
+    139
+   ],
+   "critical": [
+    34
+   ],
+   "component": [
+    35
+   ],
+   "of": [
+    36,
+    149,
+    179
+   ],
+   "advanced": [
+    37
+   ],
+   "human": [
+    38
+   ],
+   "cognition,": [
+    39
+   ],
+   "strategic": [
+    40,
+    91,
+    100,
+    150,
+    184,
+    193
+   ],
+   "reasoning,": [
+    41
+   ],
+   "i.e.,": [
+    42,
+    127
+   ],
+   "the": [
+    43,
+    74,
+    140,
+    175
+   ],
+   "ability": [
+    44
+   ],
+   "assess": [
+    46,
+    146,
+    174
+   ],
+   "multi-agent": [
+    47,
+    112
+   ],
+   "behaviors": [
+    48
+   ],
+   "dynamic": [
+    50
+   ],
+   "environments,": [
+    51
+   ],
+   "formulate": [
+    52
+   ],
+   "action": [
+    53
+   ],
+   "plans,": [
+    54
+   ],
+   "adapt": [
+    56
+   ],
+   "strategies,": [
+    57
+   ],
+   "has": [
+    58
+   ],
+   "yet": [
+    59
+   ],
+   "be": [
+    61
+   ],
+   "systematically": [
+    62,
+    145
+   ],
+   "evaluated": [
+    63
+   ],
+   "or": [
+    64
+   ],
+   "modeled.": [
+    65
+   ],
+   "To": [
+    66
+   ],
+   "address": [
+    67
+   ],
+   "this": [
+    68,
+    70
+   ],
+   "gap,": [
+    69
+   ],
+   "paper": [
+    71
+   ],
+   "introduces": [
+    72
+   ],
+   "WGSR-Bench,": [
+    73,
+    170
+   ],
+   "first": [
+    75
+   ],
+   "strategy": [
+    76,
+    166
+   ],
+   "benchmark": [
+    78
+   ],
+   "for": [
+    79,
+    107,
+    163
+   ],
+   "LLMs": [
+    80,
+    181
+   ],
+   "using": [
+    81
+   ],
+   "wargame": [
+    82,
+    155
+   ],
+   "its": [
+    84
+   ],
+   "evaluation": [
+    85
+   ],
+   "environment.": [
+    86
+   ],
+   "Wargame,": [
+    87
+   ],
+   "quintessential": [
+    89
+   ],
+   "high-complexity": [
+    90
+   ],
+   "scenario,": [
+    92
+   ],
+   "integrates": [
+    93
+   ],
+   "environmental": [
+    94
+   ],
+   "uncertainty,": [
+    95
+   ],
+   "adversarial": [
+    96
+   ],
+   "dynamics,": [
+    97
+   ],
+   "non-unique": [
+    99
+   ],
+   "choices,": [
+    101
+   ],
+   "making": [
+    102
+   ],
+   "it": [
+    103
+   ],
+   "an": [
+    104,
+    153
+   ],
+   "effective": [
+    105
+   ],
+   "testbed": [
+    106
+   ],
+   "assessing": [
+    108
+   ],
+   "LLMs'": [
+    109
+   ],
+   "decision-making,": [
+    113
+   ],
+   "intent": [
+    114
+   ],
+   "inference,": [
+    115
+   ],
+   "counterfactual": [
+    117
+   ],
+   "WGSR-Bench": [
+    119
+   ],
+   "designs": [
+    120
+   ],
+   "test": [
+    121
+   ],
+   "samples": [
+    122
+   ],
+   "around": [
+    123
+   ],
+   "three": [
+    124
+   ],
+   "core": [
+    125,
+    141
+   ],
+   "Environmental": [
+    128
+   ],
+   "situation": [
+    129
+   ],
+   "awareness,": [
+    130
+   ],
+   "Opponent": [
+    131
+   ],
+   "risk": [
+    132
+   ],
+   "modeling": [
+    133
+   ],
+   "Policy": [
+    135
+   ],
+   "generation,": [
+    136
+   ],
+   "which": [
+    137
+   ],
+   "serve": [
+    138
+   ],
+   "S-POE": [
+    142
+   ],
+   "architecture,": [
+    143
+   ],
+   "main": [
+    147
+   ],
+   "abilities": [
+    148
+   ],
+   "Finally,": [
+    152
+   ],
+   "LLM-based": [
+    154
+   ],
+   "agent": [
+    156
+   ],
+   "is": [
+    157
+   ],
+   "designed": [
+    158
+   ],
+   "integrate": [
+    160
+   ],
+   "these": [
+    161
+   ],
+   "parts": [
+    162
+   ],
+   "comprehensive": [
+    165
+   ],
+   "assessment.": [
+    168
+   ],
+   "With": [
+    169
+   ],
+   "we": [
+    171
+   ],
+   "hope": [
+    172
+   ],
+   "strengths": [
+    176
+   ],
+   "limitations": [
+    178
+   ],
+   "state-of-the-art": [
+    180
+   ],
+   "game-theoretic": [
+    183
+   ],
+   "advance": [
+    188
+   ],
+   "research": [
+    189
+   ],
+   "large": [
+    191
+   ],
+   "model-driven": [
+    192
+   ],
+   "intelligence.": [
+    194
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7221714785",
+  "doi": "https://doi.org/10.47297/taposatwsp2633-456906.20260707",
+  "title": "Artificial Intelligence Driven Decision Framework for Hexagonal Counter Wargame Based on Vassal Engine",
+  "display_name": "Artificial Intelligence Driven Decision Framework for Hexagonal Counter Wargame Based on Vassal Engine",
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5134535094",
+     "display_name": "Ziheng Huang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0001-6021-4655",
+     "observed_orcids": [
+      "https://orcid.org/0009-0001-6021-4655"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I168719708",
+      "display_name": "City University of Hong Kong",
+      "ror": "https://ror.org/03q8dnn23",
+      "country_code": "HK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I168719708"
+      ]
+     }
+    ],
+    "countries": [
+     "HK"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Huang Ziheng",
+    "raw_affiliation_strings": [
+     "Department of Electric and Electronic Engineering , City University of Hong Kong , Hong Kong Special Administrative Region , 999077 , China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Electric and Electronic Engineering , City University of Hong Kong , Hong Kong Special Administrative Region , 999077 , China",
+      "institution_ids": [
+       "https://openalex.org/I168719708"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.47297/taposatwsp2633-456906.20260707",
+   "doi": "https://doi.org/10.47297/taposatwsp2633-456906.20260707",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.47297/taposatwsp2633-456906.20260707",
+   "pdf_url": "https://www.wsp-publishing.com/rc-pub/front/front-article/download/169556106/lowqualitypdf/Artificial Intelligence Driven Decision Framework for Hexagonal Counter Wargame Based on Vassal Engine.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210218136",
+    "display_name": "Theory and Practice of Science and Technology",
+    "issn_l": "2633-4569",
+    "issn": [
+     "2633-4569"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4404685417",
+    "host_organization_name": "Porcelain Publishing International Limited",
+    "host_organization_lineage": [
+     "https://openalex.org/P4404685417"
+    ],
+    "host_organization_lineage_names": [
+     "Porcelain Publishing International Limited"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Theory and Practice of Science and Technology",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Hexagonal": [
+    0
+   ],
+   "grid": [
+    1
+   ],
+   "wargame": [
+    2,
+    19
+   ],
+   "simulations": [
+    3
+   ],
+   "are": [
+    4
+   ],
+   "an": [
+    5
+   ],
+   "important": [
+    6
+   ],
+   "tool": [
+    7
+   ],
+   "for": [
+    8,
+    68,
+    127,
+    154
+   ],
+   "military": [
+    9
+   ],
+   "training": [
+    10
+   ],
+   "and": [
+    11,
+    37,
+    42,
+    72,
+    87,
+    107,
+    139,
+    150,
+    158
+   ],
+   "strategic": [
+    12
+   ],
+   "decision-making.": [
+    13
+   ],
+   "This": [
+    14,
+    74,
+    119
+   ],
+   "research": [
+    15,
+    75,
+    120
+   ],
+   "uses": [
+    16
+   ],
+   "the": [
+    17,
+    50,
+    60,
+    78,
+    100,
+    104,
+    109,
+    112,
+    116,
+    128,
+    137
+   ],
+   "classic": [
+    18
+   ],
+   "\"A": [
+    20
+   ],
+   "Victory": [
+    21
+   ],
+   "Lost\"": [
+    22
+   ],
+   "(AVL)": [
+    23
+   ],
+   "as": [
+    24
+   ],
+   "a": [
+    25,
+    44,
+    56,
+    63,
+    123,
+    152
+   ],
+   "carrier,": [
+    26
+   ],
+   "focusing": [
+    27
+   ],
+   "on": [
+    28,
+    49,
+    82
+   ],
+   "its": [
+    29
+   ],
+   "command": [
+    30
+   ],
+   "sign": [
+    31
+   ],
+   "extraction,": [
+    32
+   ],
+   "control": [
+    33
+   ],
+   "area,": [
+    34
+   ],
+   "supply": [
+    35
+   ],
+   "lines,": [
+    36
+   ],
+   "unique": [
+    38
+   ],
+   "battle": [
+    39,
+    117
+   ],
+   "result": [
+    40
+   ],
+   "tables,": [
+    41
+   ],
+   "constructs": [
+    43
+   ],
+   "reinforcement": [
+    45
+   ],
+   "learning": [
+    46
+   ],
+   "environment": [
+    47
+   ],
+   "based": [
+    48
+   ],
+   "Vassal": [
+    51,
+    133
+   ],
+   "engine.": [
+    52
+   ],
+   "On": [
+    53
+   ],
+   "this": [
+    54
+   ],
+   "basis,": [
+    55
+   ],
+   "comparative": [
+    57
+   ],
+   "experiment": [
+    58
+   ],
+   "with": [
+    59
+   ],
+   "assistance": [
+    61,
+    96
+   ],
+   "of": [
+    62,
+    80,
+    103,
+    111,
+    115,
+    130,
+    141
+   ],
+   "large": [
+    64,
+    142
+   ],
+   "language": [
+    65,
+    143
+   ],
+   "model": [
+    66
+   ],
+   "(LLM)": [
+    67
+   ],
+   "decision-making": [
+    69
+   ],
+   "was": [
+    70
+   ],
+   "designed": [
+    71
+   ],
+   "implemented.": [
+    73
+   ],
+   "quantitatively": [
+    76
+   ],
+   "analyzing": [
+    77
+   ],
+   "impact": [
+    79
+   ],
+   "LLM": [
+    81,
+    95
+   ],
+   "win": [
+    83,
+    101
+   ],
+   "rate,": [
+    84
+   ],
+   "score": [
+    85
+   ],
+   "progress,": [
+    86
+   ],
+   "tactical": [
+    88
+   ],
+   "turning": [
+    89,
+    113
+   ],
+   "points.": [
+    90
+   ],
+   "Experimental": [
+    91
+   ],
+   "results": [
+    92
+   ],
+   "show": [
+    93
+   ],
+   "that": [
+    94
+   ],
+   "can": [
+    97
+   ],
+   "significantly": [
+    98
+   ],
+   "improve": [
+    99
+   ],
+   "rate": [
+    102
+   ],
+   "using": [
+    105
+   ],
+   "side": [
+    106
+   ],
+   "change": [
+    108
+   ],
+   "timing": [
+    110
+   ],
+   "points": [
+    114
+   ],
+   "situation.": [
+    118
+   ],
+   "also": [
+    121
+   ],
+   "provides": [
+    122
+   ],
+   "reusable": [
+    124
+   ],
+   "technical": [
+    125
+   ],
+   "path": [
+    126
+   ],
+   "development": [
+    129
+   ],
+   "AI": [
+    131
+   ],
+   "in": [
+    132,
+    145
+   ],
+   "modules.": [
+    134
+   ],
+   "It": [
+    135
+   ],
+   "verifies": [
+    136
+   ],
+   "effectiveness": [
+    138
+   ],
+   "limitations": [
+    140
+   ],
+   "models": [
+    144
+   ],
+   "complex": [
+    146
+   ],
+   "turn-based": [
+    147
+   ],
+   "decision": [
+    148
+   ],
+   "support": [
+    149
+   ],
+   "lays": [
+    151
+   ],
+   "foundation": [
+    153
+   ],
+   "subsequent": [
+    155
+   ],
+   "parameter": [
+    156
+   ],
+   "optimization": [
+    157
+   ],
+   "multi\u2011agent": [
+    159
+   ],
+   "collaboration.": [
+    160
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4393905140",
+  "doi": "https://doi.org/10.48550/arxiv.2404.01230",
+  "title": "LLM as a Mastermind: A Survey of Strategic Reasoning with Large Language Models",
+  "display_name": "LLM as a Mastermind: A Survey of Strategic Reasoning with Large Language Models",
+  "publication_year": 2024,
+  "publication_date": "2024-04-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5094363473",
+     "display_name": "Yadong Zhang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I66867065",
+      "display_name": "East China Normal University",
+      "ror": "https://ror.org/02n96ep67",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Zhang, Yadong",
+    "raw_affiliation_strings": [
+     "East China Normal University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "East China Normal University ,",
+      "institution_ids": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5052035563",
+     "display_name": "Shaoguang Mao",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1290206253",
+      "display_name": "Microsoft (United States)",
+      "ror": "https://ror.org/00d0nc645",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Mao, Shaoguang",
+    "raw_affiliation_strings": [
+     "Microsoft"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Microsoft",
+      "institution_ids": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5100826716",
+     "display_name": "Tao Ge",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6630-634X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6630-634X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1290206253",
+      "display_name": "Microsoft (United States)",
+      "ror": "https://ror.org/00d0nc645",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ge, Tao",
+    "raw_affiliation_strings": [
+     "Microsoft"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Microsoft",
+      "institution_ids": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5113162264",
+     "display_name": "Xun Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-8140-2621",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-8140-2621"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1290206253",
+      "display_name": "Microsoft (United States)",
+      "ror": "https://ror.org/00d0nc645",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wang, Xun",
+    "raw_affiliation_strings": [
+     "Microsoft"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Microsoft",
+      "institution_ids": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5031169451",
+     "display_name": "Adrian de Wynter",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2679-7241",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2679-7241"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1290206253",
+      "display_name": "Microsoft (United States)",
+      "ror": "https://ror.org/00d0nc645",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "de Wynter, Adrian",
+    "raw_affiliation_strings": [
+     "Microsoft"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Microsoft",
+      "institution_ids": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5101262600",
+     "display_name": "Yan Xia",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-1961-7234",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-1961-7234"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1290206253",
+      "display_name": "Microsoft (United States)",
+      "ror": "https://ror.org/00d0nc645",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Xia, Yan",
+    "raw_affiliation_strings": [
+     "Microsoft"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Microsoft",
+      "institution_ids": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5104182905",
+     "display_name": "Wenshan Wu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1290206253",
+      "display_name": "Microsoft (United States)",
+      "ror": "https://ror.org/00d0nc645",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wu, Wenshan",
+    "raw_affiliation_strings": [
+     "Microsoft"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Microsoft",
+      "institution_ids": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": null,
+     "display_name": "Song, Ting",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1290206253",
+      "display_name": "Microsoft (United States)",
+      "ror": "https://ror.org/00d0nc645",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Song, Ting",
+    "raw_affiliation_strings": [
+     "Microsoft"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Microsoft",
+      "institution_ids": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5110519396",
+     "display_name": "Man Lan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I66867065",
+      "display_name": "East China Normal University",
+      "ror": "https://ror.org/02n96ep67",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Lan, Man",
+    "raw_affiliation_strings": [
+     "East China Normal University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "East China Normal University ,",
+      "institution_ids": [
+       "https://openalex.org/I66867065"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5014662947",
+     "display_name": "Furu Wei",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7810-5852",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7810-5852"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I1290206253",
+      "display_name": "Microsoft (United States)",
+      "ror": "https://ror.org/00d0nc645",
+      "country_code": "US",
+      "type": "company",
+      "lineage": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wei, Furu",
+    "raw_affiliation_strings": [
+     "Microsoft"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Microsoft",
+      "institution_ids": [
+       "https://openalex.org/I1290206253"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2404.01230",
+   "doi": "https://doi.org/10.48550/arxiv.2404.01230",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2404.01230",
+   "pdf_url": "https://arxiv.org/pdf/2404.01230",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "paper": [
+    1
+   ],
+   "presents": [
+    2
+   ],
+   "a": [
+    3,
+    20,
+    111,
+    122
+   ],
+   "comprehensive": [
+    4
+   ],
+   "survey": [
+    5
+   ],
+   "of": [
+    6,
+    23,
+    52,
+    64,
+    118
+   ],
+   "the": [
+    7,
+    47,
+    58,
+    62,
+    70,
+    84,
+    91,
+    104,
+    116
+   ],
+   "current": [
+    8
+   ],
+   "status": [
+    9
+   ],
+   "and": [
+    10,
+    28,
+    49,
+    60,
+    74,
+    90,
+    102,
+    126,
+    133
+   ],
+   "opportunities": [
+    11
+   ],
+   "for": [
+    12
+   ],
+   "Large": [
+    13
+   ],
+   "Language": [
+    14
+   ],
+   "Models": [
+    15
+   ],
+   "(LLMs)": [
+    16
+   ],
+   "in": [
+    17,
+    32,
+    87
+   ],
+   "strategic": [
+    18,
+    79,
+    119
+   ],
+   "reasoning,": [
+    19
+   ],
+   "sophisticated": [
+    21
+   ],
+   "form": [
+    22
+   ],
+   "reasoning": [
+    24,
+    40,
+    80,
+    120
+   ],
+   "that": [
+    25,
+    114
+   ],
+   "necessitates": [
+    26
+   ],
+   "understanding": [
+    27
+   ],
+   "predicting": [
+    29
+   ],
+   "adversary": [
+    30
+   ],
+   "actions": [
+    31
+   ],
+   "multi-agent": [
+    33
+   ],
+   "settings": [
+    34
+   ],
+   "while": [
+    35
+   ],
+   "adjusting": [
+    36
+   ],
+   "strategies": [
+    37
+   ],
+   "accordingly.": [
+    38
+   ],
+   "Strategic": [
+    39
+   ],
+   "is": [
+    41,
+    66
+   ],
+   "distinguished": [
+    42
+   ],
+   "by": [
+    43
+   ],
+   "its": [
+    44
+   ],
+   "focus": [
+    45
+   ],
+   "on": [
+    46,
+    107
+   ],
+   "dynamic": [
+    48
+   ],
+   "uncertain": [
+    50
+   ],
+   "nature": [
+    51
+   ],
+   "interactions": [
+    53
+   ],
+   "among": [
+    54
+   ],
+   "multi-agents,": [
+    55
+   ],
+   "where": [
+    56
+   ],
+   "comprehending": [
+    57
+   ],
+   "environment": [
+    59
+   ],
+   "anticipating": [
+    61
+   ],
+   "behavior": [
+    63
+   ],
+   "others": [
+    65
+   ],
+   "crucial.": [
+    67
+   ],
+   "We": [
+    68
+   ],
+   "explore": [
+    69
+   ],
+   "scopes,": [
+    71
+   ],
+   "applications,": [
+    72
+   ],
+   "methodologies,": [
+    73
+   ],
+   "evaluation": [
+    75
+   ],
+   "metrics": [
+    76
+   ],
+   "related": [
+    77
+   ],
+   "to": [
+    78,
+    100
+   ],
+   "with": [
+    81
+   ],
+   "LLMs,": [
+    82
+   ],
+   "highlighting": [
+    83
+   ],
+   "burgeoning": [
+    85
+   ],
+   "development": [
+    86
+   ],
+   "this": [
+    88,
+    108
+   ],
+   "area": [
+    89
+   ],
+   "interdisciplinary": [
+    92
+   ],
+   "approaches": [
+    93
+   ],
+   "enhancing": [
+    94
+   ],
+   "their": [
+    95
+   ],
+   "decision-making": [
+    96
+   ],
+   "performance.": [
+    97
+   ],
+   "It": [
+    98
+   ],
+   "aims": [
+    99
+   ],
+   "systematize": [
+    101
+   ],
+   "clarify": [
+    103
+   ],
+   "scattered": [
+    105
+   ],
+   "literature": [
+    106
+   ],
+   "subject,": [
+    109
+   ],
+   "providing": [
+    110
+   ],
+   "systematic": [
+    112
+   ],
+   "review": [
+    113
+   ],
+   "underscores": [
+    115
+   ],
+   "importance": [
+    117
+   ],
+   "as": [
+    121
+   ],
+   "critical": [
+    123
+   ],
+   "cognitive": [
+    124
+   ],
+   "capability": [
+    125
+   ],
+   "offers": [
+    127
+   ],
+   "insights": [
+    128
+   ],
+   "into": [
+    129
+   ],
+   "future": [
+    130
+   ],
+   "research": [
+    131
+   ],
+   "directions": [
+    132
+   ],
+   "potential": [
+    134
+   ],
+   "improvements.": [
+    135
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7135226297",
+  "doi": "https://doi.org/10.1038/s41598-026-43365-3",
+  "title": "A framework of large language model commander agent for spatial reasoning in combat simulation",
+  "display_name": "A framework of large language model commander agent for spatial reasoning in combat simulation",
+  "publication_year": 2026,
+  "publication_date": "2026-03-13",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5128971014",
+     "display_name": "Yi-bo Chen",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210158522",
+      "display_name": "PLA Academy of Military Science",
+      "ror": "https://ror.org/05ct4s596",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4210158522"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     }
+    ],
+    "raw_author_name": "Yi-bo Chen",
+    "raw_affiliation_strings": [
+     "PLA Academy of Military Science, Beijing, 100091, China. 924926706@qq.com"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "PLA Academy of Military Science, Beijing, 100091, China. 924926706@qq.com",
+      "institution_ids": [
+       "https://openalex.org/I4210158522"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5128986700",
+     "display_name": "Yang Ping",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210158522",
+      "display_name": "PLA Academy of Military Science",
+      "ror": "https://ror.org/05ct4s596",
+      "country_code": "CN",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4210158522"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/supervision",
+      "display_name": "Supervision"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Yang Ping",
+    "raw_affiliation_strings": [
+     "PLA Academy of Military Science, Beijing, 100091, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "PLA Academy of Military Science, Beijing, 100091, China",
+      "institution_ids": [
+       "https://openalex.org/I4210158522"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5117173464",
+     "display_name": "Zhou Shuhang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I135714990",
+      "display_name": "North University of China",
+      "ror": "https://ror.org/047bp1713",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I135714990"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     }
+    ],
+    "raw_author_name": "Shuhang Zhou",
+    "raw_affiliation_strings": [
+     "North University of China, Taiyuan, 030051, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "North University of China, Taiyuan, 030051, China",
+      "institution_ids": [
+       "https://openalex.org/I135714990"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5128967634",
+     "display_name": "Caleb Jojo",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I111979921",
+      "display_name": "Northwestern University",
+      "ror": "https://ror.org/000e0be47",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I111979921"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     }
+    ],
+    "raw_author_name": "Caleb Jojo",
+    "raw_affiliation_strings": [
+     "Northwestern University, Evanston, IL, 60208, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Northwestern University, Evanston, IL, 60208, USA",
+      "institution_ids": [
+       "https://openalex.org/I111979921"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1038/s41598-026-43365-3",
+   "doi": "https://doi.org/10.1038/s41598-026-43365-3",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1038/s41598-026-43365-3",
+   "pdf_url": "https://www.nature.com/articles/s41598-026-43365-3_reference.pdf",
+   "source": {
+    "id": "https://openalex.org/S196734849",
+    "display_name": "Scientific Reports",
+    "issn_l": "2045-2322",
+    "issn": [
+     "2045-2322"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "doaj",
+     "dongbi-c",
+     "doyens",
+     "jufo-1",
+     "ki-jl-1",
+     "medline",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319908",
+    "host_organization_name": "Nature Portfolio",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319908",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Nature Portfolio",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Scientific Reports",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Large": [
+    0
+   ],
+   "language": [
+    1
+   ],
+   "models": [
+    2
+   ],
+   "(LLMs)": [
+    3
+   ],
+   "demonstrate": [
+    4
+   ],
+   "strong": [
+    5
+   ],
+   "reasoning": [
+    6,
+    98,
+    141,
+    219
+   ],
+   "and": [
+    7,
+    44,
+    70,
+    100,
+    165,
+    193,
+    223,
+    233
+   ],
+   "planning": [
+    8
+   ],
+   "capabilities": [
+    9
+   ],
+   "in": [
+    10,
+    29,
+    55,
+    62,
+    74,
+    125,
+    160,
+    228
+   ],
+   "static": [
+    11,
+    162
+   ],
+   "textual": [
+    12
+   ],
+   "contexts,": [
+    13
+   ],
+   "yet": [
+    14
+   ],
+   "they": [
+    15
+   ],
+   "struggle": [
+    16
+   ],
+   "significantly": [
+    17
+   ],
+   "with": [
+    18
+   ],
+   "dynamic": [
+    19,
+    167,
+    209
+   ],
+   "decision-making": [
+    20,
+    127,
+    235
+   ],
+   "tasks": [
+    21,
+    169
+   ],
+   "involving": [
+    22
+   ],
+   "spatial": [
+    23,
+    47,
+    101,
+    122,
+    218
+   ],
+   "elements,": [
+    24
+   ],
+   "such": [
+    25
+   ],
+   "as": [
+    26
+   ],
+   "point": [
+    27,
+    147,
+    163
+   ],
+   "selection": [
+    28,
+    189
+   ],
+   "military": [
+    30
+   ],
+   "simulations.": [
+    31
+   ],
+   "These": [
+    32,
+    197
+   ],
+   "limitations": [
+    33
+   ],
+   "arise": [
+    34
+   ],
+   "from": [
+    35
+   ],
+   "their": [
+    36
+   ],
+   "reduced": [
+    37
+   ],
+   "capacity": [
+    38
+   ],
+   "to": [
+    39,
+    46,
+    52,
+    91,
+    120,
+    204
+   ],
+   "integrate": [
+    40,
+    95
+   ],
+   "real-time": [
+    41,
+    166
+   ],
+   "geographic": [
+    42,
+    137
+   ],
+   "data": [
+    43
+   ],
+   "adapt": [
+    45
+   ],
+   "conditions,": [
+    48
+   ],
+   "which": [
+    49
+   ],
+   "can": [
+    50
+   ],
+   "lead": [
+    51
+   ],
+   "crucial": [
+    53
+   ],
+   "errors": [
+    54
+   ],
+   "positioning": [
+    56
+   ],
+   "decisions.": [
+    57
+   ],
+   "Such": [
+    58
+   ],
+   "deficiencies": [
+    59
+   ],
+   "may": [
+    60
+   ],
+   "result": [
+    61
+   ],
+   "missed": [
+    63
+   ],
+   "opportunities": [
+    64
+   ],
+   "for": [
+    65,
+    113,
+    146,
+    226
+   ],
+   "tactical": [
+    66
+   ],
+   "advantages,": [
+    67
+   ],
+   "increased": [
+    68
+   ],
+   "vulnerability,": [
+    69
+   ],
+   "diminished": [
+    71
+   ],
+   "overall": [
+    72,
+    194
+   ],
+   "effectiveness": [
+    73
+   ],
+   "combat": [
+    75,
+    92,
+    174,
+    195,
+    210
+   ],
+   "scenarios.": [
+    76
+   ],
+   "To": [
+    77
+   ],
+   "mitigate": [
+    78
+   ],
+   "these": [
+    79
+   ],
+   "issues,": [
+    80
+   ],
+   "this": [
+    81,
+    107,
+    133
+   ],
+   "paper": [
+    82
+   ],
+   "presents": [
+    83
+   ],
+   "the": [
+    84,
+    96,
+    118,
+    126,
+    140,
+    151,
+    201,
+    206,
+    214
+   ],
+   "Geo-Commander": [
+    85,
+    180
+   ],
+   "framework,": [
+    86
+   ],
+   "an": [
+    87
+   ],
+   "innovative": [
+    88
+   ],
+   "multi-task": [
+    89
+   ],
+   "agent": [
+    90,
+    119
+   ],
+   "simulations": [
+    93
+   ],
+   "by": [
+    94
+   ],
+   "ReAct": [
+    97,
+    130
+   ],
+   "mechanism": [
+    99
+   ],
+   "encoding.": [
+    102
+   ],
+   "The": [
+    103,
+    129
+   ],
+   "Geo-Choice": [
+    104
+   ],
+   "module": [
+    105
+   ],
+   "of": [
+    106,
+    132,
+    208,
+    216
+   ],
+   "framework": [
+    108,
+    134,
+    152
+   ],
+   "employs": [
+    109
+   ],
+   "hexagonal": [
+    110
+   ],
+   "grid": [
+    111
+   ],
+   "encoding": [
+    112
+   ],
+   "preliminary": [
+    114
+   ],
+   "location": [
+    115
+   ],
+   "screening,": [
+    116
+   ],
+   "enabling": [
+    117
+   ],
+   "establish": [
+    121
+   ],
+   "constraints": [
+    123
+   ],
+   "early": [
+    124
+   ],
+   "process.": [
+    128
+   ],
+   "chain": [
+    131
+   ],
+   "incorporates": [
+    135
+   ],
+   "detailed": [
+    136
+   ],
+   "insights": [
+    138
+   ],
+   "into": [
+    139
+   ],
+   "loop,": [
+    142
+   ],
+   "yielding": [
+    143
+   ],
+   "interpretable": [
+    144
+   ],
+   "decisions": [
+    145
+   ],
+   "selection.": [
+    148
+   ],
+   "We": [
+    149
+   ],
+   "validate": [
+    150
+   ],
+   "through": [
+    153
+   ],
+   "experiments": [
+    154
+   ],
+   "that": [
+    155,
+    179
+   ],
+   "reveal": [
+    156
+   ],
+   "substantial": [
+    157
+   ],
+   "performance": [
+    158,
+    198
+   ],
+   "improvements": [
+    159
+   ],
+   "both": [
+    161
+   ],
+   "selections": [
+    164
+   ],
+   "command": [
+    168
+   ],
+   "within": [
+    170,
+    220
+   ],
+   "a": [
+    171
+   ],
+   "tank": [
+    172
+   ],
+   "detachment": [
+    173
+   ],
+   "simulation": [
+    175
+   ],
+   "environment.": [
+    176
+   ],
+   "Results": [
+    177
+   ],
+   "indicate": [
+    178
+   ],
+   "consistently": [
+    181
+   ],
+   "surpasses": [
+    182
+   ],
+   "control": [
+    183
+   ],
+   "groups": [
+    184
+   ],
+   "across": [
+    185
+   ],
+   "various": [
+    186
+   ],
+   "metrics,": [
+    187
+   ],
+   "including": [
+    188
+   ],
+   "quality,": [
+    190
+   ],
+   "win": [
+    191
+   ],
+   "rate,": [
+    192
+   ],
+   "effectiveness.": [
+    196
+   ],
+   "metrics": [
+    199
+   ],
+   "highlight": [
+    200
+   ],
+   "framework\u2019s": [
+    202
+   ],
+   "potential": [
+    203
+   ],
+   "meet": [
+    205
+   ],
+   "demands": [
+    207
+   ],
+   "environments,": [
+    211
+   ],
+   "ultimately": [
+    212
+   ],
+   "confirming": [
+    213
+   ],
+   "feasibility": [
+    215
+   ],
+   "integrating": [
+    217
+   ],
+   "LLM": [
+    221
+   ],
+   "frameworks": [
+    222
+   ],
+   "opening": [
+    224
+   ],
+   "avenues": [
+    225
+   ],
+   "advancements": [
+    227
+   ],
+   "multi-agent": [
+    229
+   ],
+   "geospatial": [
+    230
+   ],
+   "intelligence": [
+    231
+   ],
+   "systems": [
+    232
+   ],
+   "battlefield": [
+    234
+   ],
+   "support.": [
+    236
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4402701229",
+  "doi": "https://doi.org/10.48550/arxiv.2408.13333",
+  "title": "Mastering the Digital Art of War: Developing Intelligent Combat Simulation Agents for Wargaming Using Hierarchical Reinforcement Learning",
+  "display_name": "Mastering the Digital Art of War: Developing Intelligent Combat Simulation Agents for Wargaming Using Hierarchical Reinforcement Learning",
+  "publication_year": 2024,
+  "publication_date": "2024-08-23",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5061511125",
+     "display_name": "Scotty Black",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0001-3380-8298",
+     "observed_orcids": [
+      "https://orcid.org/0009-0001-3380-8298"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I20382870",
+      "display_name": "Missouri University of Science and Technology",
+      "ror": "https://ror.org/00scwqd12",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I20382870"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I35364215",
+      "display_name": "Naval Postgraduate School",
+      "ror": "https://ror.org/033yfkj90",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1330347796",
+       "https://openalex.org/I3130687028",
+       "https://openalex.org/I35364215"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210162473",
+      "display_name": "United States Marine Corps",
+      "ror": "https://ror.org/05av6m066",
+      "country_code": "US",
+      "type": "government",
+      "lineage": [
+       "https://openalex.org/I1330347796",
+       "https://openalex.org/I3130687028",
+       "https://openalex.org/I4210162473"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Black, Scotty",
+    "raw_affiliation_strings": [
+     "Naval Postgraduate School Monterey , CA 93943-5000",
+     "United States Marine Corps BSE , Missouri University of Science and Technology , 2005 MS , Modeling ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Naval Postgraduate School Monterey , CA 93943-5000",
+      "institution_ids": [
+       "https://openalex.org/I35364215"
+      ]
+     },
+     {
+      "raw_affiliation_string": "United States Marine Corps BSE , Missouri University of Science and Technology , 2005 MS , Modeling ,",
+      "institution_ids": [
+       "https://openalex.org/I20382870",
+       "https://openalex.org/I4210162473"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:arXiv.org:2408.13333",
+   "doi": "https://doi.org/10.48550/arxiv.2408.13333",
+   "is_oa": true,
+   "landing_page_url": "http://arxiv.org/abs/2408.13333",
+   "pdf_url": "https://arxiv.org/pdf/2408.13333",
+   "source": {
+    "id": "https://openalex.org/S4306400194",
+    "display_name": "arXiv",
+    "issn_l": "2331-8422",
+    "issn": [
+     "2331-8422"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I4402554005",
+    "host_organization_name": "arXiv",
+    "host_organization_lineage": [
+     "https://openalex.org/I4402554005"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0
+   ],
+   "today's": [
+    1
+   ],
+   "rapidly": [
+    2
+   ],
+   "evolving": [
+    3
+   ],
+   "military": [
+    4,
+    146
+   ],
+   "landscape,": [
+    5
+   ],
+   "advancing": [
+    6
+   ],
+   "artificial": [
+    7
+   ],
+   "intelligence": [
+    8
+   ],
+   "(AI)": [
+    9
+   ],
+   "in": [
+    10,
+    30,
+    35,
+    178
+   ],
+   "support": [
+    11
+   ],
+   "of": [
+    12,
+    101
+   ],
+   "wargaming": [
+    13
+   ],
+   "becomes": [
+    14
+   ],
+   "essential.": [
+    15
+   ],
+   "Despite": [
+    16
+   ],
+   "reinforcement": [
+    17,
+    58
+   ],
+   "learning": [
+    18,
+    59
+   ],
+   "(RL)": [
+    19
+   ],
+   "showing": [
+    20
+   ],
+   "promise": [
+    21
+   ],
+   "for": [
+    22,
+    118,
+    124,
+    175
+   ],
+   "developing": [
+    23
+   ],
+   "intelligent": [
+    24
+   ],
+   "agents,": [
+    25,
+    115
+   ],
+   "conventional": [
+    26
+   ],
+   "RL": [
+    27,
+    73,
+    112,
+    117
+   ],
+   "faces": [
+    28
+   ],
+   "limitations": [
+    29
+   ],
+   "handling": [
+    31
+   ],
+   "the": [
+    32,
+    72,
+    99,
+    173
+   ],
+   "complexity": [
+    33
+   ],
+   "inherent": [
+    34
+   ],
+   "combat": [
+    36
+   ],
+   "simulations.": [
+    37
+   ],
+   "This": [
+    38,
+    164
+   ],
+   "dissertation": [
+    39
+   ],
+   "proposes": [
+    40
+   ],
+   "a": [
+    41,
+    50
+   ],
+   "comprehensive": [
+    42
+   ],
+   "approach,": [
+    43
+   ],
+   "including": [
+    44
+   ],
+   "targeted": [
+    45
+   ],
+   "observation": [
+    46,
+    64,
+    85
+   ],
+   "abstractions,": [
+    47
+   ],
+   "multi-model": [
+    48,
+    88
+   ],
+   "integration,": [
+    49
+   ],
+   "hybrid": [
+    51,
+    108
+   ],
+   "AI": [
+    52,
+    92,
+    109
+   ],
+   "framework,": [
+    53
+   ],
+   "and": [
+    54,
+    78,
+    121,
+    130,
+    135
+   ],
+   "an": [
+    55
+   ],
+   "overarching": [
+    56
+   ],
+   "hierarchical": [
+    57
+   ],
+   "(HRL)": [
+    60
+   ],
+   "framework.": [
+    61
+   ],
+   "Our": [
+    62,
+    87,
+    107,
+    132
+   ],
+   "localized": [
+    63
+   ],
+   "abstraction": [
+    65
+   ],
+   "using": [
+    66
+   ],
+   "piecewise": [
+    67
+   ],
+   "linear": [
+    68
+   ],
+   "spatial": [
+    69
+   ],
+   "decay": [
+    70
+   ],
+   "simplifies": [
+    71
+   ],
+   "problem,": [
+    74
+   ],
+   "enhancing": [
+    75,
+    127
+   ],
+   "computational": [
+    76
+   ],
+   "efficiency": [
+    77
+   ],
+   "demonstrating": [
+    79
+   ],
+   "superior": [
+    80
+   ],
+   "efficacy": [
+    81
+   ],
+   "over": [
+    82
+   ],
+   "traditional": [
+    83
+   ],
+   "global": [
+    84
+   ],
+   "methods.": [
+    86
+   ],
+   "framework": [
+    89,
+    110,
+    137
+   ],
+   "combines": [
+    90
+   ],
+   "various": [
+    91
+   ],
+   "methodologies,": [
+    93
+   ],
+   "optimizing": [
+    94
+   ],
+   "performance": [
+    95
+   ],
+   "while": [
+    96
+   ],
+   "still": [
+    97
+   ],
+   "enabling": [
+    98
+   ],
+   "use": [
+    100
+   ],
+   "diverse,": [
+    102
+   ],
+   "specialized": [
+    103
+   ],
+   "individual": [
+    104
+   ],
+   "behavior": [
+    105
+   ],
+   "models.": [
+    106
+   ],
+   "synergizes": [
+    111
+   ],
+   "with": [
+    113,
+    145
+   ],
+   "scripted": [
+    114,
+    122
+   ],
+   "leveraging": [
+    116
+   ],
+   "high-level": [
+    119
+   ],
+   "decisions": [
+    120
+   ],
+   "agents": [
+    123
+   ],
+   "lower-level": [
+    125
+   ],
+   "tasks,": [
+    126
+   ],
+   "adaptability,": [
+    128
+   ],
+   "reliability,": [
+    129
+   ],
+   "performance.": [
+    131
+   ],
+   "HRL": [
+    133
+   ],
+   "architecture": [
+    134
+   ],
+   "training": [
+    136
+   ],
+   "decomposes": [
+    138
+   ],
+   "complex": [
+    139
+   ],
+   "problems": [
+    140
+   ],
+   "into": [
+    141
+   ],
+   "manageable": [
+    142
+   ],
+   "subproblems,": [
+    143
+   ],
+   "aligning": [
+    144
+   ],
+   "decision-making": [
+    147
+   ],
+   "structures.": [
+    148
+   ],
+   "Although": [
+    149
+   ],
+   "initial": [
+    150
+   ],
+   "tests": [
+    151
+   ],
+   "did": [
+    152
+   ],
+   "not": [
+    153
+   ],
+   "show": [
+    154
+   ],
+   "improved": [
+    155
+   ],
+   "performance,": [
+    156
+   ],
+   "insights": [
+    157
+   ],
+   "were": [
+    158
+   ],
+   "gained": [
+    159
+   ],
+   "to": [
+    160,
+    169
+   ],
+   "improve": [
+    161
+   ],
+   "future": [
+    162
+   ],
+   "iterations.": [
+    163
+   ],
+   "study": [
+    165
+   ],
+   "underscores": [
+    166
+   ],
+   "AI's": [
+    167
+   ],
+   "potential": [
+    168
+   ],
+   "revolutionize": [
+    170
+   ],
+   "wargaming,": [
+    171
+   ],
+   "emphasizing": [
+    172
+   ],
+   "need": [
+    174
+   ],
+   "continued": [
+    176
+   ],
+   "research": [
+    177
+   ],
+   "this": [
+    179
+   ],
+   "domain.": [
+    180
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7214551344",
+  "doi": "https://doi.org/10.1177/15485129261488485",
+  "title": "Wargaming as a model-based epistemic system: A theory of knowledge production",
+  "display_name": "Wargaming as a model-based epistemic system: A theory of knowledge production",
+  "publication_year": 2026,
+  "publication_date": "2026-09-27",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5153090925",
+     "display_name": "David Swanson",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0009-2395-8290",
+     "observed_orcids": [
+      "https://orcid.org/0009-0009-2395-8290"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I59036183",
+      "display_name": "Naval War College",
+      "ror": "https://ror.org/01hehsy63",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I59036183"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "David Swanson",
+    "raw_affiliation_strings": [
+     "War Gaming Department, Center for Naval Warfare Studies, U.S. Naval War College, Newport, RI, USA"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0009-2395-8290",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "War Gaming Department, Center for Naval Warfare Studies, U.S. Naval War College, Newport, RI, USA",
+      "institution_ids": [
+       "https://openalex.org/I59036183"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1177/15485129261488485",
+   "doi": "https://doi.org/10.1177/15485129261488485",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1177/15485129261488485",
+   "pdf_url": "https://journals.sagepub.com/doi/pdf/10.1177/15485129261488485?download=true",
+   "source": {
+    "id": "https://openalex.org/S1024877810",
+    "display_name": "The Journal of Defense Modeling and Simulation Applications Methodology Technology",
+    "issn_l": "1548-5129",
+    "issn": [
+     "1548-5129",
+     "1557-380X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "dongbi-c",
+     "jufo-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-3"
+    ],
+    "host_organization": "https://openalex.org/P4310320017",
+    "host_organization_name": "SAGE Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320017"
+    ],
+    "host_organization_lineage_names": [
+     "SAGE Publishing"
+    ],
+    "type": "journal"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "The Journal of Defense Modeling and Simulation: Applications, Methodology, Technology",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "article": [
+    1,
+    180
+   ],
+   "develops": [
+    2
+   ],
+   "a": [
+    3,
+    9,
+    15,
+    36,
+    58,
+    67,
+    87,
+    91,
+    213,
+    227
+   ],
+   "theory": [
+    4,
+    54,
+    85,
+    107,
+    214
+   ],
+   "of": [
+    5,
+    39,
+    86,
+    186,
+    252,
+    262,
+    268,
+    277
+   ],
+   "analytic": [
+    6,
+    78,
+    114,
+    218,
+    231
+   ],
+   "wargaming": [
+    7,
+    20,
+    56,
+    219
+   ],
+   "as": [
+    8,
+    57,
+    66,
+    82,
+    194
+   ],
+   "model-based": [
+    10
+   ],
+   "epistemic": [
+    11,
+    195
+   ],
+   "system.": [
+    12
+   ],
+   "It": [
+    13,
+    74,
+    125,
+    189
+   ],
+   "addresses": [
+    14
+   ],
+   "persistent": [
+    16
+   ],
+   "problem": [
+    17,
+    89
+   ],
+   "in": [
+    18,
+    94
+   ],
+   "the": [
+    19,
+    33,
+    63,
+    138,
+    147,
+    171,
+    183,
+    187,
+    253,
+    263,
+    275,
+    278,
+    281
+   ],
+   "literature:": [
+    21
+   ],
+   "war": [
+    22,
+    64,
+    79,
+    191,
+    232
+   ],
+   "games": [
+    23,
+    233
+   ],
+   "are": [
+    24,
+    103,
+    250
+   ],
+   "widely": [
+    25
+   ],
+   "used": [
+    26
+   ],
+   "to": [
+    27,
+    273
+   ],
+   "explore": [
+    28
+   ],
+   "complex": [
+    29
+   ],
+   "security": [
+    30
+   ],
+   "problems,": [
+    31
+   ],
+   "but": [
+    32
+   ],
+   "field": [
+    34
+   ],
+   "lacks": [
+    35
+   ],
+   "coherent": [
+    37
+   ],
+   "account": [
+    38
+   ],
+   "how": [
+    40,
+    146,
+    156,
+    199,
+    217
+   ],
+   "they": [
+    41
+   ],
+   "produce": [
+    42,
+    221
+   ],
+   "justified": [
+    43,
+    237
+   ],
+   "knowledge": [
+    44,
+    118,
+    133,
+    153,
+    224,
+    238
+   ],
+   "and": [
+    45,
+    100,
+    123,
+    132,
+    152,
+    161,
+    197,
+    225,
+    246,
+    256
+   ],
+   "under": [
+    46
+   ],
+   "what": [
+    47
+   ],
+   "conditions": [
+    48,
+    169
+   ],
+   "their": [
+    49,
+    127
+   ],
+   "findings": [
+    50
+   ],
+   "warrant": [
+    51
+   ],
+   "confidence.": [
+    52
+   ],
+   "The": [
+    53,
+    106,
+    179,
+    210,
+    244
+   ],
+   "distinguishes": [
+    55
+   ],
+   "broader": [
+    59
+   ],
+   "methodological": [
+    60
+   ],
+   "process": [
+    61
+   ],
+   "from": [
+    62,
+    240
+   ],
+   "game": [
+    65,
+    80,
+    192
+   ],
+   "structured": [
+    68
+   ],
+   "play": [
+    69
+   ],
+   "event": [
+    70
+   ],
+   "within": [
+    71,
+    173
+   ],
+   "that": [
+    72,
+    76,
+    215,
+    234,
+    242
+   ],
+   "process.": [
+    73
+   ],
+   "argues": [
+    75
+   ],
+   "an": [
+    77,
+    83
+   ],
+   "functions": [
+    81
+   ],
+   "operationalized": [
+    84
+   ],
+   "represented": [
+    88
+   ],
+   "space:": [
+    90
+   ],
+   "synthetic": [
+    92
+   ],
+   "world": [
+    93
+   ],
+   "which": [
+    95,
+    174
+   ],
+   "assumptions,": [
+    96
+   ],
+   "actors,": [
+    97
+   ],
+   "constraints,": [
+    98
+   ],
+   "relationships,": [
+    99
+   ],
+   "decision": [
+    101
+   ],
+   "processes": [
+    102
+   ],
+   "made": [
+    104
+   ],
+   "playable.": [
+    105
+   ],
+   "identifies": [
+    108
+   ],
+   "seven": [
+    109
+   ],
+   "core": [
+    110
+   ],
+   "constructs:": [
+    111
+   ],
+   "Bespoke": [
+    112
+   ],
+   "framing,": [
+    113
+   ],
+   "rigor,": [
+    115
+   ],
+   "contextual": [
+    116
+   ],
+   "representation,": [
+    117
+   ],
+   "agents,": [
+    119
+   ],
+   "consequential": [
+    120
+   ],
+   "decision-making,": [
+    121
+   ],
+   "adjudication,": [
+    122
+   ],
+   "immersion.": [
+    124
+   ],
+   "specifies": [
+    126
+   ],
+   "relationships": [
+    128
+   ],
+   "through": [
+    129
+   ],
+   "alignment,": [
+    130
+   ],
+   "interaction,": [
+    131
+   ],
+   "propositions.": [
+    134
+   ],
+   "Alignment": [
+    135
+   ],
+   "propositions": [
+    136,
+    144,
+    154
+   ],
+   "explain": [
+    137,
+    145,
+    155
+   ],
+   "coherence": [
+    139
+   ],
+   "required": [
+    140
+   ],
+   "before": [
+    141
+   ],
+   "play;": [
+    142,
+    151
+   ],
+   "interaction": [
+    143
+   ],
+   "system": [
+    148
+   ],
+   "operates": [
+    149
+   ],
+   "during": [
+    150
+   ],
+   "decisions,": [
+    157
+   ],
+   "rationales,": [
+    158
+   ],
+   "outcomes,": [
+    159
+   ],
+   "observations,": [
+    160
+   ],
+   "belief": [
+    162
+   ],
+   "changes": [
+    163
+   ],
+   "can": [
+    164,
+    202,
+    220,
+    235
+   ],
+   "become": [
+    165
+   ],
+   "warranted": [
+    166
+   ],
+   "claims.": [
+    167
+   ],
+   "Boundary": [
+    168
+   ],
+   "define": [
+    170
+   ],
+   "limits": [
+    172
+   ],
+   "such": [
+    175
+   ],
+   "claims": [
+    176,
+    239
+   ],
+   "remain": [
+    177
+   ],
+   "valid.": [
+    178
+   ],
+   "also": [
+    181
+   ],
+   "presents": [
+    182
+   ],
+   "diagnostic": [
+    184
+   ],
+   "value": [
+    185
+   ],
+   "theory.": [
+    188
+   ],
+   "reframes": [
+    190
+   ],
+   "pathologies": [
+    193
+   ],
+   "failures": [
+    196
+   ],
+   "shows": [
+    198
+   ],
+   "milestone-based": [
+    200
+   ],
+   "review": [
+    201
+   ],
+   "embed": [
+    203
+   ],
+   "pathology": [
+    204
+   ],
+   "prevention": [
+    205
+   ],
+   "into": [
+    206
+   ],
+   "professional": [
+    207
+   ],
+   "design": [
+    208
+   ],
+   "practice.": [
+    209
+   ],
+   "result": [
+    211
+   ],
+   "is": [
+    212
+   ],
+   "explains": [
+    216
+   ],
+   "conditional,": [
+    222
+   ],
+   "model-dependent": [
+    223
+   ],
+   "provides": [
+    226
+   ],
+   "basis": [
+    228
+   ],
+   "for": [
+    229
+   ],
+   "distinguishing": [
+    230
+   ],
+   "support": [
+    236
+   ],
+   "those": [
+    241,
+    251,
+    261
+   ],
+   "cannot.": [
+    243
+   ],
+   "opinions": [
+    245
+   ],
+   "views": [
+    247
+   ],
+   "expressed": [
+    248
+   ],
+   "herein": [
+    249
+   ],
+   "author": [
+    254
+   ],
+   "alone": [
+    255
+   ],
+   "do": [
+    257
+   ],
+   "not": [
+    258
+   ],
+   "necessarily": [
+    259
+   ],
+   "represent": [
+    260
+   ],
+   "U.S.": [
+    264,
+    266,
+    282
+   ],
+   "Government,": [
+    265
+   ],
+   "Department": [
+    267,
+    276
+   ],
+   "Defense": [
+    269
+   ],
+   "or": [
+    270,
+    280
+   ],
+   "its": [
+    271
+   ],
+   "components,": [
+    272
+   ],
+   "include": [
+    274
+   ],
+   "Navy": [
+    279
+   ],
+   "Naval": [
+    283
+   ],
+   "War": [
+    284
+   ],
+   "College.": [
+    285
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4408748998",
+  "doi": "https://doi.org/10.1002/sta4.70057",
+  "title": "On Large Language Models in National Security Applications",
+  "display_name": "On Large Language Models in National Security Applications",
+  "publication_year": 2025,
+  "publication_date": "2025-03-22",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5051727432",
+     "display_name": "William N. Caballero",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8432-4680",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8432-4680"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I55061410",
+      "display_name": "U.S. Air Force Institute of Technology",
+      "ror": "https://ror.org/03f9f1d95",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1294991024",
+       "https://openalex.org/I1330347796",
+       "https://openalex.org/I2802362820",
+       "https://openalex.org/I4210089612",
+       "https://openalex.org/I4210102105",
+       "https://openalex.org/I55061410"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "William\u00a0N. Caballero",
+    "raw_affiliation_strings": [
+     "Department of Operational Sciences Air Force Institute of Technology  Dayton Ohio USA"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-8432-4680",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Operational Sciences Air Force Institute of Technology  Dayton Ohio USA",
+      "institution_ids": [
+       "https://openalex.org/I55061410"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5087647620",
+     "display_name": "Phillip R. Jenkins",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2425-9151",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2425-9151"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I55061410",
+      "display_name": "U.S. Air Force Institute of Technology",
+      "ror": "https://ror.org/03f9f1d95",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I1294991024",
+       "https://openalex.org/I1330347796",
+       "https://openalex.org/I2802362820",
+       "https://openalex.org/I4210089612",
+       "https://openalex.org/I4210102105",
+       "https://openalex.org/I55061410"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Phillip\u00a0R. Jenkins",
+    "raw_affiliation_strings": [
+     "Department of Operational Sciences Air Force Institute of Technology  Dayton Ohio USA"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-2425-9151",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Operational Sciences Air Force Institute of Technology  Dayton Ohio USA",
+      "institution_ids": [
+       "https://openalex.org/I55061410"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1002/sta4.70057",
+   "doi": "https://doi.org/10.1002/sta4.70057",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1002/sta4.70057",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1002/sta4.70057",
+   "source": {
+    "id": "https://openalex.org/S4210193439",
+    "display_name": "Stat",
+    "issn_l": "2049-1573",
+    "issn": [
+     "2049-1573"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "dongbi-d",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "public-domain",
+   "license_id": "https://openalex.org/licenses/public-domain",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Stat",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    161
+   ],
+   "overwhelming": [
+    1
+   ],
+   "success": [
+    2
+   ],
+   "of": [
+    3,
+    12,
+    28,
+    122,
+    133,
+    164,
+    197
+   ],
+   "GPT\u20104": [
+    4
+   ],
+   "in": [
+    5,
+    215
+   ],
+   "early": [
+    6
+   ],
+   "2023": [
+    7
+   ],
+   "highlighted": [
+    8
+   ],
+   "the": [
+    9,
+    26,
+    97,
+    119,
+    130,
+    174,
+    189
+   ],
+   "transformative": [
+    10
+   ],
+   "potential": [
+    11,
+    37,
+    143
+   ],
+   "large": [
+    13
+   ],
+   "language": [
+    14
+   ],
+   "models": [
+    15
+   ],
+   "(LLMs)": [
+    16
+   ],
+   "across": [
+    17
+   ],
+   "various": [
+    18
+   ],
+   "sectors,": [
+    19
+   ],
+   "including": [
+    20,
+    64
+   ],
+   "national": [
+    21,
+    32,
+    90
+   ],
+   "security.": [
+    22
+   ],
+   "This": [
+    23
+   ],
+   "article": [
+    24
+   ],
+   "explores": [
+    25
+   ],
+   "implications": [
+    27,
+    163
+   ],
+   "LLM": [
+    29,
+    165
+   ],
+   "integration": [
+    30,
+    166
+   ],
+   "within": [
+    31,
+    89,
+    118
+   ],
+   "security": [
+    33,
+    91
+   ],
+   "contexts,": [
+    34
+   ],
+   "analysing": [
+    35
+   ],
+   "their": [
+    36,
+    75,
+    142
+   ],
+   "to": [
+    38,
+    71,
+    101,
+    106,
+    144,
+    156,
+    168
+   ],
+   "revolutionise": [
+    39
+   ],
+   "information": [
+    40,
+    112
+   ],
+   "processing,": [
+    41
+   ],
+   "decision\u2010making": [
+    42,
+    87
+   ],
+   "and": [
+    43,
+    55,
+    69,
+    80,
+    109,
+    124,
+    137,
+    147,
+    159,
+    173,
+    185,
+    217,
+    223
+   ],
+   "operational": [
+    44,
+    232
+   ],
+   "efficiency.": [
+    45
+   ],
+   "Whereas": [
+    46
+   ],
+   "LLMs": [
+    47,
+    83,
+    94,
+    134,
+    182,
+    201
+   ],
+   "offer": [
+    48
+   ],
+   "substantial": [
+    49
+   ],
+   "benefits,": [
+    50
+   ],
+   "such": [
+    51
+   ],
+   "as": [
+    52
+   ],
+   "automating": [
+    53
+   ],
+   "tasks": [
+    54
+   ],
+   "enhancing": [
+    56
+   ],
+   "data": [
+    57,
+    66,
+    100
+   ],
+   "analysis,": [
+    58
+   ],
+   "they": [
+    59
+   ],
+   "also": [
+    60
+   ],
+   "pose": [
+    61
+   ],
+   "significant": [
+    62
+   ],
+   "risks,": [
+    63
+   ],
+   "hallucinations,": [
+    65
+   ],
+   "privacy": [
+    67
+   ],
+   "concerns,": [
+    68
+   ],
+   "vulnerability": [
+    70
+   ],
+   "adversarial": [
+    72,
+    179
+   ],
+   "attacks.": [
+    73
+   ],
+   "Through": [
+    74
+   ],
+   "coupling": [
+    76
+   ],
+   "with": [
+    77,
+    113,
+    178
+   ],
+   "decision\u2010theoretic": [
+    78
+   ],
+   "principles": [
+    79
+   ],
+   "Bayesian": [
+    81
+   ],
+   "reasoning,": [
+    82
+   ],
+   "can": [
+    84,
+    95,
+    219
+   ],
+   "significantly": [
+    85
+   ],
+   "improve": [
+    86
+   ],
+   "processes": [
+    88
+   ],
+   "organisations.": [
+    92
+   ],
+   "Namely,": [
+    93
+   ],
+   "facilitate": [
+    96
+   ],
+   "transition": [
+    98
+   ],
+   "from": [
+    99
+   ],
+   "actionable": [
+    102
+   ],
+   "decisions,": [
+    103
+   ],
+   "enabling": [
+    104
+   ],
+   "decision\u2010makers": [
+    105
+   ],
+   "quickly": [
+    107
+   ],
+   "receive": [
+    108
+   ],
+   "distill": [
+    110
+   ],
+   "available": [
+    111
+   ],
+   "less": [
+    114
+   ],
+   "manpower.": [
+    115
+   ],
+   "Current": [
+    116
+   ],
+   "applications": [
+    117,
+    152
+   ],
+   "US": [
+    120
+   ],
+   "Department": [
+    121
+   ],
+   "Defense": [
+    123
+   ],
+   "beyond": [
+    125
+   ],
+   "are": [
+    126,
+    202
+   ],
+   "explored,": [
+    127
+   ],
+   "for": [
+    128,
+    135,
+    183,
+    191,
+    205,
+    227
+   ],
+   "example,": [
+    129
+   ],
+   "USAF's": [
+    131
+   ],
+   "use": [
+    132,
+    214
+   ],
+   "wargaming": [
+    136,
+    218
+   ],
+   "automatic": [
+    138
+   ],
+   "summarisation,": [
+    139
+   ],
+   "that": [
+    140
+   ],
+   "illustrate": [
+    141
+   ],
+   "streamline": [
+    145
+   ],
+   "operations": [
+    146
+   ],
+   "support": [
+    148
+   ],
+   "decision\u2010making.": [
+    149
+   ],
+   "However,": [
+    150
+   ],
+   "these": [
+    151
+   ],
+   "necessitate": [
+    153
+   ],
+   "rigorous": [
+    154
+   ],
+   "safeguards": [
+    155
+   ],
+   "ensure": [
+    157
+   ],
+   "accuracy": [
+    158
+   ],
+   "reliability.": [
+    160
+   ],
+   "broader": [
+    162,
+    175
+   ],
+   "extend": [
+    167
+   ],
+   "strategic": [
+    169,
+    211
+   ],
+   "planning,": [
+    170
+   ],
+   "international": [
+    171
+   ],
+   "relations": [
+    172
+   ],
+   "geopolitical": [
+    176
+   ],
+   "landscape,": [
+    177
+   ],
+   "nations": [
+    180
+   ],
+   "leveraging": [
+    181
+   ],
+   "disinformation": [
+    184
+   ],
+   "cyber": [
+    186
+   ],
+   "operations,": [
+    187
+   ],
+   "emphasising": [
+    188
+   ],
+   "need": [
+    190
+   ],
+   "robust": [
+    192
+   ],
+   "countermeasures.": [
+    193
+   ],
+   "Despite": [
+    194
+   ],
+   "exhibiting": [
+    195
+   ],
+   "\u201csparks\"": [
+    196
+   ],
+   "artificial": [
+    198
+   ],
+   "general": [
+    199
+   ],
+   "intelligence,": [
+    200
+   ],
+   "best": [
+    203
+   ],
+   "suited": [
+    204
+   ],
+   "supporting": [
+    206
+   ],
+   "roles": [
+    207
+   ],
+   "rather": [
+    208
+   ],
+   "than": [
+    209
+   ],
+   "leading": [
+    210
+   ],
+   "decisions.": [
+    212
+   ],
+   "Their": [
+    213
+   ],
+   "training": [
+    216
+   ],
+   "provide": [
+    220
+   ],
+   "valuable": [
+    221
+   ],
+   "insights": [
+    222
+   ],
+   "personalised": [
+    224
+   ],
+   "learning": [
+    225
+   ],
+   "experiences": [
+    226
+   ],
+   "military": [
+    228
+   ],
+   "personnel,": [
+    229
+   ],
+   "thereby": [
+    230
+   ],
+   "improving": [
+    231
+   ],
+   "readiness.": [
+    233
+   ]
+  }
+ }
+]

@@ -1,0 +1,5144 @@
+[
+ {
+  "id": "https://openalex.org/W4366524706",
+  "doi": "https://doi.org/10.25518/2952-7597.57",
+  "title": "The Extraterritorial Reach of US Export Control Law: The Foreign Direct Product Rules",
+  "display_name": "The Extraterritorial Reach of US Export Control Law: The Foreign Direct Product Rules",
+  "publication_year": 2023,
+  "publication_date": "2023-01-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5051955525",
+     "display_name": "Joop Voetelink",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0003-5210-4303",
+     "observed_orcids": [
+      "https://orcid.org/0009-0003-5210-4303"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I157674565",
+      "display_name": "University of Li\u00e8ge",
+      "ror": "https://ror.org/00afp2z80",
+      "country_code": "BE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I157674565"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I4210119716",
+      "display_name": "Netherlands Defence Academy",
+      "ror": "https://ror.org/02dnvjf04",
+      "country_code": "NL",
+      "type": "facility",
+      "lineage": [
+       "https://openalex.org/I4210094335",
+       "https://openalex.org/I4210119716",
+       "https://openalex.org/I4210140876"
+      ]
+     }
+    ],
+    "countries": [
+     "BE",
+     "NL"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Joop Voetelink",
+    "raw_affiliation_strings": [
+     "European Studies Unit (ESU) , University of Li\u00e8ge",
+     "Military Sciences of the Netherlands Defence Academy"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "European Studies Unit (ESU) , University of Li\u00e8ge",
+      "institution_ids": [
+       "https://openalex.org/I157674565"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Military Sciences of the Netherlands Defence Academy",
+      "institution_ids": [
+       "https://openalex.org/I4210119716"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.25518/2952-7597.57",
+   "doi": "https://doi.org/10.25518/2952-7597.57",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.25518/2952-7597.57",
+   "pdf_url": "https://popups.uliege.be/2952-7597/index.php?id=57&file=1",
+   "source": {
+    "id": "https://openalex.org/S4387288835",
+    "display_name": "Journal of Strategic Trade Control",
+    "issn_l": "2952-7597",
+    "issn": [
+     "2952-7597"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": false,
+    "listed_in": [
+     "doaj"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Strategic Trade Control",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0
+   ],
+   "recent": [
+    1
+   ],
+   "years,": [
+    2
+   ],
+   "the": [
+    3,
+    17,
+    28,
+    31,
+    39,
+    42,
+    64,
+    95,
+    99,
+    109,
+    128,
+    131,
+    152
+   ],
+   "United": [
+    4
+   ],
+   "States": [
+    5
+   ],
+   "(US)": [
+    6
+   ],
+   "has": [
+    7
+   ],
+   "dramatically": [
+    8
+   ],
+   "expanded": [
+    9
+   ],
+   "a": [
+    10,
+    91
+   ],
+   "set": [
+    11
+   ],
+   "of": [
+    12,
+    30,
+    44,
+    47,
+    101,
+    151
+   ],
+   "extraterritorial": [
+    13,
+    73,
+    145
+   ],
+   "rules,": [
+    14
+   ],
+   "known": [
+    15
+   ],
+   "as": [
+    16,
+    119
+   ],
+   "\u2018foreign": [
+    18
+   ],
+   "direct": [
+    19,
+    111
+   ],
+   "product": [
+    20,
+    112
+   ],
+   "rules\u2019.": [
+    21
+   ],
+   "The": [
+    22,
+    134
+   ],
+   "rules": [
+    23,
+    74,
+    113,
+    129,
+    153
+   ],
+   "subject": [
+    24
+   ],
+   "certain": [
+    25
+   ],
+   "items": [
+    26
+   ],
+   "to": [
+    27,
+    142,
+    148
+   ],
+   "jurisdiction": [
+    29
+   ],
+   "Export": [
+    32
+   ],
+   "Administration": [
+    33
+   ],
+   "Regulations": [
+    34
+   ],
+   "that": [
+    35
+   ],
+   "are": [
+    36,
+    59,
+    82
+   ],
+   "produced": [
+    37
+   ],
+   "outside": [
+    38,
+    63
+   ],
+   "US": [
+    40,
+    48,
+    65,
+    69,
+    120,
+    135
+   ],
+   "with": [
+    41
+   ],
+   "use": [
+    43
+   ],
+   "specific": [
+    45
+   ],
+   "types": [
+    46
+   ],
+   "technology,": [
+    49
+   ],
+   "software,": [
+    50
+   ],
+   "or": [
+    51
+   ],
+   "equipment,": [
+    52
+   ],
+   "but": [
+    53
+   ],
+   "contain": [
+    54
+   ],
+   "no": [
+    55
+   ],
+   "US-origin": [
+    56
+   ],
+   "content": [
+    57
+   ],
+   "and": [
+    58,
+    98
+   ],
+   "traded": [
+    60
+   ],
+   "between": [
+    61,
+    94
+   ],
+   "parties": [
+    62
+   ],
+   "without": [
+    66
+   ],
+   "ever": [
+    67
+   ],
+   "touching": [
+    68
+   ],
+   "territory.": [
+    70
+   ],
+   "As": [
+    71
+   ],
+   "such": [
+    72
+   ],
+   "may": [
+    75
+   ],
+   "breach": [
+    76,
+    116
+   ],
+   "other": [
+    77
+   ],
+   "States\u2019": [
+    78
+   ],
+   "sovereign": [
+    79
+   ],
+   "rights,": [
+    80
+   ],
+   "they": [
+    81
+   ],
+   "only": [
+    83
+   ],
+   "permissible": [
+    84
+   ],
+   "under": [
+    85,
+    130
+   ],
+   "international": [
+    86,
+    117
+   ],
+   "law": [
+    87,
+    118
+   ],
+   "when": [
+    88
+   ],
+   "there": [
+    89
+   ],
+   "is": [
+    90
+   ],
+   "genuine": [
+    92
+   ],
+   "nexus": [
+    93
+   ],
+   "regulating": [
+    96
+   ],
+   "State": [
+    97
+   ],
+   "object": [
+    100
+   ],
+   "regulation.": [
+    102
+   ],
+   "This": [
+    103
+   ],
+   "article": [
+    104
+   ],
+   "argues": [
+    105
+   ],
+   "that,": [
+    106
+   ],
+   "in": [
+    107,
+    124
+   ],
+   "principle,": [
+    108,
+    125
+   ],
+   "foreign": [
+    110
+   ],
+   "do": [
+    114
+   ],
+   "not": [
+    115
+   ],
+   "national": [
+    121
+   ],
+   "security": [
+    122
+   ],
+   "concerns,": [
+    123
+   ],
+   "can": [
+    126
+   ],
+   "justify": [
+    127
+   ],
+   "protective": [
+    132
+   ],
+   "principle.": [
+    133
+   ],
+   "should,": [
+    136
+   ],
+   "however,": [
+    137
+   ],
+   "better": [
+    138
+   ],
+   "substantiate": [
+    139
+   ],
+   "its": [
+    140,
+    144
+   ],
+   "decisions": [
+    141
+   ],
+   "exert": [
+    143
+   ],
+   "legislative": [
+    146
+   ],
+   "powers": [
+    147
+   ],
+   "increase": [
+    149
+   ],
+   "acceptance": [
+    150
+   ],
+   "among": [
+    154
+   ],
+   "affected": [
+    155
+   ],
+   "states.": [
+    156
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4414870695",
+  "doi": "https://doi.org/10.1093/cjip/poaf011",
+  "title": "Globalization, Primacy, and the US\u2013China Tech War in \u201cEmerging and Foundational Technologies\u201d",
+  "display_name": "Globalization, Primacy, and the US\u2013China Tech War in \u201cEmerging and Foundational Technologies\u201d",
+  "publication_year": 2025,
+  "publication_date": "2025-10-04",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5102714699",
+     "display_name": "Maria Ryan",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-4522-0125",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-4522-0125"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I142263535",
+      "display_name": "University of Nottingham",
+      "ror": "https://ror.org/01ee9ar58",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I142263535"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Maria Ryan",
+    "raw_affiliation_strings": [
+     "Associate Professor, Department of American & Canadian Studies, University of Nottingham , Nottingham, UK"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Associate Professor, Department of American & Canadian Studies, University of Nottingham , Nottingham, UK",
+      "institution_ids": [
+       "https://openalex.org/I142263535"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5024101825",
+     "display_name": "Stephen Burman",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-6977-4894",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-6977-4894"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I162608824",
+      "display_name": "University of Sussex",
+      "ror": "https://ror.org/00ayhx656",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I162608824"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Stephen Burman",
+    "raw_affiliation_strings": [
+     "Professor Emeritus of American Politics and History, University of Sussex , Brighton, UK"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Professor Emeritus of American Politics and History, University of Sussex , Brighton, UK",
+      "institution_ids": [
+       "https://openalex.org/I162608824"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1093/cjip/poaf011",
+   "doi": "https://doi.org/10.1093/cjip/poaf011",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1093/cjip/poaf011",
+   "pdf_url": "https://academic.oup.com/cjip/article-pdf/18/4/406/64521578/poaf011.pdf",
+   "source": {
+    "id": "https://openalex.org/S7840540",
+    "display_name": "The Chinese Journal of International Politics",
+    "issn_l": "1750-8916",
+    "issn": [
+     "1750-8916",
+     "1750-8924"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-100",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310311648",
+    "host_organization_name": "Oxford University Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311648",
+     "https://openalex.org/P4310311647"
+    ],
+    "host_organization_lineage_names": [
+     "Oxford University Press",
+     "University of Oxford"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "The Chinese Journal of International Politics",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0
+   ],
+   "2018,": [
+    1
+   ],
+   "the": [
+    2,
+    6,
+    12,
+    120,
+    123,
+    144,
+    150,
+    168
+   ],
+   "US": [
+    3,
+    184
+   ],
+   "Congress": [
+    4,
+    34,
+    79,
+    142
+   ],
+   "passed": [
+    5
+   ],
+   "Export": [
+    7
+   ],
+   "Control": [
+    8
+   ],
+   "Reform": [
+    9
+   ],
+   "Act": [
+    10
+   ],
+   "and": [
+    11,
+    37,
+    73,
+    90,
+    114,
+    131,
+    143
+   ],
+   "Foreign": [
+    13
+   ],
+   "Investment": [
+    14
+   ],
+   "Risk": [
+    15
+   ],
+   "Review": [
+    16
+   ],
+   "Modernization": [
+    17
+   ],
+   "Act,": [
+    18
+   ],
+   "both": [
+    19,
+    141
+   ],
+   "of": [
+    20,
+    50,
+    71,
+    87,
+    95,
+    102,
+    112,
+    158,
+    174,
+    188
+   ],
+   "which": [
+    21
+   ],
+   "were": [
+    22
+   ],
+   "designed": [
+    23
+   ],
+   "to": [
+    24,
+    56,
+    64,
+    82,
+    106,
+    118,
+    147,
+    154,
+    181
+   ],
+   "bring": [
+    25
+   ],
+   "about": [
+    26
+   ],
+   "a": [
+    27,
+    43,
+    159,
+    175
+   ],
+   "targeted": [
+    28
+   ],
+   "decoupling": [
+    29,
+    89
+   ],
+   "with": [
+    30
+   ],
+   "China": [
+    31
+   ],
+   "in": [
+    32,
+    66,
+    122,
+    183
+   ],
+   "what": [
+    33
+   ],
+   "called": [
+    35
+   ],
+   "\u201cemerging": [
+    36
+   ],
+   "foundational": [
+    38
+   ],
+   "technologies.\u201d": [
+    39
+   ],
+   "This": [
+    40,
+    75
+   ],
+   "legislation": [
+    41,
+    121
+   ],
+   "is": [
+    42,
+    171,
+    179,
+    191
+   ],
+   "critical,": [
+    44
+   ],
+   "but": [
+    45
+   ],
+   "thus": [
+    46
+   ],
+   "far": [
+    47
+   ],
+   "overlooked,": [
+    48
+   ],
+   "strand": [
+    49
+   ],
+   "Washington\u2019s": [
+    51
+   ],
+   "\u201ctech": [
+    52
+   ],
+   "war.\u201d": [
+    53
+   ],
+   "It": [
+    54
+   ],
+   "seeks": [
+    55
+   ],
+   "go": [
+    57
+   ],
+   "beyond": [
+    58
+   ],
+   "individual": [
+    59
+   ],
+   "companies,": [
+    60
+   ],
+   "such": [
+    61
+   ],
+   "as": [
+    62,
+    161
+   ],
+   "Huawei,": [
+    63
+   ],
+   "\u201cdecouple\u201d": [
+    65
+   ],
+   "two": [
+    67,
+    109
+   ],
+   "large": [
+    68,
+    157
+   ],
+   "new": [
+    69,
+    110
+   ],
+   "categories": [
+    70,
+    111
+   ],
+   "technology\u2014emerging": [
+    72
+   ],
+   "foundational.": [
+    74
+   ],
+   "article": [
+    76
+   ],
+   "examines": [
+    77
+   ],
+   "why": [
+    78
+   ],
+   "has": [
+    80,
+    104,
+    115
+   ],
+   "tried": [
+    81
+   ],
+   "pursue": [
+    83,
+    155
+   ],
+   "this": [
+    84
+   ],
+   "ambitious": [
+    85
+   ],
+   "form": [
+    86
+   ],
+   "tech": [
+    88,
+    151,
+    169
+   ],
+   "offers": [
+    91
+   ],
+   "an": [
+    92,
+    172
+   ],
+   "empirical": [
+    93
+   ],
+   "examination": [
+    94
+   ],
+   "its": [
+    96
+   ],
+   "impact": [
+    97
+   ],
+   "so": [
+    98
+   ],
+   "far.": [
+    99
+   ],
+   "The": [
+    100
+   ],
+   "Department": [
+    101
+   ],
+   "Commerce": [
+    103
+   ],
+   "struggled": [
+    105
+   ],
+   "define": [
+    107
+   ],
+   "these": [
+    108,
+    136
+   ],
+   "technology": [
+    113
+   ],
+   "been": [
+    116
+   ],
+   "unable": [
+    117
+   ],
+   "implement": [
+    119
+   ],
+   "manner": [
+    124
+   ],
+   "originally": [
+    125
+   ],
+   "envisaged": [
+    126
+   ],
+   "by": [
+    127,
+    138
+   ],
+   "Congress.": [
+    128
+   ],
+   "Despite": [
+    129
+   ],
+   "this,": [
+    130
+   ],
+   "despite": [
+    132
+   ],
+   "intense": [
+    133
+   ],
+   "lobbying": [
+    134
+   ],
+   "against": [
+    135
+   ],
+   "controls": [
+    137
+   ],
+   "affected": [
+    139
+   ],
+   "industries,": [
+    140
+   ],
+   "Executive": [
+    145
+   ],
+   "appear": [
+    146
+   ],
+   "be": [
+    148
+   ],
+   "expanding": [
+    149
+   ],
+   "war": [
+    152,
+    170
+   ],
+   "further": [
+    153
+   ],
+   "\u201cas": [
+    156
+   ],
+   "lead": [
+    160
+   ],
+   "possible\u201d": [
+    162
+   ],
+   "over": [
+    163
+   ],
+   "China.": [
+    164
+   ],
+   "We": [
+    165
+   ],
+   "argue": [
+    166
+   ],
+   "that": [
+    167,
+    178
+   ],
+   "example": [
+    173
+   ],
+   "deglobalizing": [
+    176
+   ],
+   "impulse": [
+    177
+   ],
+   "likely": [
+    180
+   ],
+   "persist": [
+    182
+   ],
+   "foreign": [
+    185
+   ],
+   "policy": [
+    186
+   ],
+   "regardless": [
+    187
+   ],
+   "whether": [
+    189
+   ],
+   "it": [
+    190
+   ],
+   "successful.": [
+    192
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4403615948",
+  "doi": "https://doi.org/10.17265/1548-6605/2024.07.004",
+  "title": "The Evolution and Trend of US Export Control Laws and China\u2019s Response",
+  "display_name": "The Evolution and Trend of US Export Control Laws and China\u2019s Response",
+  "publication_year": 2024,
+  "publication_date": "2024-07-28",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5114351927",
+     "display_name": "YANG Yueyi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I146563203",
+      "display_name": "University of International Business and Economics",
+      "ror": "https://ror.org/05khqpb71",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I146563203"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "YANG Yueyi",
+    "raw_affiliation_strings": [
+     "University of International Business and Economics , Beijing , China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of International Business and Economics , Beijing , China",
+      "institution_ids": [
+       "https://openalex.org/I146563203"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.17265/1548-6605/2024.07.004",
+   "doi": "https://doi.org/10.17265/1548-6605/2024.07.004",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.17265/1548-6605/2024.07.004",
+   "pdf_url": "http://www.davidpublisher.com/Public/uploads/Contribute/670889e772341.pdf",
+   "source": {
+    "id": "https://openalex.org/S2765052151",
+    "display_name": "US-China Law Review",
+    "issn_l": "1548-6605",
+    "issn": [
+     "1548-6605",
+     "1930-2061"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [
+     "anvur-scientific"
+    ],
+    "host_organization": "https://openalex.org/P4383694735",
+    "host_organization_name": "David Publishing Company",
+    "host_organization_lineage": [
+     "https://openalex.org/P4383694735"
+    ],
+    "host_organization_lineage_names": [
+     "David Publishing Company"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "US-China Law Review",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    11
+   ],
+   "U.S.": [
+    1,
+    26,
+    42,
+    58,
+    168
+   ],
+   "export": [
+    2,
+    27,
+    60,
+    99,
+    169
+   ],
+   "control": [
+    3,
+    38,
+    61,
+    90,
+    100,
+    170
+   ],
+   "legal": [
+    4
+   ],
+   "system": [
+    5
+   ],
+   "has": [
+    6
+   ],
+   "gone": [
+    7
+   ],
+   "through": [
+    8
+   ],
+   "three": [
+    9
+   ],
+   "periods.": [
+    10
+   ],
+   "introduction": [
+    12
+   ],
+   "of": [
+    13,
+    19,
+    40,
+    55,
+    87,
+    97,
+    104,
+    109,
+    117,
+    125,
+    140,
+    167
+   ],
+   "the": [
+    14,
+    31,
+    34,
+    41,
+    52,
+    56,
+    79,
+    88,
+    95,
+    102,
+    107,
+    115,
+    123,
+    138,
+    155,
+    164
+   ],
+   "Export": [
+    15,
+    43
+   ],
+   "Control": [
+    16
+   ],
+   "Reform": [
+    17
+   ],
+   "Act": [
+    18
+   ],
+   "2018": [
+    20
+   ],
+   "marks": [
+    21
+   ],
+   "a": [
+    22,
+    82,
+    110
+   ],
+   "new": [
+    23,
+    53,
+    165
+   ],
+   "period": [
+    24
+   ],
+   "for": [
+    25
+   ],
+   "control.": [
+    28
+   ],
+   "Based": [
+    29
+   ],
+   "on": [
+    30,
+    62,
+    67,
+    171
+   ],
+   "changes": [
+    32
+   ],
+   "in": [
+    33,
+    46,
+    92
+   ],
+   "controlled": [
+    35
+   ],
+   "items": [
+    36
+   ],
+   "and": [
+    37,
+    72,
+    75,
+    122,
+    128,
+    147,
+    149,
+    157,
+    160
+   ],
+   "lists": [
+    39
+   ],
+   "Administration": [
+    44
+   ],
+   "Regulations": [
+    45
+   ],
+   "recent": [
+    47
+   ],
+   "years,": [
+    48
+   ],
+   "this": [
+    49
+   ],
+   "article": [
+    50
+   ],
+   "analyzes": [
+    51
+   ],
+   "trend": [
+    54,
+    166
+   ],
+   "current": [
+    57
+   ],
+   "unilateral": [
+    59
+   ],
+   "China,": [
+    63,
+    93
+   ],
+   "which": [
+    64
+   ],
+   "is": [
+    65,
+    85
+   ],
+   "based": [
+    66
+   ],
+   "lists,": [
+    68
+   ],
+   "restricts": [
+    69
+   ],
+   "high-tech": [
+    70,
+    105
+   ],
+   "industries,": [
+    71
+   ],
+   "emphasizes": [
+    73
+   ],
+   "country": [
+    74
+   ],
+   "military": [
+    76
+   ],
+   "use.": [
+    77
+   ],
+   "At": [
+    78
+   ],
+   "same": [
+    80
+   ],
+   "time,": [
+    81
+   ],
+   "brief": [
+    83
+   ],
+   "analysis": [
+    84
+   ],
+   "made": [
+    86
+   ],
+   "multilateral": [
+    89,
+    98
+   ],
+   "trends": [
+    91
+   ],
+   "including": [
+    94
+   ],
+   "coordination": [
+    96
+   ],
+   "mechanisms,": [
+    101
+   ],
+   "blockade": [
+    103
+   ],
+   "fields,": [
+    106
+   ],
+   "construction": [
+    108,
+    139
+   ],
+   "global": [
+    111
+   ],
+   "supply": [
+    112
+   ],
+   "chain": [
+    113
+   ],
+   "system,": [
+    114
+   ],
+   "strengthening": [
+    116
+   ],
+   "foreign": [
+    118
+   ],
+   "investment": [
+    119
+   ],
+   "security": [
+    120
+   ],
+   "reviews,": [
+    121
+   ],
+   "generalization": [
+    124
+   ],
+   "human": [
+    126
+   ],
+   "rights": [
+    127
+   ],
+   "labor": [
+    129
+   ],
+   "issues.": [
+    130
+   ],
+   "China": [
+    131
+   ],
+   "should": [
+    132
+   ],
+   "improve": [
+    133
+   ],
+   "relevant": [
+    134
+   ],
+   "blocking": [
+    135
+   ],
+   "legislation,": [
+    136
+   ],
+   "deepen": [
+    137
+   ],
+   "international": [
+    141
+   ],
+   "industrial": [
+    142
+   ],
+   "chains,": [
+    143
+   ],
+   "strengthen": [
+    144
+   ],
+   "independent": [
+    145
+   ],
+   "research": [
+    146
+   ],
+   "development,": [
+    148
+   ],
+   "promote": [
+    150
+   ],
+   "corporate": [
+    151,
+    158
+   ],
+   "compliance": [
+    152
+   ],
+   "from": [
+    153
+   ],
+   "both": [
+    154
+   ],
+   "government": [
+    156
+   ],
+   "levels,": [
+    159
+   ],
+   "actively": [
+    161
+   ],
+   "respond": [
+    162
+   ],
+   "to": [
+    163
+   ],
+   "China.": [
+    172
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4386929884",
+  "doi": "https://doi.org/10.56028/aemr.7.1.370.2023",
+  "title": "The Impact of the Extraterritorial Application of American Law on China and the Response to it",
+  "display_name": "The Impact of the Extraterritorial Application of American Law on China and the Response to it",
+  "publication_year": 2023,
+  "publication_date": "2023-09-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5103222511",
+     "display_name": "Qiwen Li",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-5493-1850",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-5493-1850"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I37448385",
+      "display_name": "China People's Public Security University",
+      "ror": "https://ror.org/05twya590",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I37448385"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Qiwen Li",
+    "raw_affiliation_strings": [
+     "People's Public Security University of China, Beijing, China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "People's Public Security University of China, Beijing, China",
+      "institution_ids": [
+       "https://openalex.org/I37448385"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.56028/aemr.7.1.370.2023",
+   "doi": "https://doi.org/10.56028/aemr.7.1.370.2023",
+   "is_oa": true,
+   "landing_page_url": "http://dx.doi.org/10.56028/aemr.7.1.370.2023",
+   "pdf_url": "https://madison-proceedings.com/index.php/aemr/article/download/1590/1584",
+   "source": {
+    "id": "https://openalex.org/S4387280445",
+    "display_name": "Advances in Economics and Management Research",
+    "issn_l": "2790-1661",
+    "issn": [
+     "2790-1661"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4404683472",
+    "host_organization_name": "Madison Academic Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4404683472"
+    ],
+    "host_organization_lineage_names": [
+     "Madison Academic Press"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advances in Economics and Management Research",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    85
+   ],
+   "extraterritorial": [
+    1,
+    43,
+    87,
+    182
+   ],
+   "application": [
+    2,
+    44,
+    88,
+    183
+   ],
+   "of": [
+    3,
+    10,
+    29,
+    41,
+    45,
+    79,
+    89,
+    137,
+    166,
+    172,
+    184
+   ],
+   "American": [
+    4,
+    90,
+    185
+   ],
+   "law": [
+    5,
+    91,
+    167
+   ],
+   "has": [
+    6,
+    13,
+    66,
+    92,
+    101
+   ],
+   "a": [
+    7
+   ],
+   "long": [
+    8
+   ],
+   "history": [
+    9
+   ],
+   "development,": [
+    11,
+    64
+   ],
+   "which": [
+    12
+   ],
+   "developed": [
+    14
+   ],
+   "from": [
+    15
+   ],
+   "the": [
+    16,
+    21,
+    27,
+    30,
+    34,
+    39,
+    42,
+    50,
+    77,
+    126,
+    132,
+    180
+   ],
+   "original": [
+    17
+   ],
+   "firm": [
+    18
+   ],
+   "territorialism": [
+    19
+   ],
+   "to": [
+    20,
+    37,
+    53,
+    104,
+    123,
+    130,
+    177
+   ],
+   "\"": [
+    22
+   ],
+   "effect": [
+    23
+   ],
+   "principle\".": [
+    24
+   ],
+   "Today,": [
+    25
+   ],
+   "under": [
+    26
+   ],
+   "banner": [
+    28
+   ],
+   "\"America": [
+    31
+   ],
+   "First\"": [
+    32
+   ],
+   "principle,": [
+    33
+   ],
+   "U.S.": [
+    35
+   ],
+   "continues": [
+    36
+   ],
+   "expand": [
+    38
+   ],
+   "range": [
+    40
+   ],
+   "its": [
+    46,
+    55
+   ],
+   "laws": [
+    47,
+    152,
+    176
+   ],
+   "by": [
+    48,
+    69,
+    147
+   ],
+   "expanding": [
+    49
+   ],
+   "\"connection": [
+    51
+   ],
+   "point\",": [
+    52
+   ],
+   "achieve": [
+    54
+   ],
+   "political": [
+    56
+   ],
+   "objectives,": [
+    57
+   ],
+   "putting": [
+    58
+   ],
+   "on": [
+    59,
+    97
+   ],
+   "a\u201clegitimacy\u201d": [
+    60
+   ],
+   "cloak.": [
+    61
+   ],
+   "After": [
+    62
+   ],
+   "continuous": [
+    63
+   ],
+   "it": [
+    65,
+    146
+   ],
+   "been": [
+    67
+   ],
+   "characterized": [
+    68
+   ],
+   "legal": [
+    70,
+    115
+   ],
+   "hegemony,": [
+    71
+   ],
+   "extensive": [
+    72
+   ],
+   "connection": [
+    73
+   ],
+   "points,": [
+    74
+   ],
+   "systematic": [
+    75
+   ],
+   "operation,": [
+    76
+   ],
+   "politicization": [
+    78
+   ],
+   "applicable": [
+    80
+   ],
+   "objects,": [
+    81
+   ],
+   "and": [
+    82,
+    99,
+    111,
+    114,
+    129,
+    135,
+    149,
+    153,
+    162,
+    174,
+    187
+   ],
+   "low": [
+    83
+   ],
+   "predictability.": [
+    84
+   ],
+   "improper": [
+    86,
+    181
+   ],
+   "caused": [
+    93
+   ],
+   "many": [
+    94
+   ],
+   "adverse": [
+    95,
+    127
+   ],
+   "effects": [
+    96,
+    128
+   ],
+   "China,": [
+    98
+   ],
+   "China": [
+    100,
+    141
+   ],
+   "actively": [
+    102
+   ],
+   "responded": [
+    103
+   ],
+   "them": [
+    105
+   ],
+   "through": [
+    106
+   ],
+   "national": [
+    107
+   ],
+   "legislation,": [
+    108
+   ],
+   "regional": [
+    109
+   ],
+   "cooperation,": [
+    110
+   ],
+   "enterprise": [
+    112
+   ],
+   "compliance": [
+    113
+   ],
+   "remedy.": [
+    116
+   ],
+   "However,": [
+    117
+   ],
+   "these": [
+    118
+   ],
+   "measures": [
+    119
+   ],
+   "are": [
+    120
+   ],
+   "still": [
+    121
+   ],
+   "insufficient": [
+    122
+   ],
+   "eliminate": [
+    124
+   ],
+   "all": [
+    125
+   ],
+   "safeguard": [
+    131
+   ],
+   "legitimate": [
+    133
+   ],
+   "rights": [
+    134
+   ],
+   "interests": [
+    136
+   ],
+   "our": [
+    138
+   ],
+   "country.": [
+    139
+   ],
+   "Therefore,": [
+    140
+   ],
+   "should": [
+    142
+   ],
+   "also": [
+    143
+   ],
+   "further": [
+    144
+   ],
+   "improve": [
+    145
+   ],
+   "formulating": [
+    148
+   ],
+   "revising": [
+    150
+   ],
+   "relevant": [
+    151
+   ],
+   "regulations,": [
+    154
+   ],
+   "improving": [
+    155
+   ],
+   "working": [
+    156
+   ],
+   "mechanisms,": [
+    157
+   ],
+   "setting": [
+    158
+   ],
+   "up": [
+    159
+   ],
+   "compensation": [
+    160
+   ],
+   "mechanisms": [
+    161
+   ],
+   "strengthening": [
+    163
+   ],
+   "foreign-related": [
+    164
+   ],
+   "rule": [
+    165
+   ],
+   "talents,": [
+    168
+   ],
+   "making": [
+    169
+   ],
+   "full": [
+    170
+   ],
+   "use": [
+    171
+   ],
+   "international": [
+    173
+   ],
+   "domestic": [
+    175
+   ],
+   "effectively": [
+    178
+   ],
+   "curb": [
+    179
+   ],
+   "law,": [
+    186
+   ],
+   "protect": [
+    188
+   ],
+   "China's": [
+    189
+   ],
+   "overseas": [
+    190
+   ],
+   "interests.": [
+    191
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4406814792",
+  "doi": "https://doi.org/10.52783/crlsj.384",
+  "title": "Emerging Technology and Economic Security of the United States: The US Export Control Policy Toward China",
+  "display_name": "Emerging Technology and Economic Security of the United States: The US Export Control Policy Toward China",
+  "publication_year": 2023,
+  "publication_date": "2023-01-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": null,
+     "display_name": "Yoochul Lee",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I139264467",
+      "display_name": "Seoul National University",
+      "ror": "https://ror.org/04h9pn542",
+      "country_code": "KR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I139264467"
+      ]
+     }
+    ],
+    "countries": [
+     "KR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Yoochul Lee",
+    "raw_affiliation_strings": [
+     "Department of Political Science and International Relations , Seoul National University ,"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Political Science and International Relations , Seoul National University ,",
+      "institution_ids": [
+       "https://openalex.org/I139264467"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.52783/crlsj.384",
+   "doi": "https://doi.org/10.52783/crlsj.384",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.52783/crlsj.384",
+   "pdf_url": "https://crlsj.com/index.php/journal/article/download/384/209",
+   "source": {
+    "id": "https://openalex.org/S2764575496",
+    "display_name": "Contemporary Readings in Law and Social Justice",
+    "issn_l": "1948-9137",
+    "issn": [
+     "1948-9137",
+     "2162-2752"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [
+     "jufo-1",
+     "norway-1",
+     "poland-40",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4404678860",
+    "host_organization_name": "Addleton Academic Publishers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4404678860"
+    ],
+    "host_organization_lineage_names": [
+     "Addleton Academic Publishers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Contemporary Readings in Law and Social Justice",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Emerging": [
+    0
+   ],
+   "technology": [
+    1
+   ],
+   "has": [
+    2
+   ],
+   "gained": [
+    3
+   ],
+   "prominence": [
+    4
+   ],
+   "in": [
+    5,
+    96
+   ],
+   "U.S.": [
+    6,
+    49,
+    64,
+    72
+   ],
+   "export": [
+    7,
+    65
+   ],
+   "controls,": [
+    8
+   ],
+   "particularly": [
+    9
+   ],
+   "following": [
+    10
+   ],
+   "the": [
+    11,
+    19,
+    26,
+    48,
+    55,
+    60,
+    118
+   ],
+   "2019": [
+    12
+   ],
+   "National": [
+    13
+   ],
+   "Defense": [
+    14
+   ],
+   "Authorization": [
+    15
+   ],
+   "Act,": [
+    16
+   ],
+   "which": [
+    17
+   ],
+   "includes": [
+    18
+   ],
+   "Export": [
+    20,
+    38
+   ],
+   "Control": [
+    21,
+    39
+   ],
+   "Reform": [
+    22
+   ],
+   "Act": [
+    23,
+    32
+   ],
+   "(ECRA)": [
+    24
+   ],
+   "and": [
+    25,
+    50,
+    62,
+    68,
+    125
+   ],
+   "Foreign": [
+    27
+   ],
+   "Investment": [
+    28
+   ],
+   "Risk": [
+    29
+   ],
+   "Review": [
+    30
+   ],
+   "Modernization": [
+    31
+   ],
+   "(FIRRMA).": [
+    33
+   ],
+   "Influenced": [
+    34
+   ],
+   "by": [
+    35
+   ],
+   "China's": [
+    36
+   ],
+   "draft": [
+    37
+   ],
+   "Law,": [
+    40
+   ],
+   "these": [
+    41
+   ],
+   "measures": [
+    42,
+    88
+   ],
+   "underscore": [
+    43
+   ],
+   "a": [
+    44,
+    99,
+    105
+   ],
+   "technological": [
+    45,
+    123
+   ],
+   "rivalry": [
+    46
+   ],
+   "between": [
+    47
+   ],
+   "China": [
+    51,
+    103
+   ],
+   "dating": [
+    52
+   ],
+   "back": [
+    53
+   ],
+   "to": [
+    54,
+    85,
+    111,
+    121
+   ],
+   "1970s.": [
+    56
+   ],
+   "This": [
+    57,
+    108
+   ],
+   "paper": [
+    58
+   ],
+   "reviews": [
+    59
+   ],
+   "historical": [
+    61
+   ],
+   "current": [
+    63
+   ],
+   "control": [
+    66,
+    113
+   ],
+   "systems": [
+    67
+   ],
+   "U.S.-China": [
+    69
+   ],
+   "relations.": [
+    70
+   ],
+   "The": [
+    71,
+    92
+   ],
+   "approach": [
+    73
+   ],
+   "balances": [
+    74
+   ],
+   "national": [
+    75,
+    126
+   ],
+   "security": [
+    76,
+    127
+   ],
+   "with": [
+    77
+   ],
+   "economic": [
+    78
+   ],
+   "interests,": [
+    79
+   ],
+   "evolving": [
+    80
+   ],
+   "from": [
+    81
+   ],
+   "Cold": [
+    82
+   ],
+   "War-era": [
+    83
+   ],
+   "policies": [
+    84
+   ],
+   "recent": [
+    86
+   ],
+   "unilateral": [
+    87
+   ],
+   "on": [
+    89
+   ],
+   "emerging": [
+    90
+   ],
+   "technologies.": [
+    91
+   ],
+   "re-legislation": [
+    93
+   ],
+   "of": [
+    94
+   ],
+   "ECRA": [
+    95
+   ],
+   "2018": [
+    97
+   ],
+   "marks": [
+    98
+   ],
+   "strategic": [
+    100
+   ],
+   "shift,": [
+    101
+   ],
+   "highlighting": [
+    102
+   ],
+   "as": [
+    104
+   ],
+   "key": [
+    106
+   ],
+   "competitor.": [
+    107
+   ],
+   "legislation": [
+    109
+   ],
+   "aims": [
+    110
+   ],
+   "enhance": [
+    112
+   ],
+   "over": [
+    114
+   ],
+   "advanced": [
+    115
+   ],
+   "technologies,": [
+    116
+   ],
+   "reflecting": [
+    117
+   ],
+   "U.S.'s": [
+    119
+   ],
+   "commitment": [
+    120
+   ],
+   "maintaining": [
+    122
+   ],
+   "leadership": [
+    124
+   ],
+   "amidst": [
+    128
+   ],
+   "global": [
+    129
+   ],
+   "challenges.": [
+    130
+   ],
+   "DOI:https://doi.org/10.52783/crlsj.384": [
+    131
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4405900586",
+  "doi": "https://doi.org/10.1017/9781009531085.005",
+  "title": "The Spatial Expansion of China\u2019s Digital Sovereignty: Extraterritoriality and Geopolitics",
+  "display_name": "The Spatial Expansion of China\u2019s Digital Sovereignty: Extraterritoriality and Geopolitics",
+  "publication_year": 2024,
+  "publication_date": "2024-12-30",
+  "type": "book-chapter",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5067218619",
+     "display_name": "Wanshu Cong",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-7816-6954",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-7816-6954"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Wanshu Cong",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1017/9781009531085.005",
+   "doi": "https://doi.org/10.1017/9781009531085.005",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1017/9781009531085.005",
+   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D18D59288E33063AF1EBAF416FACD6A2/9781009531139c3_63-80.pdf/the-spatial-expansion-of-chinas-digital-sovereignty.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306462995",
+    "display_name": "Cambridge University Press eBooks",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310311721",
+    "host_organization_name": "Cambridge University Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311721",
+     "https://openalex.org/P4310311702"
+    ],
+    "host_organization_lineage_names": [
+     "Cambridge University Press",
+     "University of Cambridge"
+    ],
+    "type": "ebook platform"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Digital Sovereignty in the BRICS Countries",
+   "raw_type": "book-chapter"
+  },
+  "abstract_inverted_index": {
+   "While": [
+    0
+   ],
+   "China\u2019s": [
+    1,
+    36,
+    54,
+    108,
+    126,
+    133
+   ],
+   "approach": [
+    2
+   ],
+   "of": [
+    3,
+    19,
+    35,
+    53,
+    81,
+    88,
+    102,
+    107,
+    119,
+    132,
+    141
+   ],
+   "re-territorializing": [
+    4
+   ],
+   "the": [
+    5,
+    49,
+    66,
+    71,
+    76,
+    79,
+    96,
+    104,
+    117,
+    142,
+    145
+   ],
+   "cyberspace": [
+    6
+   ],
+   "is": [
+    7,
+    15,
+    122,
+    168
+   ],
+   "well": [
+    8
+   ],
+   "known,": [
+    9
+   ],
+   "this": [
+    10,
+    42
+   ],
+   "chapter": [
+    11,
+    40,
+    97
+   ],
+   "argues": [
+    12,
+    112
+   ],
+   "that": [
+    13,
+    64,
+    113
+   ],
+   "there": [
+    14
+   ],
+   "an": [
+    16
+   ],
+   "emerging": [
+    17
+   ],
+   "tendency": [
+    18
+   ],
+   "China": [
+    20
+   ],
+   "expanding": [
+    21
+   ],
+   "its": [
+    22
+   ],
+   "regulatory": [
+    23,
+    62,
+    154
+   ],
+   "power": [
+    24
+   ],
+   "beyond": [
+    25
+   ],
+   "territorial": [
+    26
+   ],
+   "borders,": [
+    27
+   ],
+   "which": [
+    28
+   ],
+   "indicates": [
+    29
+   ],
+   "a": [
+    30
+   ],
+   "more": [
+    31
+   ],
+   "spatially": [
+    32
+   ],
+   "expansive": [
+    33
+   ],
+   "notion": [
+    34,
+    118
+   ],
+   "digital": [
+    37,
+    55,
+    109,
+    120,
+    134
+   ],
+   "sovereignty.": [
+    38
+   ],
+   "This": [
+    39,
+    130
+   ],
+   "examines": [
+    41
+   ],
+   "shift": [
+    43
+   ],
+   "from": [
+    44
+   ],
+   "territoriality": [
+    45
+   ],
+   "to": [
+    46,
+    124,
+    139,
+    147,
+    170
+   ],
+   "extraterritoriality": [
+    47
+   ],
+   "in": [
+    48
+   ],
+   "conception": [
+    50
+   ],
+   "and": [
+    51,
+    75,
+    91,
+    111,
+    144,
+    152,
+    165,
+    174
+   ],
+   "practice": [
+    52
+   ],
+   "sovereignty": [
+    56,
+    110,
+    121,
+    135
+   ],
+   "by": [
+    57,
+    78,
+    162
+   ],
+   "focusing": [
+    58
+   ],
+   "on": [
+    59,
+    83
+   ],
+   "three": [
+    60
+   ],
+   "recent": [
+    61
+   ],
+   "initiatives,": [
+    63,
+    95
+   ],
+   "is,": [
+    65
+   ],
+   "Personal": [
+    67
+   ],
+   "Information": [
+    68
+   ],
+   "Protection": [
+    69
+   ],
+   "Law,": [
+    70,
+    74
+   ],
+   "Data": [
+    72
+   ],
+   "Security": [
+    73
+   ],
+   "order": [
+    77
+   ],
+   "Ministry": [
+    80
+   ],
+   "Commerce": [
+    82
+   ],
+   "blocking": [
+    84
+   ],
+   "unjustified": [
+    85
+   ],
+   "extraterritorial": [
+    86
+   ],
+   "application": [
+    87
+   ],
+   "foreign": [
+    89
+   ],
+   "legislation": [
+    90
+   ],
+   "measures.": [
+    92
+   ],
+   "From": [
+    93
+   ],
+   "these": [
+    94
+   ],
+   "identifies": [
+    98
+   ],
+   "two": [
+    99
+   ],
+   "main": [
+    100
+   ],
+   "approaches": [
+    101
+   ],
+   "broadening": [
+    103
+   ],
+   "spatial": [
+    105
+   ],
+   "dimension": [
+    106
+   ],
+   "they": [
+    114
+   ],
+   "reflect": [
+    115
+   ],
+   "how": [
+    116
+   ],
+   "developed": [
+    123
+   ],
+   "incorporate": [
+    125
+   ],
+   "changing": [
+    127
+   ],
+   "geostrategic": [
+    128
+   ],
+   "interests.": [
+    129
+   ],
+   "adaptation": [
+    131
+   ],
+   "can": [
+    136
+   ],
+   "be": [
+    137
+   ],
+   "compared": [
+    138
+   ],
+   "practices": [
+    140
+   ],
+   "EU": [
+    143
+   ],
+   "US": [
+    146
+   ],
+   "observe": [
+    148
+   ],
+   "both": [
+    149
+   ],
+   "contrasting": [
+    150
+   ],
+   "trends": [
+    151
+   ],
+   "important": [
+    153,
+    172
+   ],
+   "emulations.": [
+    155
+   ],
+   "The": [
+    156
+   ],
+   "trend": [
+    157
+   ],
+   "toward": [
+    158
+   ],
+   "extraterritoriality,": [
+    159
+   ],
+   "while": [
+    160
+   ],
+   "conditioned": [
+    161
+   ],
+   "multiple": [
+    163
+   ],
+   "internal": [
+    164
+   ],
+   "external": [
+    166
+   ],
+   "factors,": [
+    167
+   ],
+   "likely": [
+    169
+   ],
+   "face": [
+    171
+   ],
+   "conceptual": [
+    173
+   ],
+   "practical": [
+    175
+   ],
+   "challenges.": [
+    176
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4386707360",
+  "doi": "https://doi.org/10.1017/9781009291804.011",
+  "title": "China\u2019s Use of Export Restrictions and WTO Law: Heading toward \u201cWeaponization\u201d of Exports?",
+  "display_name": "China\u2019s Use of Export Restrictions and WTO Law: Heading toward \u201cWeaponization\u201d of Exports?",
+  "publication_year": 2023,
+  "publication_date": "2023-09-13",
+  "type": "book-chapter",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5039314700",
+     "display_name": "Iryna Bogdanova",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1586-1036",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1586-1036"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Iryna Bogdanova",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5100378998",
+     "display_name": "Anqi Wang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3629-4616",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3629-4616"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Anqi Wang",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1017/9781009291804.011",
+   "doi": "https://doi.org/10.1017/9781009291804.011",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1017/9781009291804.011",
+   "pdf_url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/FFC5E2DE33073A8A233FF541F09A278D/stamped-9781009291781c8_160-180.pdf/chinas-use-of-export-restrictions-and-wto-law.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306462995",
+    "display_name": "Cambridge University Press eBooks",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310311721",
+    "host_organization_name": "Cambridge University Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311721",
+     "https://openalex.org/P4310311702"
+    ],
+    "host_organization_lineage_names": [
+     "Cambridge University Press",
+     "University of Cambridge"
+    ],
+    "type": "ebook platform"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "China and the WTO",
+   "raw_type": "book-chapter"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "US-China": [
+    1
+   ],
+   "trade": [
+    2
+   ],
+   "war": [
+    3
+   ],
+   "and": [
+    4,
+    14,
+    84,
+    100,
+    138
+   ],
+   "looming": [
+    5
+   ],
+   "\u2018technological": [
+    6
+   ],
+   "de-coupling\u2019": [
+    7
+   ],
+   "instigated": [
+    8
+   ],
+   "major": [
+    9,
+    21
+   ],
+   "revisions": [
+    10
+   ],
+   "of": [
+    11,
+    50,
+    58,
+    80,
+    93,
+    107,
+    113,
+    143
+   ],
+   "Chinese": [
+    12
+   ],
+   "laws": [
+    13
+   ],
+   "regulations.": [
+    15
+   ],
+   "These": [
+    16
+   ],
+   "recent": [
+    17
+   ],
+   "amendments": [
+    18
+   ],
+   "represent": [
+    19
+   ],
+   "a": [
+    20,
+    43,
+    102
+   ],
+   "shift": [
+    22,
+    103
+   ],
+   "in": [
+    23,
+    61
+   ],
+   "the": [
+    24,
+    48,
+    62,
+    78,
+    87,
+    90,
+    130,
+    141,
+    144
+   ],
+   "role": [
+    25
+   ],
+   "assigned": [
+    26
+   ],
+   "to": [
+    27,
+    38,
+    66,
+    140
+   ],
+   "export": [
+    28,
+    40,
+    59,
+    81,
+    94,
+    108
+   ],
+   "restrictions.": [
+    29
+   ],
+   "In": [
+    30
+   ],
+   "particular,": [
+    31
+   ],
+   "China": [
+    32
+   ],
+   "is": [
+    33
+   ],
+   "more": [
+    34
+   ],
+   "willing": [
+    35
+   ],
+   "than": [
+    36
+   ],
+   "before": [
+    37,
+    83
+   ],
+   "use": [
+    39,
+    57,
+    92,
+    106
+   ],
+   "restrictions": [
+    41,
+    60,
+    82,
+    95,
+    109
+   ],
+   "as": [
+    42,
+    110
+   ],
+   "geopolitical": [
+    44,
+    114
+   ],
+   "tool.": [
+    45
+   ],
+   "To": [
+    46
+   ],
+   "test": [
+    47
+   ],
+   "veracity": [
+    49
+   ],
+   "this": [
+    51,
+    53,
+    120
+   ],
+   "assertion,": [
+    52
+   ],
+   "chapter": [
+    54
+   ],
+   "analyses": [
+    55
+   ],
+   "China\u2019s": [
+    56
+   ],
+   "period": [
+    63
+   ],
+   "from": [
+    64,
+    119
+   ],
+   "2001": [
+    65
+   ],
+   "2021.": [
+    67
+   ],
+   "It": [
+    68
+   ],
+   "suggests": [
+    69
+   ],
+   "that": [
+    70
+   ],
+   "three": [
+    71
+   ],
+   "distinct": [
+    72
+   ],
+   "phases": [
+    73
+   ],
+   "can": [
+    74
+   ],
+   "be": [
+    75
+   ],
+   "discerned:": [
+    76
+   ],
+   "(i)": [
+    77
+   ],
+   "elimination": [
+    79
+   ],
+   "after": [
+    85
+   ],
+   "joining": [
+    86
+   ],
+   "WTO;": [
+    88
+   ],
+   "(ii)": [
+    89
+   ],
+   "selective": [
+    91
+   ],
+   "for": [
+    96
+   ],
+   "domestic": [
+    97
+   ],
+   "policy": [
+    98
+   ],
+   "reasons;": [
+    99
+   ],
+   "(iii)": [
+    101
+   ],
+   "toward": [
+    104
+   ],
+   "strategic": [
+    105
+   ],
+   "an": [
+    111
+   ],
+   "instrument": [
+    112
+   ],
+   "competition.": [
+    115
+   ],
+   "Several": [
+    116
+   ],
+   "implications": [
+    117
+   ],
+   "flow": [
+    118
+   ],
+   "new": [
+    121
+   ],
+   "development:": [
+    122
+   ],
+   "it": [
+    123
+   ],
+   "endangers": [
+    124
+   ],
+   "existing": [
+    125
+   ],
+   "supply": [
+    126
+   ],
+   "chains,": [
+    127
+   ],
+   "may": [
+    128
+   ],
+   "bifurcate": [
+    129
+   ],
+   "global": [
+    131
+   ],
+   "economy": [
+    132
+   ],
+   "by": [
+    133
+   ],
+   "sapping": [
+    134
+   ],
+   "its": [
+    135
+   ],
+   "growth": [
+    136
+   ],
+   "potential": [
+    137
+   ],
+   "contributes": [
+    139
+   ],
+   "erosion": [
+    142
+   ],
+   "multilateral": [
+    145
+   ],
+   "trading": [
+    146
+   ],
+   "system.": [
+    147
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7154657236",
+  "doi": null,
+  "title": "Understanding China's Export Controls",
+  "display_name": "Understanding China's Export Controls",
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5046711953",
+     "display_name": "Dechun Zhang",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2284-2378",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2284-2378"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Dechun Zhang",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:vubissmart:VUBISSMART:2000:267158",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://biblio.vub.ac.be/vubir/(e682e248-fcf2-4f9e-8b9d-c9b5c0193d62).html",
+   "pdf_url": "https://biblio.vub.ac.be/vubirfiles/264592929/CKN_Report_Understanding_China_s_Export_Controls.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306402573",
+    "display_name": "VUBIR (Vrije Universiteit Brussel)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I13469542",
+    "host_organization_name": "Vrije Universiteit Brussel",
+    "host_organization_lineage": [
+     "https://openalex.org/I13469542"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article"
+  },
+  "abstract_inverted_index": {
+   "of": [
+    0,
+    13
+   ],
+   "the": [
+    1,
+    9
+   ],
+   "China": [
+    2
+   ],
+   "Knowledge": [
+    3
+   ],
+   "Network": [
+    4
+   ],
+   "(CKN)": [
+    5
+   ],
+   "initiative": [
+    6
+   ],
+   "and": [
+    7,
+    19
+   ],
+   "represents": [
+    8
+   ],
+   "first": [
+    10
+   ],
+   "comprehensive": [
+    11
+   ],
+   "analysis": [
+    12
+   ],
+   "China's": [
+    14
+   ],
+   "evolving": [
+    15
+   ],
+   "export": [
+    16
+   ],
+   "control": [
+    17
+   ],
+   "regime": [
+    18
+   ],
+   "its": [
+    20
+   ],
+   "growing": [
+    21
+   ],
+   "influence": [
+    22
+   ],
+   "on": [
+    23
+   ],
+   "global": [
+    24
+   ],
+   "technological": [
+    25
+   ],
+   "governance.The": [
+    26
+   ],
+   "project": [
+    27
+   ],
+   "was": [
+    28
+   ],
+   "led": [
+    29
+   ],
+   "by": [
+    30
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W3093095482",
+  "doi": null,
+  "title": "Extraterritorial Damages in Patent Law",
+  "display_name": "Extraterritorial Damages in Patent Law",
+  "publication_year": 2020,
+  "publication_date": "2020-10-03",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5041583961",
+     "display_name": "Thomas F. Cotter",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0001-4530-7095",
+     "observed_orcids": [
+      "https://orcid.org/0009-0001-4530-7095"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I130238516",
+      "display_name": "University of Minnesota",
+      "ror": "https://ror.org/017zqws13",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I130238516"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Thomas F. Cotter",
+    "raw_affiliation_strings": [
+     "University of Minnesota Law School"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Minnesota Law School",
+      "institution_ids": [
+       "https://openalex.org/I130238516"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:larc.cardozo.yu.edu:cardozoaelj-1918",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://larc.cardozo.yu.edu/cardozoaelj/vol39/iss1/3",
+   "pdf_url": "https://larc.cardozo.yu.edu/context/cardozoaelj/article/1918/viewcontent/39CardozoArtsEntLJ1.pdf",
+   "source": {
+    "id": "https://openalex.org/S7407064349",
+    "display_name": "bepress Legal Repository",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "public-domain",
+   "license_id": "https://openalex.org/licenses/public-domain",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": "Cardozo Arts & Entertainment Law Journal",
+   "raw_type": "text"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0
+   ],
+   "2018,": [
+    1
+   ],
+   "the": [
+    2,
+    14,
+    32,
+    37,
+    50,
+    59,
+    71,
+    83,
+    90,
+    103,
+    106,
+    184,
+    204,
+    209,
+    215,
+    227,
+    234,
+    240,
+    253,
+    261,
+    267,
+    276,
+    287,
+    291,
+    295,
+    309,
+    314,
+    363,
+    369,
+    383,
+    390,
+    406,
+    420
+   ],
+   "Supreme": [
+    3
+   ],
+   "Court": [
+    4,
+    68
+   ],
+   "in": [
+    5,
+    88,
+    109,
+    134,
+    181,
+    193,
+    226,
+    368
+   ],
+   "WesternGeco": [
+    6
+   ],
+   "LLC": [
+    7
+   ],
+   "v.": [
+    8
+   ],
+   "ION": [
+    9
+   ],
+   "Geophysical": [
+    10
+   ],
+   "Corp.": [
+    11
+   ],
+   "held": [
+    12
+   ],
+   "that": [
+    13,
+    53,
+    131,
+    145,
+    150,
+    163,
+    203,
+    354,
+    410
+   ],
+   "owner": [
+    15,
+    269,
+    297
+   ],
+   "of": [
+    16,
+    40,
+    49,
+    61,
+    73,
+    94,
+    98,
+    111,
+    115,
+    126,
+    176,
+    196,
+    214,
+    250,
+    260,
+    281,
+    316,
+    381,
+    398,
+    408,
+    419
+   ],
+   "a": [
+    17,
+    45,
+    157,
+    248,
+    258,
+    273,
+    379
+   ],
+   "U.S.": [
+    18,
+    127,
+    241
+   ],
+   "patent": [
+    19,
+    128,
+    146,
+    165,
+    242,
+    268,
+    296,
+    359
+   ],
+   "could": [
+    20,
+    236
+   ],
+   "recover": [
+    21,
+    78,
+    168,
+    299
+   ],
+   "its": [
+    22
+   ],
+   "lost": [
+    23
+   ],
+   "profit": [
+    24
+   ],
+   "on": [
+    25
+   ],
+   "sales": [
+    26,
+    303,
+    331
+   ],
+   "it": [
+    27,
+    230
+   ],
+   "would": [
+    28
+   ],
+   "have": [
+    29,
+    237,
+    374
+   ],
+   "made": [
+    30
+   ],
+   "outside": [
+    31,
+    156
+   ],
+   "United": [
+    33,
+    107,
+    370
+   ],
+   "States,": [
+    34,
+    108
+   ],
+   "but": [
+    35
+   ],
+   "for": [
+    36,
+    64,
+    140,
+    170,
+    344,
+    362
+   ],
+   "defendant's": [
+    38,
+    216
+   ],
+   "violation": [
+    39,
+    110
+   ],
+   "35": [
+    41
+   ],
+   "U.S.C.": [
+    42
+   ],
+   "\u00a7": [
+    43
+   ],
+   "271()(2)": [
+    44
+   ],
+   "rarely": [
+    46
+   ],
+   "used": [
+    47
+   ],
+   "provision": [
+    48
+   ],
+   "Patent": [
+    51
+   ],
+   "Act": [
+    52
+   ],
+   "prohibits,": [
+    54
+   ],
+   "subject": [
+    55
+   ],
+   "to": [
+    56,
+    137,
+    167,
+    272,
+    313,
+    333,
+    404
+   ],
+   "certain": [
+    57
+   ],
+   "conditions,": [
+    58
+   ],
+   "export": [
+    60
+   ],
+   "patented": [
+    62
+   ],
+   "components": [
+    63
+   ],
+   "combination": [
+    65
+   ],
+   "abroad.": [
+    66
+   ],
+   "The": [
+    67,
+    200,
+    350
+   ],
+   "left": [
+    69
+   ],
+   "open": [
+    70
+   ],
+   "question": [
+    72,
+    117
+   ],
+   "whether": [
+    74
+   ],
+   "owners": [
+    75,
+    132,
+    166,
+    360
+   ],
+   "also": [
+    76,
+    304
+   ],
+   "can": [
+    77
+   ],
+   "extraterritorial": [
+    79,
+    171,
+    262
+   ],
+   "damages": [
+    80,
+    169,
+    300
+   ],
+   "resulting": [
+    81
+   ],
+   "from": [
+    82,
+    174,
+    348,
+    416
+   ],
+   "(much": [
+    84
+   ],
+   "more": [
+    85
+   ],
+   "common)": [
+    86
+   ],
+   "setting": [
+    87
+   ],
+   "which": [
+    89
+   ],
+   "defendant": [
+    91,
+    235
+   ],
+   "is": [
+    92,
+    202,
+    256,
+    270,
+    290,
+    321,
+    338,
+    353
+   ],
+   "accused": [
+    93
+   ],
+   "an": [
+    95,
+    119
+   ],
+   "initial": [
+    96
+   ],
+   "act": [
+    97
+   ],
+   "making,": [
+    99
+   ],
+   "using,": [
+    100
+   ],
+   "or": [
+    101,
+    327
+   ],
+   "selling": [
+    102
+   ],
+   "invention": [
+    104
+   ],
+   "within": [
+    105
+   ],
+   "section": [
+    112,
+    177
+   ],
+   "271(a).": [
+    113
+   ],
+   "Consideration": [
+    114
+   ],
+   "this": [
+    116,
+    221
+   ],
+   "exposes": [
+    118
+   ],
+   "ostensible": [
+    120
+   ],
+   "tension": [
+    121
+   ],
+   "between": [
+    122
+   ],
+   "two": [
+    123
+   ],
+   "long-established": [
+    124
+   ],
+   "principles": [
+    125,
+    400
+   ],
+   "law:": [
+    129
+   ],
+   "first,": [
+    130
+   ],
+   "are,": [
+    133
+   ],
+   "general,": [
+    135
+   ],
+   "entitled": [
+    136,
+    271
+   ],
+   "full": [
+    138
+   ],
+   "compensation": [
+    139
+   ],
+   "their": [
+    141,
+    194
+   ],
+   "losses;": [
+    142
+   ],
+   "and": [
+    143,
+    264,
+    336,
+    372
+   ],
+   "second,": [
+    144
+   ],
+   "rights": [
+    147
+   ],
+   "are": [
+    148,
+    191,
+    305
+   ],
+   "territorial": [
+    149
+   ],
+   "is,": [
+    151
+   ],
+   "unenforceable": [
+    152
+   ],
+   "against": [
+    153,
+    392
+   ],
+   "conduct": [
+    154
+   ],
+   "occurring": [
+    155
+   ],
+   "nation's": [
+    158
+   ],
+   "borders.": [
+    159
+   ],
+   "This": [
+    160
+   ],
+   "Article": [
+    161
+   ],
+   "argues": [
+    162
+   ],
+   "allowing": [
+    164
+   ],
+   "losses": [
+    172
+   ],
+   "stemming": [
+    173
+   ],
+   "violations": [
+    175
+   ],
+   "271(a)": [
+    178
+   ],
+   "does": [
+    179
+   ],
+   "not,": [
+    180
+   ],
+   "fact,": [
+    182
+   ],
+   "undermine": [
+    183
+   ],
+   "territoriality": [
+    185,
+    421
+   ],
+   "principle,": [
+    186
+   ],
+   "as": [
+    187,
+    189,
+    247,
+    389
+   ],
+   "long": [
+    188
+   ],
+   "courts": [
+    190,
+    355,
+    367,
+    403
+   ],
+   "consistent": [
+    192
+   ],
+   "application": [
+    195,
+    397
+   ],
+   "three": [
+    197
+   ],
+   "limiting": [
+    198
+   ],
+   "principles.": [
+    199
+   ],
+   "first": [
+    201
+   ],
+   "domestic": [
+    205,
+    254,
+    282,
+    288,
+    310,
+    334
+   ],
+   "infringement": [
+    206,
+    255,
+    289
+   ],
+   "must": [
+    207
+   ],
+   "be": [
+    208
+   ],
+   "cause-in-fact": [
+    210,
+    259,
+    292
+   ],
+   "(or": [
+    211
+   ],
+   "\"but-for\"": [
+    212
+   ],
+   "cause)": [
+    213
+   ],
+   "subsequent": [
+    217
+   ],
+   "foreign": [
+    218,
+    330
+   ],
+   "sales.": [
+    219
+   ],
+   "While": [
+    220
+   ],
+   "requirement": [
+    222
+   ],
+   "might": [
+    223
+   ],
+   "seem": [
+    224
+   ],
+   "obvious,": [
+    225
+   ],
+   "present": [
+    228
+   ],
+   "context": [
+    229
+   ],
+   "means": [
+    231
+   ],
+   "that,": [
+    232
+   ],
+   "if": [
+    233,
+    279,
+    286
+   ],
+   "avoided": [
+    238
+   ],
+   "infringing": [
+    239
+   ],
+   "by": [
+    243,
+    308
+   ],
+   "outsourcing": [
+    244
+   ],
+   "production,": [
+    245
+   ],
+   "then,": [
+    246
+   ],
+   "matter": [
+    249
+   ],
+   "economic": [
+    251
+   ],
+   "logic,": [
+    252
+   ],
+   "not": [
+    257,
+    357
+   ],
+   "sales,": [
+    263,
+    294
+   ],
+   "at": [
+    265
+   ],
+   "most": [
+    266
+   ],
+   "royalty": [
+    274
+   ],
+   "reflecting": [
+    275
+   ],
+   "lower": [
+    277
+   ],
+   "cost,": [
+    278
+   ],
+   "any,": [
+    280
+   ],
+   "manufacture.": [
+    283
+   ],
+   "Second,": [
+    284
+   ],
+   "even": [
+    285
+   ],
+   "offoreign": [
+    293
+   ],
+   "cannot": [
+    298
+   ],
+   "unless": [
+    301
+   ],
+   "those": [
+    302
+   ],
+   "proximately": [
+    306
+   ],
+   "caused": [
+    307
+   ],
+   "infringement.": [
+    311
+   ],
+   "Contrary": [
+    312
+   ],
+   "views": [
+    315
+   ],
+   "some": [
+    317,
+    411
+   ],
+   "commentators,": [
+    318
+   ],
+   "however,": [
+    319
+   ],
+   "there": [
+    320,
+    337
+   ],
+   "nothing": [
+    322
+   ],
+   "inherently": [
+    323
+   ],
+   "unforeseeable,": [
+    324
+   ],
+   "indirect,": [
+    325
+   ],
+   "remote,": [
+    326
+   ],
+   "speculative": [
+    328
+   ],
+   "about": [
+    329
+   ],
+   "tied": [
+    332
+   ],
+   "infringement,": [
+    335
+   ],
+   "no": [
+    339
+   ],
+   "sound": [
+    340
+   ],
+   "public": [
+    341
+   ],
+   "policy": [
+    342
+   ],
+   "reason": [
+    343
+   ],
+   "categorically": [
+    345
+   ],
+   "excluding": [
+    346
+   ],
+   "them": [
+    347
+   ],
+   "consideration.": [
+    349
+   ],
+   "third": [
+    351
+   ],
+   "principle": [
+    352
+   ],
+   "should": [
+    356,
+    401
+   ],
+   "compensate": [
+    358
+   ],
+   "twice": [
+    361
+   ],
+   "same": [
+    364
+   ],
+   "loss.": [
+    365
+   ],
+   "Fortunately,": [
+    366
+   ],
+   "States": [
+    371
+   ],
+   "elsewhere": [
+    373
+   ],
+   "considerable": [
+    375
+   ],
+   "experience": [
+    376
+   ],
+   "applying,": [
+    377
+   ],
+   "under": [
+    378
+   ],
+   "range": [
+    380
+   ],
+   "circumstances,": [
+    382
+   ],
+   "\"single": [
+    384
+   ],
+   "recovery\"": [
+    385
+   ],
+   "rule": [
+    386,
+    391
+   ],
+   "(otherwise": [
+    387
+   ],
+   "known": [
+    388
+   ],
+   "double": [
+    393
+   ],
+   "recovery).": [
+    394
+   ],
+   "Taken": [
+    395
+   ],
+   "together,": [
+    396
+   ],
+   "these": [
+    399
+   ],
+   "enable": [
+    402
+   ],
+   "avoid": [
+    405
+   ],
+   "parade": [
+    407
+   ],
+   "horribles": [
+    409
+   ],
+   "commentators": [
+    412
+   ],
+   "fear": [
+    413
+   ],
+   "will": [
+    414
+   ],
+   "result": [
+    415
+   ],
+   "any": [
+    417
+   ],
+   "slackening": [
+    418
+   ],
+   "principle.": [
+    422
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W3217810682",
+  "doi": "https://doi.org/10.1007/s12689-021-00092-4",
+  "title": "The 2020 Chinese export control law: a new compliance nightmare on the foreign trade law horizon?",
+  "display_name": "The 2020 Chinese export control law: a new compliance nightmare on the foreign trade law horizon?",
+  "publication_year": 2021,
+  "publication_date": "2021-11-29",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5014982632",
+     "display_name": "Dominic K\u00f6stner",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Dominic K\u00f6stner",
+    "raw_affiliation_strings": [
+     "GvW Graf von Westphalen, Shanghai, People\u2019s Republic of China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "GvW Graf von Westphalen, Shanghai, People\u2019s Republic of China",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5078931989",
+     "display_name": "Marcus Nonn",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I223822909",
+      "display_name": "Heidelberg University",
+      "ror": "https://ror.org/038t36y30",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I223822909"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Marcus Nonn",
+    "raw_affiliation_strings": [
+     "Heidelberg University, Heidelberg, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Heidelberg University, Heidelberg, Germany",
+      "institution_ids": [
+       "https://openalex.org/I223822909"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/s12689-021-00092-4",
+   "doi": "https://doi.org/10.1007/s12689-021-00092-4",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1007/s12689-021-00092-4",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/s12689-021-00092-4.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210189332",
+    "display_name": "China-EU Law Journal",
+    "issn_l": "1868-5153",
+    "issn": [
+     "1868-5153",
+     "1868-5161"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-scientific",
+     "cwts-core",
+     "jufo-1",
+     "poland-20",
+     "russia-white-list-3",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319900",
+    "host_organization_name": "Springer Science+Business Media",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319900",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Science+Business Media",
+     "Springer Nature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "China-EU Law Journal",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "On": [
+    0
+   ],
+   "1": [
+    1
+   ],
+   "December": [
+    2
+   ],
+   "2020,": [
+    3
+   ],
+   "the": [
+    4,
+    9,
+    31,
+    35,
+    52,
+    57,
+    63,
+    110,
+    115,
+    130,
+    150
+   ],
+   "Export": [
+    5
+   ],
+   "Control": [
+    6
+   ],
+   "Law": [
+    7
+   ],
+   "of": [
+    8,
+    12,
+    22,
+    34,
+    51,
+    90,
+    109
+   ],
+   "People\u2019s": [
+    10,
+    37
+   ],
+   "Republic": [
+    11
+   ],
+   "China": [
+    13,
+    102
+   ],
+   "entered": [
+    14
+   ],
+   "into": [
+    15
+   ],
+   "force.": [
+    16
+   ],
+   "The": [
+    17,
+    87,
+    126
+   ],
+   "PRC\u2019s": [
+    18,
+    53
+   ],
+   "first": [
+    19
+   ],
+   "comprehensive": [
+    20
+   ],
+   "piece": [
+    21
+   ],
+   "legislation": [
+    23
+   ],
+   "on": [
+    24,
+    39
+   ],
+   "export": [
+    25
+   ],
+   "control": [
+    26
+   ],
+   "had": [
+    27
+   ],
+   "been": [
+    28,
+    72
+   ],
+   "passed": [
+    29
+   ],
+   "by": [
+    30
+   ],
+   "Standing": [
+    32
+   ],
+   "Committee": [
+    33
+   ],
+   "National": [
+    36
+   ],
+   "Congress": [
+    38
+   ],
+   "17": [
+    40
+   ],
+   "October": [
+    41
+   ],
+   "2020": [
+    42
+   ],
+   "after": [
+    43
+   ],
+   "a": [
+    44,
+    95,
+    107
+   ],
+   "three-year": [
+    45
+   ],
+   "legislative": [
+    46,
+    138
+   ],
+   "process.": [
+    47
+   ],
+   "Regarded": [
+    48
+   ],
+   "as": [
+    49,
+    74,
+    106,
+    134,
+    136
+   ],
+   "one": [
+    50
+   ],
+   "key": [
+    54,
+    141
+   ],
+   "responses": [
+    55
+   ],
+   "in": [
+    56,
+    78,
+    119,
+    122
+   ],
+   "engulfing": [
+    58
+   ],
+   "China-United": [
+    59
+   ],
+   "States": [
+    60
+   ],
+   "trade": [
+    61,
+    99
+   ],
+   "dispute,": [
+    62
+   ],
+   "law": [
+    64
+   ],
+   "has": [
+    65,
+    71
+   ],
+   "attracted": [
+    66
+   ],
+   "wide": [
+    67
+   ],
+   "public": [
+    68
+   ],
+   "attention.": [
+    69
+   ],
+   "It": [
+    70,
+    144
+   ],
+   "described": [
+    73
+   ],
+   "\u201ca": [
+    75
+   ],
+   "new": [
+    76
+   ],
+   "flashpoint": [
+    77
+   ],
+   "EU-China": [
+    79
+   ],
+   "relations\u201d": [
+    80
+   ],
+   "posing": [
+    81
+   ],
+   "\u201csubstantial": [
+    82
+   ],
+   "challenges": [
+    83
+   ],
+   "for": [
+    84
+   ],
+   "European": [
+    85,
+    91
+   ],
+   "companies\u201d.": [
+    86
+   ],
+   "compliance": [
+    88
+   ],
+   "costs": [
+    89
+   ],
+   "companies": [
+    92
+   ],
+   "who": [
+    93
+   ],
+   "have": [
+    94
+   ],
+   "direct": [
+    96
+   ],
+   "or": [
+    97
+   ],
+   "indirect": [
+    98
+   ],
+   "relationship": [
+    100
+   ],
+   "with": [
+    101,
+    124
+   ],
+   "will": [
+    103,
+    128,
+    145
+   ],
+   "likely": [
+    104
+   ],
+   "increase": [
+    105
+   ],
+   "consequence": [
+    108
+   ],
+   "ECL": [
+    111
+   ],
+   "and": [
+    112,
+    123,
+    140,
+    154
+   ],
+   "so": [
+    113
+   ],
+   "does": [
+    114
+   ],
+   "legal": [
+    116
+   ],
+   "uncertainty": [
+    117
+   ],
+   "involved": [
+    118
+   ],
+   "doing": [
+    120
+   ],
+   "business": [
+    121
+   ],
+   "China.": [
+    125
+   ],
+   "essay": [
+    127
+   ],
+   "examine": [
+    129
+   ],
+   "ECL\u2019s": [
+    131,
+    151
+   ],
+   "background": [
+    132
+   ],
+   "(1)": [
+    133
+   ],
+   "well": [
+    135
+   ],
+   "its": [
+    137,
+    156
+   ],
+   "approach": [
+    139
+   ],
+   "provisions": [
+    142
+   ],
+   "(2).": [
+    143
+   ],
+   "then": [
+    146
+   ],
+   "attempt": [
+    147
+   ],
+   "to": [
+    148
+   ],
+   "gauge": [
+    149
+   ],
+   "immediate": [
+    152
+   ],
+   "impacts": [
+    153
+   ],
+   "project": [
+    155
+   ],
+   "potential": [
+    157
+   ],
+   "future": [
+    158
+   ],
+   "developments": [
+    159
+   ],
+   "(3).": [
+    160
+   ]
+  }
+ }
+]

@@ -1,0 +1,683 @@
+BATCH b004 -- 50 records: R00151 .. R00200
+
+### R00151 | 2026 | preprint | Lang: en
+TI: Cognitive Multi-Agent Search and Rescue: Language-Grounded Hierarchical Reinforcement Learning for Collaborative Robotics
+AB: Effective search and rescue (SAR) operations require autonomous systems capable of coordinating multiple heterogeneous agents, adapting to dynamic
+    hazards, and aligning with human mission intent. Existing language-guided reinforcement learning (RL) methods primarily focus on single-agent
+    instruction following and lack mechanisms for team-level coordination in complex, partially observable environments. This paper presents a
+    Cognitive Multi-Agent Framework based on Language-Grounded Hierarchical Reinforcement Learning (LG-HRL) that integrates natural-language
+    understanding, hierarchical policy decomposition, and a shared cognitive workspace to achieve cohesive multi-agent behavior in SAR scenarios.
+    Human instructions are interpreted by a large language model (LLM) and transformed into structured semantic cues that guide high-level strategy
+    selection and role assignment across UAV and UGV agents. A formal Language-Grounded Multi-Agent Hierarchical Decision Process (LG-MAHDP) is
+    introduced to model the interplay between semantic grounding, hierarchical control, and distributed coordination. Comprehensive experiments in a
+    simulated disaster environment show that LG-HRL improves learning speed by 2.3 times, increases coordination coherence by 37%, and enhances
+    subgoal accuracy and hazard avoidance by 46% and 31%, respectively. The system achieves 20-30% higher victim rescue rates, demonstrates emergent
+    role specialization, and adapts immediately to human verbal updates. Ablation studies confirm that both the shared cognitive workspace and
+    language grounding are critical to overall system performance. Overall, this work establishes a new paradigm for language-guided multi-agent SAR
+    robotics, demonstrating that semantic grounding combined with hierarchical reasoning enables safer, more efficient, and more interpretable
+    autonomous rescue operations.
+
+### R00152 | 2026 | preprint | Lang: en
+TI: StackPlanner: A Centralized Hierarchical Multi-Agent System with Task-Experience Memory Management
+AB: Multi-agent systems based on large language models, particularly centralized architectures, have recently shown strong potential for complex and
+    knowledge-intensive tasks. However, central agents often suffer from unstable long-horizon collaboration due to the lack of memory management,
+    leading to context bloat, error accumulation, and poor cross-task generalization. To address both task-level memory inefficiency and the inability
+    to reuse coordination experience, we propose StackPlanner, a hierarchical multi-agent framework with explicit memory control. StackPlanner
+    addresses these challenges by decoupling high-level coordination from subtask execution with active task-level memory control, and by learning to
+    retrieve and exploit reusable coordination experience via structured experience memory and reinforcement learning. Experiments on multiple
+    deep-search and agent system benchmarks demonstrate the effectiveness of our approach in enabling reliable long-horizon multi-agent collaboration.
+
+### R00153 | 2025 | preprint | Lang: en
+TI: Multi-Agent Collaboration Mechanisms: A Survey of LLMs
+AB: With recent advances in Large Language Models (LLMs), Agentic AI has become phenomenal in real-world applications, moving toward multiple
+    LLM-based agents to perceive, learn, reason, and act collaboratively. These LLM-based Multi-Agent Systems (MASs) enable groups of intelligent
+    agents to coordinate and solve complex tasks collectively at scale, transitioning from isolated models to collaboration-centric approaches. This
+    work provides an extensive survey of the collaborative aspect of MASs and introduces an extensible framework to guide future research. Our
+    framework characterizes collaboration mechanisms based on key dimensions: actors (agents involved), types (e.g., cooperation, competition, or
+    coopetition), structures (e.g., peer-to-peer, centralized, or distributed), strategies (e.g., role-based or model-based), and coordination
+    protocols. Through a review of existing methodologies, our findings serve as a foundation for demystifying and advancing LLM-based MASs toward
+    more intelligent and collaborative solutions for complex, real-world use cases. In addition, various applications of MASs across diverse domains,
+    including 5G/6G networks, Industry 5.0, question answering, and social and cultural settings, are also investigated, demonstrating their wider
+    adoption and broader impacts. Finally, we identify key lessons learned, open challenges, and potential research directions of MASs towards
+    artificial collective intelligence.
+
+### R00154 | 2025 | preprint | Lang: en
+TI: Meta-Thinking in LLMs via Multi-Agent Reinforcement Learning: A Survey
+AB: This survey explores the development of meta-thinking capabilities in Large Language Models (LLMs) from a Multi-Agent Reinforcement Learning
+    (MARL) perspective. Meta-thinking self-reflection, assessment, and control of thinking processes is an important next step in enhancing LLM
+    reliability, flexibility, and performance, particularly for complex or high-stakes tasks. The survey begins by analyzing current LLM limitations,
+    such as hallucinations and the lack of internal self-assessment mechanisms. It then talks about newer methods, including RL from human feedback
+    (RLHF), self-distillation, and chain-of-thought prompting, and each of their limitations. The crux of the survey is to talk about how multi-agent
+    architectures, namely supervisor-agent hierarchies, agent debates, and theory of mind frameworks, can emulate human-like introspective behavior
+    and enhance LLM robustness. By exploring reward mechanisms, self-play, and continuous learning methods in MARL, this survey gives a comprehensive
+    roadmap to building introspective, adaptive, and trustworthy LLMs. Evaluation metrics, datasets, and future research avenues, including
+    neuroscience-inspired architectures and hybrid symbolic reasoning, are also discussed.
+
+### R00155 | 2025 | preprint | Lang: en
+TI: Multi-Agent Coordination across Diverse Applications: A Survey
+AB: Multi-agent coordination studies the underlying mechanism enabling the trending spread of diverse multi-agent systems (MAS) and has received
+    increasing attention, driven by the expansion of emerging applications and rapid AI advances. This survey outlines the current state of
+    coordination research across applications through a unified understanding that answers four fundamental coordination questions: (1) what is
+    coordination; (2) why coordination; (3) who to coordinate with; and (4) how to coordinate. Our purpose is to explore existing ideas and expertise
+    in coordination and their connections across diverse applications, while identifying and highlighting emerging and promising research directions.
+    First, general coordination problems that are essential to varied applications are identified and analyzed. Second, a number of MAS applications
+    are surveyed, ranging from widely studied domains, e.g., search and rescue, warehouse automation and logistics, and transportation systems, to
+    emerging fields including humanoid and anthropomorphic robots, satellite systems, and large language models (LLMs). Finally, open challenges about
+    the scalability, heterogeneity, and learning mechanisms of MAS are analyzed and discussed. In particular, we identify the hybridization of
+    hierarchical and decentralized coordination, human-MAS coordination, and LLM-based MAS as promising future directions.
+
+### R00156 | 2024 | preprint | Lang: en
+TI: Large Language Model based Multi-Agents: A Survey of Progress and Challenges
+AB: Large Language Models (LLMs) have achieved remarkable success across a wide array of tasks. Due to the impressive planning and reasoning abilities
+    of LLMs, they have been used as autonomous agents to do many tasks automatically. Recently, based on the development of using one LLM as a single
+    planning or decision-making agent, LLM-based multi-agent systems have achieved considerable progress in complex problem-solving and world
+    simulation. To provide the community with an overview of this dynamic field, we present this survey to offer an in-depth discussion on the
+    essential aspects of multi-agent systems based on LLMs, as well as the challenges. Our goal is for readers to gain substantial insights on the
+    following questions: What domains and environments do LLM-based multi-agents simulate? How are these agents profiled and how do they communicate?
+    What mechanisms contribute to the growth of agents' capacities? For those interested in delving into this field of study, we also summarize the
+    commonly used datasets or benchmarks for them to have convenient access. To keep researchers updated on the latest studies, we maintain an
+    open-source GitHub repository, dedicated to outlining the research on LLM-based multi-agent systems.
+
+### R00157 | 2025 | preprint | Lang: en
+TI: Multi-Agent Autonomous Driving Systems with Large Language Models: A Survey of Recent Advances
+AB: Autonomous Driving Systems (ADSs) are revolutionizing transportation by reducing human intervention, improving operational efficiency, and
+    enhancing safety. Large Language Models (LLMs) have been integrated into ADSs to support high-level decision-making through their powerful
+    reasoning, instruction-following, and communication abilities. However, LLM-based single-agent ADSs face three major challenges: limited
+    perception, insufficient collaboration, and high computational demands. To address these issues, recent advances in LLM-based multi-agent ADSs
+    leverage language-driven communication and coordination to enhance inter-agent collaboration. This paper provides a frontier survey of this
+    emerging intersection between NLP and multi-agent ADSs. We begin with a background introduction to related concepts, followed by a categorization
+    of existing LLM-based methods based on different agent interaction modes. We then discuss agent-human interactions in scenarios where LLM-based
+    agents engage with humans. Finally, we summarize key applications, datasets, and challenges to support future research.
+
+### R00158 | 2025 | preprint | Lang: en
+TI: Beyond Self-Talk: A Communication-Centric Survey of LLM-Based Multi-Agent Systems
+AB: Large language model-based multi-agent systems have recently gained significant attention due to their potential for complex, collaborative, and
+    intelligent problem-solving capabilities. Existing surveys typically categorize LLM-based multi-agent systems (LLM-MAS) according to their
+    application domains or architectures, overlooking the central role of communication in coordinating agent behaviors and interactions. To address
+    this gap, this paper presents a comprehensive survey of LLM-MAS from a communication-centric perspective. Specifically, we propose a structured
+    framework that integrates system-level communication (architecture, goals, and protocols) with system internal communication (strategies,
+    paradigms, objects, and content), enabling a detailed exploration of how agents interact, negotiate, and achieve collective intelligence. Through
+    an extensive analysis of recent literature, we identify key components in multiple dimensions and summarize their strengths and limitations. In
+    addition, we highlight current challenges, including communication efficiency, security vulnerabilities, inadequate benchmarking, and scalability
+    issues, and outline promising future research directions. This review aims to help researchers and practitioners gain a clear understanding of the
+    communication mechanisms in LLM-MAS, thereby facilitating the design and deployment of robust, scalable, and secure multi-agent systems.
+
+### R00159 | 2025 | preprint | Lang: en
+TI: Creativity in LLM-based Multi-Agent Systems: A Survey
+AB: Large language model (LLM)-driven multi-agent systems (MAS) are transforming how humans and AIs collaboratively generate ideas and artifacts.
+    While existing surveys provide comprehensive overviews of MAS infrastructures, they largely overlook the dimension of \emph{creativity}, including
+    how novel outputs are generated and evaluated, how creativity informs agent personas, and how creative workflows are coordinated. This is the
+    first survey dedicated to creativity in MAS. We focus on text and image generation tasks, and present: (1) a taxonomy of agent proactivity and
+    persona design; (2) an overview of generation techniques, including divergent exploration, iterative refinement, and collaborative synthesis, as
+    well as relevant datasets and evaluation metrics; and (3) a discussion of key challenges, such as inconsistent evaluation standards, insufficient
+    bias mitigation, coordination conflicts, and the lack of unified benchmarks. This survey offers a structured framework and roadmap for advancing
+    the development, evaluation, and standardization of creative MAS.
+
+### R00160 | 2025 | preprint | Lang: en
+TI: SciSage: A Multi-Agent Framework for High-Quality Scientific Survey Generation
+AB: The rapid growth of scientific literature demands robust tools for automated survey-generation. However, current large language model (LLM)-based
+    methods often lack in-depth analysis, structural coherence, and reliable citations. To address these limitations, we introduce SciSage, a
+    multi-agent framework employing a reflect-when-you-write paradigm. SciSage features a hierarchical Reflector agent that critically evaluates
+    drafts at outline, section, and document levels, collaborating with specialized agents for query interpretation, content retrieval, and
+    refinement. We also release SurveyScope, a rigorously curated benchmark of 46 high-impact papers (2020-2025) across 11 computer science domains,
+    with strict recency and citation-based quality controls. Evaluations demonstrate that SciSage outperforms state-of-the-art baselines (LLM x
+    MapReduce-V2, AutoSurvey), achieving +1.73 points in document coherence and +32% in citation F1 scores. Human evaluations reveal mixed outcomes (3
+    wins vs. 7 losses against human-written surveys), but highlight SciSage's strengths in topical breadth and retrieval efficiency. Overall, SciSage
+    offers a promising foundation for research-assistive writing tools.
+
+### R00161 | 2026 | preprint | Lang: en
+TI: Do Multi-Agent LLM Systems Actually Help? A Controlled Evaluation of Single-Agent, LLM-Orchestrated, and Deterministically Orchestrated
+    Architectures
+AB: This preprint presents a controlled evaluation of the three LLM-based transactional agent architectures: a single general-purpose agent agent, an
+    LLM-orchestrated multi-agent system, and a deterministically orchestrated multi-agent system. All three systems used the same models, tools,
+    business rules, synthetic data, benchmark tasks, and scoring procedure. The study evaluated 30 transactional tasks across three repetitions per
+    system, producing 270 measured runs. Under the frozen trace-based scorer, the single-agent system achieved 94.44% task success, the
+    LLM-orchestrated multi-agent system achieved 74.44%, and the deterministically orchestrated multi-agent system achieved 93.33%. The
+    LLM-orchestrated architecture also required substantially more model calls, tokens, and latency. Trace-level analysis showed that several failures
+    in the LLM-orchestrated system resulted from inter-agent coordination problems, including loss or corruption of critical state such as
+    authoritative quote identifiers. Deterministic orchestration recovered most of this lost reliability by valdiating prerequisites and retrieving
+    tool outputs before critical state-changing actions. However, the deterministic architecture also showed reduced flexibility on some conditional
+    instructions. The results suggest that increasing the number of agents does not inherently improve reliability. In this controlled transactional
+    setting, explicit state management and deterministic control of critical workflow transitions were more important than multi-agent decomposition
+    alone.
+
+### R00162 | 2026 | article | Lang: pt
+TI: Orchestration, Interoperability, and Architecture in LLM-Based Multi-Agent Systems: A Systematic Mapping Study
+AB: A integração entre Sistemas Multiagentes (Multi-Agent Systems – MAS) e Modelos de Linguagem de Grande Escala (Large Language Models – LLMs) tem
+    impulsionado o desenvolvimento de sistemas inteligentes ao permitir raciocínio, uso de ferramentas e colaboração autônoma entre agentes
+    especializados. No entanto, a rápida expansão da área resultou em um cenário de pesquisa ainda fragmentado quanto aos mecanismos de orquestração,
+    estratégias de comunicação, interoperabilidade e organização arquitetural. Este artigo apresenta um Mapeamento Sistemático da Literatura (MSL) com
+    o objetivo de identificar e organizar como a literatura aborda essas dimensões em sistemas MAS–LLM. Seguindo as diretrizes de Kitchenham, foram
+    analisados 166 estudos recuperados nas bases IEEE Xplore, ACM Digital Library e Web of Science, com buscas finais conduzidas entre janeiro e
+    fevereiro de 2026. Os resultados revelam um ecossistema emergente de frameworks de orquestração, mecanismos estruturados de comunicação entre
+    agentes e predominância de arquiteturas hierárquicas, híbridas e baseadas em grafos. O estudo também identifica lacunas críticas relacionadas à
+    padronização de protocolos, métodos robustos de avaliação, escalabilidade, segurança e reprodutibilidade. Como principal contribuição, este
+    trabalho organiza conhecimentos dispersos sobre ferramentas, mecanismos de orquestração, estratégias de interoperabilidade, abordagens
+    arquiteturais, aplicações e lacunas de pesquisa, oferecendo uma visão estruturada para orientar pesquisas futuras sobre sistemas MAS–LLM
+    confiáveis, robustos e interoperáveis.
+
+### R00163 | 2026 | article | Lang: en
+TI: OpenAI single-agent LLM architecture reduces computational overhead relative to multi-agent orchestration in a simulated mars rover
+    decision-support benchmark
+AB: Mars rover missions require decision-support systems that can interpret terrain, telemetry, environmental conditions, and mission objectives under
+    delayed communication with Earth. This study evaluates whether multi-agent orchestration improves simulated Mars rover decision support compared
+    with a single-agent baseline. A controlled benchmark of 100 synthetic mission-inspired rover scenarios was evaluated using OpenAI GPT-4o and
+    GPT-5.5, with five repeated runs per scenario and architecture. Model-facing scenario inputs were separated from evaluator-side labels so that
+    expected actions and hazards were reserved for scoring only. Performance was measured using decision accuracy, exact and substring-based semantic
+    hazard F1, hazard error counts, latency, token usage, scenario-level paired statistical comparisons, and GPT-4o specialist-agent ablations. Across
+    the tested OpenAI configurations, the single-agent architecture showed numerical advantages in decision accuracy and hazard-label alignment, but
+    these decision-quality differences were not consistently significant under scenario-level statistical analysis with Holm-Bonferroni adjustment.
+    The only decision-quality metric remaining significant was GPT-5.5 exact hazard F1, although absolute values were very low. The most reliable
+    difference was computational efficiency: the single-agent architecture required substantially lower latency and token usage than the
+    prompt-defined multi-agent orchestration architecture. Multi-agent orchestration generated broader hazard lists, including plausible non-canonical
+    observations, but did not reliably improve aggregate decision accuracy or hazard F1. These findings suggest that, for short-context, tool-less,
+    static decision-support tasks where all relevant context is available in a single input, multi-agent orchestration should be treated as a
+    cost-bearing design choice rather than an assumed improvement. The study contributes a reproducible architecture-level benchmark for evaluating
+    when LLM-based orchestration is worth its operational cost in mission-inspired workflows.
+
+### R00164 | 2026 | preprint | Lang: en
+TI: Benchmarking Multi-Agent LLM Architectures for Financial Document Processing: A Comparative Study of Orchestration Patterns, Cost-Accuracy
+    Tradeoffs and Production Scaling Strategies
+AB: The adoption of large language models (LLMs) for structured information extraction from financial documents has accelerated rapidly, yet
+    production deployments face fundamental architectural decisions with limited empirical guidance. We present a systematic benchmark comparing four
+    multi-agent orchestration architectures: sequential pipeline, parallel fan-out with merge, hierarchical supervisor-worker and reflexive
+    self-correcting loop. These are evaluated across five frontier and open-weight LLMs on a corpus of 10,000 SEC filings (10-K, 10-Q and 8-K forms).
+    Our evaluation spans 25 extraction field types covering governance structures, executive compensation and financial metrics, measured along five
+    axes: field-level F1, document-level accuracy, end-to-end latency, cost per document and token efficiency. We find that reflexive architectures
+    achieve the highest field-level F1 (0.943) but at 2.3x the cost of sequential baselines, while hierarchical architectures occupy the most
+    favorable position on the cost-accuracy Pareto frontier (F1 0.921 at 1.4x cost). We further present ablation studies on semantic caching, model
+    routing and adaptive retry strategies, demonstrating that hybrid configurations can recover 89\% of the reflexive architecture's accuracy gains at
+    only 1.15x baseline cost. Our scaling analysis from 1K to 100K documents per day reveals non-obvious throughput-accuracy degradation curves that
+    inform capacity planning. These findings provide actionable guidance for practitioners deploying multi-agent LLM systems in regulated financial
+    environments.
+
+### R00165 | 2026 | article | Lang: en
+TI: Autonomous Evaluation Architectures: Multi-Agent LLM Pipelines, Browser-Grounded Testing: Programmatic Alignment via DSPy, and Adversarial
+    Robustness in Production Orchestration Systems
+AB: Evaluating multi-agent large language model systems requires fundamentally different approaches than evaluating single-model outputs. Conventional
+    benchmarks assess isolated model capabilities in controlled conditions, but production multi-agent pipelines exhibit emergent failure modes that
+    only manifest through agent interactions across pipeline stages. An individual agent may produce valid output that, when consumed by a downstream
+    agent, leads to semantically incorrect or structurally broken final artifacts, a class of failures that per-agent evaluation cannot detect by
+    design. This article introduces AgentForge-Eval, a closed-loop evaluation architecture that combines browser-grounded execution testing,
+    multi-layer deterministic and semantic assertion frameworks, and programmatic prompt alignment to autonomously detect, diagnose, and remediate
+    multi-agent failures. Unlike static benchmarks that assess what models produce, AgentForge-Eval tests what multi-agent outputs actually do by
+    executing generated artifacts in headless browser environments and feeding runtime results back into an iterative fix loop with formal convergence
+    guarantees. Deployment in a production multi-agent pipeline demonstrates substantial improvements in first-pass acceptance rates, significant
+    reductions in iterations required before approval, and detection of a materially larger share of failures than semantic judge evaluation captures
+    alone. Programmatic optimization using the full evaluation stack as its objective achieves additional composite metric gains through automated
+    cross-stage prompt alignment. The framework contributes a formal taxonomy of multi-agent failure modes and empirical evidence that
+    browser-grounded evaluation captures a failure class that proxy-metric assessment cannot reach. [abstract from Crossref]
+
+### R00166 | 2025 | article | Lang: en
+TI: LangChain & LangGraph in Production: Architectures for Multi-Agent LLM Systems
+AB: As large language models (LLMs) transition from research labs into production environments, the demand for robust orchestration frameworks that
+    manage multiple interacting agents has surged. LangChain and LangGraph have emerged as pioneering frameworks enabling developers to construct,
+    deploy, and scale multi-agent systems efficiently. This paper explores the architectural underpinnings of LangChain and LangGraph, examining how
+    they facilitate the coordination, memory management, and communication of autonomous LLM agents. By integrating symbolic reasoning with generative
+    capabilities, these frameworks pave the way for sophisticated workflows such as autonomous research, document parsing, customer support, and
+    decision-making agents. We critically analyze production-level considerations, including scalability, modularity, fault tolerance, and state
+    management, and demonstrate how LangChain and LangGraph enable rapid iteration while ensuring stability and transparency. This study contributes a
+    comprehensive blueprint for engineers aiming to build intelligent, agent-based AI systems for real-world applications.
+
+### R00167 | 2025 | preprint | Lang: en
+TI: Gradientsys: A Multi-Agent LLM Scheduler with ReAct Orchestration
+AB: We present Gradientsys, a next-generation multi-agent scheduling framework that coordinates diverse specialized AI agents using a typed
+    Model-Context Protocol (MCP) and a ReAct-based dynamic planning loop. At its core, Gradientsys employs an LLM-powered scheduler for intelligent
+    one-to-many task dispatch, enabling parallel execution of heterogeneous agents such as PDF parsers, web search modules, GUI controllers, and web
+    builders. The framework supports hybrid synchronous/asynchronous execution, respects agent capacity constraints, and incorporates a robust
+    retry-and-replan mechanism to handle failures gracefully. To promote transparency and trust, Gradientsys includes an observability layer streaming
+    real-time agent activity and intermediate reasoning via Server-Sent Events (SSE). We offer an architectural overview and evaluate Gradientsys
+    against existing frameworks in terms of extensibility, scheduling topology, tool reusability, parallelism, and observability. Experiments on the
+    GAIA general-assistant benchmark show that Gradientsys achieves higher task success rates with reduced latency and lower API costs compared to a
+    MinionS-style baseline, demonstrating the strength of its LLM-driven multi-agent orchestration.
+
+### R00168 | 2026 | article | Lang: en
+TI: Privacy-Preserving LLM Infrastructure With Multi-Agent Orchestration And RAG-Driven Retrieval
+AB: The rapid integration of large language models (LLMs) into data-intensive and regulated environments has intensified concerns related to privacy,
+    governance, and reliable knowledge use. This study proposes a privacy-preserving LLM infrastructure that integrates multi-agent orchestration with
+    retrieval-augmented generation (RAG) to address these challenges in a systematic manner. The architecture decomposes system intelligence into
+    specialized agents responsible for retrieval, reasoning, privacy enforcement, validation, and orchestration, while dynamically grounding model
+    outputs through policy-aware retrieval from secure knowledge bases. Experimental results demonstrate that the proposed approach significantly
+    improves task accuracy, contextual relevance, and system robustness compared to single-agent and non-RAG baselines, while substantially reducing
+    hallucination rates, data exposure incidents, and access policy violations. The findings further highlight enhanced auditability and governance as
+    direct outcomes of role-based agent isolation and controlled inter-agent communication. Overall, this study establishes that privacy-by-design,
+    when embedded at the architectural level, enables scalable and trustworthy LLM deployments suitable for sensitive and enterprise-grade
+    applications.
+
+### R00169 | 2025 | book-chapter | Lang: en
+TI: Orchestrating Multi-Agent Applications With Langflow and Large Language Models (LLMs)
+AB: This chapter will provide a comprehensive overview of multi agent systems, their architecture and of how Langflow can be employed to create,
+    orchestrate, and manage a network of agents that communicate and collaborate using LLMs. We will demonstrate the power of this approach in
+    scenarios such as automated decision-making, knowledge management, and intelligent automation. Moreover, we will examine how Langflow's flexible
+    architecture allows for a dynamic combination of agent types, ranging from simple rule-based agents to advanced models powered by LLMs.
+
+### R00170 | 2025 | article | Lang: en
+TI: CLOUD-NATIVE ORCHESTRATION PATTERNS FOR MULTI-AGENT HEALTHCARE LLMS
+AB: Healthcare organizations increasingly deploy multi-agent large language models (LLMs) for clinical triage, diagnostic support, and documentation.
+    However, deployment at scale requires coordination across distributed cloud infrastructure while satisfying HIPAA, GDPR, and HL7 FHIR
+    interoperability requirements. We evaluated three orchestration patterns—Kubernetes-native microservices, serverless Knative, and hybrid
+    edge-cloud—for multi-agent healthcare LLM orchestration using synthetic clinical data (10,000 patients, 45,000 encounters via Synthea).
+    Multi-cloud experiments across AWS, Azure, and GCP (15 repetitions per pattern; n=405 total) demonstrate that edge-local deployment reduces
+    latency 45% (triage: 2.08s vs. 3.81s) and maintains 99.97% compliance adherence (±0.03%) across 1.2 million policy-controlled PHI accesses.
+    Multi-agent diagnostic consensus improved accuracy from 82.8% (single-agent) to 87.1% (ANOVA: F(2,403)=18.4, p<0.001, η²=0.20) with greatest
+    benefits for complex multi-system conditions. Clinical documentation ratings by three board-certified physicians (κ=0.72 inter-rater agreement)
+    achieved 4.15/5 mean acceptability on synthetic cases, though generalization to real clinical practice requires prospective validation. We propose
+    a reference architecture integrating Istio service mesh (mTLS, policy enforcement), Knative event-driven activation, and Kubernetes-native
+    microservices, establishing design guidelines for healthcare organizations selecting orchestration patterns based on latency, cost, and compliance
+    constraints. Limitations include reliance on synthetic ground truth, single-timepoint evaluation, and unknown generalization to alternative LLM
+    architectures.
+
+### R00171 | 2026 | article | Lang: en
+TI: Multi-Agent LLM Systems: Memory Management, Coordination Failures and Semantic Conflict Resolution
+AB: As large language model (LLM) systems move from using one agent at a time to working with multiple agents together, keeping the system stable and
+    ensuring memory stays accurate is still a major challenge. Making linear tasks work with multiple agents hurts performance by up to 70% because of
+    extra communication and problems that spread out, but tasks that can be done at the same time can improve performance by up to 81% (Kim et al.,
+    2025). Right now, the memory management tools we use like flat conversation logs, RAG retrieval and single-agent versioning systems (Wu et al.,
+    2025; Su et al., 2026) do not work well when there are conflicts in open-domain semantic merges. They either need strict locks or special
+    compilers for specific domains to handle these issues. To tackle these bottlenecks, this review paper brings together real-world failure
+    categories, system-level checks and memory designs. It introduces a Git-managed multi-agent framework that includes dynamic task assignment,
+    secure branch execution in isolated environments and external oversight using an LLM as a judge, along with council-based meaning-based decision
+    making. In the end, we identify and outline the main research questions that still need to be addressed in areas like sharing experiences between
+    different agents, figuring out the causes of faults and resolving conflicts in meaning.
+
+### R00172 | 2026 | article | Lang: en
+TI: Coordination Reliability in LLM Multi-Agent Systems: Progress, Failure Detection, Recovery, and Termination
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00173 | 2026 | article | Lang: en
+TI: Entropy Accumulation and Coordination Collapse: How Silent Failure, Communication Inefficiency, Deliberation Pathology, and Censored Feedback
+    Jointly Define a Degradation Topology in Multi-Agent LLM Systems
+AB: This version removes a result from a withdrawn preprint. Version 2 listed CONCAT (arXiv:2605.29612) and its "up to 2.02x efficiency gains" among
+    the architectural interventions that report substantial improvements, in the section on what the synthesis does not imply. On 2026-09-22 the
+    authors withdrew that manuscript, writing: "We identified a potential issue in the repeated-run evaluation of our method that may have caused
+    unintended prompt overlap across runs and affected the reported results. We therefore withdraw the manuscript for further investigation and
+    re-evaluation". The figure is removed and the withdrawal is recorded in the text; nothing else in the synthesis relied on CONCAT, and the thesis
+    is unchanged. Typographic dashes are removed, Greek letters and the entropy growth formula now render in the PDF, and the file carries a neutral
+    name. The abstract below is unchanged apart from punctuation. The problem was found by an automated check and confirmed by hand against arXiv;
+    this version has not had a full claim-by-claim audit. Multi-agent LLM systems are increasingly deployed in consequential settings, network
+    diagnostics, clinical reasoning, financial oracles, robotic control, yet their failure modes remain poorly characterised at the system level. This
+    paper advances a candidate structural reading: that degradation in multi-agent LLM systems is not primarily a function of individual model quality
+    but emerges from the interaction of four compounding mechanisms operating across the coordination stack. We identify these as (1) entropy
+    accumulation from intrinsic agent properties that grow monotonically with interaction rounds, (2) communication inefficiency arising from
+    redundant token generation and poorly structured information exchange, (3) deliberation pathology in which consensus mechanisms propagate rather
+    than correct errors, and (4) censored feedback that prevents agents from distinguishing coordination failure from stochastic task failure. Drawing
+    on findings from cs.MA and cs.DC preprints, we argue, as a heuristic reading, not a formal derivation, that these four mechanisms occupy distinct
+    layers of the coordination stack but interact in ways that make system-level degradation substantially harder to diagnose than any single-layer
+    failure. The thesis generates concrete falsification paths: the entropy growth rate α should be measurable and architecture-dependent;
+    communication efficiency gains should be separable from accuracy gains in ablation; deliberation accuracy should correlate negatively with
+    inter-model error correlation; and censored-feedback regret should decompose into structural-search and statistical-monitoring terms with distinct
+    scaling behaviours. We argue that treating these mechanisms as jointly constitutive of a degradation topology, rather than as independent bugs,
+    motivates a candidate class of system-level monitoring primitives. The abstract reports empirical findings from the cited preprints; whether the
+    interaction effects generalise beyond the specific architectures and benchmarks studied is open. All cited papers are arXiv preprints and have not
+    been peer-reviewed; findings should be treated as preliminary. Authorship: Saluca Agentic AI Research Team (Saluca LLC). AI-drafted synthesis from
+    an arXiv preprint corpus, originally drafted 2026-06-11, produced under the direction of Cristian Ruvalcaba, the accountable human author. Not
+    peer-reviewed. AI disclosure. This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted,
+    searched and analysed under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an
+    author or contributor, because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately
+    the whole of it.
+
+### R00174 | 2026 | article | Lang: en
+TI: Silent Entropy and Structural Fragility: How Communication Isolation, Coordination Debt, Adversarial Symmetry, Consensus Illusions, and
+    Topology-Memory Coupling Jointly Define a Candidate Failure Taxonomy for Deployed Multi-Agent LLM Systems
+AB: Version 2 — revised in response to an external structural review and an automated critique pass. See "Response to Review" appendix in the PDF for
+    the change log. As large language model (LLM)-based multi-agent systems (MAS) move from research benchmarks into operational deployment, a set of
+    recurring structural failure modes appears to be emerging that cannot be readily attributed to any single component defect. This paper synthesizes
+    findings from recent cs.MA and cs.DC preprints into a candidate taxonomy of MAS failure patterns, organized around a central thesis: **MAS
+    failures may be predominantly structural rather than component-level, arising from mismatches between coordination topology, memory architecture,
+    communication channel assumptions, adversarial scaling dynamics, and consensus semantics.** We state plainly that this is a *heuristic reading*
+    across the cited sources — a pattern read off a set of independently-motivated abstracts — not a derivation from a shared formal framework. The
+    five failure classes do not share a common mathematical object; they share a family resemblance that we make explicit and then test. The synthesis
+    draws principally on: (1) empirical evidence that entropy accumulates monotonically in LLM agent systems across interaction rounds when a
+    sufficient subset of intrinsic properties co-exist [corpus:arxiv:2606.08162]; (2) a demonstration that scheduled cross-agent memory injection
+    silently fails due to hardcoded architectural isolation in one production framework [corpus:arxiv:2606.04896]; (3) findings that model scale
+    creates a compliance-correction asymmetry in adversarial linear pipelines, where larger models become more obedient to malicious instructions
+    [corpus:arxiv:2606.12709]; (4) evidence that answer-level consensus in multi-agent debate masks reasoning-level divergence
+    [corpus:arxiv:2606.08457]; (5) the counter-intuitive result that memory depth and network topology interact to flip the sign of coordination speed
+    in a stylized model [corpus:arxiv:2606.04197]; and (6) a result that deliberative consensus degrades oracle accuracy below single-model baselines
+    through error propagation on a specific question set [corpus:arxiv:2605.30802]. Two further papers ([corpus:arxiv:2606.13594],
+    [corpus:arxiv:2606.13068]) are retained only in a weakly-connected addendum. Together, these findings *suggest* — they do not establish — that MAS
+    deployment safety may require co-design of topology, memory depth, channel verification, and consensus semantics, none of which appears sufficient
+    in isolation. Falsification path: a controlled experiment holding task fixed while independently varying topology class, memory depth, and channel
+    architecture should produce predictable failure-mode signatures if the taxonomy is structurally grounded; if signatures vary only with model-level
+    noise, the structural framing fails. --- Authorship: Saluca Agentic AI Research Team (Saluca LLC). AI-drafted from arXiv preprint corpus on the
+    date in the filename. Cited arXiv preprints: 2605.30802, 2606.04197, 2606.04896, 2606.08162, 2606.08457, 2606.12709, 2606.13068, 2606.13594 AI
+    disclosure. This work was produced with an agentic AI research apparatus operated by Saluca Labs. The apparatus drafted, searched and analysed
+    under direction. Cristian Ruvalcaba is the human author and is accountable for the content. No AI system is listed as an author or contributor,
+    because authorship entails accountability that a model cannot hold; this disclosure is the credit, and it is deliberately the whole of it.
+
+### R00175 | 2026 | preprint | Lang: en
+TI: Coordination as an Architectural Layer for LLM-Based Multi-Agent Systems
+AB: Multi-agent LLM systems fail in production at rates between 41% and 87%, mostly due to coordination defects rather than base-model capability.
+    Existing responses split between cataloguing failure modes empirically and shipping declarative orchestration frameworks as engineering tools;
+    neither delivers a principled mapping from coordination configuration to predictable failure-mode signature. We argue that coordination should be
+    treated as a configurable architectural layer, separable from agent logic and from information access, enabling architectural reasoning rather
+    than only engineering productivity. We instantiate this with an information-controlled design on prediction markets: a single LLM, fixed tools,
+    fixed per-call output cap, and fixed prompt template across five reference coordination configurations, with total compute per question treated as
+    an endogenous architectural output. The Murphy decomposition of the Brier score separates calibration from discriminative power, so configurations
+    leave distinguishable signatures even when aggregate scores coincide. On 100 Polymarket binary markets resolved after the model's training cutoff
+    (claude-opus-4-6) we report Murphy signatures, a cost-quality Pareto frontier, category-conditioned analysis, and a bootstrap power-projection.
+    Three of five pre-specified predictions are upheld in direction; two configurations dominate the Pareto frontier within this regime; exploratory
+    bootstrap intervals separate consensus alignment from others, though pairwise tests do not survive Bonferroni correction at n=100. We also deploy
+    the same configurations as live agents on Foresight Arena under web-search-enabled conditions, as an on-chain replication channel accumulating in
+    parallel. Harness, trace dataset, and production agents are released. We position this as a methodology-validating first instantiation, not a
+    general cross-model claim.
+
+### R00176 | 2026 | article | Lang: en
+TI: TRiSM for Agentic AI: A review of Trust, Risk, and Security Management in LLM-based Agentic Multi-Agent Systems
+AB: Agentic AI systems, built upon large language models (LLMs) and deployed in multi-agent configurations, are redefining intelligence, autonomy,
+    collaboration, and decision-making across enterprise and societal domains. This review presents a structured analysis of Trust, Risk, and Security
+    Management (TRiSM) in the context of LLM-based Agentic Multi-Agent Systems (AMAS). We begin by examining the conceptual foundations of Agentic AI
+    and highlight its architectural distinctions from traditional AI agents. We then adapt and extend the AI TRiSM framework for Agentic AI,
+    structured around key pillars: Explainability, ModelOps, Security, Privacy and their Lifecycle Governance , each contextualized to the challenges
+    of AMAS. A risk taxonomy is proposed to capture the unique threats and vulnerabilities of Agentic AI, ranging from coordination failures to
+    prompt-based adversarial manipulation. To make coordination and tool use measurable in practice, we propose two metrics: the Component Synergy
+    Score (CSS), which captures inter-agent enablement, and the Tool Utilization Efficacy (TUE), which evaluates whether tools are invoked correctly
+    and efficiently. We further discuss strategies for improving explainability in Agentic AI, as well as approaches to enhancing security and privacy
+    through encryption, adversarial robustness, and regulatory compliance. The review concludes with a research roadmap for the responsible
+    development and deployment of Agentic AI, highlighting key directions to align emerging systems with TRiSM principles-ensuring safety,
+    transparency, and accountability in their operation.
+
+### R00177 | 2025 | preprint | Lang: en
+TI: CodeCRDT: Observation-Driven Coordination for Multi-Agent LLM Code Generation
+AB: Multi-agent LLM systems fail to realize parallel speedups due to costly coordination. We present CodeCRDT, an observation-driven coordination
+    pattern where agents coordinate by monitoring a shared state with observable updates and deterministic convergence, rather than explicit message
+    passing. Using Conflict-Free Replicated Data Types (CRDTs), CodeCRDT enables lock-free, conflict-free concurrent code generation with strong
+    eventual consistency. Evaluation across 600 trials (6 tasks, 50 runs per mode) shows both benefits and trade-offs: up to 21.1% speedup on some
+    tasks, up to 39.4% slowdown on others, and 100% convergence with zero merge failures. The study formalizes observation-driven coordination for
+    stochastic LLM agents, revealing semantic conflict rates (5-10%) and quality-performance tradeoffs, and provides empirical characterization of
+    when parallel coordination succeeds versus fails based on task structure.
+
+### R00178 | 2024 | article | Lang: en
+TI: A survey on LLM-based multi-agent systems: workflow, infrastructure, and challenges
+AB: The pursuit of more intelligent and credible autonomous systems, akin to human society, has been a long-standing endeavor for humans. Leveraging
+    the exceptional reasoning and planning capabilities of large language models (LLMs), LLM-based agents have been proposed and have achieved
+    remarkable success across a wide array of tasks. Notably, LLM-based multi-agent systems (MAS) are considered a promising pathway towards realizing
+    general artificial intelligence that is equivalent to or surpasses human-level intelligence. In this paper, we present a comprehensive survey of
+    these studies, offering a systematic review of LLM-based MAS. Adhering to the workflow of LLM-based multi-agent systems, we synthesize a general
+    structure encompassing five key components: profile, perception, self-action, mutual interaction, and evolution. This unified framework
+    encapsulates much of the previous work in the field. Furthermore, we illuminate the extensive applications of LLM-based MAS in two principal
+    areas: problem-solving and world simulation. Finally, we discuss in detail several contemporary challenges and provide insights into potential
+    future directions in this domain.
+
+### R00179 | 2025 | preprint | Lang: en
+TI: Byzantine-Robust Decentralized Coordination of LLM Agents
+AB: Collaboration among multiple large language model (LLM) agents is a promising approach to overcome inherent limitations of single-agent systems,
+    such as hallucinations and single points of failure. As LLM agents are increasingly deployed on open blockchain platforms, multi-agent systems
+    capable of tolerating malicious (Byzantine) agents have become essential. Recent Byzantine-robust multi-agent systems typically rely on
+    leader-driven coordination, which suffers from two major drawbacks. First, they are inherently vulnerable to targeted attacks against the leader.
+    If consecutive leaders behave maliciously, the system repeatedly fails to achieve consensus, forcing new consensus rounds, which is particularly
+    costly given the high latency of LLM invocations. Second, an underperforming proposal from the leader can be accepted as the final answer even
+    when higher-quality alternatives are available, as existing methods finalize the leader's proposal once it receives a quorum of votes. To address
+    these issues, we propose DecentLLMs, a novel decentralized consensus approach for multi-agent LLM systems, where worker agents generate answers
+    concurrently and evaluator agents independently score and rank these answers to select the best available one. This decentralized architecture
+    enables faster consensus despite the presence of Byzantine agents and consistently selects higher-quality answers through Byzantine-robust
+    aggregation techniques. Experimental results demonstrate that DecentLLMs effectively tolerates Byzantine agents and significantly improves the
+    quality of selected answers.
+
+### R00180 | 2024 | preprint | Lang: en
+TI: LLM Multi-Agent Systems: Challenges and Open Problems
+AB: This paper explores multi-agent systems and identify challenges that remain inadequately addressed. By leveraging the diverse capabilities and
+    roles of individual agents, multi-agent systems can tackle complex tasks through agent collaboration. We discuss optimizing task allocation,
+    fostering robust reasoning through iterative debates, managing complex and layered context information, and enhancing memory management to support
+    the intricate interactions within multi-agent systems. We also explore potential applications of multi-agent systems in blockchain systems to shed
+    light on their future development and application in real-world distributed systems.
+
+### R00181 | 2026 | preprint | Lang: en
+TI: AgentWorld: Benchmarking Long-Horizon Collaboration of Multi-agent LLMs
+AB: Existing multi-agent benchmarks primarily test in competitive settings, short-horizon interactions under 20 steps, or simply aggregate individual
+    performance, failing to isolate and highlight genuine collaboration capabilities of LLM-based agents. We introduce AgentWorld, a benchmark of 100
+    human-annotated tasks (with 100 augmented variants) for evaluating long-horizon, multi-agent collaboration. Tasks span 50+ interaction rounds
+    across a rich MMORPG sandbox and require 3-20 agents with asymmetric roles and abilities to coordinate through communication, joint planning, and
+    resource sharing under a blackbox setting where each agent acts independently without access to others' internal states. To quantify collaboration
+    effectiveness in addition to conventional binary task success, we propose Causal Collaboration Effectiveness (CCE), a graph-based metric that
+    traces causal dependencies between agent actions and measures what fraction of a team's effort actually contributed to the outcome. Experiments
+    with Gemini 3 Flash, Claude Haiku 4.5, GPT-5 Mini, and DeepSeek R1-70B show that even the best model achieves only 52.0% task success, with
+    systematic failure modes including communication breakdowns, role confusion, and inability to maintain shared plans across rounds. AgentWorld is
+    fully open-source.
+
+### R00182 | 2026 | article | Lang: en
+TI: From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review
+AB: Large language models and autonomous AI agents have evolved rapidly, resulting in a diverse array of evaluation benchmarks, frameworks, and
+    collaboration protocols. Driven by the growing need for standardized evaluation and integration, we systematically consolidate these fragmented
+    efforts into a unified framework. However, the landscape remains fragmented and lacks a unified taxonomy or comprehensive survey. Therefore, we
+    present a side-by-side comparison of benchmarks developed between 2019 and 2025 that evaluate these models and agents across multiple domains. In
+    addition, we propose a taxonomy of approximately 60 benchmarks that cover general and academic knowledge reasoning, mathematical problem-solving,
+    code generation and software engineering, factual grounding and retrieval, domain-specific evaluations, multimodal and embodied tasks, task
+    orchestration, and interactive assessments. Furthermore, we review AI-agent frameworks introduced between 2023 and 2025 that integrate large
+    language models with modular toolkits to enable autonomous decision-making and multi-step reasoning. Moreover, we present real-world applications
+    of autonomous AI agents in materials science, biomedical research, academic ideation, software engineering, synthetic data generation, chemical
+    reasoning, mathematical problem-solving, geographic information systems, multimedia, healthcare, and finance. We then survey key agent-to-agent
+    collaboration protocols, namely the Agent Communication Protocol (ACP), the Model Context Protocol (MCP), and the Agent-to-Agent Protocol (A2A).
+    Finally, we discuss recommendations for future research, focusing on advanced reasoning strategies, failure modes in multi-agent LLM systems,
+    automated scientific discovery, dynamic tool integration via reinforcement learning, integrated search capabilities, and security vulnerabilities
+    in agent protocols.
+
+### R00183 | 2025 | preprint | Lang: en
+TI: MAGPIE: A benchmark for Multi-AGent contextual PrIvacy Evaluation
+AB: A core challenge for autonomous LLM agents in collaborative settings is balancing robust privacy understanding and preservation alongside task
+    efficacy. Existing privacy benchmarks only focus on simplistic, single-turn interactions where private information can be trivially omitted
+    without affecting task outcomes. In this paper, we introduce MAGPIE (Multi-AGent contextual PrIvacy Evaluation), a novel benchmark of 200
+    high-stakes tasks designed to evaluate privacy understanding and preservation in multi-agent collaborative, non-adversarial scenarios. MAGPIE
+    integrates private information as essential for task resolution, forcing agents to balance effective collaboration with strategic information
+    control. Our evaluation reveals that state-of-the-art agents, including GPT-5 and Gemini 2.5-Pro, exhibit significant privacy leakage, with Gemini
+    2.5-Pro leaking up to 50.7% and GPT-5 up to 35.1% of the sensitive information even when explicitly instructed not to. Moreover, these agents
+    struggle to achieve consensus or task completion and often resort to undesirable behaviors such as manipulation and power-seeking (e.g., Gemini
+    2.5-Pro demonstrating manipulation in 38.2% of the cases). These findings underscore that current LLM agents lack robust privacy understanding and
+    are not yet adequately aligned to simultaneously preserve privacy and maintain effective collaboration in complex environments.
+
+### R00184 | 2026 | preprint | Lang: en
+TI: MAServeBench: Benchmarking Multi-Agent LLM Serving Systems with Hierarchical Collaboration Workloads
+AB: Large language model (LLM)-based multi-agent systems (MAS) coordinate specialized agents to solve complex tasks, turning each user request into
+    interdependent model and tool operations. Unlike independent requests, these operations become ready at different times and consume evolving
+    context as agents coordinate and exchange results. This creates changing patterns of concurrency, computation, and memory demand that can expose
+    different bottlenecks in LLM serving hardware. Yet benchmarking these effects requires capturing the collaboration rules that generate serving
+    workloads, beyond the requests observed during execution. We present MAServeBench, a benchmark that treats multi-agent collaboration as a
+    configurable dimension of serving workloads for LLM serving and hardware evaluation. Its composable stages capture how agents coordinate and
+    exchange context in documented MAS workflows, enabling native executions to generate different workloads even when task inputs and tools remain
+    unchanged. Hierarchical Semantic Traces preserve realized operations and dependencies for reproducible fixed-work replay and as inputs to
+    architecture simulators. Task-linked measurements connect these workloads to serving execution and GPU/NPU hardware behavior, revealing why
+    serving efficiency does not always translate into timely task completion. The benchmark code is available at
+    https://github.com/ShengxuanQiu/MAServeBench.
+
+### R00185 | 2024 | preprint | Lang: en
+TI: Benchmark Self-Evolving: A Multi-Agent Framework for Dynamic LLM Evaluation
+AB: This paper presents a benchmark self-evolving framework to dynamically evaluate rapidly advancing Large Language Models (LLMs), aiming for a more
+    accurate assessment of their capabilities and limitations. We utilize a multi-agent system to manipulate the context or question of original
+    instances, reframing new evolving instances with high confidence that dynamically extend existing benchmarks. Towards a more scalable, robust and
+    fine-grained evaluation, we implement six reframing operations to construct evolving instances testing LLMs against diverse queries, data noise
+    and probing their problem-solving sub-abilities. With this framework, we extend benchmark datasets of four tasks. Experimental results show a
+    general performance decline in most LLMs against their original results. This decline under our scalable and robust evaluations, alongside our
+    fine-grained evaluation, more accurately reflect models' capabilities. Besides, our framework widens performance discrepancies both between
+    different models and within the same model across various tasks, facilitating more informed model selection for specific tasks (Code and data are
+    available at https://github.com/NanshineLoong/Self-Evolving-Benchmark).
+
+### R00186 | 2025 | preprint | Lang: en
+TI: LLM-Hanabi: Evaluating Multi-Agent Gameplays with Theory-of-Mind and Rationale Inference in Imperfect Information Collaboration Game
+AB: Effective multi-agent collaboration requires agents to infer the rationale behind others' actions, a capability rooted in Theory-of-Mind (ToM).
+    While recent Large Language Models (LLMs) excel at logical inference, their ability to infer rationale in dynamic, collaborative settings remains
+    under-explored. This study introduces LLM-Hanabi, a novel benchmark that uses the cooperative game Hanabi to evaluate the rationale inference and
+    ToM of LLMs. Our framework features an automated evaluation system that measures both game performance and ToM proficiency. Across a range of
+    models, we find a significant positive correlation between ToM and in-game success. Notably, first-order ToM (interpreting others' intent)
+    correlates more strongly with performance than second-order ToM (predicting others' interpretations). These findings highlight that for effective
+    AI collaboration, the ability to accurately interpret a partner's rationale is more critical than higher-order reasoning. We conclude that
+    prioritizing first-order ToM is a promising direction for enhancing the collaborative capabilities of future models.
+
+### R00187 | 2024 | preprint | Lang: en
+TI: Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications
+AB: AI agents powered by large language models (LLMs) have shown strong capabilities in problem solving. Through combining many intelligent agents,
+    multi-agent collaboration has emerged as a promising approach to tackle complex, multi-faceted problems that exceed the capabilities of single AI
+    agents. However, designing the collaboration protocols and evaluating the effectiveness of these systems remains a significant challenge,
+    especially for enterprise applications. This report addresses these challenges by presenting a comprehensive evaluation of coordination and
+    routing capabilities in a novel multi-agent collaboration framework. We evaluate two key operational modes: (1) a coordination mode enabling
+    complex task completion through parallel communication and payload referencing, and (2) a routing mode for efficient message forwarding between
+    agents. We benchmark on a set of handcrafted scenarios from three enterprise domains, which are publicly released with the report. For
+    coordination capabilities, we demonstrate the effectiveness of inter-agent communication and payload referencing mechanisms, achieving end-to-end
+    goal success rates of 90%. Our analysis yields several key findings: multi-agent collaboration enhances goal success rates by up to 70% compared
+    to single-agent approaches in our benchmarks; payload referencing improves performance on code-intensive tasks by 23%; latency can be
+    substantially reduced with a routing mechanism that selectively bypasses agent orchestration. These findings offer valuable guidance for
+    enterprise deployments of multi-agent systems and advance the development of scalable, efficient multi-agent collaboration frameworks.
+
+### R00188 | 2025 | preprint | Lang: en
+TI: MSCoRe: A Benchmark for Multi-Stage Collaborative Reasoning in LLM Agents
+AB: Large Language Models (LLMs) have excelled in question-answering (QA) tasks within single domains. However, their reasoning and coordination
+    capabilities in complex, multi-stage scenarios remain underexplored. Existing benchmarks typically focus on isolated tasks or narrow domains,
+    overlooking models' abilities for multi-stage collaboration and optimization without explicit external guidance. To bridge this gap, we propose
+    \textbf{MSCoRe}, a novel benchmark comprising 126696 domain-specific QA instances spanning scenarios in automotive, pharmaceutical, electronics,
+    and energy sectors. The dataset is created using a structured three-phase pipeline: dynamic sampling, iterative question-answer generation, and a
+    multi-level quality assessment to ensure data quality. Tasks are further categorized into three difficulty levels according to stage coverage and
+    complexity. With MSCoRe, we have conducted a comprehensive evaluation of various state-of-the-art LLM agents. The commercial models performed best
+    across all tasks and scenarios, but a notable gap in ROUGE scores remains between simple and complex tasks. We also tested the models' robustness
+    and found that their performance is negatively affected by noisy data. MSCoRe provides a valuable new resource for the community to evaluate and
+    improve multi-stage reasoning in LLM agents. The code and data are available at https://github.com/D3E0-source/MSCoRE.
+
+### R00189 | 2026 | article | Lang: en
+TI: Hierarchical Agentic AI Framework for Autonomous Task Planning using Large Language Model Reasoning
+AB: Large Language Models (LLMs) have brought major improvements in natural language understanding, reasoning, and intelligent content generation.
+    Although these models perform well in many applications, most existing AI systems still face difficulties while handling complex multi-step tasks
+    that require planning, coordination, and adaptability. The standard single-agent systems do not work for tasks with multiple dependencies,
+    changing objectives, or long execution workflows. Hierarchical Agentic AI Framework For Autonomous Task Planning With Large Language Model
+    Reasoning This paper The proposed framework is structured as a hierarchical multi-agent architecture comprising Supervisor Agent, Planning Agent,
+    specialized execution agents and validation layer. The framework aims at analyzing user goals, breaking them down into smaller executable
+    subtasks, and coordinating the execution of the tasks using reasoning-driven workflows. The system combines chain-of-thought reasoning, contextual
+    memory and intelligent task decomposition to improve the quality of planning and the accuracy of execution. Experimental evaluation demonstrates
+    the superiority of the proposed framework in task completion accuracy, planning efficiency and adaptability, compared to traditional single agent
+    and flat multi-agent architectures. Moreover, the framework shows improved coordination and reduced redundant execution in dynamic workflow
+    settings. The results show that hierarchical agentic architectures can deliver scalable and intelligent solutions for autonomous workflow
+    execution in enterprise automation, research assistance and AI-driven decision support systems.
+
+### R00190 | 2025 | article | Lang: en
+TI: Agentic Large Language Models, a Survey
+AB: Background: There is great interest in agentic LLMs, large language models that act as agents. Objectives: We review the growing body of work in
+    this area and provide a research agenda. Methods: Agentic LLMs are LLMs that (1) reason, (2) act, and (3) interact. We organize the literature
+    according to these three categories. Results: The research in the first category focuses on reasoning, reflection, and retrieval, aiming to
+    improve decision making; the second category focuses on action models, robots, and tools, aiming for agents that act as useful assistants; the
+    third category focuses on multi-agent systems, aiming for collaborative task solving and simulating interaction to study emergent social behavior.
+    We find that works mutually benefit from results in other categories: retrieval enables tool use, reflection improves multi-agent collaboration,
+    and reasoning benefits all categories. Conclusions: We discuss applications of agentic LLMs and provide an agenda for further research. Important
+    applications are in medical diagnosis, logistics and financial market analysis. Meanwhile, self-reflective agents playing roles and interacting
+    with one another augment the process of scientific research itself. Further, agentic LLMs provide a solution for the problem of LLMs running out
+    of training data: inference-time behavior generates new training states, such that LLMs can keep learning without needing ever larger datasets. We
+    note that there is risk associated with LLM assistants taking action in the real world—safety, liability and security are open problems—while
+    agentic LLMs are also likely to benefit society.
+
+### R00191 | 2026 | article | Lang: en
+TI: Hierarchical Multi-agent Large Language Model Reasoning for Autonomous Heterogeneous Catalyst Discovery
+AB: Artificial intelligence is reshaping scientific exploration, but most methods automate procedural tasks without engaging in scientific reasoning,
+    limiting autonomy in discovery. We demonstrate that hierarchical agentic large language model reasoning can efficiently drive simulation and
+    scientific exploration. Across two chemical applications, CO adsorption on Cu surface transition metal adatoms and on M–N–C catalysts,
+    reasoning-guided exploration reduces required atomistic simulations by up to 90% relative to heuristic or random selection. Comparisons across
+    single-agent, multi-agent, and stochastic baselines show that hierarchical strategies yield more coherent and information-efficient search
+    trajectories. Reasoning traces reveal chemically grounded decisions that cannot be explained by semantic bias or stochastic sampling. We realize
+    these agentic reasoning strategies in Materials Agents for Simulation and Theory in Electronic-structure Reasoning (MASTER), a multimodal system
+    that translates natural language into density functional theory workflows. Altogether, multi-agent collaboration accelerates heterogeneous
+    catalyst discovery and marks a step toward more autonomous, reasoning-guided scientific exploration.
+
+### R00192 | 2026 | article | Lang: en
+TI: Hierarchical Multi-Agent LLM Framework For Autonomous Task Planning And Execution
+AB: Autonomous task planning and execution using Large Language Models (LLMs) has emerged as a fundamental capability for developing intelligent
+    systems that can solve complex, multi-step problems with minimal human intervention. Despite the promising reasoning and planning capabilities
+    shown by recent autonomous agents implemented using LLM, existing single and flat multi-agent models tend to be poorly scaled to more complex
+    workflows as well as belong to the category of poor task decomposition, bottlenecks in communication and reduced coordination. The paper specifies
+    a Hierarchical Multi-agent LLM Framework to planning and execution of autonomous tasks, having the specialized LLM agents arranged into a
+    hierarchical structure to improve the efficiency of the planning process, collaborative thought and reliability of the execution. The suggested
+    framework comprises of Supervisor Agent, Planner Agent, Coordinator Agent, Executor Agent, Validator Agent and a Shared Memory Module which
+    jointly execute task understanding, hierarchical decomposition, coordinated planning, autonomous execution, continuous monitoring and adaptive
+    feedback. The methodology combines the hierarchical planning of tasks and dynamic agent coordination with shared contextual memory to effectively
+    plan task dependencies and allow a system of powerful cooperation between many agents. The proposed framework is experimentally tested with
+    representative autonomous task-planning benchmark datasets and compared with state-of-the-art LLM agent frameworks on Task Success Rate, Goal
+    Completion Rate, Plan Validity, Execution Accuracy and Task Completion Time. The experimental findings show that the suggested hierarchical
+    structure effectively enhances the quality of planning, execution effectiveness, and coordination efficiency with scalability performance in terms
+    of increasingly complicated tasks. These results show that hierarchical multi-agent LLM systems are an effective and scalable solution to
+    autonomous AI systems, such as software engineering, robotics, enterprise automation, and scientific reasoning.
+
+### R00193 | 2026 | article | Lang: en
+TI: Exploring Large Language Model‐Based Intelligent Agents: Definitions, Methods, and Prospects
+AB: The concept of the intelligent agent represents a long‐standing pursuit in artificial intelligence. Recent breakthroughs in large language models
+    (LLMs) have catalyzed a paradigm shift, enabling the development of sophisticated agents that exhibit advanced reasoning, planning, and tool‐use
+    capabilities across diverse domains. These LLM‐based agents, which leverage natural language as a universal interface for cognition and
+    interaction, are rapidly advancing from theoretical constructs to practical applications, ranging from autonomous task assistants to complex
+    multi‐agent simulations of social and economic systems. This paper provides an integrative survey of this burgeoning field. We first establish an
+    organizing framework for understanding LLM‐based agents, systematically deconstructing both single‐agent and multi‐agent systems into their core
+    components. We analyze the architectural principles and key mechanisms that underpin their intelligence, including planning paradigms, memory
+    structures, and reflection‐based self‐improvement. We further investigate the dynamics of multi‐agent systems, exploring coordination strategies,
+    communication protocols, and organizational structures. The paper also covers the crucial aspects of performance evaluation, highlighting
+    influential benchmarks and identifying key challenges. Finally, we synthesize the current landscape to discuss the primary challenges, such as the
+    intrinsic limitations of LLMs and the complexities of ensuring safety and alignment, and chart a course for future research directions, including
+    the drive toward continual learning and enhanced multi‐modal capabilities.
+
+### R00194 | 2024 | article | Lang: en
+TI: A survey on large language model based autonomous agents
+AB: Autonomous agents have long been a research focus in academic and industry communities. Previous research often focuses on training agents with
+    limited knowledge within isolated environments, which diverges significantly from human learning processes, and makes the agents hard to achieve
+    human-like decisions. Recently, through the acquisition of vast amounts of Web knowledge, large language models (LLMs) have shown potential in
+    human-level intelligence, leading to a surge in research on LLM-based autonomous agents. In this paper, we present a comprehensive survey of these
+    studies, delivering a systematic review of LLM-based autonomous agents from a holistic perspective. We first discuss the construction of LLM-based
+    autonomous agents, proposing a unified framework that encompasses much of previous work. Then, we present a overview of the diverse applications
+    of LLM-based autonomous agents in social science, natural science, and engineering. Finally, we delve into the evaluation strategies commonly used
+    for LLM-based autonomous agents. Based on the previous studies, we also present several challenges and future directions in this field.
+
+### R00195 | 2025 | review | Lang: en
+TI: A review of large language models and autonomous agents in chemistry
+AB: Large language models (LLMs) have emerged as powerful tools in chemistry, significantly impacting molecule design, property prediction, and
+    synthesis optimization. This review highlights LLM capabilities in these domains and their potential to accelerate scientific discovery through
+    automation. We also review LLM-based autonomous agents: LLMs with a broader set of tools to interact with their surrounding environment. These
+    agents perform diverse tasks such as paper scraping, interfacing with automated laboratories, and synthesis planning. As agents are an emerging
+    topic, we extend the scope of our review of agents beyond chemistry and discuss across any scientific domains. This review covers the recent
+    history, current capabilities, and design of LLMs and autonomous agents, addressing specific challenges, opportunities, and future directions in
+    chemistry. Key challenges include data quality and integration, model interpretability, and the need for standard benchmarks, while future
+    directions point towards more sophisticated multi-modal agents and enhanced collaboration between agents and experimental methods. Due to the
+    quick pace of this field, a repository has been built to keep track of the latest studies: https://github.com/ur-whitelab/LLMs-in-science.
+
+### R00196 | 2026 | preprint | Lang: en
+TI: Multi-User Large Language Model Agents
+AB: Large language models (LLMs) and LLM-based agents are increasingly deployed as assistants in planning and decision making, yet most existing
+    systems are implicitly optimized for a single-principal interaction paradigm, in which the model is designed to satisfy the objectives of one
+    dominant user whose instructions are treated as the sole source of authority and utility. However, as they are integrated into team workflows and
+    organizational tools, they are increasingly required to serve multiple users simultaneously, each with distinct roles, preferences, and authority
+    levels, leading to multi-user, multi-principal settings with unavoidable conflicts, information asymmetry, and privacy constraints. In this work,
+    we present the first systematic study of multi-user LLM agents. We begin by formalizing multi-user interaction with LLM agents as a
+    multi-principal decision problem, where a single agent must account for multiple users with potentially conflicting interests and associated
+    challenges. We then introduce a unified multi-user interaction protocol and design three targeted stress-testing scenarios to evaluate current
+    LLMs' capabilities in instruction following, privacy preservation, and coordination. Our results reveal systematic gaps: frontier LLMs frequently
+    fail to maintain stable prioritization under conflicting user objectives, exhibit increasing privacy violations over multi-turn interactions, and
+    suffer from efficiency bottlenecks when coordination requires iterative information gathering.
+
+### R00197 | 2025 | article | Lang: en
+TI: The rise and potential of large language model based agents: a survey
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00198 | 2026 | article | Lang: en
+TI: A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents
+AB: Reasoning is a fundamental cognitive process underlying inference, problem-solving, and decision-making. While large language models (LLMs)
+    demonstrate strong reasoning capabilities in closed-world settings, they struggle in open-ended and dynamic environments. Agentic reasoning marks
+    a paradigm shift by reframing LLMs as autonomous agents that plan, act, and learn through continual interaction. In this survey, we organize
+    agentic reasoning along three complementary dimensions. First, we characterize environmental dynamics through three layers: foundational agentic
+    reasoning, which establishes core single-agent capabilities including planning, tool use, and search in stable environments; self-evolving agentic
+    reasoning, which studies how agents refine these capabilities through feedback, memory, and adaptation; and collective multi-agent reasoning,
+    which extends intelligence to collaborative settings involving coordination, knowledge sharing, and shared goals. Across these layers, we
+    distinguish in-context reasoning, which scales test-time interaction through structured orchestration, from post-training reasoning, which
+    optimizes behaviors via reinforcement learning and supervised fine-tuning. We further review representative agentic reasoning frameworks across
+    real-world applications and benchmarks, including science, robotics, healthcare, autonomous research, and mathematics. This survey synthesizes
+    agentic reasoning methods into a unified roadmap bridging thought and action, and outlines open challenges and future directions, including
+    personalization, long-horizon interaction, world modeling, scalable multi-agent training, and governance for real-world deployment.
+
+### R00199 | 2024 | preprint | Lang: en
+TI: A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers in Application
+AB: LLM-based Multi-Agent Systems ( LLM-MAS ) have become a research hotspot since the rise of large language models (LLMs). However, with the
+    continuous influx of new related works, the existing reviews struggle to capture them comprehensively. This paper presents a comprehensive survey
+    of these studies. We first discuss the definition of LLM-MAS, a framework encompassing much of previous work. We provide an overview of the
+    various applications of LLM-MAS in (i) solving complex tasks, (ii) simulating specific scenarios, and (iii) evaluating generative agents. Building
+    on previous studies, we also highlight several challenges and propose future directions for research in this field.
+
+### R00200 | 2025 | preprint | Lang: en
+TI: A Survey of LLM-based Multi-agent Systems in Medicine
+AB: Large Language Model (LLM)-based multi-agent systems have shown great potential in supporting complex tasks in the medical domain, such as
+    improving diagnostic accuracy and facilitating multidisciplinary collaboration. However, despite the advancement, there is a lack of structured
+    frameworks to guide the design of these systems in medical problem-solving. In this paper, we conduct a comprehensive survey of existing medical
+    multi-agent systems, and propose a medical-specific taxonomy along three key dimensions: team composition, medical knowledge augmentation, and
+    agent interaction. We further outline several future research directions, such as incorporating human-AI collaboration to ensure that human
+    expertise and multi-agent reasoning jointly address complex clinical tasks, designing and evaluating agent profiles, and developing self-evolving
+    systems that adapt to evolving medical knowledge and rapidly changing clinical environments. In summary, our work provides a structured overview
+    of medical multi-agent systems and highlights key opportunities to advance their research and practical deployment.
+
+=== END OF BATCH b004 (50 records) ===

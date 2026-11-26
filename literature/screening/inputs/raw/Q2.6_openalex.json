@@ -1,0 +1,3404 @@
+[
+ {
+  "id": "https://openalex.org/W4411598338",
+  "doi": "https://doi.org/10.2139/ssrn.5314114",
+  "title": "Digital Sovereignty or Dependency? The Political Economy of AI Infrastructure in Vietnam",
+  "display_name": "Digital Sovereignty or Dependency? The Political Economy of AI Infrastructure in Vietnam",
+  "publication_year": 2025,
+  "publication_date": "2025-01-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5118137308",
+     "display_name": "Haakon Huynh",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I78577930",
+      "display_name": "Columbia University",
+      "ror": "https://ror.org/00hj8s172",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I78577930"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Haakon Huynh",
+    "raw_affiliation_strings": [
+     "Columbia University, 3022 Broadway, New York, NY 10027, United States"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Columbia University, 3022 Broadway, New York, NY 10027, United States",
+      "institution_ids": [
+       "https://openalex.org/I78577930"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2139/ssrn.5314114",
+   "doi": "https://doi.org/10.2139/ssrn.5314114",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.5314114",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4400453057",
+  "doi": "https://doi.org/10.14763/2024.2.1768",
+  "title": "Platform power in AI: The evolution of cloud infrastructures in the political economy of artificial intelligence",
+  "display_name": "Platform power in AI: The evolution of cloud infrastructures in the political economy of artificial intelligence",
+  "publication_year": 2024,
+  "publication_date": "2024-06-26",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5032544932",
+     "display_name": "Dieuwertje Maria Rebecca Luitse",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-0652-3315",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-0652-3315"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I887064364",
+      "display_name": "University of Amsterdam",
+      "ror": "https://ror.org/04dkp9463",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I887064364"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Dieuwertje Luitse",
+    "raw_affiliation_strings": [
+     "University of Amsterdam"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Amsterdam",
+      "institution_ids": [
+       "https://openalex.org/I887064364"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.14763/2024.2.1768",
+   "doi": "https://doi.org/10.14763/2024.2.1768",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.14763/2024.2.1768",
+   "pdf_url": "https://policyreview.info/pdf/policyreview-2024-2-1768.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210177192",
+    "display_name": "Internet Policy Review",
+    "issn_l": "2197-6775",
+    "issn": [
+     "2197-6775"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "ddh",
+     "doaj",
+     "erih-plus",
+     "jufo-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310313659",
+    "host_organization_name": "Alexander von Humboldt Institute for Internet and Society",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310313659"
+    ],
+    "host_organization_lineage_names": [
+     "Alexander von Humboldt Institute for Internet and Society"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Internet Policy Review",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0
+   ],
+   "recent": [
+    1
+   ],
+   "years,": [
+    2
+   ],
+   "Amazon,": [
+    3,
+    197
+   ],
+   "Microsoft,": [
+    4,
+    198
+   ],
+   "and": [
+    5,
+    17,
+    22,
+    33,
+    58,
+    63,
+    93,
+    103,
+    122,
+    147,
+    169,
+    176,
+    199,
+    213
+   ],
+   "Google": [
+    6,
+    104,
+    200
+   ],
+   "have": [
+    7
+   ],
+   "become": [
+    8
+   ],
+   "three": [
+    9,
+    138
+   ],
+   "of": [
+    10,
+    14,
+    25,
+    44,
+    110,
+    117,
+    150,
+    166,
+    178,
+    190,
+    207
+   ],
+   "the": [
+    11,
+    29,
+    42,
+    78,
+    88,
+    115,
+    148,
+    164,
+    173,
+    185,
+    194,
+    205
+   ],
+   "dominant": [
+    12,
+    161
+   ],
+   "developers": [
+    13
+   ],
+   "AI": [
+    15,
+    34,
+    46,
+    84,
+    91,
+    118,
+    167,
+    179,
+    211
+   ],
+   "infrastructures": [
+    16,
+    92
+   ],
+   "services.": [
+    18
+   ],
+   "The": [
+    19
+   ],
+   "increasing": [
+    20
+   ],
+   "economic": [
+    21
+   ],
+   "political": [
+    23
+   ],
+   "power": [
+    24,
+    82,
+    136,
+    149,
+    192
+   ],
+   "these": [
+    26,
+    129,
+    159,
+    188
+   ],
+   "companies": [
+    27
+   ],
+   "over": [
+    28
+   ],
+   "data,": [
+    30
+   ],
+   "computing": [
+    31
+   ],
+   "infrastructures,": [
+    32
+   ],
+   "expertise": [
+    35
+   ],
+   "that": [
+    36,
+    128
+   ],
+   "play": [
+    37
+   ],
+   "a": [
+    38
+   ],
+   "central": [
+    39
+   ],
+   "role": [
+    40
+   ],
+   "in": [
+    41,
+    83,
+    114,
+    137,
+    193
+   ],
+   "development": [
+    43,
+    168
+   ],
+   "contemporary": [
+    45
+   ],
+   "technologies": [
+    47,
+    180
+   ],
+   "has": [
+    48
+   ],
+   "led": [
+    49
+   ],
+   "to": [
+    50,
+    133,
+    157,
+    203
+   ],
+   "major": [
+    51
+   ],
+   "concerns": [
+    52
+   ],
+   "among": [
+    53
+   ],
+   "academic": [
+    54
+   ],
+   "researchers,": [
+    55
+   ],
+   "critical": [
+    56,
+    174
+   ],
+   "commentators,": [
+    57
+   ],
+   "policymakers": [
+    59
+   ],
+   "addressing": [
+    60
+   ],
+   "their": [
+    61,
+    97,
+    111,
+    144
+   ],
+   "market": [
+    62
+   ],
+   "monopoly": [
+    64
+   ],
+   "power.": [
+    65
+   ],
+   "Picking": [
+    66
+   ],
+   "up": [
+    67
+   ],
+   "on": [
+    68
+   ],
+   "such": [
+    69
+   ],
+   "macro-level": [
+    70
+   ],
+   "political-economic": [
+    71
+   ],
+   "analyses,": [
+    72
+   ],
+   "this": [
+    73,
+    125
+   ],
+   "paper": [
+    74,
+    126
+   ],
+   "more": [
+    75
+   ],
+   "specifically": [
+    76
+   ],
+   "investigates": [
+    77
+   ],
+   "micro-material": [
+    79
+   ],
+   "ways": [
+    80
+   ],
+   "infrastructural": [
+    81,
+    135,
+    191
+   ],
+   "is": [
+    85,
+    154
+   ],
+   "operated": [
+    86
+   ],
+   "through": [
+    87,
+    141
+   ],
+   "respective": [
+    89
+   ],
+   "cloud": [
+    90,
+    98,
+    130,
+    195
+   ],
+   "services": [
+    94
+   ],
+   "developed": [
+    95
+   ],
+   "by": [
+    96,
+    181
+   ],
+   "platforms:": [
+    99
+   ],
+   "AWS,": [
+    100
+   ],
+   "Microsoft": [
+    101
+   ],
+   "Azure,": [
+    102
+   ],
+   "Cloud.": [
+    105
+   ],
+   "Through": [
+    106
+   ],
+   "an": [
+    107
+   ],
+   "empirical": [
+    108
+   ],
+   "analysis": [
+    109
+   ],
+   "evolutionary": [
+    112
+   ],
+   "trajectories": [
+    113
+   ],
+   "context": [
+    116
+   ],
+   "between": [
+    119
+   ],
+   "January": [
+    120
+   ],
+   "2017": [
+    121
+   ],
+   "April": [
+    123
+   ],
+   "2021,": [
+    124
+   ],
+   "argues": [
+    127
+   ],
+   "platforms": [
+    131
+   ],
+   "attempt": [
+    132
+   ],
+   "exercise": [
+    134
+   ],
+   "significant": [
+    139
+   ],
+   "ways:": [
+    140
+   ],
+   "vertical": [
+    142
+   ],
+   "integration,": [
+    143
+   ],
+   "complementary": [
+    145
+   ],
+   "innovation,": [
+    146
+   ],
+   "abstraction.": [
+    151
+   ],
+   "Each": [
+    152
+   ],
+   "dynamic": [
+    153
+   ],
+   "strategically": [
+    155
+   ],
+   "mobilised": [
+    156
+   ],
+   "strengthen": [
+    158
+   ],
+   "platforms\u2019": [
+    160
+   ],
+   "position": [
+    162
+   ],
+   "at": [
+    163
+   ],
+   "forefront": [
+    165
+   ],
+   "implementation.": [
+    170
+   ],
+   "This": [
+    171
+   ],
+   "complicates": [
+    172
+   ],
+   "evaluation": [
+    175
+   ],
+   "regulation": [
+    177
+   ],
+   "public": [
+    182
+   ],
+   "authorities.": [
+    183
+   ],
+   "At": [
+    184
+   ],
+   "same": [
+    186
+   ],
+   "time,": [
+    187
+   ],
+   "forms": [
+    189
+   ],
+   "provide": [
+    196
+   ],
+   "with": [
+    201
+   ],
+   "leverage": [
+    202
+   ],
+   "set": [
+    204
+   ],
+   "conditions": [
+    206
+   ],
+   "possibility": [
+    208
+   ],
+   "for": [
+    209
+   ],
+   "future": [
+    210
+   ],
+   "production": [
+    212
+   ],
+   "deployment.": [
+    214
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7213901434",
+  "doi": "https://doi.org/10.1177/20438869261491517",
+  "title": "NVIDIA at the crossroads: Neutral infrastructure or strategic control in the global AI economy?",
+  "display_name": "NVIDIA at the crossroads: Neutral infrastructure or strategic control in the global AI economy?",
+  "publication_year": 2026,
+  "publication_date": "2026-09-21",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5137697938",
+     "display_name": "Kiran Menghani",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0000-7864-2642",
+     "observed_orcids": [
+      "https://orcid.org/0009-0000-7864-2642"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I3131870445",
+      "display_name": "Woxsen School of Business",
+      "ror": "https://ror.org/0305fyb87",
+      "country_code": "IN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I3131870445"
+      ]
+     }
+    ],
+    "countries": [
+     "IN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Kiran Menghani",
+    "raw_affiliation_strings": [
+     "Woxsen University"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0000-7864-2642",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Woxsen University",
+      "institution_ids": [
+       "https://openalex.org/I3131870445"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1177/20438869261491517",
+   "doi": "https://doi.org/10.1177/20438869261491517",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1177/20438869261491517",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210214595",
+    "display_name": "Journal of Information Technology Teaching Cases",
+    "issn_l": "2043-8869",
+    "issn": [
+     "2043-8869"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-20",
+     "russia-white-list-3",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320017",
+    "host_organization_name": "SAGE Publishing",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320017"
+    ],
+    "host_organization_lineage_names": [
+     "SAGE Publishing"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Information Technology Teaching Cases",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    148
+   ],
+   "case": [
+    1,
+    200
+   ],
+   "study": [
+    2
+   ],
+   "gives": [
+    3
+   ],
+   "a": [
+    4,
+    67,
+    111,
+    160,
+    194
+   ],
+   "look": [
+    5
+   ],
+   "at": [
+    6
+   ],
+   "the": [
+    7,
+    28,
+    70,
+    78,
+    102,
+    188,
+    197
+   ],
+   "hard": [
+    8
+   ],
+   "choice": [
+    9
+   ],
+   "that": [
+    10,
+    63,
+    190
+   ],
+   "Jensen": [
+    11,
+    150
+   ],
+   "Huang,": [
+    12
+   ],
+   "founder": [
+    13
+   ],
+   "and": [
+    14,
+    38,
+    42,
+    57,
+    74,
+    124,
+    134,
+    179,
+    215
+   ],
+   "chief": [
+    15
+   ],
+   "executive": [
+    16
+   ],
+   "officer": [
+    17
+   ],
+   "of": [
+    18,
+    62,
+    69
+   ],
+   "NVIDIA,": [
+    19
+   ],
+   "has": [
+    20,
+    34,
+    65,
+    94,
+    191
+   ],
+   "to": [
+    21,
+    54,
+    89,
+    98,
+    105,
+    125,
+    155,
+    166,
+    208,
+    212,
+    217
+   ],
+   "make": [
+    22
+   ],
+   "because": [
+    23
+   ],
+   "NVIDIA\u2019s": [
+    24,
+    44,
+    173
+   ],
+   "huge": [
+    25
+   ],
+   "success": [
+    26
+   ],
+   "in": [
+    27,
+    40,
+    85,
+    101,
+    108,
+    136,
+    196
+   ],
+   "global": [
+    29,
+    161
+   ],
+   "market": [
+    30
+   ],
+   "for": [
+    31
+   ],
+   "AI": [
+    32,
+    59,
+    72,
+    120,
+    140,
+    162
+   ],
+   "chips": [
+    33,
+    121,
+    141,
+    174
+   ],
+   "brought": [
+    35
+   ],
+   "new": [
+    36
+   ],
+   "rules": [
+    37
+   ],
+   "politics": [
+    39
+   ],
+   "2025": [
+    41
+   ],
+   "2026.": [
+    43
+   ],
+   "high-performance": [
+    45
+   ],
+   "graphics": [
+    46
+   ],
+   "processing": [
+    47
+   ],
+   "units": [
+    48
+   ],
+   "or": [
+    49,
+    165
+   ],
+   "GPUs": [
+    50
+   ],
+   "have": [
+    51
+   ],
+   "been": [
+    52
+   ],
+   "key": [
+    53
+   ],
+   "both": [
+    55
+   ],
+   "training": [
+    56
+   ],
+   "running": [
+    58
+   ],
+   "systems.": [
+    60
+   ],
+   "Because": [
+    61
+   ],
+   "NVIDIA": [
+    64,
+    97,
+    157,
+    181,
+    193,
+    219
+   ],
+   "become": [
+    66
+   ],
+   "part": [
+    68
+   ],
+   "worldwide": [
+    71
+   ],
+   "economy": [
+    73
+   ],
+   "even": [
+    75
+   ],
+   "briefly": [
+    76
+   ],
+   "became": [
+    77
+   ],
+   "most": [
+    79
+   ],
+   "valuable": [
+    80
+   ],
+   "public": [
+    81
+   ],
+   "company": [
+    82
+   ],
+   "on": [
+    83
+   ],
+   "Earth": [
+    84
+   ],
+   "June": [
+    86
+   ],
+   "2024": [
+    87
+   ],
+   "according": [
+    88
+   ],
+   "CNBC.": [
+    90
+   ],
+   "This": [
+    91,
+    184,
+    199
+   ],
+   "high": [
+    92
+   ],
+   "profile": [
+    93
+   ],
+   "also": [
+    95
+   ],
+   "exposed": [
+    96
+   ],
+   "antitrust": [
+    99
+   ],
+   "probes": [
+    100
+   ],
+   "United": [
+    103
+   ],
+   "States": [
+    104
+   ],
+   "strict": [
+    106
+   ],
+   "regulations": [
+    107
+   ],
+   "China\u2014such": [
+    109
+   ],
+   "as": [
+    110,
+    159
+   ],
+   "directive": [
+    112
+   ],
+   "barring": [
+    113
+   ],
+   "state-funded": [
+    114
+   ],
+   "data": [
+    115
+   ],
+   "centers": [
+    116
+   ],
+   "from": [
+    117
+   ],
+   "using": [
+    118
+   ],
+   "foreign": [
+    119
+   ],
+   "(Reuters,": [
+    122
+   ],
+   "2025b)": [
+    123
+   ],
+   "growing": [
+    126
+   ],
+   "investment": [
+    127
+   ],
+   "by": [
+    128
+   ],
+   "major": [
+    129
+   ],
+   "customers": [
+    130
+   ],
+   "including": [
+    131
+   ],
+   "Google,": [
+    132
+   ],
+   "Amazon,": [
+    133
+   ],
+   "Microsoft": [
+    135
+   ],
+   "developing": [
+    137
+   ],
+   "their": [
+    138
+   ],
+   "own": [
+    139
+   ],
+   "(CNBC,": [
+    142
+   ],
+   "2025a;": [
+    143
+   ],
+   "CNBC,": [
+    144
+   ],
+   "2025b;": [
+    145
+   ],
+   "Bloomberg,": [
+    146
+   ],
+   "2026).": [
+    147
+   ],
+   "problem": [
+    149
+   ],
+   "Huang": [
+    151
+   ],
+   "faces": [
+    152
+   ],
+   "is": [
+    153
+   ],
+   "whether": [
+    154
+   ],
+   "keep": [
+    156
+   ],
+   "seen": [
+    158
+   ],
+   "infrastructure": [
+    163
+   ],
+   "provider": [
+    164
+   ],
+   "tighten": [
+    167
+   ],
+   "control": [
+    168
+   ],
+   "over": [
+    169
+   ],
+   "who": [
+    170,
+    180
+   ],
+   "can": [
+    171
+   ],
+   "use": [
+    172
+   ],
+   "how": [
+    175,
+    207,
+    211,
+    216
+   ],
+   "much": [
+    176
+   ],
+   "they": [
+    177
+   ],
+   "cost": [
+    178
+   ],
+   "partners": [
+    182
+   ],
+   "with.": [
+    183
+   ],
+   "move": [
+    185
+   ],
+   "would": [
+    186
+   ],
+   "risk": [
+    187
+   ],
+   "trust": [
+    189
+   ],
+   "given": [
+    192
+   ],
+   "lead": [
+    195
+   ],
+   "market.": [
+    198
+   ],
+   "therefore": [
+    201
+   ],
+   "highlights": [
+    202
+   ],
+   "questions,": [
+    203
+   ],
+   "about": [
+    204
+   ],
+   "platform": [
+    205
+   ],
+   "neutrality,": [
+    206
+   ],
+   "manage": [
+    209
+   ],
+   "legitimacy,": [
+    210
+   ],
+   "govern": [
+    213
+   ],
+   "stakeholders,": [
+    214
+   ],
+   "position": [
+    218
+   ],
+   "strategically.": [
+    220
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7214921739",
+  "doi": "https://doi.org/10.2139/ssrn.7541559",
+  "title": "Compute, Power, and Sovereignty: The Political Economy of AI Critical Infrastructure",
+  "display_name": "Compute, Power, and Sovereignty: The Political Economy of AI Critical Infrastructure",
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5147077524",
+     "display_name": "Zola Valashiya",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0001-3329-1364",
+     "observed_orcids": [
+      "https://orcid.org/0009-0001-3329-1364"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I201448701",
+      "display_name": "University of Washington",
+      "ror": "https://ror.org/00cvxb145",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I201448701"
+      ]
+     },
+     {
+      "id": "https://openalex.org/I58610484",
+      "display_name": "Seattle University",
+      "ror": "https://ror.org/02jqc0m91",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I58610484"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Zola Valashiya",
+    "raw_affiliation_strings": [
+     "Independent, United States",
+     "Seattle University School of Law",
+     "University of Washington"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0001-3329-1364",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Independent, United States",
+      "institution_ids": []
+     },
+     {
+      "raw_affiliation_string": "Seattle University School of Law",
+      "institution_ids": [
+       "https://openalex.org/I58610484"
+      ]
+     },
+     {
+      "raw_affiliation_string": "University of Washington",
+      "institution_ids": [
+       "https://openalex.org/I201448701"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2139/ssrn.7541559",
+   "doi": "https://doi.org/10.2139/ssrn.7541559",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.7541559",
+   "pdf_url": "https://papers.ssrn.com/sol3/Delivery.cfm/7541559.pdf?abstractid=7541559&mirid=1",
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W7215080205",
+  "doi": "https://doi.org/10.2139/ssrn.7549639",
+  "title": "Sovereign AI: Who Controls the Intelligence Infrastructure of the Global Economy?",
+  "display_name": "Sovereign AI: Who Controls the Intelligence Infrastructure of the Global Economy?",
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5153339193",
+     "display_name": "Ragunauth Ramsaroop",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0006-9991-4874",
+     "observed_orcids": [
+      "https://orcid.org/0009-0006-9991-4874"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Ragunauth Ramsaroop",
+    "raw_affiliation_strings": [],
+    "raw_orcid": "https://orcid.org/0009-0006-9991-4874",
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2139/ssrn.7549639",
+   "doi": "https://doi.org/10.2139/ssrn.7549639",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.7549639",
+   "pdf_url": "https://doi.org/10.2139/ssrn.7549639",
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "other-oa",
+   "license_id": "https://openalex.org/licenses/other-oa",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4416992680",
+  "doi": "https://doi.org/10.1177/2694104x251404322",
+  "title": "The Political Economy and Geopolitics of AI Regulation",
+  "display_name": "The Political Economy and Geopolitics of AI Regulation",
+  "publication_year": 2025,
+  "publication_date": "2025-12-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5004995576",
+     "display_name": "Michael G. Jacobides",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0615-6191",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0615-6191"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I61544103",
+      "display_name": "London Business School",
+      "ror": "https://ror.org/001c2sn75",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124357947",
+       "https://openalex.org/I61544103"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Michael G. Jacobides",
+    "raw_affiliation_strings": [
+     "London Business School"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "London Business School",
+      "institution_ids": [
+       "https://openalex.org/I61544103"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5034801924",
+     "display_name": "Annabelle Gawer",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9919-9088",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9919-9088"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I28290843",
+      "display_name": "University of Surrey",
+      "ror": "https://ror.org/00ks66431",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I28290843"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Annabelle Gawer",
+    "raw_affiliation_strings": [
+     "University of Surrey"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Surrey",
+      "institution_ids": [
+       "https://openalex.org/I28290843"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5028564007",
+     "display_name": "Nikolaus S. Lang",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Nikolaus Lang",
+    "raw_affiliation_strings": [
+     "BCG Henderson Institute"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "BCG Henderson Institute",
+      "institution_ids": []
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5021891101",
+     "display_name": "David Mart\u00ednez",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0002-8643-7598",
+     "observed_orcids": [
+      "https://orcid.org/0009-0002-8643-7598"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "David Zuluaga Mart\u00ednez",
+    "raw_affiliation_strings": [
+     "BCG Henderson Institute"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "BCG Henderson Institute",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1177/2694104x251404322",
+   "doi": "https://doi.org/10.1177/2694104x251404322",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1177/2694104x251404322",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4404676751",
+    "display_name": "Management and business review.",
+    "issn_l": "2694-104X",
+    "issn": [
+     "2694-104X",
+     "2694-1058"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": null,
+    "host_organization_name": null,
+    "host_organization_lineage": [],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "public-domain",
+   "license_id": "https://openalex.org/licenses/public-domain",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Management and Business Review",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Michael": [
+    0
+   ],
+   "G.": [
+    1
+   ],
+   "Jacobides,": [
+    2
+   ],
+   "Annabelle": [
+    3
+   ],
+   "Gawer,": [
+    4
+   ],
+   "Nikolaus": [
+    5
+   ],
+   "Lang,": [
+    6
+   ],
+   "and": [
+    7,
+    19,
+    41
+   ],
+   "David": [
+    8
+   ],
+   "Zuluaga": [
+    9
+   ],
+   "Mart\u00ednez": [
+    10
+   ],
+   "argue": [
+    11
+   ],
+   "that": [
+    12,
+    26
+   ],
+   "AI": [
+    13,
+    29
+   ],
+   "regulation": [
+    14
+   ],
+   "reflects": [
+    15
+   ],
+   "domestic": [
+    16
+   ],
+   "political": [
+    17
+   ],
+   "economy": [
+    18
+   ],
+   "geopolitics.": [
+    20
+   ],
+   "They": [
+    21
+   ],
+   "urge": [
+    22
+   ],
+   "layered,": [
+    23
+   ],
+   "sector-embedded": [
+    24
+   ],
+   "governance": [
+    25
+   ],
+   "will": [
+    27
+   ],
+   "allow": [
+    28
+   ],
+   "to": [
+    30
+   ],
+   "revitalize": [
+    31
+   ],
+   "economies": [
+    32
+   ],
+   "while": [
+    33
+   ],
+   "checking": [
+    34
+   ],
+   "corporate": [
+    35
+   ],
+   "concentration,": [
+    36
+   ],
+   "aligning": [
+    37
+   ],
+   "suppliers": [
+    38
+   ],
+   "with": [
+    39
+   ],
+   "adopters,": [
+    40
+   ],
+   "keeping": [
+    42
+   ],
+   "markets": [
+    43
+   ],
+   "contestable.": [
+    44
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7214776450",
+  "doi": "https://doi.org/10.60087/jaigs.v10i01.506",
+  "title": "Strategic Energy Security and Economic Growth: Financing Solutions for Critical Infrastructure, LNG Expansion, and the AI Economy",
+  "display_name": "Strategic Energy Security and Economic Growth: Financing Solutions for Critical Infrastructure, LNG Expansion, and the AI Economy",
+  "publication_year": 2026,
+  "publication_date": "2026-09-29",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5137848198",
+     "display_name": "S M Emdad Ullah",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I62318514",
+      "display_name": "University of Duisburg-Essen",
+      "ror": "https://ror.org/04mz5ra38",
+      "country_code": "DE",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I62318514"
+      ]
+     }
+    ],
+    "countries": [
+     "DE"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "S M Emdad Ullah",
+    "raw_affiliation_strings": [
+     "International Studies in Engineering, University of Duisburg-Essen, Duisdurg, Germany"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "International Studies in Engineering, University of Duisburg-Essen, Duisdurg, Germany",
+      "institution_ids": [
+       "https://openalex.org/I62318514"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.60087/jaigs.v10i01.506",
+   "doi": "https://doi.org/10.60087/jaigs.v10i01.506",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.60087/jaigs.v10i01.506",
+   "pdf_url": "https://newjaigs.com/index.php/JAIGS/article/download/506/414",
+   "source": {
+    "id": "https://openalex.org/S5407043178",
+    "display_name": "Journal of Artificial Intelligence General science (JAIGS)",
+    "issn_l": "3006-4023",
+    "issn": [
+     "3006-4023"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/I4210096066",
+    "host_organization_name": "Open Knowledge (United Kingdom)",
+    "host_organization_lineage": [
+     "https://openalex.org/I4210096066"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Artificial Intelligence General science (JAIGS) ISSN:3006-4023",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Today's": [
+    0
+   ],
+   "fast": [
+    1
+   ],
+   "growing": [
+    2
+   ],
+   "LNG": [
+    3,
+    179
+   ],
+   "infrastructure,": [
+    4
+   ],
+   "data": [
+    5
+   ],
+   "center": [
+    6
+   ],
+   "with": [
+    7
+   ],
+   "AI,": [
+    8,
+    70
+   ],
+   "nuclear": [
+    9
+   ],
+   "and": [
+    10,
+    40,
+    61,
+    74,
+    97,
+    119,
+    135,
+    155,
+    170,
+    175,
+    183,
+    198,
+    215
+   ],
+   "electricity": [
+    11,
+    33,
+    104,
+    133
+   ],
+   "networks": [
+    12
+   ],
+   "are": [
+    13,
+    65,
+    204
+   ],
+   "disrupting": [
+    14
+   ],
+   "the": [
+    15,
+    23,
+    31,
+    125,
+    139,
+    164
+   ],
+   "energy": [
+    16,
+    35,
+    168
+   ],
+   "financing": [
+    17,
+    27,
+    147
+   ],
+   "landscape.": [
+    18
+   ],
+   "This": [
+    19
+   ],
+   "review": [
+    20,
+    159
+   ],
+   "looks": [
+    21
+   ],
+   "at": [
+    22
+   ],
+   "changing": [
+    24,
+    200
+   ],
+   "nature": [
+    25
+   ],
+   "of": [
+    26,
+    85,
+    92,
+    103,
+    128,
+    167,
+    187
+   ],
+   "solutions": [
+    28
+   ],
+   "to": [
+    29,
+    124,
+    150,
+    222
+   ],
+   "meet": [
+    30
+   ],
+   "increased": [
+    32,
+    86
+   ],
+   "demand,": [
+    34
+   ],
+   "security": [
+    36,
+    169
+   ],
+   "needs,": [
+    37
+   ],
+   "infrastructure": [
+    38,
+    76,
+    136,
+    177,
+    227
+   ],
+   "limitations": [
+    39
+   ],
+   "varying": [
+    41
+   ],
+   "investment": [
+    42,
+    60
+   ],
+   "capabilities": [
+    43
+   ],
+   "in": [
+    44,
+    132
+   ],
+   "different": [
+    45
+   ],
+   "economies.": [
+    46
+   ],
+   "Project": [
+    47
+   ],
+   "finance,": [
+    48
+   ],
+   "utility": [
+    49
+   ],
+   "rate": [
+    50
+   ],
+   "base": [
+    51
+   ],
+   "financing,": [
+    52
+   ],
+   "long": [
+    53
+   ],
+   "term": [
+    54
+   ],
+   "power": [
+    55
+   ],
+   "purchase": [
+    56
+   ],
+   "agreements,": [
+    57
+   ],
+   "direct": [
+    58,
+    126
+   ],
+   "corporate": [
+    59
+   ],
+   "blended": [
+    62,
+    188
+   ],
+   "concessional": [
+    63
+   ],
+   "finance": [
+    64,
+    189
+   ],
+   "discussed": [
+    66
+   ],
+   "for": [
+    67,
+    113,
+    121,
+    193
+   ],
+   "LNG,": [
+    68
+   ],
+   "grid,": [
+    69
+   ],
+   "nuclear,": [
+    71
+   ],
+   "emerging": [
+    72,
+    142
+   ],
+   "market": [
+    73,
+    180
+   ],
+   "critical": [
+    75,
+    176
+   ],
+   "applications.": [
+    77
+   ],
+   "The": [
+    78,
+    101,
+    158
+   ],
+   "analysis": [
+    79
+   ],
+   "highlights": [
+    80
+   ],
+   "a": [
+    81,
+    110,
+    199
+   ],
+   "fundamental": [
+    82
+   ],
+   "structural": [
+    83
+   ],
+   "issue": [
+    84
+   ],
+   "global": [
+    87
+   ],
+   "capital": [
+    88,
+    120
+   ],
+   "but": [
+    89
+   ],
+   "limited": [
+    90
+   ],
+   "supply": [
+    91
+   ],
+   "bankable,": [
+    93
+   ],
+   "permitted,": [
+    94
+   ],
+   "grid": [
+    95,
+    196
+   ],
+   "connected": [
+    96
+   ],
+   "construction": [
+    98
+   ],
+   "ready": [
+    99
+   ],
+   "projects.": [
+    100
+   ],
+   "surge": [
+    102
+   ],
+   "consumption": [
+    105
+   ],
+   "by": [
+    106
+   ],
+   "AI": [
+    107,
+    194
+   ],
+   "has": [
+    108
+   ],
+   "created": [
+    109
+   ],
+   "competitive": [
+    111
+   ],
+   "environment": [
+    112
+   ],
+   "obtaining": [
+    114
+   ],
+   "generation,": [
+    115
+   ],
+   "transmission": [
+    116
+   ],
+   "capacity,": [
+    117
+   ],
+   "equipment,": [
+    118
+   ],
+   "investment,": [
+    122
+   ],
+   "leading": [
+    123
+   ],
+   "involvement": [
+    127
+   ],
+   "hyperscale": [
+    129
+   ],
+   "technology": [
+    130,
+    213
+   ],
+   "companies": [
+    131
+   ],
+   "generation": [
+    134
+   ],
+   "ownership.": [
+    137
+   ],
+   "At": [
+    138
+   ],
+   "same": [
+    140
+   ],
+   "time,": [
+    141
+   ],
+   "economies": [
+    143
+   ],
+   "still": [
+    144
+   ],
+   "have": [
+    145
+   ],
+   "large": [
+    146
+   ],
+   "gaps": [
+    148
+   ],
+   "due": [
+    149
+   ],
+   "political,": [
+    151
+   ],
+   "regulatory,": [
+    152
+   ],
+   "currency,": [
+    153
+   ],
+   "delivery": [
+    154
+   ],
+   "climatic": [
+    156
+   ],
+   "risks.": [
+    157
+   ],
+   "also": [
+    160
+   ],
+   "takes": [
+    161
+   ],
+   "into": [
+    162,
+    226
+   ],
+   "account": [
+    163
+   ],
+   "increasing": [
+    165
+   ],
+   "convergence": [
+    166
+   ],
+   "cyber": [
+    171
+   ],
+   "security,": [
+    172,
+    174
+   ],
+   "national": [
+    173
+   ],
+   "resiliency.": [
+    178
+   ],
+   "uncertainty,": [
+    181
+   ],
+   "interconnection": [
+    182
+   ],
+   "permitting": [
+    184
+   ],
+   "delays,": [
+    185
+   ],
+   "lack": [
+    186
+   ],
+   "capabilities,": [
+    190
+   ],
+   "cost": [
+    191
+   ],
+   "allocation": [
+    192
+   ],
+   "related": [
+    195
+   ],
+   "expansion,": [
+    197
+   ],
+   "cybersecurity": [
+    201
+   ],
+   "threat": [
+    202
+   ],
+   "landscape": [
+    203
+   ],
+   "key": [
+    205
+   ],
+   "challenges.": [
+    206
+   ],
+   "More": [
+    207
+   ],
+   "efficient": [
+    208
+   ],
+   "government,": [
+    209
+   ],
+   "utility,": [
+    210
+   ],
+   "financial": [
+    211
+   ],
+   "institution,": [
+    212
+   ],
+   "provider,": [
+    214
+   ],
+   "development": [
+    216
+   ],
+   "sector": [
+    217
+   ],
+   "collaboration": [
+    218
+   ],
+   "will": [
+    219
+   ],
+   "be": [
+    220
+   ],
+   "needed": [
+    221
+   ],
+   "translate": [
+    223
+   ],
+   "existing": [
+    224
+   ],
+   "resources": [
+    225
+   ],
+   "outcomes.": [
+    228
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4415592397",
+  "doi": "https://doi.org/10.1016/j.jnca.2026.104525",
+  "title": "Data centers in the age of AI: A tutorial survey on infrastructure, sustainability, and emerging challenges",
+  "display_name": "Data centers in the age of AI: A tutorial survey on infrastructure, sustainability, and emerging challenges",
+  "publication_year": 2026,
+  "publication_date": "2026-06-04",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5093793521",
+     "display_name": "Sergio Cruzes",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0008-8955-7628",
+     "observed_orcids": [
+      "https://orcid.org/0009-0008-8955-7628"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Sergio Cruzes",
+    "raw_affiliation_strings": [
+     "Optical Network Engineering, Ciena Brazil, Ciena, Av. das Na\u00e7\u00f5es Unidas, 14.171 - 15 o , andar \u2013 Marble Tower - Salas 1563/1564, S\u00e3o Paulo, 04794-000, SP, Brazil"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0008-8955-7628",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Optical Network Engineering, Ciena Brazil, Ciena, Av. das Na\u00e7\u00f5es Unidas, 14.171 - 15 o , andar \u2013 Marble Tower - Salas 1563/1564, S\u00e3o Paulo, 04794-000, SP, Brazil",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1016/j.jnca.2026.104525",
+   "doi": "https://doi.org/10.1016/j.jnca.2026.104525",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1016/j.jnca.2026.104525",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S30128005",
+    "display_name": "Journal of Network and Computer Applications",
+    "issn_l": "1084-8045",
+    "issn": [
+     "1084-8045",
+     "1095-8592"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "ccf-c",
+     "cwts-core",
+     "dongbi-c",
+     "jufo-1",
+     "ki-jl-1",
+     "norway-1",
+     "poland-140",
+     "russia-white-list-1"
+    ],
+    "host_organization": "https://openalex.org/P4310320990",
+    "host_organization_name": "Elsevier BV",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320990"
+    ],
+    "host_organization_lineage_names": [
+     "Elsevier BV"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Network and Computer Applications",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4391987434",
+  "doi": "https://doi.org/10.1093/ijlit/eaae001",
+  "title": "Law and the political economy of AI production",
+  "display_name": "Law and the political economy of AI production",
+  "publication_year": 2023,
+  "publication_date": "2023-12-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5074153106",
+     "display_name": "Petros Terzis",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8985-5651",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8985-5651"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I887064364",
+      "display_name": "University of Amsterdam",
+      "ror": "https://ror.org/04dkp9463",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I887064364"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Petros Terzis",
+    "raw_affiliation_strings": [
+     "Postdoctoral Researcher , Institute for Information Law , University of Amsterdam , Amsterdam , Netherlands"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8985-5651",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Postdoctoral Researcher , Institute for Information Law , University of Amsterdam , Amsterdam , Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I887064364"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1093/ijlit/eaae001",
+   "doi": "https://doi.org/10.1093/ijlit/eaae001",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1093/ijlit/eaae001",
+   "pdf_url": "https://academic.oup.com/ijlit/article-pdf/31/4/302/56963825/eaae001.pdf",
+   "source": {
+    "id": "https://openalex.org/S193514341",
+    "display_name": "International Journal of Law and Information Technology",
+    "issn_l": "0967-0769",
+    "issn": [
+     "0967-0769",
+     "1464-3693"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "jufo-2",
+     "norway-2",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310311648",
+    "host_organization_name": "Oxford University Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311648",
+     "https://openalex.org/P4310311647"
+    ],
+    "host_organization_lineage_names": [
+     "Oxford University Press",
+     "University of Oxford"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Law and Information Technology",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0
+   ],
+   "governance": [
+    1
+   ],
+   "of": [
+    2,
+    43,
+    49,
+    54,
+    58,
+    67,
+    76,
+    84,
+    92,
+    99,
+    109,
+    117,
+    128,
+    161
+   ],
+   "artificial": [
+    3
+   ],
+   "intelligence": [
+    4
+   ],
+   "(AI)": [
+    5
+   ],
+   "is": [
+    6
+   ],
+   "at": [
+    7,
+    104
+   ],
+   "a": [
+    8,
+    30,
+    55,
+    114,
+    154
+   ],
+   "historical": [
+    9
+   ],
+   "juncture.": [
+    10
+   ],
+   "Legislative": [
+    11
+   ],
+   "acts,": [
+    12
+   ],
+   "global": [
+    13,
+    89
+   ],
+   "treaties,": [
+    14
+   ],
+   "export": [
+    15
+   ],
+   "controls,": [
+    16
+   ],
+   "and": [
+    17,
+    65,
+    69,
+    82,
+    107,
+    131,
+    139
+   ],
+   "technical": [
+    18
+   ],
+   "standards": [
+    19
+   ],
+   "are": [
+    20
+   ],
+   "now": [
+    21
+   ],
+   "dominating": [
+    22
+   ],
+   "the": [
+    23,
+    52,
+    63,
+    74,
+    80,
+    88,
+    97,
+    105,
+    118,
+    126,
+    146,
+    158
+   ],
+   "discourse": [
+    24
+   ],
+   "over": [
+    25
+   ],
+   "what": [
+    26
+   ],
+   "used": [
+    27
+   ],
+   "to": [
+    28,
+    62,
+    136,
+    143
+   ],
+   "be": [
+    29
+   ],
+   "predominantly": [
+    31
+   ],
+   "market-driven": [
+    32
+   ],
+   "space.": [
+    33
+   ],
+   "Amidst": [
+    34
+   ],
+   "all": [
+    35
+   ],
+   "this": [
+    36,
+    38
+   ],
+   "frenzy,": [
+    37
+   ],
+   "paper": [
+    39,
+    147
+   ],
+   "explains": [
+    40
+   ],
+   "why": [
+    41
+   ],
+   "none": [
+    42
+   ],
+   "these": [
+    44
+   ],
+   "projects": [
+    45
+   ],
+   "will": [
+    46
+   ],
+   "achieve": [
+    47
+   ],
+   "\u2018alignment\u2019": [
+    48
+   ],
+   "AI": [
+    50,
+    101
+   ],
+   "with": [
+    51,
+    149
+   ],
+   "prospect": [
+    53
+   ],
+   "sustainable": [
+    56
+   ],
+   "model": [
+    57
+   ],
+   "production": [
+    59
+   ],
+   "authentically": [
+    60
+   ],
+   "committed": [
+    61
+   ],
+   "rights": [
+    64
+   ],
+   "freedoms": [
+    66
+   ],
+   "people": [
+    68
+   ],
+   "communities.": [
+    70
+   ],
+   "By": [
+    71
+   ],
+   "reflecting": [
+    72
+   ],
+   "on": [
+    73,
+    153
+   ],
+   "role": [
+    75
+   ],
+   "law": [
+    77,
+    124
+   ],
+   "in": [
+    78,
+    87
+   ],
+   "consolidating": [
+    79
+   ],
+   "visions": [
+    81
+   ],
+   "logics": [
+    83
+   ],
+   "few": [
+    85
+   ],
+   "multinationals": [
+    86
+   ],
+   "value": [
+    90
+   ],
+   "chains": [
+    91
+   ],
+   "AI,": [
+    93
+   ],
+   "it": [
+    94
+   ],
+   "warns": [
+    95
+   ],
+   "against": [
+    96
+   ],
+   "peril": [
+    98
+   ],
+   "regulating": [
+    100
+   ],
+   "without": [
+    102
+   ],
+   "looking": [
+    103
+   ],
+   "methods": [
+    106
+   ],
+   "logistics": [
+    108
+   ],
+   "its": [
+    110
+   ],
+   "material": [
+    111
+   ],
+   "production.": [
+    112,
+    163
+   ],
+   "Following": [
+    113
+   ],
+   "detailed": [
+    115
+   ],
+   "overview": [
+    116
+   ],
+   "various": [
+    119
+   ],
+   "(techno-)legal": [
+    120
+   ],
+   "ways": [
+    121
+   ],
+   "through": [
+    122
+   ],
+   "which": [
+    123
+   ],
+   "enables": [
+    125
+   ],
+   "flow": [
+    127
+   ],
+   "materials,": [
+    129
+   ],
+   "capital,": [
+    130
+   ],
+   "power": [
+    132
+   ],
+   "from": [
+    133,
+    140
+   ],
+   "Global": [
+    134,
+    137
+   ],
+   "South": [
+    135
+   ],
+   "North,": [
+    138
+   ],
+   "small": [
+    141
+   ],
+   "players": [
+    142
+   ],
+   "lead": [
+    144
+   ],
+   "firms,": [
+    145
+   ],
+   "concludes": [
+    148
+   ],
+   "some": [
+    150
+   ],
+   "preliminary": [
+    151
+   ],
+   "thoughts": [
+    152
+   ],
+   "transformative": [
+    155
+   ],
+   "agenda": [
+    156
+   ],
+   "for": [
+    157
+   ],
+   "transnational": [
+    159
+   ],
+   "regulation": [
+    160
+   ],
+   "infocomputational": [
+    162
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4409359134",
+  "doi": "https://doi.org/10.31219/osf.io/uaewn_v2",
+  "title": "People's Compute: Design and the Politics of AI Infrastructures",
+  "display_name": "People's Compute: Design and the Politics of AI Infrastructures",
+  "publication_year": 2025,
+  "publication_date": "2025-04-10",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5042409595",
+     "display_name": "Kars Alfrink",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-7562-019X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-7562-019X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I98358874",
+      "display_name": "Delft University of Technology",
+      "ror": "https://ror.org/02e2c7k09",
+      "country_code": "NL",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ],
+    "countries": [
+     "NL"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Kars Alfrink",
+    "raw_affiliation_strings": [
+     "Department of Sustainable Design Engineering , Delft University of Technology , Delft , The Netherlands"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-7562-019X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Sustainable Design Engineering , Delft University of Technology , Delft , The Netherlands",
+      "institution_ids": [
+       "https://openalex.org/I98358874"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.31219/osf.io/uaewn_v2",
+   "doi": "https://doi.org/10.31219/osf.io/uaewn_v2",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.31219/osf.io/uaewn_v2",
+   "pdf_url": "https://osf.io/uaewn_v2/download",
+   "source": {
+    "id": "https://openalex.org/S4306401127",
+    "display_name": "OSF Preprints (OSF Preprints)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I2799848540",
+    "host_organization_name": "Center for Open Science",
+    "host_organization_lineage": [
+     "https://openalex.org/I2799848540"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    88
+   ],
+   "paper": [
+    1
+   ],
+   "argues": [
+    2
+   ],
+   "that": [
+    3,
+    27,
+    64
+   ],
+   "protecting": [
+    4
+   ],
+   "human": [
+    5
+   ],
+   "autonomy": [
+    6
+   ],
+   "in": [
+    7,
+    100
+   ],
+   "AI": [
+    8,
+    68
+   ],
+   "systems": [
+    9
+   ],
+   "requires": [
+    10
+   ],
+   "moving": [
+    11
+   ],
+   "beyond": [
+    12
+   ],
+   "application-level": [
+    13
+   ],
+   "contestability": [
+    14
+   ],
+   "to": [
+    15,
+    25,
+    38,
+    50,
+    66
+   ],
+   "address": [
+    16,
+    51
+   ],
+   "three": [
+    17
+   ],
+   "critical": [
+    18
+   ],
+   "dimensions:": [
+    19
+   ],
+   "(1)": [
+    20
+   ],
+   "shifting": [
+    21
+   ],
+   "focus": [
+    22
+   ],
+   "from": [
+    23
+   ],
+   "applications": [
+    24
+   ],
+   "infrastructures": [
+    26
+   ],
+   "shape": [
+    28
+   ],
+   "technological": [
+    29,
+    86,
+    106
+   ],
+   "possibilities;": [
+    30
+   ],
+   "(2)": [
+    31
+   ],
+   "designing": [
+    32
+   ],
+   "for": [
+    33,
+    85
+   ],
+   "collectives": [
+    34
+   ],
+   "rather": [
+    35,
+    46
+   ],
+   "than": [
+    36,
+    47
+   ],
+   "individuals": [
+    37
+   ],
+   "foster": [
+    39
+   ],
+   "democratic": [
+    40
+   ],
+   "governance;": [
+    41
+   ],
+   "and": [
+    42,
+    97
+   ],
+   "(3)": [
+    43
+   ],
+   "adopting": [
+    44
+   ],
+   "realist": [
+    45
+   ],
+   "idealist": [
+    48
+   ],
+   "approaches": [
+    49
+   ],
+   "actual": [
+    52
+   ],
+   "power": [
+    53
+   ],
+   "relations.": [
+    54
+   ],
+   "The": [
+    55
+   ],
+   "author": [
+    56
+   ],
+   "proposes": [
+    57
+   ],
+   "a": [
+    58
+   ],
+   "research": [
+    59
+   ],
+   "agenda": [
+    60
+   ],
+   "called": [
+    61
+   ],
+   "\"People's": [
+    62
+   ],
+   "Compute\"": [
+    63
+   ],
+   "aims": [
+    65
+   ],
+   "democratize": [
+    67
+   ],
+   "infrastructure": [
+    69
+   ],
+   "through": [
+    70
+   ],
+   "constructive": [
+    71
+   ],
+   "HCI": [
+    72
+   ],
+   "design": [
+    73
+   ],
+   "research,": [
+    74
+   ],
+   "positioning": [
+    75
+   ],
+   "designers": [
+    76
+   ],
+   "as": [
+    77
+   ],
+   "embedded": [
+    78
+   ],
+   "accomplices": [
+    79
+   ],
+   "who": [
+    80
+   ],
+   "build": [
+    81
+   ],
+   "capacity": [
+    82
+   ],
+   "within": [
+    83
+   ],
+   "communities": [
+    84
+   ],
+   "self-determination.": [
+    87
+   ],
+   "approach": [
+    89
+   ],
+   "offers": [
+    90
+   ],
+   "an": [
+    91
+   ],
+   "alternative": [
+    92
+   ],
+   "path": [
+    93
+   ],
+   "between": [
+    94
+   ],
+   "neoliberal": [
+    95
+   ],
+   "technocracy": [
+    96
+   ],
+   "populist": [
+    98
+   ],
+   "anti-politics": [
+    99
+   ],
+   "our": [
+    101
+   ],
+   "current": [
+    102
+   ],
+   "era": [
+    103
+   ],
+   "of": [
+    104
+   ],
+   "increasing": [
+    105
+   ],
+   "sovereigntism.": [
+    107
+   ]
+  }
+ }
+]

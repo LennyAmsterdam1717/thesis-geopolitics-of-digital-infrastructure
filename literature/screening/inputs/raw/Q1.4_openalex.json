@@ -1,0 +1,2554 @@
+[
+ {
+  "id": "https://openalex.org/W7221780509",
+  "doi": "https://doi.org/10.34669/wi.wjds/6.3.5",
+  "title": "The EU Chips Act and the Promise of European Semiconductor Sovereignty",
+  "display_name": "The EU Chips Act and the Promise of European Semiconductor Sovereignty",
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5017819161",
+     "display_name": "Tobias Wuttke",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8355-7426",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8355-7426"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Wuttke, Tobias",
+    "raw_affiliation_strings": [],
+    "raw_orcid": "https://orcid.org/0000-0001-8355-7426",
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:ojs.weizenbaum-institut.de:article/459",
+   "doi": null,
+   "is_oa": true,
+   "landing_page_url": "https://ojs.weizenbaum-institut.de/index.php/wjds/article/view/6_3_5",
+   "pdf_url": "https://ojs.weizenbaum-institut.de/index.php/wjds/article/download/6_3_5/6_3_5",
+   "source": {
+    "id": "https://openalex.org/S7407061969",
+    "display_name": "Weizenbaum Journal of the Digital Society",
+    "issn_l": "2748-5625",
+    "issn": [
+     "2748-5625"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": false,
+    "listed_in": [
+     "ddh",
+     "doaj",
+     "erih-plus",
+     "norway-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/I4210117750",
+    "host_organization_name": "Weizenbaum Institute",
+    "host_organization_lineage": [
+     "https://openalex.org/I4210117750"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "journal"
+   },
+   "license": "cc-by-sa",
+   "license_id": "https://openalex.org/licenses/cc-by-sa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "2748-5625",
+   "raw_type": "info:eu-repo/semantics/article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    111
+   ],
+   "commentary": [
+    1
+   ],
+   "examines": [
+    2
+   ],
+   "the": [
+    3,
+    6,
+    11,
+    17,
+    25,
+    72,
+    79,
+    96,
+    143,
+    153
+   ],
+   "gap": [
+    4
+   ],
+   "between": [
+    5
+   ],
+   "political": [
+    7
+   ],
+   "promises": [
+    8
+   ],
+   "attached": [
+    9
+   ],
+   "to": [
+    10,
+    52,
+    135,
+    152
+   ],
+   "European": [
+    12,
+    107
+   ],
+   "Chips": [
+    13,
+    144
+   ],
+   "Act": [
+    14,
+    26,
+    145
+   ],
+   "and": [
+    15,
+    45,
+    68,
+    92,
+    161
+   ],
+   "what": [
+    16
+   ],
+   "resulting": [
+    18
+   ],
+   "investments": [
+    19,
+    31
+   ],
+   "can": [
+    20,
+    88
+   ],
+   "realistically": [
+    21
+   ],
+   "deliver.": [
+    22
+   ],
+   "Since": [
+    23
+   ],
+   "2022,": [
+    24
+   ],
+   "has": [
+    27,
+    50,
+    133
+   ],
+   "subsidized": [
+    28
+   ],
+   "18": [
+    29
+   ],
+   "semiconductor": [
+    30,
+    75,
+    108,
+    116
+   ],
+   "worth": [
+    32
+   ],
+   "\u20ac36": [
+    33
+   ],
+   "billion,": [
+    34
+   ],
+   "justified": [
+    35
+   ],
+   "repeatedly": [
+    36
+   ],
+   "in": [
+    37,
+    63,
+    86,
+    95
+   ],
+   "terms": [
+    38
+   ],
+   "of": [
+    39,
+    74,
+    156,
+    163,
+    166
+   ],
+   "supply": [
+    40,
+    109,
+    164
+   ],
+   "security,": [
+    41
+   ],
+   "resilience,": [
+    42,
+    158
+   ],
+   "technological": [
+    43
+   ],
+   "sovereignty,": [
+    44,
+    157
+   ],
+   "autonomy.": [
+    46
+   ],
+   "Yet": [
+    47
+   ],
+   "most": [
+    48
+   ],
+   "support": [
+    49
+   ],
+   "gone": [
+    51
+   ],
+   "front-end": [
+    53
+   ],
+   "manufacturing,": [
+    54
+   ],
+   "while": [
+    55
+   ],
+   "Europe": [
+    56,
+    87
+   ],
+   "remains": [
+    57
+   ],
+   "highly": [
+    58
+   ],
+   "dependent": [
+    59
+   ],
+   "on": [
+    60,
+    71,
+    139
+   ],
+   "non-European": [
+    61
+   ],
+   "capabilities": [
+    62,
+    91
+   ],
+   "back-end": [
+    64
+   ],
+   "production,": [
+    65
+   ],
+   "equipment,": [
+    66
+   ],
+   "materials,": [
+    67
+   ],
+   "design.": [
+    69
+   ],
+   "Drawing": [
+    70
+   ],
+   "structure": [
+    73
+   ],
+   "global": [
+    76,
+    97
+   ],
+   "production": [
+    77,
+    84
+   ],
+   "networks,": [
+    78
+   ],
+   "article": [
+    80
+   ],
+   "argues": [
+    81
+   ],
+   "that": [
+    82,
+    115
+   ],
+   "additional": [
+    83
+   ],
+   "capacity": [
+    85
+   ],
+   "strengthen": [
+    89
+   ],
+   "industrial": [
+    90
+   ],
+   "Europe\u2019s": [
+    93
+   ],
+   "position": [
+    94
+   ],
+   "industry": [
+    98
+   ],
+   "but": [
+    99,
+    142
+   ],
+   "cannot": [
+    100
+   ],
+   "by": [
+    101
+   ],
+   "itself": [
+    102
+   ],
+   "create": [
+    103
+   ],
+   "secure": [
+    104
+   ],
+   "or": [
+    105
+   ],
+   "autonomous": [
+    106
+   ],
+   "chains.": [
+    110
+   ],
+   "does": [
+    112
+   ],
+   "not": [
+    113
+   ],
+   "imply": [
+    114
+   ],
+   "subsidies": [
+    117
+   ],
+   "are": [
+    118
+   ],
+   "necessarily": [
+    119
+   ],
+   "misguided;": [
+    120
+   ],
+   "rather,": [
+    121
+   ],
+   "they": [
+    122
+   ],
+   "should": [
+    123
+   ],
+   "be": [
+    124
+   ],
+   "assessed": [
+    125
+   ],
+   "against": [
+    126
+   ],
+   "more": [
+    127
+   ],
+   "realistic": [
+    128
+   ],
+   "objectives.": [
+    129
+   ],
+   "Recent": [
+    130
+   ],
+   "policy": [
+    131
+   ],
+   "debate": [
+    132
+   ],
+   "begun": [
+    134
+   ],
+   "place": [
+    136
+   ],
+   "greater": [
+    137
+   ],
+   "emphasis": [
+    138
+   ],
+   "\u201cstrategic": [
+    140
+   ],
+   "indispensability,\u201d": [
+    141
+   ],
+   "2.0": [
+    146
+   ],
+   "proposal": [
+    147
+   ],
+   "largely": [
+    148
+   ],
+   "adds": [
+    149
+   ],
+   "this": [
+    150
+   ],
+   "concept": [
+    151
+   ],
+   "existing": [
+    154
+   ],
+   "vocabulary": [
+    155
+   ],
+   "dependency": [
+    159
+   ],
+   "reduction,": [
+    160
+   ],
+   "security": [
+    162
+   ],
+   "instead": [
+    165
+   ],
+   "replacing": [
+    167
+   ],
+   "it.": [
+    168
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4281400451",
+  "doi": "https://doi.org/10.1111/1758-5899.13096",
+  "title": "Mister Chips goes to Brussels: On the Pros and Cons of a Semiconductor Policy in the EU",
+  "display_name": "Mister Chips goes to Brussels: On the Pros and Cons of a Semiconductor Policy in the EU",
+  "publication_year": 2022,
+  "publication_date": "2022-05-23",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5019074736",
+     "display_name": "Bob Hanck\u00e9",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3334-231X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3334-231X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I909854389",
+      "display_name": "London School of Economics and Political Science",
+      "ror": "https://ror.org/0090zs177",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I124357947",
+       "https://openalex.org/I909854389"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Bob Hanck\u00e9",
+    "raw_affiliation_strings": [
+     "LSE, London, UK"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-3334-231X",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "LSE, London, UK",
+      "institution_ids": [
+       "https://openalex.org/I909854389"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5041650765",
+     "display_name": "Angela Garc\u00eda Calvo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8163-1637",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8163-1637"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I71052956",
+      "display_name": "University of Reading",
+      "ror": "https://ror.org/05v62cm79",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I71052956"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Angela Garcia Calvo",
+    "raw_affiliation_strings": [
+     "University of Reading, Reading, UK"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8163-1637",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Reading, Reading, UK",
+      "institution_ids": [
+       "https://openalex.org/I71052956"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1111/1758-5899.13096",
+   "doi": "https://doi.org/10.1111/1758-5899.13096",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1111/1758-5899.13096",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1758-5899.13096",
+   "source": {
+    "id": "https://openalex.org/S17594912",
+    "display_name": "Global Policy",
+    "issn_l": "1758-5880",
+    "issn": [
+     "1758-5880",
+     "1758-5899"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Global Policy",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Is": [
+    0
+   ],
+   "making": [
+    1
+   ],
+   "semiconductors": [
+    2
+   ],
+   "in": [
+    3,
+    16,
+    33,
+    43,
+    102,
+    121,
+    127,
+    155
+   ],
+   "Europe": [
+    4,
+    157
+   ],
+   "a": [
+    5,
+    36,
+    131,
+    162
+   ],
+   "good": [
+    6,
+    132
+   ],
+   "idea?": [
+    7
+   ],
+   "With": [
+    8
+   ],
+   "the": [
+    9,
+    12,
+    69,
+    74,
+    80,
+    83,
+    87,
+    98,
+    116,
+    138
+   ],
+   "introduction": [
+    10
+   ],
+   "of": [
+    11,
+    35,
+    48,
+    55,
+    71,
+    76,
+    82,
+    123
+   ],
+   "European": [
+    13,
+    103,
+    117
+   ],
+   "Chips": [
+    14,
+    118
+   ],
+   "Act": [
+    15
+   ],
+   "early": [
+    17
+   ],
+   "2022,": [
+    18
+   ],
+   "this": [
+    19,
+    27
+   ],
+   "is": [
+    20
+   ],
+   "no": [
+    21
+   ],
+   "longer": [
+    22
+   ],
+   "an": [
+    23,
+    171
+   ],
+   "academic": [
+    24
+   ],
+   "question.": [
+    25
+   ],
+   "In": [
+    26
+   ],
+   "article": [
+    28
+   ],
+   "we": [
+    29,
+    60
+   ],
+   "evaluate": [
+    30,
+    97,
+    115
+   ],
+   "these": [
+    31,
+    112
+   ],
+   "plans": [
+    32
+   ],
+   "light": [
+    34
+   ],
+   "wider\u2014but": [
+    37
+   ],
+   "remarkably": [
+    38
+   ],
+   "one\u2010sided\u2014debate": [
+    39
+   ],
+   "on": [
+    40,
+    50,
+    93,
+    142
+   ],
+   "industrial": [
+    41,
+    56
+   ],
+   "policy": [
+    42,
+    57,
+    72,
+    84
+   ],
+   "advanced": [
+    44
+   ],
+   "capitalist": [
+    45
+   ],
+   "economies.": [
+    46
+   ],
+   "Instead": [
+    47
+   ],
+   "focusing": [
+    49
+   ],
+   "policymakers,": [
+    51
+   ],
+   "as": [
+    52
+   ],
+   "most": [
+    53
+   ],
+   "students": [
+    54
+   ],
+   "have": [
+    58
+   ],
+   "done,": [
+    59
+   ],
+   "draw": [
+    61
+   ],
+   "attention": [
+    62
+   ],
+   "to": [
+    63,
+    96,
+    114
+   ],
+   "two": [
+    64
+   ],
+   "first\u2010order": [
+    65
+   ],
+   "conditions": [
+    66
+   ],
+   "that": [
+    67,
+    94,
+    128,
+    137,
+    145
+   ],
+   "determine": [
+    68
+   ],
+   "chances": [
+    70
+   ],
+   "success:": [
+    73
+   ],
+   "existence": [
+    75
+   ],
+   "(proto\u2010)competitive": [
+    77
+   ],
+   "incumbents,": [
+    78
+   ],
+   "and": [
+    79,
+    100,
+    107,
+    150,
+    154
+   ],
+   "alignment": [
+    81
+   ],
+   "objectives": [
+    85
+   ],
+   "with": [
+    86
+   ],
+   "prevailing": [
+    88
+   ],
+   "institutional": [
+    89
+   ],
+   "framework.": [
+    90
+   ],
+   "We": [
+    91,
+    134
+   ],
+   "rely": [
+    92
+   ],
+   "framework": [
+    95
+   ],
+   "successes": [
+    99
+   ],
+   "failures": [
+    101
+   ],
+   "aerospace,": [
+    104
+   ],
+   "German": [
+    105
+   ],
+   "biotech,": [
+    106
+   ],
+   "French": [
+    108
+   ],
+   "computers,": [
+    109
+   ],
+   "before": [
+    110
+   ],
+   "using": [
+    111
+   ],
+   "insights": [
+    113
+   ],
+   "Act.": [
+    119
+   ],
+   "Investing": [
+    120
+   ],
+   "manufacturing": [
+    122
+   ],
+   "mature": [
+    124
+   ],
+   "chips": [
+    125
+   ],
+   "is,": [
+    126
+   ],
+   "light,": [
+    129
+   ],
+   "not": [
+    130,
+    167
+   ],
+   "idea.": [
+    133
+   ],
+   "suggest,": [
+    135
+   ],
+   "instead,": [
+    136
+   ],
+   "EU": [
+    139
+   ],
+   "should": [
+    140
+   ],
+   "concentrate": [
+    141
+   ],
+   "market": [
+    143
+   ],
+   "segments": [
+    144
+   ],
+   "leverage": [
+    146
+   ],
+   "its": [
+    147
+   ],
+   "high\u2010skill": [
+    148
+   ],
+   "workplaces": [
+    149
+   ],
+   "world\u2010class": [
+    151
+   ],
+   "research": [
+    152
+   ],
+   "system,": [
+    153
+   ],
+   "which": [
+    156
+   ],
+   "has": [
+    158
+   ],
+   "either": [
+    159
+   ],
+   "already": [
+    160
+   ],
+   "developed": [
+    161
+   ],
+   "comparative": [
+    163
+   ],
+   "advantage": [
+    164
+   ],
+   "or": [
+    165
+   ],
+   "will": [
+    166
+   ],
+   "find": [
+    168
+   ],
+   "itself": [
+    169
+   ],
+   "at": [
+    170
+   ],
+   "initial": [
+    172
+   ],
+   "disadvantage.": [
+    173
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7213398626",
+  "doi": "https://doi.org/10.5281/zenodo.22798514",
+  "title": "Europe's Semiconductor Strategy: The European Chips Act, Strategic Autonomy and Supply-Chain Resilience",
+  "display_name": "Europe's Semiconductor Strategy: The European Chips Act, Strategic Autonomy and Supply-Chain Resilience",
+  "publication_year": 2026,
+  "publication_date": "2026-09-16",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5151880292",
+     "display_name": "Hussein Mohamed",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Mohamed, Hussein",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.5281/zenodo.22798514",
+   "doi": "https://doi.org/10.5281/zenodo.22798514",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.5281/zenodo.22798514",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4306400562",
+    "display_name": "Zenodo (CERN European Organization for Nuclear Research)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I67311998",
+    "host_organization_name": "European Organization for Nuclear Research",
+    "host_organization_lineage": [
+     "https://openalex.org/I67311998"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": null,
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "article-journal"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "working": [
+    1
+   ],
+   "paper": [
+    2,
+    75,
+    112
+   ],
+   "examines": [
+    3
+   ],
+   "the": [
+    4,
+    12,
+    29,
+    40,
+    45,
+    49,
+    58,
+    129
+   ],
+   "European": [
+    5,
+    13,
+    50,
+    103,
+    118
+   ],
+   "Chips": [
+    6,
+    51,
+    59
+   ],
+   "Act": [
+    7
+   ],
+   "(Regulation": [
+    8
+   ],
+   "(EU)": [
+    9
+   ],
+   "2023/1781)": [
+    10
+   ],
+   "as": [
+    11,
+    33
+   ],
+   "Union\u2019s": [
+    14
+   ],
+   "policy": [
+    15,
+    37,
+    115,
+    133
+   ],
+   "response": [
+    16
+   ],
+   "to": [
+    17,
+    57,
+    82,
+    101,
+    114
+   ],
+   "semiconductor": [
+    18,
+    27,
+    63,
+    104,
+    125
+   ],
+   "supply-chain": [
+    19,
+    126
+   ],
+   "vulnerability": [
+    20
+   ],
+   "and": [
+    21,
+    39,
+    42,
+    71,
+    96,
+    108,
+    128
+   ],
+   "strategic": [
+    22,
+    35,
+    123
+   ],
+   "dependence.": [
+    23
+   ],
+   "It": [
+    24
+   ],
+   "analyses": [
+    25
+   ],
+   "Europe\u2019s": [
+    26
+   ],
+   "dependence,": [
+    28
+   ],
+   "emergence": [
+    30
+   ],
+   "of": [
+    31,
+    44,
+    48,
+    67,
+    80,
+    131
+   ],
+   "semiconductors": [
+    32
+   ],
+   "a": [
+    34,
+    78
+   ],
+   "EU": [
+    36
+   ],
+   "priority,": [
+    38
+   ],
+   "structure": [
+    41
+   ],
+   "purpose": [
+    43
+   ],
+   "three": [
+    46
+   ],
+   "pillars": [
+    47
+   ],
+   "Act.": [
+    52
+   ],
+   "Particular": [
+    53
+   ],
+   "attention": [
+    54
+   ],
+   "is": [
+    55
+   ],
+   "given": [
+    56
+   ],
+   "for": [
+    60
+   ],
+   "Europe": [
+    61
+   ],
+   "Initiative,": [
+    62
+   ],
+   "manufacturing": [
+    64,
+    106
+   ],
+   "capacity,": [
+    65
+   ],
+   "security": [
+    66
+   ],
+   "supply,": [
+    68
+   ],
+   "crisis": [
+    69
+   ],
+   "coordination": [
+    70
+   ],
+   "implementation": [
+    72
+   ],
+   "monitoring.": [
+    73
+   ],
+   "The": [
+    74,
+    111
+   ],
+   "also": [
+    76
+   ],
+   "applies": [
+    77
+   ],
+   "Theory": [
+    79
+   ],
+   "Change": [
+    81
+   ],
+   "examine": [
+    83
+   ],
+   "how": [
+    84
+   ],
+   "public": [
+    85,
+    132
+   ],
+   "investment,": [
+    86
+   ],
+   "research": [
+    87
+   ],
+   "infrastructure,": [
+    88
+   ],
+   "advanced": [
+    89
+   ],
+   "design": [
+    90
+   ],
+   "capabilities,": [
+    91
+   ],
+   "pilot": [
+    92
+   ],
+   "lines,": [
+    93
+   ],
+   "competence": [
+    94
+   ],
+   "centres": [
+    95
+   ],
+   "financing": [
+    97
+   ],
+   "support": [
+    98
+   ],
+   "are": [
+    99
+   ],
+   "expected": [
+    100
+   ],
+   "strengthen": [
+    102
+   ],
+   "innovation,": [
+    105
+   ],
+   "capability": [
+    107
+   ],
+   "economic": [
+    109
+   ],
+   "resilience.": [
+    110
+   ],
+   "contributes": [
+    113
+   ],
+   "discussions": [
+    116
+   ],
+   "on": [
+    117
+   ],
+   "technology": [
+    119,
+    137
+   ],
+   "policy,": [
+    120
+   ],
+   "industrial": [
+    121
+   ],
+   "competitiveness,": [
+    122
+   ],
+   "autonomy,": [
+    124
+   ],
+   "resilience": [
+    127
+   ],
+   "role": [
+    130
+   ],
+   "in": [
+    134
+   ],
+   "strengthening": [
+    135
+   ],
+   "critical": [
+    136
+   ],
+   "ecosystems": [
+    138
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4409903496",
+  "doi": "https://doi.org/10.2139/ssrn.5234175",
+  "title": "Industrial Policy Through the CHIPS and Science Act: A Preliminary Report",
+  "display_name": "Industrial Policy Through the CHIPS and Science Act: A Preliminary Report",
+  "publication_year": 2025,
+  "publication_date": "2025-01-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5009495691",
+     "display_name": "Gary Clyde Hufbauer",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I149640151",
+      "display_name": "Peterson Institute for International Economics",
+      "ror": "https://ror.org/015121715",
+      "country_code": "US",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I149640151"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Gary Clyde Hufbauer",
+    "raw_affiliation_strings": [
+     "Institute for International Economics, 1750 Massachusetts Avenue, NW, Washington, DC 20036-1903, United States",
+     "Peterson Institute for International Economics, 1750 Massachusetts Avenue, NW, Washington, DC 20036, United States"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Institute for International Economics, 1750 Massachusetts Avenue, NW, Washington, DC 20036-1903, United States",
+      "institution_ids": [
+       "https://openalex.org/I149640151"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Peterson Institute for International Economics, 1750 Massachusetts Avenue, NW, Washington, DC 20036, United States",
+      "institution_ids": [
+       "https://openalex.org/I149640151"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": null,
+     "display_name": "Megan Hogan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I149640151",
+      "display_name": "Peterson Institute for International Economics",
+      "ror": "https://ror.org/015121715",
+      "country_code": "US",
+      "type": "nonprofit",
+      "lineage": [
+       "https://openalex.org/I149640151"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Megan Hogan",
+    "raw_affiliation_strings": [
+     "Peterson Institute for International Economics, 1750 Massachusetts Avenue, NW, Washington, DC 20036, United States"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Peterson Institute for International Economics, 1750 Massachusetts Avenue, NW, Washington, DC 20036, United States",
+      "institution_ids": [
+       "https://openalex.org/I149640151"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2139/ssrn.5234175",
+   "doi": "https://doi.org/10.2139/ssrn.5234175",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.5234175",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4362581527",
+  "doi": "https://doi.org/10.1057/s41267-023-00620-3",
+  "title": "The rise of techno-geopolitical uncertainty: Implications of the United States CHIPS and Science Act",
+  "display_name": "The rise of techno-geopolitical uncertainty: Implications of the United States CHIPS and Science Act",
+  "publication_year": 2023,
+  "publication_date": "2023-04-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5101124135",
+     "display_name": "Yadong Luo",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-1413-104X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-1413-104X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I145608581",
+      "display_name": "University of Miami",
+      "ror": "https://ror.org/02dgjyy92",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I145608581"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Yadong Luo",
+    "raw_affiliation_strings": [
+     "Miami Herbert Business School, University of Miami, Coral Gables, FL, 33146, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Miami Herbert Business School, University of Miami, Coral Gables, FL, 33146, USA",
+      "institution_ids": [
+       "https://openalex.org/I145608581"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5029888145",
+     "display_name": "Ari Van Assche",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-2895-6736",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-2895-6736"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I108192572",
+      "display_name": "HEC Montr\u00e9al",
+      "ror": "https://ror.org/05ww3wq27",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I108192572"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ari Van Assche",
+    "raw_affiliation_strings": [
+     "Department of International Business, HEC Montr\u00e9al, Montreal, QC, H3T 2A7, Canada"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of International Business, HEC Montr\u00e9al, Montreal, QC, H3T 2A7, Canada",
+      "institution_ids": [
+       "https://openalex.org/I108192572"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1057/s41267-023-00620-3",
+   "doi": "https://doi.org/10.1057/s41267-023-00620-3",
+   "is_oa": false,
+   "landing_page_url": "https://doi.org/10.1057/s41267-023-00620-3",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S38024979",
+    "display_name": "Journal of International Business Studies",
+    "issn_l": "0047-2506",
+    "issn": [
+     "0047-2506",
+     "1478-6990"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-a-star",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "fnege-1-star",
+     "ft50",
+     "jufo-3",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "utd24",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310319702",
+    "host_organization_name": "Palgrave Macmillan",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319702",
+     "https://openalex.org/P4310319964"
+    ],
+    "host_organization_lineage_names": [
+     "Palgrave Macmillan",
+     "Macmillan Publishers"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of International Business Studies",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W7219424180",
+  "doi": "https://doi.org/10.14992/0002003012",
+  "title": "The Rise of the Direct Industrial Policy in US : The Case of the Semiconductor and Science Act of 2022 (2022 CHIPS) (1)",
+  "display_name": "The Rise of the Direct Industrial Policy in US : The Case of the Semiconductor and Science Act of 2022 (2022 CHIPS) (1)",
+  "publication_year": 2026,
+  "publication_date": "2026-07-29",
+  "type": "article",
+  "language": "ja",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5156808534",
+     "display_name": "\u5b8f\u4e4b \u5c71\u7e23",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "\u5c71\u7e23, \u5b8f\u4e4b",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5063028527",
+     "display_name": "Hiroyuki Yamagata",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Yamagata, Hiroyuki",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "pmh:oai:irdb.nii.ac.jp:01040:0007546039",
+   "doi": "https://doi.org/10.14992/0002003012",
+   "is_oa": true,
+   "landing_page_url": "https://rikkyo.repo.nii.ac.jp/records/2003012",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S7407056385",
+    "display_name": "Institutional Repositories DataBase (IRDB)",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I184597095",
+    "host_organization_name": "National Institute of Informatics",
+    "host_organization_lineage": [
+     "https://openalex.org/I184597095"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Rikkyo Economic Review",
+   "raw_type": "departmental bulletin paper"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4417043688",
+  "doi": "https://doi.org/10.2139/ssrn.5868963",
+  "title": "EU Chips Act as a Challenge for the EU, its Member States and Private Stakeholders",
+  "display_name": "EU Chips Act as a Challenge for the EU, its Member States and Private Stakeholders",
+  "publication_year": 2025,
+  "publication_date": "2025-01-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5004253122",
+     "display_name": "V\u00e1clav \u0160mejkal",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1403-9494",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1403-9494"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I21250087",
+      "display_name": "Charles University",
+      "ror": "https://ror.org/024d6js02",
+      "country_code": "CZ",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I21250087"
+      ]
+     }
+    ],
+    "countries": [
+     "CZ"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "V\u00e1clav \u0160mejkal",
+    "raw_affiliation_strings": [
+     "Charles University Law Faculty, Nam. Curieovych 7, Praha, 11640, Czech Republic"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Charles University Law Faculty, Nam. Curieovych 7, Praha, 11640, Czech Republic",
+      "institution_ids": [
+       "https://openalex.org/I21250087"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5078175630",
+     "display_name": "Michal \u0158\u00edha",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9227-2158",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9227-2158"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I21250087",
+      "display_name": "Charles University",
+      "ror": "https://ror.org/024d6js02",
+      "country_code": "CZ",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I21250087"
+      ]
+     }
+    ],
+    "countries": [
+     "CZ"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Michal \u0158\u00edha",
+    "raw_affiliation_strings": [
+     "Faculty of Law, Charles University"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Faculty of Law, Charles University",
+      "institution_ids": [
+       "https://openalex.org/I21250087"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2139/ssrn.5868963",
+   "doi": "https://doi.org/10.2139/ssrn.5868963",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.5868963",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4414857426",
+  "doi": "https://doi.org/10.2139/ssrn.5480630",
+  "title": "Towards a European Quantum Act",
+  "display_name": "Towards a European Quantum Act",
+  "publication_year": 2025,
+  "publication_date": "2025-01-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5003024317",
+     "display_name": "Mauritz Kop",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-2166-1962",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-2166-1962"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I97018004",
+      "display_name": "Stanford University",
+      "ror": "https://ror.org/00f54p054",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Mauritz Kop",
+    "raw_affiliation_strings": [
+     "Stanford University, 367 Panama St, Stanford, CA 94305, United States"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Stanford University, 367 Panama St, Stanford, CA 94305, United States",
+      "institution_ids": [
+       "https://openalex.org/I97018004"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2139/ssrn.5480630",
+   "doi": "https://doi.org/10.2139/ssrn.5480630",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.5480630",
+   "pdf_url": null,
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4408490971",
+  "doi": "https://doi.org/10.31031/cojts.2024.05.000608",
+  "title": "Revitalizing US Semiconductor Manufacturing: A Review of the CHIPS Act and its Implications for National Security and Economic Competitiveness",
+  "display_name": "Revitalizing US Semiconductor Manufacturing: A Review of the CHIPS Act and its Implications for National Security and Economic Competitiveness",
+  "publication_year": 2024,
+  "publication_date": "2024-11-19",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5029152693",
+     "display_name": "Nima Vafai",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-8870-068X",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-8870-068X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Nima Vafai",
+    "raw_affiliation_strings": [
+     "Department of Accounting, Finance, and Energy Business, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Accounting, Finance, and Energy Business, USA",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.31031/cojts.2024.05.000608",
+   "doi": "https://doi.org/10.31031/cojts.2024.05.000608",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.31031/cojts.2024.05.000608",
+   "pdf_url": "http://crimsonpublishers.com/cojts/pdf/COJTS.000608.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210197009",
+    "display_name": "COJ Technical & Scientific Research",
+    "issn_l": "2643-7066",
+    "issn": [
+     "2643-7066"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4404679129",
+    "host_organization_name": "Crimson Publishers",
+    "host_organization_lineage": [
+     "https://openalex.org/P4404679129"
+    ],
+    "host_organization_lineage_names": [
+     "Crimson Publishers"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "COJ Technical &amp; Scientific Research",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Mini": [
+    0
+   ],
+   "ReviewThe": [
+    1
+   ],
+   "semiconductor": [
+    2,
+    34,
+    65,
+    127
+   ],
+   "industry": [
+    3,
+    128
+   ],
+   "has": [
+    4,
+    28,
+    48
+   ],
+   "become": [
+    5
+   ],
+   "indispensable": [
+    6
+   ],
+   "to": [
+    7,
+    15,
+    42
+   ],
+   "contemporary": [
+    8
+   ],
+   "technology,": [
+    9
+   ],
+   "powering": [
+    10
+   ],
+   "everything": [
+    11
+   ],
+   "from": [
+    12,
+    38
+   ],
+   "consumer": [
+    13
+   ],
+   "devices": [
+    14
+   ],
+   "critical": [
+    16
+   ],
+   "infrastructure": [
+    17
+   ],
+   "and": [
+    18,
+    58,
+    75,
+    98,
+    104,
+    120,
+    149,
+    156
+   ],
+   "advanced": [
+    19
+   ],
+   "military": [
+    20
+   ],
+   "systems.Despite": [
+    21
+   ],
+   "its": [
+    22,
+    30,
+    117,
+    121
+   ],
+   "early": [
+    23
+   ],
+   "dominance,": [
+    24
+   ],
+   "the": [
+    25,
+    62,
+    79,
+    83,
+    89,
+    102,
+    114,
+    125,
+    133
+   ],
+   "United": [
+    26
+   ],
+   "States": [
+    27
+   ],
+   "seen": [
+    29
+   ],
+   "global": [
+    31
+   ],
+   "share": [
+    32
+   ],
+   "in": [
+    33,
+    40,
+    67,
+    71,
+    94
+   ],
+   "manufacturing": [
+    35
+   ],
+   "decline": [
+    36
+   ],
+   "drastically": [
+    37
+   ],
+   "37%": [
+    39
+   ],
+   "1990": [
+    41
+   ],
+   "around": [
+    43,
+    140
+   ],
+   "12%": [
+    44
+   ],
+   "by": [
+    45
+   ],
+   "2020.This": [
+    46
+   ],
+   "shift": [
+    47
+   ],
+   "raised": [
+    49
+   ],
+   "concerns": [
+    50
+   ],
+   "over": [
+    51
+   ],
+   "US": [
+    52,
+    80,
+    126
+   ],
+   "economic": [
+    53
+   ],
+   "competitiveness,": [
+    54
+   ],
+   "supply": [
+    55,
+    153
+   ],
+   "chain": [
+    56,
+    154
+   ],
+   "resilience,": [
+    57
+   ],
+   "national": [
+    59
+   ],
+   "security,": [
+    60,
+    155
+   ],
+   "given": [
+    61
+   ],
+   "concentration": [
+    63
+   ],
+   "of": [
+    64,
+    88,
+    107,
+    113,
+    132
+   ],
+   "production": [
+    66
+   ],
+   "East": [
+    68
+   ],
+   "Asia,": [
+    69
+   ],
+   "particularly": [
+    70
+   ],
+   "Taiwan,": [
+    72
+   ],
+   "South": [
+    73
+   ],
+   "Korea,": [
+    74
+   ],
+   "China.Recognizing": [
+    76
+   ],
+   "these": [
+    77
+   ],
+   "vulnerabilities,": [
+    78
+   ],
+   "Congress": [
+    81
+   ],
+   "passed": [
+    82
+   ],
+   "CHIPS": [
+    84,
+    103,
+    115,
+    134,
+    136
+   ],
+   "Act": [
+    85,
+    93,
+    106,
+    137
+   ],
+   "as": [
+    86
+   ],
+   "part": [
+    87
+   ],
+   "National": [
+    90
+   ],
+   "Defense": [
+    91
+   ],
+   "Authorization": [
+    92
+   ],
+   "2021,": [
+    95
+   ],
+   "later": [
+    96
+   ],
+   "expanding": [
+    97
+   ],
+   "funding": [
+    99
+   ],
+   "it": [
+    100
+   ],
+   "through": [
+    101
+   ],
+   "Science": [
+    105
+   ],
+   "2022.This": [
+    108
+   ],
+   "report": [
+    109
+   ],
+   "provides": [
+    110
+   ],
+   "an": [
+    111
+   ],
+   "overview": [
+    112
+   ],
+   "Act,": [
+    116
+   ],
+   "key": [
+    118
+   ],
+   "provisions,": [
+    119
+   ],
+   "anticipated": [
+    122
+   ],
+   "impact": [
+    123
+   ],
+   "on": [
+    124
+   ],
+   "[1].": [
+    129
+   ],
+   "Key": [
+    130
+   ],
+   "provisions": [
+    131
+   ],
+   "actThe": [
+    135
+   ],
+   "is": [
+    138
+   ],
+   "structured": [
+    139
+   ],
+   "four": [
+    141
+   ],
+   "primary": [
+    142
+   ],
+   "objectives:": [
+    143
+   ],
+   "incentivizing": [
+    144
+   ],
+   "domestic": [
+    145
+   ],
+   "manufacturing,": [
+    146
+   ],
+   "supporting": [
+    147
+   ],
+   "research": [
+    148
+   ],
+   "development": [
+    150
+   ],
+   "(R&D),": [
+    151
+   ],
+   "bolstering": [
+    152
+   ],
+   "fostering": [
+    157
+   ],
+   "international": [
+    158
+   ],
+   "collaboration.": [
+    159
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7164755709",
+  "doi": "https://doi.org/10.32782/tnu-2707-0581/2026.3/10",
+  "title": "EUROPEAN CHIPS ACT 2.0: STRATEGIC AUTONOMY AND TECHNOLOGICAL LEADERSHIP OF THE EU IN THE GLOBAL SEMICONDUCTOR ECOSYSTEM",
+  "display_name": "EUROPEAN CHIPS ACT 2.0: STRATEGIC AUTONOMY AND TECHNOLOGICAL LEADERSHIP OF THE EU IN THE GLOBAL SEMICONDUCTOR ECOSYSTEM",
+  "publication_year": 2026,
+  "publication_date": "2026-05-30",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5138600916",
+     "display_name": "O. K. Tsyren",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0000-9479-3504",
+     "observed_orcids": [
+      "https://orcid.org/0009-0000-9479-3504"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "O. K. Tsyren",
+    "raw_affiliation_strings": [],
+    "raw_orcid": "https://orcid.org/0009-0000-9479-3504",
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.32782/tnu-2707-0581/2026.3/10",
+   "doi": "https://doi.org/10.32782/tnu-2707-0581/2026.3/10",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.32782/tnu-2707-0581/2026.3/10",
+   "pdf_url": "https://doi.org/10.32782/tnu-2707-0581/2026.3/10",
+   "source": {
+    "id": "https://openalex.org/S4210212483",
+    "display_name": "Scientific notes of Taurida National V I Vernadsky University Series Juridical Sciences",
+    "issn_l": "2707-0581",
+    "issn": [
+     "2707-0581",
+     "2707-059X"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4327874098",
+    "host_organization_name": "Publishing House Helvetica",
+    "host_organization_lineage": [
+     "https://openalex.org/P4327874098"
+    ],
+    "host_organization_lineage_names": [
+     "Publishing House Helvetica"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Scientific notes of Taurida National V.I. Vernadsky University. Series: Juridical Sciences",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": null
+ }
+]

@@ -1,0 +1,5308 @@
+[
+ {
+  "id": "https://openalex.org/W4391044888",
+  "doi": "https://doi.org/10.1093/isq/sqae003",
+  "title": "Cross-Network Weaponization in the Semiconductor Supply Chain",
+  "display_name": "Cross-Network Weaponization in the Semiconductor Supply Chain",
+  "publication_year": 2023,
+  "publication_date": "2023-12-28",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5082962238",
+     "display_name": "Guillaume Beaumier",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-9418-6149",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-9418-6149"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I31571312",
+      "display_name": "\u00c9cole Nationale d'Administration Publique",
+      "ror": "https://ror.org/05wwfbb42",
+      "country_code": "CA",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I31571312",
+       "https://openalex.org/I49663120"
+      ]
+     }
+    ],
+    "countries": [
+     "CA"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Guillaume Beaumier",
+    "raw_affiliation_strings": [
+     "\u00c9cole nationale d'administration publique, Canada"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-9418-6149",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "\u00c9cole nationale d'administration publique, Canada",
+      "institution_ids": [
+       "https://openalex.org/I31571312"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5071902942",
+     "display_name": "Madison Cartwright",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-3081-1096",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-3081-1096"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I31746571",
+      "display_name": "UNSW Sydney",
+      "ror": "https://ror.org/03r8z3t63",
+      "country_code": "AU",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I31746571"
+      ]
+     }
+    ],
+    "countries": [
+     "AU"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Madison Cartwright",
+    "raw_affiliation_strings": [
+     "University of New South Wales, Australia"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0002-3081-1096",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of New South Wales, Australia",
+      "institution_ids": [
+       "https://openalex.org/I31746571"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1093/isq/sqae003",
+   "doi": "https://doi.org/10.1093/isq/sqae003",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1093/isq/sqae003",
+   "pdf_url": "https://academic.oup.com/isq/article-pdf/68/1/sqae003/56263019/sqae003.pdf",
+   "source": {
+    "id": "https://openalex.org/S91639875",
+    "display_name": "International Studies Quarterly",
+    "issn_l": "0020-8833",
+    "issn": [
+     "0020-8833",
+     "1468-2478"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "erih-plus",
+     "jufo-3",
+     "norway-2",
+     "poland-200",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310311648",
+    "host_organization_name": "Oxford University Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310311648",
+     "https://openalex.org/P4310311647"
+    ],
+    "host_organization_lineage_names": [
+     "Oxford University Press",
+     "University of Oxford"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Studies Quarterly",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "How": [
+    0
+   ],
+   "do": [
+    1
+   ],
+   "states\u2019": [
+    2,
+    93
+   ],
+   "positions": [
+    3,
+    42
+   ],
+   "across": [
+    4,
+    43,
+    96
+   ],
+   "multiple": [
+    5,
+    44,
+    149
+   ],
+   "and": [
+    6,
+    54,
+    66,
+    85,
+    99,
+    190
+   ],
+   "interconnected": [
+    7
+   ],
+   "economic": [
+    8,
+    25,
+    150
+   ],
+   "networks": [
+    9,
+    26,
+    45,
+    98,
+    151
+   ],
+   "affect": [
+    10
+   ],
+   "their": [
+    11,
+    41,
+    103
+   ],
+   "power?": [
+    12
+   ],
+   "The": [
+    13
+   ],
+   "Weaponized": [
+    14
+   ],
+   "Interdependence": [
+    15
+   ],
+   "(WI)": [
+    16
+   ],
+   "scholarship": [
+    17
+   ],
+   "emphasizes": [
+    18
+   ],
+   "that": [
+    19,
+    68
+   ],
+   "states": [
+    20,
+    156
+   ],
+   "centrally": [
+    21
+   ],
+   "located": [
+    22
+   ],
+   "in": [
+    23,
+    119,
+    128
+   ],
+   "global": [
+    24,
+    175
+   ],
+   "have": [
+    27
+   ],
+   "access": [
+    28
+   ],
+   "to": [
+    29,
+    50,
+    60,
+    125,
+    157,
+    163,
+    169
+   ],
+   "new": [
+    30,
+    52,
+    153
+   ],
+   "sources": [
+    31
+   ],
+   "of": [
+    32,
+    132,
+    188
+   ],
+   "coercion.": [
+    33,
+    107
+   ],
+   "In": [
+    34,
+    135
+   ],
+   "this": [
+    35
+   ],
+   "paper,": [
+    36
+   ],
+   "we": [
+    37,
+    114
+   ],
+   "look": [
+    38
+   ],
+   "at": [
+    39,
+    110
+   ],
+   "how": [
+    40,
+    92,
+    100,
+    116,
+    146,
+    180,
+    191
+   ],
+   "interact": [
+    46
+   ],
+   "with": [
+    47
+   ],
+   "each": [
+    48
+   ],
+   "other": [
+    49
+   ],
+   "create": [
+    51
+   ],
+   "opportunities": [
+    53,
+    105,
+    154
+   ],
+   "vulnerabilities.": [
+    55
+   ],
+   "We": [
+    56,
+    89
+   ],
+   "use": [
+    57
+   ],
+   "network": [
+    58,
+    122,
+    131,
+    167,
+    181
+   ],
+   "analysis": [
+    59,
+    168
+   ],
+   "map": [
+    61
+   ],
+   "the": [
+    62,
+    111,
+    120,
+    129,
+    138,
+    174,
+    192
+   ],
+   "semiconductor": [
+    63
+   ],
+   "supply": [
+    64
+   ],
+   "chain": [
+    65
+   ],
+   "show": [
+    67
+   ],
+   "it": [
+    69,
+    101,
+    124,
+    144,
+    161,
+    178
+   ],
+   "can": [
+    70,
+    183
+   ],
+   "be": [
+    71
+   ],
+   "viewed": [
+    72
+   ],
+   "as": [
+    73
+   ],
+   "four": [
+    74
+   ],
+   "interrelated": [
+    75
+   ],
+   "networks:": [
+    76
+   ],
+   "(1)": [
+    77
+   ],
+   "design,": [
+    78
+   ],
+   "(2)": [
+    79
+   ],
+   "raw": [
+    80
+   ],
+   "material,": [
+    81
+   ],
+   "(3)": [
+    82
+   ],
+   "manufacturing": [
+    83
+   ],
+   "equipment,": [
+    84
+   ],
+   "(4)": [
+    86
+   ],
+   "assembled": [
+    87,
+    133
+   ],
+   "chips.": [
+    88,
+    134
+   ],
+   "then": [
+    90
+   ],
+   "highlight": [
+    91
+   ],
+   "centrality": [
+    94,
+    118
+   ],
+   "varies": [
+    95
+   ],
+   "these": [
+    97
+   ],
+   "shapes": [
+    102
+   ],
+   "respective": [
+    104
+   ],
+   "for": [
+    106,
+    155,
+    194
+   ],
+   "Looking": [
+    108
+   ],
+   "specifically": [
+    109
+   ],
+   "United": [
+    112
+   ],
+   "States,": [
+    113
+   ],
+   "emphasize": [
+    115
+   ],
+   "its": [
+    117
+   ],
+   "design": [
+    121
+   ],
+   "enables": [
+    123
+   ],
+   "weaponize": [
+    126,
+    158
+   ],
+   "chokepoints": [
+    127
+   ],
+   "trade": [
+    130
+   ],
+   "so": [
+    136
+   ],
+   "doing": [
+    137
+   ],
+   "paper": [
+    139
+   ],
+   "makes": [
+    140
+   ],
+   "three": [
+    141
+   ],
+   "contributions.": [
+    142
+   ],
+   "First,": [
+    143
+   ],
+   "highlights": [
+    145
+   ],
+   "interactions": [
+    147
+   ],
+   "among": [
+    148
+   ],
+   "provide": [
+    152
+   ],
+   "interdependence.": [
+    159
+   ],
+   "Second,": [
+    160
+   ],
+   "contributes": [
+    162
+   ],
+   "recent": [
+    164
+   ],
+   "attempts": [
+    165
+   ],
+   "using": [
+    166
+   ],
+   "analyze": [
+    170
+   ],
+   "structural": [
+    171
+   ],
+   "power": [
+    172
+   ],
+   "on": [
+    173
+   ],
+   "stage.": [
+    176
+   ],
+   "Last,": [
+    177
+   ],
+   "demonstrates": [
+    179
+   ],
+   "methodology": [
+    182
+   ],
+   "help": [
+    184
+   ],
+   "detect": [
+    185
+   ],
+   "potential": [
+    186,
+    193
+   ],
+   "(ab)uses": [
+    187
+   ],
+   "WI": [
+    189
+   ],
+   "weaponization": [
+    195
+   ],
+   "evolves": [
+    196
+   ],
+   "over": [
+    197
+   ],
+   "time.": [
+    198
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4396742858",
+  "doi": "https://doi.org/10.1111/1758-5899.13388",
+  "title": "The geopolitics of supply chains: EU efforts to ensure security of supply",
+  "display_name": "The geopolitics of supply chains: EU efforts to ensure security of supply",
+  "publication_year": 2024,
+  "publication_date": "2024-05-07",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5014514073",
+     "display_name": "Andrew R. Glencross",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8320-9181",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8320-9181"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I181827316",
+      "display_name": "Universit\u00e9 Catholique de Lille",
+      "ror": "https://ror.org/025s1b152",
+      "country_code": "FR",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I181827316"
+      ]
+     }
+    ],
+    "countries": [
+     "FR"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Andrew Glencross",
+    "raw_affiliation_strings": [
+     "ESPOL\u2010LAB Universit\u00e9 Catholique de Lille  Lille France"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8320-9181",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "ESPOL\u2010LAB Universit\u00e9 Catholique de Lille  Lille France",
+      "institution_ids": [
+       "https://openalex.org/I181827316"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1111/1758-5899.13388",
+   "doi": "https://doi.org/10.1111/1758-5899.13388",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1111/1758-5899.13388",
+   "pdf_url": "https://onlinelibrary.wiley.com/doi/pdfdirect/10.1111/1758-5899.13388",
+   "source": {
+    "id": "https://openalex.org/S17594912",
+    "display_name": "Global Policy",
+    "issn_l": "1758-5880",
+    "issn": [
+     "1758-5880",
+     "1758-5899"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "jufo-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320595",
+    "host_organization_name": "Wiley",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320595"
+    ],
+    "host_organization_lineage_names": [
+     "Wiley"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Global Policy",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Recently,": [
+    0
+   ],
+   "the": [
+    1,
+    10,
+    41,
+    62,
+    73,
+    83,
+    99,
+    116,
+    121,
+    125,
+    143,
+    149,
+    164,
+    175,
+    178,
+    185,
+    188
+   ],
+   "EU": [
+    2,
+    74,
+    117,
+    150,
+    189
+   ],
+   "launched": [
+    3
+   ],
+   "a": [
+    4,
+    112,
+    130
+   ],
+   "number": [
+    5
+   ],
+   "of": [
+    6,
+    12,
+    27,
+    61,
+    85,
+    101,
+    142,
+    166,
+    168,
+    177
+   ],
+   "initiatives": [
+    7
+   ],
+   "to": [
+    8,
+    24,
+    49,
+    93,
+    137
+   ],
+   "prevent": [
+    9
+   ],
+   "weaponising": [
+    11
+   ],
+   "supply": [
+    13,
+    28,
+    69
+   ],
+   "chains": [
+    14
+   ],
+   "and": [
+    15,
+    34,
+    52,
+    57,
+    109,
+    160
+   ],
+   "build": [
+    16
+   ],
+   "resilience": [
+    17
+   ],
+   "against": [
+    18,
+    115
+   ],
+   "interruptions.": [
+    19
+   ],
+   "This": [
+    20,
+    59,
+    170
+   ],
+   "article": [
+    21
+   ],
+   "explores": [
+    22
+   ],
+   "attempts": [
+    23
+   ],
+   "ensure": [
+    25
+   ],
+   "security": [
+    26,
+    167
+   ],
+   "in": [
+    29,
+    44,
+    47,
+    55,
+    82,
+    163,
+    192
+   ],
+   "three": [
+    30,
+    64
+   ],
+   "sectors:": [
+    31
+   ],
+   "semiconductors,": [
+    32
+   ],
+   "pharmaceuticals": [
+    33
+   ],
+   "critical": [
+    35,
+    86,
+    102
+   ],
+   "raw": [
+    36,
+    87,
+    103
+   ],
+   "materials.": [
+    37,
+    88
+   ],
+   "The": [
+    38,
+    89
+   ],
+   "analysis": [
+    39
+   ],
+   "contrasts": [
+    40
+   ],
+   "measures": [
+    42
+   ],
+   "taken": [
+    43,
+    107
+   ],
+   "each": [
+    45
+   ],
+   "sector": [
+    46
+   ],
+   "order": [
+    48,
+    182
+   ],
+   "highlight": [
+    50
+   ],
+   "commonalities": [
+    51
+   ],
+   "explain": [
+    53,
+    94
+   ],
+   "differences": [
+    54
+   ],
+   "approach": [
+    56
+   ],
+   "impact.": [
+    58
+   ],
+   "comparison": [
+    60
+   ],
+   "EU's": [
+    63,
+    126
+   ],
+   "principal": [
+    65
+   ],
+   "policies": [
+    66
+   ],
+   "for": [
+    67
+   ],
+   "mitigating": [
+    68
+   ],
+   "chain": [
+    70
+   ],
+   "disruption": [
+    71
+   ],
+   "shows": [
+    72,
+    123
+   ],
+   "has": [
+    75,
+    105
+   ],
+   "equipped": [
+    76
+   ],
+   "itself": [
+    77
+   ],
+   "with": [
+    78,
+    153
+   ],
+   "more": [
+    79
+   ],
+   "policy": [
+    80
+   ],
+   "tools": [
+    81
+   ],
+   "area": [
+    84
+   ],
+   "argument": [
+    90
+   ],
+   "put": [
+    91
+   ],
+   "forward": [
+    92
+   ],
+   "this": [
+    95,
+    193
+   ],
+   "prioritisation": [
+    96
+   ],
+   "is": [
+    97,
+    151,
+    190
+   ],
+   "that": [
+    98,
+    187
+   ],
+   "weaponisation": [
+    100
+   ],
+   "materials": [
+    104
+   ],
+   "already": [
+    106
+   ],
+   "place": [
+    108
+   ],
+   "risks": [
+    110
+   ],
+   "stoking": [
+    111
+   ],
+   "political": [
+    113
+   ],
+   "backlash": [
+    114
+   ],
+   "green": [
+    118
+   ],
+   "deal.": [
+    119
+   ],
+   "Consequently,": [
+    120
+   ],
+   "evidence": [
+    122
+   ],
+   "how": [
+    124
+   ],
+   "geoeconomic": [
+    127
+   ],
+   "hedging": [
+    128
+   ],
+   "marks": [
+    129
+   ],
+   "move": [
+    131
+   ],
+   "away": [
+    132
+   ],
+   "from": [
+    133
+   ],
+   "an": [
+    134
+   ],
+   "overriding": [
+    135
+   ],
+   "commitment": [
+    136
+   ],
+   "free": [
+    138
+   ],
+   "markets": [
+    139
+   ],
+   "as": [
+    140
+   ],
+   "part": [
+    141,
+    186
+   ],
+   "postwar": [
+    144
+   ],
+   "liberal": [
+    145,
+    179
+   ],
+   "international": [
+    146,
+    180
+   ],
+   "order.": [
+    147
+   ],
+   "Rather,": [
+    148
+   ],
+   "experimenting": [
+    152
+   ],
+   "market\u2010directing": [
+    154
+   ],
+   "mechanisms": [
+    155
+   ],
+   "involving": [
+    156
+   ],
+   "state": [
+    157
+   ],
+   "aid,": [
+    158
+   ],
+   "stockpiling": [
+    159
+   ],
+   "regulatory": [
+    161
+   ],
+   "interventions": [
+    162
+   ],
+   "name": [
+    165
+   ],
+   "supply.": [
+    169
+   ],
+   "change": [
+    171
+   ],
+   "illustrates": [
+    172
+   ],
+   "not": [
+    173
+   ],
+   "just": [
+    174
+   ],
+   "fraying": [
+    176
+   ],
+   "trade": [
+    181
+   ],
+   "but": [
+    183
+   ],
+   "also": [
+    184
+   ],
+   "playing": [
+    191
+   ],
+   "transformation.": [
+    194
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4401556615",
+  "doi": "https://doi.org/10.1080/00207543.2024.2387074",
+  "title": "Semiconductor supply chain resilience and disruption: insights, mitigation, and future directions",
+  "display_name": "Semiconductor supply chain resilience and disruption: insights, mitigation, and future directions",
+  "publication_year": 2024,
+  "publication_date": "2024-08-13",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5100672809",
+     "display_name": "Wei Xiong",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0003-1635-8173",
+     "observed_orcids": [
+      "https://orcid.org/0000-0003-1635-8173"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I4210165038",
+      "display_name": "University of Chinese Academy of Sciences",
+      "ror": "https://ror.org/05qbk4x57",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I19820366",
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Wei Xiong",
+    "raw_affiliation_strings": [
+     "University of Chinese Academy of Sciences, Beijing, People's Republic of China",
+     "School of Economics and Management, University of Chinese Academy of Sciences, Beijing, People's Republic of China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Chinese Academy of Sciences, Beijing, People's Republic of China",
+      "institution_ids": [
+       "https://openalex.org/I4210165038"
+      ]
+     },
+     {
+      "raw_affiliation_string": "School of Economics and Management, University of Chinese Academy of Sciences, Beijing, People's Republic of China",
+      "institution_ids": [
+       "https://openalex.org/I4210165038"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5113333126",
+     "display_name": "David D. Wu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I135310074",
+      "display_name": "University of Wisconsin\u2013Madison",
+      "ror": "https://ror.org/01y2jtd41",
+      "country_code": "US",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I135310074"
+      ]
+     }
+    ],
+    "countries": [
+     "US"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "David D. Wu",
+    "raw_affiliation_strings": [
+     "University of Wisconsin-Madison, Madison, USA",
+     "Wisconsin School of Business, University of Wisconsin-Madison, Madison, WI, USA"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "University of Wisconsin-Madison, Madison, USA",
+      "institution_ids": [
+       "https://openalex.org/I135310074"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Wisconsin School of Business, University of Wisconsin-Madison, Madison, WI, USA",
+      "institution_ids": [
+       "https://openalex.org/I135310074"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5109205555",
+     "display_name": "Jeff Hoi Yan Yeung",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I177725633",
+      "display_name": "Chinese University of Hong Kong",
+      "ror": "https://ror.org/00t33hh48",
+      "country_code": "HK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I177725633"
+      ]
+     }
+    ],
+    "countries": [
+     "HK"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Jeff H. Y. Yeung",
+    "raw_affiliation_strings": [
+     "The Chinese University of Hong Kong, Hong Kong, People's Republic of China",
+     "CUHK Business School, The Chinese University of Hong Kong, Hong Kong, People's Republic of China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "The Chinese University of Hong Kong, Hong Kong, People's Republic of China",
+      "institution_ids": [
+       "https://openalex.org/I177725633"
+      ]
+     },
+     {
+      "raw_affiliation_string": "CUHK Business School, The Chinese University of Hong Kong, Hong Kong, People's Republic of China",
+      "institution_ids": [
+       "https://openalex.org/I177725633"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1080/00207543.2024.2387074",
+   "doi": "https://doi.org/10.1080/00207543.2024.2387074",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1080/00207543.2024.2387074",
+   "pdf_url": "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2024.2387074?needAccess=true",
+   "source": {
+    "id": "https://openalex.org/S65690446",
+    "display_name": "International Journal of Production Research",
+    "issn_l": "0020-7543",
+    "issn": [
+     "0020-7543",
+     "1366-588X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "abdc-a",
+     "anvur-class-a",
+     "anvur-scientific",
+     "cwts-core",
+     "fnege-2",
+     "jufo-2",
+     "ki-jl-2",
+     "norway-2",
+     "poland-140",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310320547",
+    "host_organization_name": "Taylor & Francis",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310320547",
+     "https://openalex.org/P4310320449"
+    ],
+    "host_organization_lineage_names": [
+     "Taylor & Francis",
+     "Informa"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-nc-nd",
+   "license_id": "https://openalex.org/licenses/cc-by-nc-nd",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "International Journal of Production Research",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "In": [
+    0
+   ],
+   "recent": [
+    1
+   ],
+   "years,": [
+    2
+   ],
+   "the": [
+    3,
+    28,
+    47,
+    50,
+    63,
+    69,
+    88,
+    101,
+    109,
+    127,
+    132,
+    137,
+    146
+   ],
+   "semiconductor": [
+    4,
+    37,
+    51,
+    70,
+    138
+   ],
+   "supply": [
+    5,
+    24,
+    38,
+    52,
+    71,
+    113,
+    139
+   ],
+   "chain": [
+    6,
+    25,
+    39,
+    53,
+    114
+   ],
+   "has": [
+    7
+   ],
+   "experienced": [
+    8
+   ],
+   "dramatic": [
+    9
+   ],
+   "changes,": [
+    10
+   ],
+   "due": [
+    11
+   ],
+   "to": [
+    12,
+    41,
+    126,
+    141
+   ],
+   "geopolitical": [
+    13,
+    75
+   ],
+   "tensions": [
+    14
+   ],
+   "and": [
+    15,
+    27,
+    54,
+    66,
+    78,
+    91,
+    103,
+    117,
+    134
+   ],
+   "public": [
+    16,
+    79
+   ],
+   "health": [
+    17,
+    80
+   ],
+   "events,": [
+    18,
+    81
+   ],
+   "which": [
+    19
+   ],
+   "have": [
+    20
+   ],
+   "provided": [
+    21
+   ],
+   "insights": [
+    22
+   ],
+   "into": [
+    23
+   ],
+   "disruptions": [
+    26,
+    40
+   ],
+   "shortage": [
+    29
+   ],
+   "economy.": [
+    30
+   ],
+   "This": [
+    31
+   ],
+   "review": [
+    32
+   ],
+   "synthesises": [
+    33
+   ],
+   "current": [
+    34
+   ],
+   "research": [
+    35,
+    106
+   ],
+   "on": [
+    36,
+    74,
+    130
+   ],
+   "offer": [
+    42
+   ],
+   "a": [
+    43,
+    84,
+    149
+   ],
+   "comprehensive": [
+    44,
+    85
+   ],
+   "analysis": [
+    45,
+    124
+   ],
+   "of": [
+    46,
+    49,
+    62,
+    68,
+    87,
+    136,
+    148
+   ],
+   "vulnerabilities": [
+    48
+   ],
+   "resilience": [
+    55
+   ],
+   "strategies.": [
+    56
+   ],
+   "We": [
+    57
+   ],
+   "begin": [
+    58
+   ],
+   "with": [
+    59
+   ],
+   "an": [
+    60
+   ],
+   "overview": [
+    61,
+    86
+   ],
+   "key": [
+    64
+   ],
+   "characteristics": [
+    65
+   ],
+   "complexities": [
+    67
+   ],
+   "chain.": [
+    72
+   ],
+   "Focusing": [
+    73
+   ],
+   "security": [
+    76
+   ],
+   "issues": [
+    77
+   ],
+   "we": [
+    82,
+    96
+   ],
+   "provide": [
+    83
+   ],
+   "challenges": [
+    89
+   ],
+   "faced": [
+    90
+   ],
+   "mitigation": [
+    92
+   ],
+   "strategies": [
+    93
+   ],
+   "adopted.": [
+    94
+   ],
+   "Moreover,": [
+    95
+   ],
+   "identify": [
+    97
+   ],
+   "important": [
+    98
+   ],
+   "gaps": [
+    99
+   ],
+   "in": [
+    100,
+    145
+   ],
+   "literature": [
+    102
+   ],
+   "propose": [
+    104
+   ],
+   "future": [
+    105
+   ],
+   "directions,": [
+    107
+   ],
+   "emphasising": [
+    108
+   ],
+   "need": [
+    110
+   ],
+   "for": [
+    111,
+    120
+   ],
+   "innovative": [
+    112
+   ],
+   "management": [
+    115
+   ],
+   "practices": [
+    116
+   ],
+   "decentralised": [
+    118
+   ],
+   "networks": [
+    119
+   ],
+   "necessary": [
+    121
+   ],
+   "redundancy.": [
+    122
+   ],
+   "Our": [
+    123
+   ],
+   "contributes": [
+    125
+   ],
+   "ongoing": [
+    128
+   ],
+   "discussion": [
+    129
+   ],
+   "how": [
+    131
+   ],
+   "robustness": [
+    133
+   ],
+   "adaptability": [
+    135
+   ],
+   "chain,": [
+    140
+   ],
+   "ensure": [
+    142
+   ],
+   "its": [
+    143
+   ],
+   "sustainability": [
+    144
+   ],
+   "face": [
+    147
+   ],
+   "rapidly": [
+    150
+   ],
+   "changing": [
+    151
+   ],
+   "global": [
+    152
+   ],
+   "landscape.": [
+    153
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7221132045",
+  "doi": "https://doi.org/10.2139/ssrn.7587480",
+  "title": "Chokepoint Analysis of the Global Semiconductor Supply Chain and Its Geopolitical Implications for Technology Security",
+  "display_name": "Chokepoint Analysis of the Global Semiconductor Supply Chain and Its Geopolitical Implications for Technology Security",
+  "publication_year": 2026,
+  "publication_date": "2026-01-01",
+  "type": "preprint",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5158203438",
+     "display_name": "Huan Nguyen",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0005-8189-437X",
+     "observed_orcids": [
+      "https://orcid.org/0009-0005-8189-437X"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Huan Nguyen",
+    "raw_affiliation_strings": [],
+    "raw_orcid": "https://orcid.org/0009-0005-8189-437X",
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2139/ssrn.7587480",
+   "doi": "https://doi.org/10.2139/ssrn.7587480",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2139/ssrn.7587480",
+   "pdf_url": "https://doi.org/10.2139/ssrn.7587480",
+   "source": {
+    "id": "https://openalex.org/S4210172589",
+    "display_name": "SSRN Electronic Journal",
+    "issn_l": "1556-5068",
+    "issn": [
+     "1556-5068"
+    ],
+    "is_oa": true,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/I1318003438",
+    "host_organization_name": "RELX Group (Netherlands)",
+    "host_organization_lineage": [
+     "https://openalex.org/I1318003438"
+    ],
+    "host_organization_lineage_names": [],
+    "type": "repository"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "submittedVersion",
+   "is_accepted": false,
+   "is_published": false,
+   "raw_source_name": null,
+   "raw_type": "posted-content"
+  },
+  "abstract_inverted_index": null
+ },
+ {
+  "id": "https://openalex.org/W4403920793",
+  "doi": "https://doi.org/10.1525/curh.2024.123.s1.68",
+  "title": "Huawei Is Quietly Dominating China\u2019s Semiconductor Supply Chain",
+  "display_name": "Huawei Is Quietly Dominating China\u2019s Semiconductor Supply Chain",
+  "publication_year": 2024,
+  "publication_date": "2024-10-01",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5114467779",
+     "display_name": "Antonia Hmaidi",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [],
+    "countries": [],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Antonia Hmaidi",
+    "raw_affiliation_strings": [],
+    "raw_orcid": null,
+    "affiliations": []
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1525/curh.2024.123.s1.68",
+   "doi": "https://doi.org/10.1525/curh.2024.123.s1.68",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1525/curh.2024.123.s1.68",
+   "pdf_url": "https://online.ucpress.edu/currenthistory/article-pdf/123/Supplement 1/68/840254/curh.2024.123.s1.68.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210167480",
+    "display_name": "Current History",
+    "issn_l": "0011-3530",
+    "issn": [
+     "0011-3530",
+     "1944-785X"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [
+     "anvur-scientific",
+     "jufo-1",
+     "norway-1",
+     "poland-70",
+     "russia-white-list-1",
+     "vabb-shw"
+    ],
+    "host_organization": "https://openalex.org/P4310315693",
+    "host_organization_name": "University of California Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315693"
+    ],
+    "host_organization_lineage_names": [
+     "University of California Press"
+    ],
+    "type": "journal"
+   },
+   "license": null,
+   "license_id": null,
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Current History",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Huawei": [
+    0,
+    47
+   ],
+   "is": [
+    1,
+    48,
+    69,
+    97
+   ],
+   "emerging": [
+    2
+   ],
+   "as": [
+    3
+   ],
+   "the": [
+    4,
+    19,
+    32,
+    41
+   ],
+   "leader": [
+    5
+   ],
+   "of": [
+    6,
+    94
+   ],
+   "China\u2019s": [
+    7,
+    78,
+    117
+   ],
+   "national": [
+    8,
+    42
+   ],
+   "team": [
+    9
+   ],
+   "in": [
+    10,
+    104,
+    119
+   ],
+   "semiconductors,": [
+    11
+   ],
+   "dominating": [
+    12
+   ],
+   "chip": [
+    13,
+    81
+   ],
+   "manufacturing": [
+    14
+   ],
+   "and": [
+    15,
+    36,
+    43,
+    58,
+    86,
+    113,
+    124,
+    126
+   ],
+   "seeking": [
+    16
+   ],
+   "to": [
+    17,
+    76,
+    115
+   ],
+   "integrate": [
+    18
+   ],
+   "country\u2019s": [
+    20
+   ],
+   "entire": [
+    21
+   ],
+   "supply": [
+    22,
+    55
+   ],
+   "chain.": [
+    23
+   ],
+   "Its": [
+    24
+   ],
+   "ambitions": [
+    25
+   ],
+   "stem": [
+    26
+   ],
+   "from": [
+    27
+   ],
+   "both": [
+    28
+   ],
+   "its": [
+    29,
+    54
+   ],
+   "placement": [
+    30
+   ],
+   "on": [
+    31
+   ],
+   "U.S.": [
+    33
+   ],
+   "Entity": [
+    34
+   ],
+   "List": [
+    35
+   ],
+   "strong": [
+    37
+   ],
+   "government": [
+    38
+   ],
+   "support": [
+    39,
+    77
+   ],
+   "at": [
+    40
+   ],
+   "local": [
+    44
+   ],
+   "level.": [
+    45
+   ],
+   "Internationally,": [
+    46
+   ],
+   "coy": [
+    49
+   ],
+   "about": [
+    50
+   ],
+   "these": [
+    51
+   ],
+   "ambitions,": [
+    52
+   ],
+   "hiding": [
+    53
+   ],
+   "chain": [
+    56
+   ],
+   "involvement": [
+    57
+   ],
+   "often": [
+    59
+   ],
+   "operating": [
+    60
+   ],
+   "under": [
+    61
+   ],
+   "a": [
+    62
+   ],
+   "different": [
+    63
+   ],
+   "company\u2019s": [
+    64
+   ],
+   "name.": [
+    65
+   ],
+   "Meanwhile,": [
+    66
+   ],
+   "Huawei\u2019s": [
+    67,
+    95
+   ],
+   "experience": [
+    68
+   ],
+   "also": [
+    70
+   ],
+   "encouraging": [
+    71
+   ],
+   "other": [
+    72
+   ],
+   "Chinese": [
+    73
+   ],
+   "technology": [
+    74
+   ],
+   "companies": [
+    75,
+    112
+   ],
+   "quest": [
+    79
+   ],
+   "for": [
+    80,
+    88,
+    110
+   ],
+   "self-sufficiency,": [
+    82
+   ],
+   "developing": [
+    83
+   ],
+   "new": [
+    84
+   ],
+   "hardware": [
+    85
+   ],
+   "software": [
+    87
+   ],
+   "that": [
+    89
+   ],
+   "purpose.": [
+    90
+   ],
+   "The": [
+    91
+   ],
+   "clandestine": [
+    92
+   ],
+   "nature": [
+    93
+   ],
+   "involvement\u2014it": [
+    96
+   ],
+   "not": [
+    98
+   ],
+   "known": [
+    99
+   ],
+   "who": [
+    100
+   ],
+   "serves": [
+    101
+   ],
+   "what": [
+    102
+   ],
+   "role": [
+    103
+   ],
+   "semiconductor": [
+    105
+   ],
+   "production\u2014makes": [
+    106
+   ],
+   "it": [
+    107
+   ],
+   "more": [
+    108
+   ],
+   "difficult": [
+    109
+   ],
+   "Western": [
+    111
+   ],
+   "governments": [
+    114
+   ],
+   "assess": [
+    116
+   ],
+   "progress": [
+    118
+   ],
+   "technology,": [
+    120
+   ],
+   "vet": [
+    121
+   ],
+   "potential": [
+    122
+   ],
+   "partners": [
+    123
+   ],
+   "customers,": [
+    125
+   ],
+   "conduct": [
+    127
+   ],
+   "risk": [
+    128
+   ],
+   "assessments.": [
+    129
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W4406426193",
+  "doi": "https://doi.org/10.1007/978-981-97-8209-3_8",
+  "title": "Chips on the Deck: US-China Rivalry and Reorganizing the Supply Chains of Semiconductors",
+  "display_name": "Chips on the Deck: US-China Rivalry and Reorganizing the Supply Chains of Semiconductors",
+  "publication_year": 2025,
+  "publication_date": "2025-01-17",
+  "type": "book-chapter",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5010358053",
+     "display_name": "Yongwook Ryu",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I165932596",
+      "display_name": "National University of Singapore",
+      "ror": "https://ror.org/01tgyzw49",
+      "country_code": "SG",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I165932596"
+      ]
+     }
+    ],
+    "countries": [
+     "SG"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Yongwook Ryu",
+    "raw_affiliation_strings": [
+     "Lee Kuan Yew School of Public Policy, National University of Singapore, Singapore, Singapore"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Lee Kuan Yew School of Public Policy, National University of Singapore, Singapore, Singapore",
+      "institution_ids": [
+       "https://openalex.org/I165932596"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.1007/978-981-97-8209-3_8",
+   "doi": "https://doi.org/10.1007/978-981-97-8209-3_8",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.1007/978-981-97-8209-3_8",
+   "pdf_url": "https://link.springer.com/content/pdf/10.1007/978-981-97-8209-3_8.pdf",
+   "source": {
+    "id": "https://openalex.org/S4306463937",
+    "display_name": "Springer eBooks",
+    "issn_l": null,
+    "issn": null,
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4310319965",
+    "host_organization_name": "Springer Nature",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Springer Nature"
+    ],
+    "type": "ebook platform"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "The South China Sea: The Geo-political Epicenter of the Indo-Pacific?",
+   "raw_type": "book-chapter"
+  },
+  "abstract_inverted_index": {
+   "The": [
+    0,
+    49,
+    79
+   ],
+   "semiconductor": [
+    1
+   ],
+   "sector": [
+    2
+   ],
+   "is": [
+    3,
+    23,
+    41,
+    51,
+    85,
+    168
+   ],
+   "critical": [
+    4,
+    44
+   ],
+   "for": [
+    5,
+    16,
+    36,
+    39,
+    145,
+    153
+   ],
+   "ensuring": [
+    6
+   ],
+   "tech": [
+    7,
+    47,
+    56,
+    77
+   ],
+   "superiority,": [
+    8
+   ],
+   "which": [
+    9
+   ],
+   "will": [
+    10
+   ],
+   "in": [
+    11,
+    33,
+    116,
+    135,
+    183
+   ],
+   "turn": [
+    12
+   ],
+   "shape": [
+    13
+   ],
+   "the": [
+    14,
+    27,
+    42,
+    64,
+    67,
+    82,
+    90,
+    94,
+    136,
+    142,
+    151,
+    174,
+    184
+   ],
+   "contest": [
+    15,
+    35,
+    144,
+    152,
+    166
+   ],
+   "global": [
+    17,
+    117
+   ],
+   "hegemony": [
+    18
+   ],
+   "and": [
+    19,
+    29,
+    63,
+    101,
+    110,
+    133,
+    148,
+    179,
+    187
+   ],
+   "order.": [
+    20
+   ],
+   "Therefore,": [
+    21
+   ],
+   "it": [
+    22,
+    40
+   ],
+   "no": [
+    24
+   ],
+   "wonder": [
+    25
+   ],
+   "why": [
+    26
+   ],
+   "US": [
+    28,
+    50,
+    80,
+    127
+   ],
+   "China": [
+    30,
+    59,
+    122,
+    167
+   ],
+   "are": [
+    31
+   ],
+   "locked": [
+    32
+   ],
+   "a": [
+    34
+   ],
+   "chip": [
+    37,
+    72,
+    118,
+    137,
+    146,
+    154,
+    191
+   ],
+   "dominance,": [
+    38
+   ],
+   "most": [
+    43
+   ],
+   "aspect": [
+    45
+   ],
+   "of": [
+    46,
+    66,
+    71,
+    93,
+    108,
+    176,
+    190
+   ],
+   "superiority.": [
+    48
+   ],
+   "determined": [
+    52
+   ],
+   "to": [
+    53,
+    74,
+    112,
+    124,
+    170,
+    173
+   ],
+   "maintain": [
+    54
+   ],
+   "its": [
+    55,
+    87,
+    106,
+    180
+   ],
+   "superiority": [
+    57
+   ],
+   "over": [
+    58,
+    89
+   ],
+   "through": [
+    60
+   ],
+   "export": [
+    61
+   ],
+   "controls": [
+    62
+   ],
+   "reorganization": [
+    65
+   ],
+   "current": [
+    68
+   ],
+   "supply": [
+    69,
+    95
+   ],
+   "chains": [
+    70,
+    96
+   ],
+   "production,": [
+    73
+   ],
+   "curtail": [
+    75
+   ],
+   "China\u2019s": [
+    76,
+    114
+   ],
+   "rise.": [
+    78
+   ],
+   "under": [
+    81
+   ],
+   "Biden": [
+    83
+   ],
+   "administration": [
+    84
+   ],
+   "utilizing": [
+    86
+   ],
+   "control": [
+    88
+   ],
+   "front": [
+    91
+   ],
+   "end": [
+    92
+   ],
+   "such": [
+    97
+   ],
+   "as": [
+    98,
+    103,
+    105,
+    160
+   ],
+   "softwares,": [
+    99
+   ],
+   "IPs,": [
+    100
+   ],
+   "design": [
+    102
+   ],
+   "well": [
+    104
+   ],
+   "network": [
+    107
+   ],
+   "allies": [
+    109
+   ],
+   "partners,": [
+    111
+   ],
+   "reduce": [
+    113
+   ],
+   "role": [
+    115
+   ],
+   "production.": [
+    119,
+    192
+   ],
+   "In": [
+    120,
+    164
+   ],
+   "response,": [
+    121
+   ],
+   "seeks": [
+    123
+   ],
+   "counter": [
+    125
+   ],
+   "this": [
+    126,
+    165
+   ],
+   "pressure": [
+    128
+   ],
+   "by": [
+    129
+   ],
+   "promoting": [
+    130
+   ],
+   "indigenous": [
+    131
+   ],
+   "technologies": [
+    132
+   ],
+   "self-sufficiency": [
+    134
+   ],
+   "sector.": [
+    138
+   ],
+   "This": [
+    139
+   ],
+   "chapter": [
+    140
+   ],
+   "analyzes": [
+    141
+   ],
+   "US-China": [
+    143
+   ],
+   "dominance": [
+    147,
+    155
+   ],
+   "argues": [
+    149
+   ],
+   "that": [
+    150
+   ],
+   "takes": [
+    156
+   ],
+   "on": [
+    157
+   ],
+   "similar": [
+    158
+   ],
+   "dynamics": [
+    159
+   ],
+   "an": [
+    161
+   ],
+   "arms": [
+    162
+   ],
+   "race.": [
+    163
+   ],
+   "unlikely": [
+    169
+   ],
+   "prevail": [
+    171
+   ],
+   "due": [
+    172
+   ],
+   "lack": [
+    175
+   ],
+   "capable": [
+    177
+   ],
+   "partners": [
+    178
+   ],
+   "weak": [
+    181
+   ],
+   "standing": [
+    182
+   ],
+   "equipment,": [
+    185
+   ],
+   "softwares": [
+    186
+   ],
+   "IPs": [
+    188
+   ],
+   "segments": [
+    189
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7157292210",
+  "doi": "https://doi.org/10.2991/978-94-6239-642-5_51",
+  "title": "Restructuring of Supply Chains Amid De-Globalization: A Case Study of the Semiconductor Industry",
+  "display_name": "Restructuring of Supply Chains Amid De-Globalization: A Case Study of the Semiconductor Industry",
+  "publication_year": 2026,
+  "publication_date": "2026-04-29",
+  "type": "book-chapter",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5134763741",
+     "display_name": "Yuxuan Hong",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I90727586",
+      "display_name": "Zhejiang University of Finance and Economics",
+      "ror": "https://ror.org/055vj5234",
+      "country_code": "CN",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I90727586"
+      ]
+     }
+    ],
+    "countries": [
+     "CN"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [],
+    "raw_author_name": "Yuxuan Hong",
+    "raw_affiliation_strings": [
+     "Law school of Zhejiang University of Finance & Economics , Zhejiang University of Finance & Economics , 18 Xueyuan Street ,",
+     "Xiasha Higher Education Zone , Hangzhou City , Zhejiang , China"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Law school of Zhejiang University of Finance & Economics , Zhejiang University of Finance & Economics , 18 Xueyuan Street ,",
+      "institution_ids": [
+       "https://openalex.org/I90727586"
+      ]
+     },
+     {
+      "raw_affiliation_string": "Xiasha Higher Education Zone , Hangzhou City , Zhejiang , China",
+      "institution_ids": []
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.2991/978-94-6239-642-5_51",
+   "doi": "https://doi.org/10.2991/978-94-6239-642-5_51",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.2991/978-94-6239-642-5_51",
+   "pdf_url": "https://www.atlantis-press.com/article/126023622.pdf",
+   "source": {
+    "id": "https://openalex.org/S4210228009",
+    "display_name": "Advances in economics, business and management research/Advances in Economics, Business and Management Research",
+    "issn_l": "2352-5428",
+    "issn": [
+     "2352-5428",
+     "2731-7854"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": true,
+    "listed_in": [
+     "cwts-core"
+    ],
+    "host_organization": "https://openalex.org/P4310315540",
+    "host_organization_name": "Atlantis Press",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315540",
+     "https://openalex.org/P4310319965"
+    ],
+    "host_organization_lineage_names": [
+     "Atlantis Press",
+     "Springer Nature"
+    ],
+    "type": "book series"
+   },
+   "license": "cc-by-nc",
+   "license_id": "https://openalex.org/licenses/cc-by-nc",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Advances in Economics, Business and Management Research",
+   "raw_type": "book-chapter"
+  },
+  "abstract_inverted_index": {
+   "Against": [
+    0
+   ],
+   "the": [
+    1,
+    5,
+    25,
+    54,
+    65,
+    89,
+    92,
+    97,
+    106,
+    109,
+    141,
+    154,
+    174,
+    188,
+    217
+   ],
+   "backdrop": [
+    2
+   ],
+   "of": [
+    3,
+    34,
+    37,
+    57,
+    91,
+    101,
+    199
+   ],
+   "de-globalization,": [
+    4
+   ],
+   "global": [
+    6,
+    93,
+    219
+   ],
+   "semiconductor": [
+    7
+   ],
+   "supply": [
+    8,
+    66,
+    119,
+    200
+   ],
+   "chain": [
+    9,
+    67,
+    120,
+    201
+   ],
+   "is": [
+    10
+   ],
+   "undergoing": [
+    11
+   ],
+   "profound": [
+    12
+   ],
+   "restructuring.": [
+    13
+   ],
+   "This": [
+    14,
+    183
+   ],
+   "paper": [
+    15
+   ],
+   "establishes": [
+    16
+   ],
+   "a": [
+    17,
+    148
+   ],
+   "\u201cgeography-technology\u201d": [
+    18
+   ],
+   "dual-dimensional": [
+    19
+   ],
+   "analytical": [
+    20
+   ],
+   "framework,": [
+    21
+   ],
+   "and": [
+    22,
+    30,
+    60,
+    84,
+    113,
+    122,
+    129,
+    170,
+    178,
+    193
+   ],
+   "systematically": [
+    23
+   ],
+   "examines": [
+    24
+   ],
+   "driving": [
+    26,
+    64
+   ],
+   "mechanisms,": [
+    27
+   ],
+   "practical": [
+    28
+   ],
+   "dilemmas,": [
+    29
+   ],
+   "China\u2019s": [
+    31
+   ],
+   "breakthrough": [
+    32,
+    214
+   ],
+   "paths": [
+    33
+   ],
+   "this": [
+    35,
+    197
+   ],
+   "round": [
+    36,
+    198
+   ],
+   "restructuring": [
+    38,
+    202
+   ],
+   "by": [
+    39,
+    81
+   ],
+   "integrating": [
+    40
+   ],
+   "theoretical": [
+    41
+   ],
+   "analysis": [
+    42
+   ],
+   "with": [
+    43
+   ],
+   "multi-case": [
+    44
+   ],
+   "comparisons.": [
+    45
+   ],
+   "The": [
+    46,
+    77
+   ],
+   "findings": [
+    47
+   ],
+   "are": [
+    48,
+    63
+   ],
+   "as": [
+    49,
+    105
+   ],
+   "follows:": [
+    50
+   ],
+   "First,": [
+    51
+   ],
+   "trade": [
+    52
+   ],
+   "protectionism,": [
+    53
+   ],
+   "excessive": [
+    55
+   ],
+   "expansion": [
+    56
+   ],
+   "security": [
+    58
+   ],
+   "concerns,": [
+    59
+   ],
+   "crisis": [
+    61
+   ],
+   "shocks": [
+    62
+   ],
+   "logic": [
+    68
+   ],
+   "to": [
+    69,
+    74,
+    88,
+    117,
+    176,
+    210
+   ],
+   "shift": [
+    70
+   ],
+   "from": [
+    71
+   ],
+   "\u201cefficiency": [
+    72
+   ],
+   "first\u201d": [
+    73
+   ],
+   "\u201csecurity": [
+    75
+   ],
+   "first.\u201d": [
+    76
+   ],
+   "regionalized": [
+    78
+   ],
+   "layout": [
+    79
+   ],
+   "characterized": [
+    80
+   ],
+   "localization,": [
+    82
+   ],
+   "nearshoring,": [
+    83
+   ],
+   "friendshoring": [
+    85
+   ],
+   "has": [
+    86,
+    146
+   ],
+   "led": [
+    87
+   ],
+   "\u201cfragmentation\u201d": [
+    90
+   ],
+   "market.": [
+    94
+   ],
+   "Second,": [
+    95
+   ],
+   "although": [
+    96,
+    144
+   ],
+   "aggressive": [
+    98
+   ],
+   "industrial": [
+    99,
+    156,
+    213
+   ],
+   "policies": [
+    100
+   ],
+   "major": [
+    102
+   ],
+   "economies": [
+    103
+   ],
+   "such": [
+    104
+   ],
+   "United": [
+    107
+   ],
+   "States,": [
+    108
+   ],
+   "European": [
+    110
+   ],
+   "Union,": [
+    111
+   ],
+   "Japan,": [
+    112
+   ],
+   "South": [
+    114
+   ],
+   "Korea": [
+    115
+   ],
+   "aim": [
+    116
+   ],
+   "promote": [
+    118
+   ],
+   "reshoring": [
+    121
+   ],
+   "alliance-building,": [
+    123
+   ],
+   "they": [
+    124,
+    135
+   ],
+   "have": [
+    125,
+    136
+   ],
+   "intensified": [
+    126
+   ],
+   "technological": [
+    127
+   ],
+   "blockades": [
+    128
+   ],
+   "resource": [
+    130
+   ],
+   "misallocation\u2014while": [
+    131
+   ],
+   "enhancing": [
+    132
+   ],
+   "regional": [
+    133
+   ],
+   "security,": [
+    134
+   ],
+   "significantly": [
+    137
+   ],
+   "increased": [
+    138
+   ],
+   "costs": [
+    139
+   ],
+   "across": [
+    140,
+    153
+   ],
+   "industry.": [
+    142
+   ],
+   "Finally,": [
+    143
+   ],
+   "China": [
+    145,
+    209
+   ],
+   "established": [
+    147
+   ],
+   "policy": [
+    149
+   ],
+   "framework": [
+    150
+   ],
+   "for": [
+    151,
+    208
+   ],
+   "breakthroughs": [
+    152
+   ],
+   "entire": [
+    155
+   ],
+   "chain,": [
+    157
+   ],
+   "it": [
+    158
+   ],
+   "still": [
+    159
+   ],
+   "faces": [
+    160
+   ],
+   "severe": [
+    161
+   ],
+   "chokepoint": [
+    162
+   ],
+   "constraints": [
+    163
+   ],
+   "in": [
+    164,
+    196
+   ],
+   "advanced": [
+    165
+   ],
+   "process": [
+    166
+   ],
+   "equipment,": [
+    167
+   ],
+   "core": [
+    168
+   ],
+   "materials,": [
+    169
+   ],
+   "high-end": [
+    171
+   ],
+   "talents,": [
+    172
+   ],
+   "making": [
+    173
+   ],
+   "path": [
+    175
+   ],
+   "self-reliant": [
+    177
+   ],
+   "secure": [
+    179
+   ],
+   "development": [
+    180
+   ],
+   "extremely": [
+    181
+   ],
+   "challenging.": [
+    182
+   ],
+   "study": [
+    184
+   ],
+   "not": [
+    185
+   ],
+   "only": [
+    186
+   ],
+   "reveals": [
+    187
+   ],
+   "complex": [
+    189
+   ],
+   "interaction": [
+    190
+   ],
+   "between": [
+    191
+   ],
+   "geopolitics": [
+    192
+   ],
+   "economic": [
+    194
+   ],
+   "laws": [
+    195
+   ],
+   "but": [
+    203
+   ],
+   "also": [
+    204
+   ],
+   "provides": [
+    205
+   ],
+   "decision-making": [
+    206
+   ],
+   "references": [
+    207
+   ],
+   "formulate": [
+    211
+   ],
+   "precise": [
+    212
+   ],
+   "strategies": [
+    215
+   ],
+   "under": [
+    216
+   ],
+   "new": [
+    218
+   ],
+   "competitive": [
+    220
+   ],
+   "pattern.": [
+    221
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7237606960",
+  "doi": "https://doi.org/10.68156/21ttdz17",
+  "title": "SEMICONDUCTOR GEOPOLITICS, TECHNO-NATIONALISM, AND STRATEGIC DECOUPLING CHINA\u2013WEST COMPETITION IN THE GLOBAL TECHNOLOGICAL ORDER",
+  "display_name": "SEMICONDUCTOR GEOPOLITICS, TECHNO-NATIONALISM, AND STRATEGIC DECOUPLING CHINA\u2013WEST COMPETITION IN THE GLOBAL TECHNOLOGICAL ORDER",
+  "publication_year": 2026,
+  "publication_date": "2026-10-31",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5093907573",
+     "display_name": "Syed Rizwan Haider Bukhari",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0000-7072-0845",
+     "observed_orcids": [
+      "https://orcid.org/0009-0000-7072-0845"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I206573129",
+      "display_name": "Islamia College University",
+      "ror": "https://ror.org/02p2c1595",
+      "country_code": "PK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I206573129"
+      ]
+     }
+    ],
+    "countries": [
+     "PK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Dr. Syed Rizwan Haider Bukhari",
+    "raw_affiliation_strings": [
+     "PhD Political Science (Strategic Studies), Islamia College University Peshawar (Estb : 1913), Khyber Pakhtunkhwa, Pakistan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "PhD Political Science (Strategic Studies), Islamia College University Peshawar (Estb : 1913), Khyber Pakhtunkhwa, Pakistan",
+      "institution_ids": [
+       "https://openalex.org/I206573129"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5129429220",
+     "display_name": "Ehsanullah Khan",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I20561161",
+      "display_name": "University of Balochistan",
+      "ror": "https://ror.org/04bf33n91",
+      "country_code": "PK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I20561161"
+      ]
+     }
+    ],
+    "countries": [
+     "PK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Ehsanullah khan",
+    "raw_affiliation_strings": [
+     "PhD Scholar, Disaster Management and Development studies, University of Balochistan, Quetta, Pakistan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "PhD Scholar, Disaster Management and Development studies, University of Balochistan, Quetta, Pakistan",
+      "institution_ids": [
+       "https://openalex.org/I20561161"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5093125922",
+     "display_name": "Muhammad Kashif Naseem",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0007-1624-9854",
+     "observed_orcids": [
+      "https://orcid.org/0009-0007-1624-9854"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I20561161",
+      "display_name": "University of Balochistan",
+      "ror": "https://ror.org/04bf33n91",
+      "country_code": "PK",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I20561161"
+      ]
+     }
+    ],
+    "countries": [
+     "PK"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Muhammad Kashif Naseem",
+    "raw_affiliation_strings": [
+     "PhD Scholar, Disaster Management and Development Studies, University of Balochistan, Quetta, Pakistan"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "PhD Scholar, Disaster Management and Development Studies, University of Balochistan, Quetta, Pakistan",
+      "institution_ids": [
+       "https://openalex.org/I20561161"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.68156/21ttdz17",
+   "doi": "https://doi.org/10.68156/21ttdz17",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.68156/21ttdz17",
+   "pdf_url": "https://iijhmss.com/IIJHMSS/index.php/IIJHMSS/article/download/396/422",
+   "source": {
+    "id": "https://openalex.org/S7407064754",
+    "display_name": "Insights (Bhalwal) International Journal of Humanities Management and Social Sciences",
+    "issn_l": "3104-8722",
+    "issn": [
+     "3104-8722",
+     "3104-8730"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4404681684",
+    "host_organization_name": "Global Heritage Research Center for Languages and Literature",
+    "host_organization_lineage": [
+     "https://openalex.org/P4404681684"
+    ],
+    "host_organization_lineage_names": [
+     "Global Heritage Research Center for Languages and Literature"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Insights (Bhalwal) International Journal of Humanities, Management, and Social Sciences",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "Semiconductors": [
+    0
+   ],
+   "have": [
+    1
+   ],
+   "emerged": [
+    2
+   ],
+   "as": [
+    3,
+    16,
+    18
+   ],
+   "key": [
+    4,
+    168
+   ],
+   "elements": [
+    5,
+    76
+   ],
+   "for": [
+    6,
+    41,
+    60,
+    68
+   ],
+   "technology": [
+    7
+   ],
+   "dominance,": [
+    8
+   ],
+   "economic": [
+    9,
+    178
+   ],
+   "competitiveness,": [
+    10
+   ],
+   "military": [
+    11
+   ],
+   "modernization,": [
+    12
+   ],
+   "AI": [
+    13
+   ],
+   "and": [
+    14,
+    31,
+    38,
+    52,
+    71,
+    93,
+    114,
+    125,
+    140,
+    164,
+    180
+   ],
+   "telecommunications,": [
+    15
+   ],
+   "well": [
+    17
+   ],
+   "digital": [
+    19,
+    80
+   ],
+   "sovereignty.": [
+    20
+   ],
+   "The": [
+    21,
+    118
+   ],
+   "study": [
+    22,
+    119,
+    150
+   ],
+   "provides": [
+    23
+   ],
+   "a": [
+    24,
+    65,
+    121,
+    133,
+    145,
+    158
+   ],
+   "review": [
+    25
+   ],
+   "of": [
+    26,
+    64,
+    73,
+    90,
+    135,
+    160,
+    170,
+    183,
+    194
+   ],
+   "the": [
+    27,
+    32,
+    36,
+    58,
+    74,
+    78,
+    128,
+    149,
+    153,
+    171,
+    184,
+    192,
+    195
+   ],
+   "competition": [
+    28,
+    67,
+    130,
+    155
+   ],
+   "between": [
+    29
+   ],
+   "China": [
+    30,
+    82
+   ],
+   "Western": [
+    33,
+    101
+   ],
+   "bloc,": [
+    34
+   ],
+   "specifically": [
+    35
+   ],
+   "U.S.": [
+    37
+   ],
+   "its": [
+    39
+   ],
+   "allies,": [
+    40
+   ],
+   "semiconductor": [
+    42,
+    129,
+    154,
+    196
+   ],
+   "supply": [
+    43,
+    98,
+    141
+   ],
+   "chains,": [
+    44,
+    99
+   ],
+   "cutting-edge": [
+    45
+   ],
+   "chip": [
+    46,
+    109
+   ],
+   "technologies,": [
+    47
+   ],
+   "export": [
+    48
+   ],
+   "controls,": [
+    49
+   ],
+   "industrial": [
+    50
+   ],
+   "policy,": [
+    51
+   ],
+   "strategic": [
+    53
+   ],
+   "autonomy.": [
+    54
+   ],
+   "It": [
+    55
+   ],
+   "maintains": [
+    56
+   ],
+   "that": [
+    57,
+    127,
+    152,
+    174
+   ],
+   "rivalry": [
+    59
+   ],
+   "semiconductors": [
+    61
+   ],
+   "is": [
+    62,
+    83,
+    131,
+    156,
+    173
+   ],
+   "part": [
+    63
+   ],
+   "global": [
+    66,
+    79
+   ],
+   "\"technological": [
+    69
+   ],
+   "primes": [
+    70
+   ],
+   "command": [
+    72
+   ],
+   "crucial": [
+    75
+   ],
+   "in": [
+    77,
+    108,
+    132,
+    157
+   ],
+   "economy.": [
+    81
+   ],
+   "aiming": [
+    84
+   ],
+   "to": [
+    85,
+    104
+   ],
+   "build": [
+    86
+   ],
+   "self-sufficiency": [
+    87
+   ],
+   "by": [
+    88,
+    191
+   ],
+   "means": [
+    89
+   ],
+   "state-led": [
+    91
+   ],
+   "investment": [
+    92
+   ],
+   "upgrading": [
+    94
+   ],
+   "industry,": [
+    95
+   ],
+   "while": [
+    96,
+    100
+   ],
+   "localizing": [
+    97
+   ],
+   "countries": [
+    102
+   ],
+   "want": [
+    103
+   ],
+   "maintain": [
+    105
+   ],
+   "their": [
+    106
+   ],
+   "leadership": [
+    107
+   ],
+   "design,": [
+    110
+   ],
+   "advanced": [
+    111
+   ],
+   "manufacturing": [
+    112
+   ],
+   "equipment": [
+    113
+   ],
+   "high-end": [
+    115
+   ],
+   "production": [
+    116
+   ],
+   "chain.": [
+    117
+   ],
+   "adopts": [
+    120
+   ],
+   "qualitative": [
+    122,
+    146
+   ],
+   "analytical": [
+    123,
+    147
+   ],
+   "method": [
+    124
+   ],
+   "reveals": [
+    126
+   ],
+   "state": [
+    134
+   ],
+   "spurting": [
+    136
+   ],
+   "techno-nationalism,": [
+    137
+   ],
+   "selective": [
+    138,
+    163
+   ],
+   "decoupling": [
+    139
+   ],
+   "chain": [
+    142
+   ],
+   "fragmentation.": [
+    143,
+    166
+   ],
+   "Achieving": [
+    144
+   ],
+   "approach,": [
+    148
+   ],
+   "concludes": [
+    151
+   ],
+   "process": [
+    159
+   ],
+   "techno-nationalist": [
+    161
+   ],
+   "wave,": [
+    162
+   ],
+   "supply-chain": [
+    165
+   ],
+   "A": [
+    167
+   ],
+   "conclusion": [
+    169
+   ],
+   "article": [
+    172
+   ],
+   "future": [
+    175
+   ],
+   "geopolitical": [
+    176
+   ],
+   "alignments,": [
+    177
+   ],
+   "interdependence,": [
+    179
+   ],
+   "technological": [
+    181,
+    185
+   ],
+   "balances": [
+    182
+   ],
+   "order": [
+    186
+   ],
+   "will": [
+    187
+   ],
+   "increasingly": [
+    188
+   ],
+   "be": [
+    189
+   ],
+   "determined": [
+    190
+   ],
+   "contenders": [
+    193
+   ],
+   "business.": [
+    197
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7214725958",
+  "doi": "https://doi.org/10.18196/jiwp.v10i1.186",
+  "title": "Geoeconomics of Chip War: TSMC\u2019S Influence in Tech Titans Rivalry",
+  "display_name": "Geoeconomics of Chip War: TSMC\u2019S Influence in Tech Titans Rivalry",
+  "publication_year": 2026,
+  "publication_date": "2026-05-30",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5116813909",
+     "display_name": "Muhammad Fitrah Zulkarnain",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I226567900",
+      "display_name": "Muhammadiyah University of Yogyakarta",
+      "ror": "https://ror.org/03anrkt33",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I226567900"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Muhammad Fitrah Zulkarnain",
+    "raw_affiliation_strings": [
+     "Universitas Muhammadiyah Yogyakarta, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universitas Muhammadiyah Yogyakarta, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I226567900"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "middle",
+    "author": {
+     "id": "https://openalex.org/A5086665184",
+     "display_name": "Faris Al-Fadhat",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0002-0396-7028",
+     "observed_orcids": [
+      "https://orcid.org/0000-0002-0396-7028"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I226567900",
+      "display_name": "Muhammadiyah University of Yogyakarta",
+      "ror": "https://ror.org/03anrkt33",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I226567900"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Faris Al-Fadhat",
+    "raw_affiliation_strings": [
+     "Universitas Muhammadiyah Yogyakarta, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universitas Muhammadiyah Yogyakarta, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I226567900"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5035452317",
+     "display_name": "Eiga Sitompul",
+     "type": null,
+     "orcid": null,
+     "observed_orcids": []
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I226567900",
+      "display_name": "Muhammadiyah University of Yogyakarta",
+      "ror": "https://ror.org/03anrkt33",
+      "country_code": "ID",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I226567900"
+      ]
+     }
+    ],
+    "countries": [
+     "ID"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [],
+    "raw_author_name": "Eiga Sitompul",
+    "raw_affiliation_strings": [
+     "Universitas Muhammadiyah Yogyakarta, Indonesia"
+    ],
+    "raw_orcid": null,
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Universitas Muhammadiyah Yogyakarta, Indonesia",
+      "institution_ids": [
+       "https://openalex.org/I226567900"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.18196/jiwp.v10i1.186",
+   "doi": "https://doi.org/10.18196/jiwp.v10i1.186",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.18196/jiwp.v10i1.186",
+   "pdf_url": "https://jiwp.umy.ac.id/index.php/jiwp/article/download/186/156",
+   "source": {
+    "id": "https://openalex.org/S4210182593",
+    "display_name": "Journal of Islamic World and Politics",
+    "issn_l": "2614-0535",
+    "issn": [
+     "2614-0535",
+     "2655-1330"
+    ],
+    "is_oa": true,
+    "is_in_doaj": true,
+    "is_core": false,
+    "listed_in": [
+     "doaj",
+     "sinta-s2"
+    ],
+    "host_organization": "https://openalex.org/P4310315188",
+    "host_organization_name": "Muhammadiyah University of Yogyakarta",
+    "host_organization_lineage": [
+     "https://openalex.org/P4310315188"
+    ],
+    "host_organization_lineage_names": [
+     "Muhammadiyah University of Yogyakarta"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by-sa",
+   "license_id": "https://openalex.org/licenses/cc-by-sa",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Islamic World and Politics",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0,
+    147
+   ],
+   "research": [
+    1,
+    29
+   ],
+   "analyzes": [
+    2
+   ],
+   "the": [
+    3,
+    7,
+    80,
+    102,
+    110,
+    124,
+    130,
+    145,
+    149,
+    159
+   ],
+   "geoeconomic": [
+    4
+   ],
+   "aspects": [
+    5
+   ],
+   "of": [
+    6,
+    16,
+    35,
+    132
+   ],
+   "global": [
+    8,
+    71,
+    119
+   ],
+   "semiconductor": [
+    9,
+    17,
+    51,
+    85
+   ],
+   "industry,": [
+    10
+   ],
+   "concentrating": [
+    11
+   ],
+   "on": [
+    12,
+    22
+   ],
+   "China's": [
+    13,
+    49,
+    121
+   ],
+   "strategic": [
+    14,
+    66
+   ],
+   "goal": [
+    15
+   ],
+   "self-sufficiency": [
+    18
+   ],
+   "and": [
+    19,
+    44,
+    155,
+    163,
+    168
+   ],
+   "Taiwan's": [
+    20,
+    55,
+    98
+   ],
+   "reliance": [
+    21
+   ],
+   "Taiwan": [
+    23
+   ],
+   "Semiconductor": [
+    24
+   ],
+   "Manufacturing": [
+    25
+   ],
+   "Company": [
+    26
+   ],
+   "(TSMC).": [
+    27
+   ],
+   "The": [
+    28,
+    94
+   ],
+   "used": [
+    30
+   ],
+   "a": [
+    31,
+    77,
+    89
+   ],
+   "qualitative": [
+    32
+   ],
+   "cross-case": [
+    33
+   ],
+   "analysis": [
+    34
+   ],
+   "secondary": [
+    36
+   ],
+   "data,": [
+    37
+   ],
+   "such": [
+    38
+   ],
+   "as": [
+    39,
+    65,
+    87
+   ],
+   "policy": [
+    40
+   ],
+   "papers,": [
+    41
+   ],
+   "government": [
+    42
+   ],
+   "reports,": [
+    43
+   ],
+   "industry": [
+    45
+   ],
+   "analyses,": [
+    46
+   ],
+   "to": [
+    47,
+    100,
+    118
+   ],
+   "compare": [
+    48
+   ],
+   "state-driven": [
+    50
+   ],
+   "development": [
+    52
+   ],
+   "strategy": [
+    53
+   ],
+   "with": [
+    54,
+    109
+   ],
+   "economic": [
+    56,
+    67,
+    153
+   ],
+   "leverage": [
+    57
+   ],
+   "through": [
+    58
+   ],
+   "TSMC.": [
+    59
+   ],
+   "By": [
+    60
+   ],
+   "highlighting": [
+    61
+   ],
+   "how": [
+    62
+   ],
+   "semiconductors": [
+    63
+   ],
+   "function": [
+    64
+   ],
+   "assets": [
+    68
+   ],
+   "that": [
+    69,
+    82,
+    97
+   ],
+   "influence": [
+    70
+   ],
+   "power": [
+    72
+   ],
+   "dynamics,": [
+    73
+   ],
+   "this": [
+    74
+   ],
+   "study": [
+    75
+   ],
+   "fills": [
+    76
+   ],
+   "gap": [
+    78
+   ],
+   "in": [
+    79,
+    158
+   ],
+   "literature": [
+    81
+   ],
+   "frequently": [
+    83
+   ],
+   "views": [
+    84
+   ],
+   "rivalry": [
+    86,
+    162
+   ],
+   "merely": [
+    88
+   ],
+   "technological": [
+    90
+   ],
+   "or": [
+    91
+   ],
+   "security": [
+    92
+   ],
+   "concern.": [
+    93
+   ],
+   "results": [
+    95
+   ],
+   "exhibit": [
+    96
+   ],
+   "ability": [
+    99
+   ],
+   "produce": [
+    101
+   ],
+   "most": [
+    103
+   ],
+   "advanced": [
+    104
+   ],
+   "chips": [
+    105
+   ],
+   "strengthens": [
+    106
+   ],
+   "its": [
+    107
+   ],
+   "relationship": [
+    108,
+    151
+   ],
+   "US": [
+    111
+   ],
+   "but": [
+    112
+   ],
+   "also": [
+    113
+   ],
+   "makes": [
+    114
+   ],
+   "it": [
+    115
+   ],
+   "more": [
+    116
+   ],
+   "vulnerable": [
+    117
+   ],
+   "risks.": [
+    120
+   ],
+   "investments,": [
+    122
+   ],
+   "like": [
+    123
+   ],
+   "\"Big": [
+    125
+   ],
+   "Fund\",": [
+    126
+   ],
+   "have": [
+    127
+   ],
+   "sped": [
+    128
+   ],
+   "up": [
+    129
+   ],
+   "growth": [
+    131
+   ],
+   "local": [
+    133
+   ],
+   "semiconductors;": [
+    134
+   ],
+   "however,": [
+    135
+   ],
+   "they": [
+    136
+   ],
+   "are": [
+    137
+   ],
+   "still": [
+    138
+   ],
+   "limited": [
+    139
+   ],
+   "by": [
+    140,
+    144
+   ],
+   "export": [
+    141
+   ],
+   "controls": [
+    142
+   ],
+   "led": [
+    143
+   ],
+   "U.S.": [
+    146
+   ],
+   "highlights": [
+    148
+   ],
+   "important": [
+    150
+   ],
+   "between": [
+    152
+   ],
+   "infrastructure": [
+    154
+   ],
+   "geopolitical": [
+    156
+   ],
+   "impact": [
+    157
+   ],
+   "growing": [
+    160
+   ],
+   "tech": [
+    161
+   ],
+   "gives": [
+    164
+   ],
+   "policymakers,": [
+    165
+   ],
+   "business": [
+    166
+   ],
+   "strategists,": [
+    167
+   ],
+   "scholars": [
+    169
+   ],
+   "useful": [
+    170
+   ],
+   "information.": [
+    171
+   ]
+  }
+ },
+ {
+  "id": "https://openalex.org/W7117310340",
+  "doi": "https://doi.org/10.65072/jebim.v1i1.3",
+  "title": "Impact of Geopolitical Risks on Global Supply Chain Strategies: Evidence from the Semiconductor Industry",
+  "display_name": "Impact of Geopolitical Risks on Global Supply Chain Strategies: Evidence from the Semiconductor Industry",
+  "publication_year": 2025,
+  "publication_date": "2025-12-26",
+  "type": "article",
+  "language": "en",
+  "authorships": [
+   {
+    "author_position": "first",
+    "author": {
+     "id": "https://openalex.org/A5026735292",
+     "display_name": "Kamran Ali Jamshed",
+     "type": null,
+     "orcid": "https://orcid.org/0000-0001-8707-8625",
+     "observed_orcids": [
+      "https://orcid.org/0000-0001-8707-8625"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I39387349",
+      "display_name": "University of Chieti-Pescara",
+      "ror": "https://ror.org/00qjgza05",
+      "country_code": "IT",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I39387349"
+      ]
+     }
+    ],
+    "countries": [
+     "IT"
+    ],
+    "is_corresponding": true,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/formal-analysis",
+      "display_name": "Formal analysis"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/project-administration",
+      "display_name": "Project administration"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/visualization",
+      "display_name": "Visualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-original-draft",
+      "display_name": "Writing \u2013 original draft"
+     }
+    ],
+    "raw_author_name": "Kamran Jamshed",
+    "raw_affiliation_strings": [
+     "Department of Management Sciences, Gabriele D\u2019Annunzio University\u2013Chieti-Pescara, Italy"
+    ],
+    "raw_orcid": "https://orcid.org/0000-0001-8707-8625",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Management Sciences, Gabriele D\u2019Annunzio University\u2013Chieti-Pescara, Italy",
+      "institution_ids": [
+       "https://openalex.org/I39387349"
+      ]
+     }
+    ]
+   },
+   {
+    "author_position": "last",
+    "author": {
+     "id": "https://openalex.org/A5121334685",
+     "display_name": "Olusola David Animashaun",
+     "type": null,
+     "orcid": "https://orcid.org/0009-0004-5527-0988",
+     "observed_orcids": [
+      "https://orcid.org/0009-0004-5527-0988"
+     ]
+    },
+    "acted_on_behalf_of": [],
+    "institutions": [
+     {
+      "id": "https://openalex.org/I874055015",
+      "display_name": "Teesside University",
+      "ror": "https://ror.org/03z28gk75",
+      "country_code": "GB",
+      "type": "education",
+      "lineage": [
+       "https://openalex.org/I874055015"
+      ]
+     }
+    ],
+    "countries": [
+     "GB"
+    ],
+    "is_corresponding": false,
+    "contributor_roles": [
+     {
+      "id": "https://openalex.org/contributor-roles/conceptualization",
+      "display_name": "Conceptualization"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/data-curation",
+      "display_name": "Data curation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/funding-acquisition",
+      "display_name": "Funding acquisition"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/investigation",
+      "display_name": "Investigation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/methodology",
+      "display_name": "Methodology"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/resources",
+      "display_name": "Resources"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/software",
+      "display_name": "Software"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/validation",
+      "display_name": "Validation"
+     },
+     {
+      "id": "https://openalex.org/contributor-roles/writing-review-editing",
+      "display_name": "Writing \u2013 review & editing"
+     }
+    ],
+    "raw_author_name": "Olusola David Animashaun",
+    "raw_affiliation_strings": [
+     "Department of Business Management & Enterprise, Teesside University, Middlesbrough, United Kingdom"
+    ],
+    "raw_orcid": "https://orcid.org/0009-0004-5527-0988",
+    "affiliations": [
+     {
+      "raw_affiliation_string": "Department of Business Management & Enterprise, Teesside University, Middlesbrough, United Kingdom",
+      "institution_ids": [
+       "https://openalex.org/I874055015"
+      ]
+     }
+    ]
+   }
+  ],
+  "primary_location": {
+   "id": "doi:10.65072/jebim.v1i1.3",
+   "doi": "https://doi.org/10.65072/jebim.v1i1.3",
+   "is_oa": true,
+   "landing_page_url": "https://doi.org/10.65072/jebim.v1i1.3",
+   "pdf_url": "https://globalscientifichub.com/index.php/JEBIM/article/download/13/8",
+   "source": {
+    "id": "https://openalex.org/S7407055486",
+    "display_name": "Journal of Emerging Business Innovation Management",
+    "issn_l": "2978-8897",
+    "issn": [
+     "2978-8897"
+    ],
+    "is_oa": false,
+    "is_in_doaj": false,
+    "is_core": false,
+    "listed_in": [],
+    "host_organization": "https://openalex.org/P4404684845",
+    "host_organization_name": "Global Scientific Hub",
+    "host_organization_lineage": [
+     "https://openalex.org/P4404684845"
+    ],
+    "host_organization_lineage_names": [
+     "Global Scientific Hub"
+    ],
+    "type": "journal"
+   },
+   "license": "cc-by",
+   "license_id": "https://openalex.org/licenses/cc-by",
+   "version": "publishedVersion",
+   "is_accepted": true,
+   "is_published": true,
+   "raw_source_name": "Journal of Emerging Business Innovation Management",
+   "raw_type": "journal-article"
+  },
+  "abstract_inverted_index": {
+   "This": [
+    0
+   ],
+   "study": [
+    1
+   ],
+   "argues": [
+    2
+   ],
+   "that": [
+    3,
+    131,
+    170,
+    180,
+    202
+   ],
+   "geopolitical": [
+    4
+   ],
+   "risk,": [
+    5
+   ],
+   "not": [
+    6,
+    56
+   ],
+   "cost": [
+    7,
+    102
+   ],
+   "efficiency,": [
+    8
+   ],
+   "now": [
+    9
+   ],
+   "decisively": [
+    10
+   ],
+   "structures": [
+    11
+   ],
+   "semiconductor": [
+    12
+   ],
+   "supply": [
+    13
+   ],
+   "chains.": [
+    14
+   ],
+   "Using": [
+    15
+   ],
+   "a": [
+    16,
+    61,
+    199
+   ],
+   "systematic": [
+    17
+   ],
+   "literature": [
+    18
+   ],
+   "review": [
+    19,
+    141
+   ],
+   "(SLR)": [
+    20
+   ],
+   "of": [
+    21,
+    63
+   ],
+   "2020-2025": [
+    22
+   ],
+   "sources": [
+    23
+   ],
+   "and": [
+    24,
+    36,
+    47,
+    68,
+    70,
+    80,
+    103,
+    112,
+    128,
+    168,
+    190
+   ],
+   "reflexive": [
+    25
+   ],
+   "thematic": [
+    26
+   ],
+   "analysis,": [
+    27
+   ],
+   "it": [
+    28,
+    207
+   ],
+   "synthesizes": [
+    29
+   ],
+   "four": [
+    30
+   ],
+   "findings.": [
+    31
+   ],
+   "First,": [
+    32
+   ],
+   "sanctions,": [
+    33
+   ],
+   "export": [
+    34,
+    113
+   ],
+   "controls": [
+    35
+   ],
+   "critical-mineral": [
+    37
+   ],
+   "dependencies": [
+    38
+   ],
+   "have": [
+    39
+   ],
+   "converted": [
+    40
+   ],
+   "long-known": [
+    41
+   ],
+   "chokepoints": [
+    42
+   ],
+   "(advanced": [
+    43
+   ],
+   "lithography,": [
+    44
+   ],
+   "leading-edge": [
+    45
+   ],
+   "foundries,": [
+    46
+   ],
+   "specialist": [
+    48
+   ],
+   "materials)": [
+    49
+   ],
+   "into": [
+    50
+   ],
+   "systemic": [
+    51,
+    137
+   ],
+   "vulnerabilities.": [
+    52
+   ],
+   "Second,": [
+    53
+   ],
+   "firms": [
+    54
+   ],
+   "are": [
+    55,
+    115
+   ],
+   "simply": [
+    57
+   ],
+   "\u201cdecoupling\u201d": [
+    58
+   ],
+   "but": [
+    59,
+    94
+   ],
+   "adopting": [
+    60
+   ],
+   "triad": [
+    62
+   ],
+   "adaptations:": [
+    64
+   ],
+   "asset": [
+    65
+   ],
+   "re-location": [
+    66
+   ],
+   "(reshoring": [
+    67
+   ],
+   "nearshoring": [
+    69
+   ],
+   "dual": [
+    71,
+    185
+   ],
+   "footprints),": [
+    72
+   ],
+   "supply-base": [
+    73
+   ],
+   "diversification": [
+    74
+   ],
+   "with": [
+    75,
+    194
+   ],
+   "pre-approved": [
+    76
+   ],
+   "alternates": [
+    77
+   ],
+   "across": [
+    78
+   ],
+   "tiers,": [
+    79
+   ],
+   "digital": [
+    81
+   ],
+   "risk": [
+    82,
+    124
+   ],
+   "instrumentation": [
+    83
+   ],
+   "(predictive": [
+    84
+   ],
+   "analytics,": [
+    85
+   ],
+   "control-tower": [
+    86
+   ],
+   "visibility,": [
+    87,
+    189
+   ],
+   "scenario": [
+    88
+   ],
+   "stress-testing).": [
+    89
+   ],
+   "These": [
+    90
+   ],
+   "moves": [
+    91
+   ],
+   "raise": [
+    92
+   ],
+   "resilience": [
+    93,
+    156,
+    179
+   ],
+   "impose": [
+    95
+   ],
+   "material": [
+    96
+   ],
+   "trade-offs": [
+    97
+   ],
+   "in": [
+    98,
+    121
+   ],
+   "capital": [
+    99
+   ],
+   "intensity,": [
+    100
+   ],
+   "operating": [
+    101
+   ],
+   "talent": [
+    104
+   ],
+   "constraints.": [
+    105
+   ],
+   "Third,": [
+    106
+   ],
+   "sovereignty-driven": [
+    107
+   ],
+   "policies": [
+    108
+   ],
+   "(e.g.,": [
+    109
+   ],
+   "subsidy": [
+    110
+   ],
+   "regimes": [
+    111
+   ],
+   "controls)": [
+    114
+   ],
+   "only": [
+    116
+   ],
+   "partially": [
+    117
+   ],
+   "effective:": [
+    118
+   ],
+   "they": [
+    119
+   ],
+   "crowd": [
+    120
+   ],
+   "investment": [
+    122
+   ],
+   "yet": [
+    123
+   ],
+   "regulatory": [
+    125
+   ],
+   "fragmentation,": [
+    126
+   ],
+   "retaliation,": [
+    127
+   ],
+   "distorted": [
+    129
+   ],
+   "competition": [
+    130
+   ],
+   "can": [
+    132
+   ],
+   "reallocate": [
+    133
+   ],
+   "rather": [
+    134
+   ],
+   "than": [
+    135
+   ],
+   "reduce": [
+    136
+   ],
+   "exposure.": [
+    138
+   ],
+   "Finally,": [
+    139
+   ],
+   "the": [
+    140,
+    204
+   ],
+   "rejects": [
+    142
+   ],
+   "single-theory": [
+    143
+   ],
+   "explanations.": [
+    144
+   ],
+   "Global": [
+    145
+   ],
+   "Value": [
+    146
+   ],
+   "Chain": [
+    147
+   ],
+   "mapping": [
+    148
+   ],
+   "clarifies": [
+    149
+   ],
+   "interdependence;": [
+    150
+   ],
+   "Resource-Dependency": [
+    151
+   ],
+   "analysis": [
+    152
+   ],
+   "explains": [
+    153
+   ],
+   "power": [
+    154
+   ],
+   "asymmetries;": [
+    155
+   ],
+   "frameworks": [
+    157
+   ],
+   "capture": [
+    158
+   ],
+   "operational": [
+    159
+   ],
+   "levers,": [
+    160
+   ],
+   "none": [
+    161
+   ],
+   "suffice": [
+    162
+   ],
+   "alone.": [
+    163
+   ],
+   "The": [
+    164
+   ],
+   "conclusion": [
+    165
+   ],
+   "is": [
+    166
+   ],
+   "prescriptive": [
+    167
+   ],
+   "arguing": [
+    169
+   ],
+   "shift": [
+    171
+   ],
+   "from": [
+    172
+   ],
+   "reactive": [
+    173
+   ],
+   "crisis": [
+    174
+   ],
+   "management": [
+    175
+   ],
+   "to": [
+    176,
+    197,
+    209
+   ],
+   "anticipatory,": [
+    177
+   ],
+   "data-driven": [
+    178
+   ],
+   "hardens": [
+    181
+   ],
+   "critical": [
+    182
+   ],
+   "nodes,": [
+    183
+   ],
+   "expands": [
+    184
+   ],
+   "sourcing": [
+    186
+   ],
+   "beyond": [
+    187
+   ],
+   "tier-1": [
+    188
+   ],
+   "aligns": [
+    191
+   ],
+   "industrial": [
+    192
+   ],
+   "policy": [
+    193
+   ],
+   "interoperable": [
+    195
+   ],
+   "standards": [
+    196
+   ],
+   "avoid": [
+    198
+   ],
+   "subsidy-arms": [
+    200
+   ],
+   "race": [
+    201
+   ],
+   "undermines": [
+    203
+   ],
+   "very": [
+    205
+   ],
+   "robustness": [
+    206
+   ],
+   "seeks": [
+    208
+   ],
+   "build.": [
+    210
+   ]
+  }
+ }
+]
