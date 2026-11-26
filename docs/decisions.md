@@ -33,3 +33,11 @@ Append new entries at the bottom; do not overwrite earlier ones.
 - **Seeds:** 3 of the 6 DOI seeds were not returned by the searches → added via PRISMA "other methods" and screened like the others (search gap, logged in the search log).
 - **Result:** 435 records identified → 29 duplicates → **406 unique records** (23 without abstract).
 - **Grey literature seen in web search** (CSIS, Bruegel, CNAS and others) is not screened; the relevant reports go to `literature/background.md` after a URL check.
+
+## 2026-11-26 – Title/abstract screening done (29 reviewer calls, approved)
+
+- **Cost:** the estimate (18 A+B + 3–6 adjudication + 2–4 QC ≈ 23–28 calls) exceeded the 20-call stop condition; Frank approved "~25–30 calls" with the planned 50-record batches. Actual: 29 calls.
+- **Pilot override:** no human-labelled pilot; `--pilot-override` used with the recorded reason "No human calibration pilot: Frank chose to skip it because of the 2 Dec 2026 supervisor-meeting deadline". To disclose in the methods.
+- **Result:** 406 screened → 300 advanced (213 include, 87 unclear), 106 excluded. kappa 0.896.
+- **Tool note (no decision affected):** SR-Screener flags all records as "outside allowed languages" because the config lists `English` while records carry the code `en`. It is a reporting flag only. The config was not changed mid-run, because a config change would start a new screening revision.
+- **Note on corpus size:** 300 advanced reports is far more than the previous review (62). The broad strand (a) (digital sovereignty, platforms as infrastructure, compute governance) is the main driver. Full text continues as planned (single reviewer); no criteria are tightened after reading records.

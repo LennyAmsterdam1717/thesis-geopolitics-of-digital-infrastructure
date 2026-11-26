@@ -1,0 +1,17 @@
+{
+ "label": "ADJ:b001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00001",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Generative AI governance under EU AI Act; infrastructure or dependency angle unclear"
+  },
+  {
+   "id": "R00005",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Export controls on military weapons subcomponents; no digital, AI or semiconductor infrastructure focus"
+  }
+ ]
+}

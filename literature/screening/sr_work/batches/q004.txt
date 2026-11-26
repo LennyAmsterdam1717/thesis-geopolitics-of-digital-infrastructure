@@ -1,0 +1,38 @@
+BATCH q004 -- 3 records for QC recheck: R00385 .. R00399
+
+### R00385 | 2026 | editorial | Lang: en
+TI: Commentary: The GenAI governance gap
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00387 | 2026 | preprint | Lang: en
+TI: Does the Language of the Prompt Change the Politics of the Answer? A Cross-Lingual Agent-Based Audit of Generative AI and Turkish Political
+    Discourse
+AB: Conversational generative AI increasingly mediates citizens’ understanding of contested political events, yet audits remain predominantly
+    English-language and US-centred. This article presents an exploratory cross-lingual Agent-Based Testing audit of how GPT-4o, GPT-5.5 and Gemini
+    2.5 Pro represented eight contested Turkish topics during a single collection window in July 2026. Crossing system, prompt language
+    (Turkish/English), user persona and query framing produced 864 responses. These were coded for framing and gatekeeping using a
+    large-language-model coder from a different model family, with author oversight, automated stability checks (Krippendorff’s α = .80–.95) and human
+    validation on 168 responses (α ≥ .72 for confirmatory constructs). We test the language-bound inheritance thesis: that models reproduce
+    characteristics of the media system associated with the prompt language. The findings provide selective rather than general support. Prompt
+    language barely affected frame alignment or actor slant, but altered sources of authority: Turkish prompts elicited greater reliance on Turkish
+    government-aligned sources (21% vs 13%) and less reliance on international sources. Model identity and user persona produced stronger variation.
+    Gemini was the most confident and government-aligned and most likely to reproduce a documented false narrative (24%); GPT-5.5 was the most
+    balanced and reproduced none. Prompt language therefore shapes less the position an answer adopts than the evidentiary world from which it
+    constructs that position. Stimuli, code and coding data are publicly available.
+
+### R00399 | 2026 | article | Lang: pt
+TI: Soberania decisória e IA de defesa no Sul Global: o caso brasileiro
+AB: Este artigo identifica, a partir do caso brasileiro, condições para preservar a soberania decisória no desenvolvimento de uma estrutura de
+    inteligência artificial (IA) de Defesa em contextos do Sul Global marcados por vulnerabilidades tecnológicas e restrições de comunicação em redes
+    contestadas. Adota abordagem predominantemente qualitativa, apoiada por indicadores quantitativos descritivos, e utiliza o Brasil como estudo de
+    caso único incorporado, com os Estados Unidos como contraste contextual. O corpus reúne normas e políticas de defesa, doutrina militar, documentos
+    multilaterais, literatura acadêmica, indicadores de prontidão tecnológica, dados de infraestrutura em nuvem e registros de empresas credenciadas
+    pelo Ministério da Defesa. A análise distingue dependência tecnológica externa e opacidade algorítmica como problemas distintos. No caso
+    brasileiro, a exposição externa aparece com maior clareza na infraestrutura computacional, enquanto as capacidades relativas a modelos permanecem
+    menos determinadas pelas fontes públicas. Há competências documentadas em integração, comunicações, segurança da informação e comando e controle.
+    A análise do processo decisório mostra que opacidade, carga cognitiva, calibração da confiança e degradação das comunicações condicionam a
+    avaliação dos resultados produzidos por IA. Os achados são organizados nas dimensões de controle e autoridade, verificação, explicabilidade e
+    continuidade. Conclui-se que a soberania decisória não exige produção doméstica integral da cadeia tecnológica, desde que o Estado preserve
+    capacidades suficientes para controlar, avaliar e sustentar as funções que condicionam o emprego militar da IA.
+
+=== END OF BATCH q004 (3 records) ===

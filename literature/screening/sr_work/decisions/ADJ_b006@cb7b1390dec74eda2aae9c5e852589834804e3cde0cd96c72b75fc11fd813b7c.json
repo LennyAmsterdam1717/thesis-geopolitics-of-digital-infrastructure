@@ -1,0 +1,41 @@
+{
+ "label": "ADJ:b006@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00257",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM commander agent in combat simulation; wargaming angle plausible but tactical, multi-agent hinted"
+  },
+  {
+   "id": "R00279",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "NLP for regulatory compliance; policy/legal document analysis plausible, LLM and policy angle unclear"
+  },
+  {
+   "id": "R00287",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Software/model dependency security of LLM apps; no geopolitical or infrastructure-power angle"
+  },
+  {
+   "id": "R00288",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM supply chain security risk taxonomy; no geopolitical, policy or power analysis"
+  },
+  {
+   "id": "R00295",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Software supply chain data-security risks in communications; no geopolitical or governance angle"
+  },
+  {
+   "id": "R00296",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Autonomous research-assistant pipeline; no multi-agent coordination, geopolitics or infrastructure angle"
+  }
+ ]
+}

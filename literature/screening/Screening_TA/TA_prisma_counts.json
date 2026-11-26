@@ -1,0 +1,55 @@
+{
+ "stage": "ta",
+ "tool": "sr-screener 1.0.0",
+ "complete": true,
+ "pending_records": 0,
+ "state_problems": [],
+ "identified_by_database": {
+  "Other methods (seed papers)": 3,
+  "OpenAlex R1": 60,
+  "OpenAlex R2": 60,
+  "arXiv R3": 40,
+  "OpenAlex R3": 50,
+  "arXiv R4": 48,
+  "OpenAlex R4": 70,
+  "OpenAlex R5 citation chasing": 97,
+  "Web search": 7
+ },
+ "identified_total": 435,
+ "duplicates_removed": 29,
+ "records_screened": 406,
+ "records_to_screen": 406,
+ "records_excluded": 106,
+ "excluded_by_code": {
+  "E2": 1,
+  "E3": 7,
+  "E4": 7,
+  "E5": 4,
+  "E6": 87
+ },
+ "reports_sought_for_retrieval": 300,
+ "advanced_include": 213,
+ "advanced_unclear": 87,
+ "advanced_outside_allowed_languages": 300,
+ "agreement": {
+  "n": 406,
+  "both_advance": 284,
+  "both_exclude": 105,
+  "a_only_advance": 9,
+  "b_only_advance": 8,
+  "observed_agreement": 0.9581,
+  "kappa": 0.896,
+  "pabak": 0.916,
+  "conflicts": 17,
+  "resolved_by": {
+   "ADJ": 13,
+   "A+B": 383,
+   "QC": 10
+  }
+ },
+ "decided_by": {
+  "ADJ": 13,
+  "A+B": 383,
+  "QC": 10
+ }
+}

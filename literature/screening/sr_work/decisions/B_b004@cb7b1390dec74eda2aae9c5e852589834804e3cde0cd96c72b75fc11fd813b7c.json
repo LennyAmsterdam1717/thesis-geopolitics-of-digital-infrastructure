@@ -1,0 +1,305 @@
+{
+ "label": "B:b004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00151",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM interprets instructions; coordination mainly via hierarchical RL agents, LLM role unclear"
+  },
+  {
+   "id": "R00152",
+   "d": "include",
+   "code": "INC",
+   "why": "Centralized hierarchical LLM multi-agent coordination framework"
+  },
+  {
+   "id": "R00153",
+   "d": "include",
+   "code": "INC",
+   "why": "Survey of LLM multi-agent collaboration and coordination protocols"
+  },
+  {
+   "id": "R00154",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "MARL survey touching supervisor hierarchies and debate; coordination focus unclear"
+  },
+  {
+   "id": "R00155",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "General multi-agent coordination survey; LLM-based MAS only one part"
+  },
+  {
+   "id": "R00156",
+   "d": "include",
+   "code": "INC",
+   "why": "Survey of LLM multi-agent systems including communication"
+  },
+  {
+   "id": "R00157",
+   "d": "include",
+   "code": "INC",
+   "why": "Survey of LLM multi-agent driving systems, language-driven coordination"
+  },
+  {
+   "id": "R00158",
+   "d": "include",
+   "code": "INC",
+   "why": "Communication-centric survey of LLM multi-agent systems"
+  },
+  {
+   "id": "R00159",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Creativity-focused MAS survey; coordination of workflows partly addressed"
+  },
+  {
+   "id": "R00160",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Multi-agent survey generation; coordination analysis unclear"
+  },
+  {
+   "id": "R00161",
+   "d": "include",
+   "code": "INC",
+   "why": "Compares single-agent vs LLM-orchestrated multi-agent architectures"
+  },
+  {
+   "id": "R00162",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Abstract and article in Portuguese"
+  },
+  {
+   "id": "R00163",
+   "d": "include",
+   "code": "INC",
+   "why": "Single-agent vs multi-agent orchestration comparison"
+  },
+  {
+   "id": "R00164",
+   "d": "include",
+   "code": "INC",
+   "why": "Benchmarks multi-agent orchestration patterns"
+  },
+  {
+   "id": "R00165",
+   "d": "include",
+   "code": "INC",
+   "why": "Evaluation of multi-agent pipeline failures across agent interactions"
+  },
+  {
+   "id": "R00166",
+   "d": "include",
+   "code": "INC",
+   "why": "Orchestration frameworks coordinating multiple LLM agents"
+  },
+  {
+   "id": "R00167",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM scheduler orchestrating multiple agents"
+  },
+  {
+   "id": "R00168",
+   "d": "include",
+   "code": "INC",
+   "why": "Multi-agent orchestration architecture with inter-agent communication"
+  },
+  {
+   "id": "R00169",
+   "d": "include",
+   "code": "INC",
+   "why": "Chapter on orchestrating multi-agent LLM applications"
+  },
+  {
+   "id": "R00170",
+   "d": "include",
+   "code": "INC",
+   "why": "Orchestration patterns for multi-agent LLMs"
+  },
+  {
+   "id": "R00171",
+   "d": "include",
+   "code": "INC",
+   "why": "Review of multi-agent coordination failures and conflict resolution"
+  },
+  {
+   "id": "R00172",
+   "d": "include",
+   "code": "INC",
+   "why": "No abstract; title is LLM multi-agent coordination reliability"
+  },
+  {
+   "id": "R00173",
+   "d": "include",
+   "code": "INC",
+   "why": "Coordination failure analysis in multi-agent LLM systems"
+  },
+  {
+   "id": "R00174",
+   "d": "include",
+   "code": "INC",
+   "why": "Failure taxonomy for multi-agent LLM coordination topology"
+  },
+  {
+   "id": "R00175",
+   "d": "include",
+   "code": "INC",
+   "why": "Coordination as architectural layer; forecasting application too"
+  },
+  {
+   "id": "R00176",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Trust/risk review of multi-agent LLMs; coordination partly covered"
+  },
+  {
+   "id": "R00177",
+   "d": "include",
+   "code": "INC",
+   "why": "Coordination pattern for multi-agent LLM code generation"
+  },
+  {
+   "id": "R00178",
+   "d": "include",
+   "code": "INC",
+   "why": "Survey of LLM multi-agent workflow and interaction"
+  },
+  {
+   "id": "R00179",
+   "d": "include",
+   "code": "INC",
+   "why": "Decentralized consensus coordination of LLM agents"
+  },
+  {
+   "id": "R00180",
+   "d": "include",
+   "code": "INC",
+   "why": "Open problems incl. task allocation in LLM multi-agent systems"
+  },
+  {
+   "id": "R00181",
+   "d": "include",
+   "code": "INC",
+   "why": "Benchmark of multi-agent LLM collaboration and coordination"
+  },
+  {
+   "id": "R00182",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Broad agent review; covers agent collaboration protocols partially"
+  },
+  {
+   "id": "R00183",
+   "d": "include",
+   "code": "INC",
+   "why": "Benchmark of multi-agent LLM collaboration and consensus"
+  },
+  {
+   "id": "R00184",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Serving benchmark modelling multi-agent collaboration workloads; hardware focus"
+  },
+  {
+   "id": "R00185",
+   "d": "exclude",
+   "code": "E5",
+   "why": "Multi-agent used for benchmark generation, no coordination angle"
+  },
+  {
+   "id": "R00186",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Multi-agent cooperative game ToM; coordination angle unclear"
+  },
+  {
+   "id": "R00187",
+   "d": "include",
+   "code": "INC",
+   "why": "Evaluates coordination and routing in multi-agent framework"
+  },
+  {
+   "id": "R00188",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Multi-stage collaborative reasoning benchmark; multi-agent coordination unclear"
+  },
+  {
+   "id": "R00189",
+   "d": "include",
+   "code": "INC",
+   "why": "Hierarchical supervisor-based multi-agent coordination framework"
+  },
+  {
+   "id": "R00190",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Agentic LLM survey with multi-agent section; coordination share unclear"
+  },
+  {
+   "id": "R00191",
+   "d": "include",
+   "code": "INC",
+   "why": "Hierarchical multi-agent vs single-agent comparison"
+  },
+  {
+   "id": "R00192",
+   "d": "include",
+   "code": "INC",
+   "why": "Hierarchical multi-agent LLM coordination framework"
+  },
+  {
+   "id": "R00193",
+   "d": "include",
+   "code": "INC",
+   "why": "Survey covering multi-agent coordination strategies and protocols"
+  },
+  {
+   "id": "R00194",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General single-agent LLM agent survey"
+  },
+  {
+   "id": "R00195",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Chemistry LLM and agent review"
+  },
+  {
+   "id": "R00196",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Single agent serving multiple users, not multi-agent orchestration"
+  },
+  {
+   "id": "R00197",
+   "d": "exclude",
+   "code": "E6",
+   "why": "No abstract; general LLM agent survey title"
+  },
+  {
+   "id": "R00198",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Agentic reasoning survey with collective multi-agent coordination layer"
+  },
+  {
+   "id": "R00199",
+   "d": "include",
+   "code": "INC",
+   "why": "Survey of LLM-based multi-agent systems"
+  },
+  {
+   "id": "R00200",
+   "d": "include",
+   "code": "INC",
+   "why": "Survey of medical LLM multi-agent systems, agent interaction taxonomy"
+  }
+ ]
+}

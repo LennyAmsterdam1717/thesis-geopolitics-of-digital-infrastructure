@@ -1,0 +1,1549 @@
+﻿TY  - JOUR
+TI  - Observe, inspect, modify: Three conditions for generative AI governance
+AB  - In a world increasingly shaped by generative AI systems like ChatGPT, the absence of benchmarks to examine the efficacy of oversight mechanisms is a problem for research and policy. What are the structural conditions for governing generative AI systems? To answer this question, it is crucial to situate generative AI systems as regulatory objects: material items that can be governed. On this conceptual basis, we introduce three high-level conditions to structure research and policy agendas on generative AI governance: industrial observability, public inspectability, and technical modifiability. Empirically, we explicate those conditions with a focus on the EU’s AI Act, grounding the analysis of oversight mechanisms for generative AI systems in their granular material properties as observable, inspectable, and modifiable objects. Those three conditions represent an action plan to help us perceive generative AI systems as negotiable objects, rather than seeing them as mysterious forces that pose existential risks for humanity.
+PY  - 2023
+DO  - 10.1177/14614448231214811
+T2  - New Media & Society
+AU  - Fabian Ferrari
+AU  - José van Dijck
+AU  - Antal P. J. van den Bosch
+M3  - article
+LA  - en
+DB  - Other methods (seed papers)
+LB  - TA-Unclear
+ID  - R00001
+N1  - sr-screener TA [R00001]: UNCLEAR (Unclear - needs next stage / team decision) - Generative AI governance under EU AI Act; infrastructure or dependency angle unclear | A: exclude/E6 | B: unclear/UNC | by ADJ
+ER  - 
+
+TY  - JOUR
+TI  - Generative AI governance: from regulatory design to institutional reordering
+AB  - This special issue approaches generative AI governance as a multi-sited and contested process. Across diverse contexts, the contributions reveal governance as distributed across institutions, geographies, and infrastructures. By foregrounding labour, knowledge, and values as key sites of reordering, this special issue situates debates on generative AI within the institutional conditions through which systems are stabilised, contested, and normalised. Across the special issue, generative AI governance emerges through struggles that determine whose labour is seen, whose interests are protected, and whose voices are marginalised.
+PY  - 2026
+DO  - 10.1080/1369118x.2026.2639565
+T2  - Information Communication & Society
+AU  - Joanne Kuai
+AU  - Fabian Ferrari
+M3  - article
+LA  - en
+DB  - Other methods (seed papers)
+LB  - TA-Unclear
+ID  - R00002
+N1  - sr-screener TA [R00002]: UNCLEAR (Unclear - needs next stage / team decision) - AI governance special issue mentions infrastructures; unclear if infrastructure power analysed | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Frankenstein Technology: Implications for the Geopolitics of Export Control
+AB  - Military technologies have always been critical tools in shaping how nation-States interact. Given this, the enactment of export controls has played a fundamental role in the development of geopolitical blocs around the world. Recently, experts have observed a rise in “Frankenstein” weapons, i.e., military technologies reassembled from export-controlled subcomponents, which are available from multiple foreign suppliers. This paper argues that the core contributor to the increase in the creation of Frankenstein weapons has been nation-States favouring unilateralism over multilateralism in enacting their export control laws. This nationalistic approach by numerous (but especially Western) nation-States has created regulatory gaps, in which private players can more readily subvert the policy reasoning for global export control. We identify that Frankenstein weapons are an emerging norm in the current geopolitical context, and we analyse the predominant causes for that emergence, suggesting a need for drastic reframing of export control policy worldwide.
+PY  - 2026
+DO  - 10.82556/stair.v21i1.605
+T2  - St Antony's International Review
+AU  - Brendan Walker-Munro
+M3  - article
+LA  - en
+DB  - OpenAlex R1
+LB  - TA-Unclear
+ID  - R00005
+N1  - sr-screener TA [R00005]: UNCLEAR (Unclear - needs next stage / team decision) - Export-control geopolitics; unclear if chips/digital components are central | A: unclear/UNC | B: exclude/E6 | by QC
+ER  - 
+
+TY  - JOUR
+TI  - Climate Change and Geopolitics
+AB  - The drive to decarbonise the global economy has animated the United States–China great-power competition in two ways. First, China's dominance of cleantech supply chains in solar and wind power, as well as lithium-ion batteries, has given Beijing the power to weaponise these supply chains through export controls and other restrictions. Secondly, the cleantech sector is built on dual-use technologies such as semiconductors, the Internet of Things and artificial intelligence. China's energy-infrastructure diplomacy reveals the paradox of great power rivalry in the face of climate change. Geopolitics have primacy over decarbonisation. Emerging markets are, therefore, poised to become a stage for increased climate-related infrastructure competition between the superpowers. Along with clean energy, the G7's focus has turned to digital infrastructure projects in low-income and middle-income countries.
+PY  - 2024
+DO  - 10.1002/9781119766193.ch20
+T2  - Wiley eBooks
+AU  - Alex Capri
+M3  - book-chapter
+LA  - en
+DB  - OpenAlex R1
+LB  - TA-Unclear
+ID  - R00008
+N1  - sr-screener TA [R00008]: UNCLEAR (Unclear - needs next stage / team decision) - Cleantech geopolitics; mentions digital infrastructure and semiconductors only partly | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Weaponized Interdependence, Payment Systems, and Distributed Ledger Technologies: Examining Policy Challenges and Opportunities in Financial Infrastructure
+PY  - 2026
+DO  - 10.1007/17280_2026_45
+T2  - Springer studies in law & geoeconomics/Springer studies in law & geoeconomicsd
+AU  - Dale Satre
+M3  - book-chapter
+LA  - en
+DB  - OpenAlex R1
+LB  - TA-Unclear
+ID  - R00016
+N1  - sr-screener TA [R00016]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; weaponized interdependence in financial infrastructure, digital angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Weaponized Interdependence Revisited: Trade, Sanctions, and Geoeconomic Power in World Politics
+AB  - Globalization has deepened economic interdependence across trade, finance, and regulatory networks, but this interconnectedness has also created new opportunities for coercion and strategic control. In recent years, sanctions, export restrictions, and network-based economic pressure have become increasingly central to the practice of power in world politics. This article examines how weaponized interdependence helps explain the relationship between trade, sanctions, and geoeconomic power in the contemporary international system. The study employs a qualitative research design grounded in document analysis and guided by the analytical framework of weaponized interdependence and geoeconomic power. Data are drawn from sanctions regulations, trade policy documents, official government statements, institutional reports, and scholarly works addressing network asymmetry, economic coercion, and strategic interdependence. The analysis focuses on key dimensions including network centrality, chokepoint control, dependency relations, institutional compliance, and the wider implications of coercive economic practices for global order. Trade and sanctions operate within the same structure of asymmetrical interdependence, enabling states with central network positions to convert openness into coercive leverage. Geoeconomic power is increasingly exercised through the governance of connectivity rather than through economic exchange alone. The article contributes to the field by integrating debates on sanctions, trade, and interdependence into a more coherent account of how networked economic relations shape hierarchy and coercion in world politics.
+PY  - 2026
+DO  - 10.67793/pgp.v1i1.32
+T2  - Pen of Global Politics
+AU  - Tri Adianto
+M3  - article
+LA  - en
+DB  - OpenAlex R1
+LB  - TA-Unclear
+ID  - R00019
+N1  - sr-screener TA [R00019]: UNCLEAR (Unclear - needs next stage / team decision) - Weaponized interdependence, chokepoints, export restrictions; digital infrastructure angle unclear | A: exclude/E6 | B: exclude/E6 | by QC
+ER  - 
+
+TY  - JOUR
+TI  - The rise of techno-geopolitical uncertainty: Implications of the United States CHIPS and Science Act
+PY  - 2023
+DO  - 10.1057/s41267-023-00620-3
+T2  - Journal of International Business Studies
+AU  - Yadong Luo
+AU  - Ari Van Assche
+M3  - article
+LA  - en
+DB  - OpenAlex R1
+LB  - TA-Unclear
+ID  - R00036
+N1  - sr-screener TA [R00036]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; title suggests CHIPS Act geopolitics | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - EU Chips Act as a Challenge for the EU, its Member States and Private Stakeholders
+PY  - 2025
+DO  - 10.2139/ssrn.5868963
+T2  - SSRN Electronic Journal
+AU  - Václav Šmejkal
+AU  - Michal Říha
+M3  - preprint
+LA  - en
+DB  - OpenAlex R1
+LB  - TA-Unclear
+ID  - R00038
+N1  - sr-screener TA [R00038]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; title suggests EU Chips Act policy | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Towards a European Quantum Act
+PY  - 2025
+DO  - 10.2139/ssrn.5480630
+T2  - SSRN Electronic Journal
+AU  - Mauritz Kop
+M3  - preprint
+LA  - en
+DB  - OpenAlex R1
+LB  - TA-Unclear
+ID  - R00039
+N1  - sr-screener TA [R00039]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; quantum act policy, infrastructure angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - EUROPEAN CHIPS ACT 2.0: STRATEGIC AUTONOMY AND TECHNOLOGICAL LEADERSHIP OF THE EU IN THE GLOBAL SEMICONDUCTOR ECOSYSTEM
+PY  - 2026
+DO  - 10.32782/tnu-2707-0581/2026.3/10
+T2  - Scientific notes of Taurida National V I Vernadsky University Series Juridical Sciences
+AU  - O. K. Tsyren
+M3  - article
+LA  - en
+DB  - OpenAlex R1
+LB  - TA-Unclear
+ID  - R00041
+N1  - sr-screener TA [R00041]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; title suggests Chips Act strategic autonomy | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - The Extraterritorial Reach of US Export Control Law: The Foreign Direct Product Rules
+AB  - In recent years, the United States (US) has dramatically expanded a set of extraterritorial rules, known as the ‘foreign direct product rules’. The rules subject certain items to the jurisdiction of the Export Administration Regulations that are produced outside the US with the use of specific types of US technology, software, or equipment, but contain no US-origin content and are traded between parties outside the US without ever touching US territory. As such extraterritorial rules may breach other States’ sovereign rights, they are only permissible under international law when there is a genuine nexus between the regulating State and the object of regulation. This article argues that, in principle, the foreign direct product rules do not breach international law as US national security concerns, in principle, can justify the rules under the protective principle. The US should, however, better substantiate its decisions to exert its extraterritorial legislative powers to increase acceptance of the rules among affected states.
+PY  - 2023
+DO  - 10.25518/2952-7597.57
+T2  - Journal of Strategic Trade Control
+AU  - Joop Voetelink
+M3  - article
+LA  - en
+DB  - OpenAlex R1
+LB  - TA-Unclear
+ID  - R00042
+N1  - sr-screener TA [R00042]: UNCLEAR (Unclear - needs next stage / team decision) - US export control extraterritorial law; chip or digital focus not stated | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - China’s Use of Export Restrictions and WTO Law: Heading toward “Weaponization” of Exports?
+AB  - The US-China trade war and looming ‘technological de-coupling’ instigated major revisions of Chinese laws and regulations. These recent amendments represent a major shift in the role assigned to export restrictions. In particular, China is more willing than before to use export restrictions as a geopolitical tool. To test the veracity of this assertion, this chapter analyses China’s use of export restrictions in the period from 2001 to 2021. It suggests that three distinct phases can be discerned: (i) the elimination of export restrictions before and after joining the WTO; (ii) the selective use of export restrictions for domestic policy reasons; and (iii) a shift toward strategic use of export restrictions as an instrument of geopolitical competition. Several implications flow from this new development: it endangers existing supply chains, may bifurcate the global economy by sapping its growth potential and contributes to the erosion of the multilateral trading system.
+PY  - 2023
+DO  - 10.1017/9781009291804.011
+T2  - Cambridge University Press eBooks
+AU  - Iryna Bogdanova
+AU  - Anqi Wang
+M3  - book-chapter
+LA  - en
+DB  - OpenAlex R1
+LB  - TA-Unclear
+ID  - R00048
+N1  - sr-screener TA [R00048]: UNCLEAR (Unclear - needs next stage / team decision) - China export restrictions as geopolitical tool; digital focus unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Understanding China's Export Controls
+AB  - of the China Knowledge Network (CKN) initiative and represents the first comprehensive analysis of China's evolving export control regime and its growing influence on global technological governance.The project was led by
+PY  - 2026
+T2  - VUBIR (Vrije Universiteit Brussel)
+AU  - Dechun Zhang
+M3  - article
+LA  - en
+DB  - OpenAlex R1
+LB  - TA-Unclear
+ID  - R00049
+N1  - sr-screener TA [R00049]: UNCLEAR (Unclear - needs next stage / team decision) - China export control regime and technological governance; abstract fragmentary | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Our New Artificial Intelligence Infrastructure: Becoming Locked into an Unsustainable Future
+AB  - Artificial intelligence (AI) is becoming increasingly important for the infrastructures that support many of society’s functions. Transportation, security, energy, education, the workplace, the government have all incorporated AI into their infrastructures for enhancement and/or protection. In this paper, we argue that not only is AI seen as a tool for augmenting existing infrastructures, but AI itself is becoming an infrastructure that many services of today and tomorrow will depend upon. Considering the vast environmental consequences associated with the development and use of AI, of which the world is only starting to learn, the necessity of addressing AI alongside the concept of infrastructure points toward the phenomenon of carbon lock-in. Carbon lock-in refers to society’s constrained ability to reduce carbon emissions technologically, economically, politically, and socially. These constraints are due to the inherent inertia created by entrenched technological, institutional, and behavioral norms. That is, the drive for AI adoption in virtually every sector of society will create dependencies and interdependencies from which it will be hard to escape. The crux of this paper boils down to this: in conceptualizing AI as infrastructure we can recognize the risk of lock-in, not just carbon lock-in but lock-in as it relates to all the physical needs to achieve the infrastructure of AI. This does not exclude the possibility of solutions arising with the rise of these technologies; however, given these points, it is of the utmost importance that we ask inconvenient questions regarding these environmental costs before becoming locked into this new AI infrastructure.
+PY  - 2022
+DO  - 10.3390/su14084829
+T2  - Sustainability
+AU  - Scott Robbins
+AU  - Aimee van Wynsberghe
+M3  - article
+LA  - en
+DB  - OpenAlex R2
+LB  - TA-Unclear
+ID  - R00071
+N1  - sr-screener TA [R00071]: UNCLEAR (Unclear - needs next stage / team decision) - AI as infrastructure with lock-in and dependencies; power angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Open Problems in Technical AI Governance
+AB  - AI progress is creating a growing range of risks and opportunities, but it is often unclear how they should be navigated. In many cases, the barriers and uncertainties faced are at least partly technical. Technical AI governance, referring to technical analysis and tools for supporting the effective governance of AI, seeks to address such challenges. It can help to (a) identify areas where intervention is needed, (b) identify and assess the efficacy of potential governance actions, and (c) enhance governance options by designing mechanisms for enforcement, incentivization, or compliance. In this paper, we explain what technical AI governance is, why it is important, and present a taxonomy and incomplete catalog of its open problems. This paper is intended as a resource for technical researchers or research funders looking to contribute to AI governance.
+PY  - 2025
+DO  - 10.48550/arxiv.2407.14981
+T2  - Transactions on machine learning research
+AU  - Anka Reuel
+AU  - Ben Bucknall
+AU  - Stephen Casper
+AU  - Tim Fist
+AU  - Lisa Soder
+AU  - Onni Aarne
+AU  - Lewis Hammond
+AU  - Lujain Ibrahim
+AU  - Alan Chan
+AU  - Wills, Peter
+AU  - Markus Anderljung
+AU  - Ben Garfinkel
+M3  - article
+LA  - en
+DB  - OpenAlex R2
+LB  - TA-Unclear
+ID  - R00076
+N1  - sr-screener TA [R00076]: UNCLEAR (Unclear - needs next stage / team decision) - Technical AI governance; infrastructure or compute angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Digital Sovereignty of the European Union
+AB  - Past, Pr esent or Is It the Futur e?1 The EU's 2016 Global Strategy puts the security of the Union at the top of its priorities.In this context, it specifically emphasises the strengthening of the Union's strategic autonomy and its role as a security community.This is not without reason, as this is one year after the start of an unprecedented wave of migration, which has had an impact on the European Union the like of which European states have never seen before.On the new features of the migration wave see Vecsey 2019.
+PY  - 2026
+DO  - 10.36250/01328_08
+T2  - Ludovika Egyetemi Kiadó eBooks
+AU  - Dóra Molnár
+M3  - book-chapter
+LA  - en
+DB  - OpenAlex R2
+LB  - TA-Unclear
+ID  - R00096
+N1  - sr-screener TA [R00096]: UNCLEAR (Unclear - needs next stage / team decision) - Digital sovereignty chapter; abstract garbled, content unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Digital sovereignty as control: the regulation of digital finance in the European Union
+AB  - Crypto-finance is becoming increasingly popular, but the area is still unregulated in many ways. Its innovations promise to bring benefits by decreasing costs and increasing choices for intermediaries and customers. At the same time, and among other things, the breakdown of important exchanges and lawsuits against prominent figures illustrate potential challenges for investors, financial stability, and monetary sovereignty. How does the EU navigate the crypto verse? In this article, we analyse three regulations of the EU’s Digital Finance Package through the lenses of discursive and historical institutionalism to understand when and where concerns about digital sovereignty motivate action. We argue that EU actors aim to regulate digital finance and retain sovereignty by employing different narratives that justify their policy choices. EU regulators upgrade existing regulations to cover digital finance areas that resemble traditional financial services and justify it by existing rationales on investor protection and financial stability. Digital finance poses security challenges that are new to financial regulation. EU actors employ a narrative of security threats to increase control in areas traditionally dealt with in cybersecurity.
+PY  - 2023
+DO  - 10.1080/13501763.2023.2295520
+T2  - Journal of European Public Policy
+AU  - Shawn Donnelly
+AU  - Elena Ríos Camacho
+AU  - Sebastian Heidebrecht
+M3  - article
+LA  - en
+DB  - OpenAlex R2
+LB  - TA-Unclear
+ID  - R00098
+N1  - sr-screener TA [R00098]: UNCLEAR (Unclear - needs next stage / team decision) - Digital sovereignty in finance regulation; infrastructure angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - The Political Economy and Geopolitics of AI Regulation
+AB  - Michael G. Jacobides, Annabelle Gawer, Nikolaus Lang, and David Zuluaga Martínez argue that AI regulation reflects domestic political economy and geopolitics. They urge layered, sector-embedded governance that will allow AI to revitalize economies while checking corporate concentration, aligning suppliers with adopters, and keeping markets contestable.
+PY  - 2025
+DO  - 10.1177/2694104x251404322
+T2  - Management and business review.
+AU  - Michael G. Jacobides
+AU  - Annabelle Gawer
+AU  - Nikolaus S. Lang
+AU  - David Martínez
+M3  - article
+LA  - en
+DB  - OpenAlex R2
+LB  - TA-Unclear
+ID  - R00116
+N1  - sr-screener TA [R00116]: UNCLEAR (Unclear - needs next stage / team decision) - AI regulation geopolitics and concentration; infrastructure angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Strategic Energy Security and Economic Growth: Financing Solutions for Critical Infrastructure, LNG Expansion, and the AI Economy
+AB  - Today's fast growing LNG infrastructure, data center with AI, nuclear and electricity networks are disrupting the energy financing landscape. This review looks at the changing nature of financing solutions to meet the increased electricity demand, energy security needs, infrastructure limitations and varying investment capabilities in different economies. Project finance, utility rate base financing, long term power purchase agreements, direct corporate investment and blended concessional finance are discussed for LNG, grid, AI, nuclear, emerging market and critical infrastructure applications. The analysis highlights a fundamental structural issue of increased global capital but limited supply of bankable, permitted, grid connected and construction ready projects. The surge of electricity consumption by AI has created a competitive environment for obtaining generation, transmission capacity, equipment, and capital for investment, leading to the direct involvement of hyperscale technology companies in electricity generation and infrastructure ownership. At the same time, emerging economies still have large financing gaps due to political, regulatory, currency, delivery and climatic risks. The review also takes into account the increasing convergence of energy security and cyber security, national security, and critical infrastructure resiliency. LNG market uncertainty, interconnection and permitting delays, lack of blended finance capabilities, cost allocation for AI related grid expansion, and a changing cybersecurity threat landscape are key challenges. More efficient government, utility, financial institution, technology provider, and development sector collaboration will be needed to translate existing resources into infrastructure outcomes.
+PY  - 2026
+DO  - 10.60087/jaigs.v10i01.506
+T2  - Journal of Artificial Intelligence General science (JAIGS)
+AU  - S M Emdad Ullah
+M3  - article
+LA  - en
+DB  - OpenAlex R2
+LB  - TA-Unclear
+ID  - R00117
+N1  - sr-screener TA [R00117]: UNCLEAR (Unclear - needs next stage / team decision) - Energy financing for AI data centres; political-economy angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Beyond the Leaderboard: A Synthesis of Tool-Use, Planning, and Reasoning Failures in Large Language Model Agents
+AB  - Large language model (LLM) agents are increasingly evaluated on their ability to use tools, plan multi-step tasks, coordinate with other agents, and operate over extended horizons. Reported benchmark gains often obscure recurring failure modes documented across otherwise unrelated evaluation efforts. This paper synthesizes 27 benchmark, taxonomy, and audit papers (2023-2026), spanning 19 distinct benchmarks, into a cross-cutting taxonomy of agent limitations. To our knowledge, this is the first synthesis that integrates evidence across tool use, planning, long-horizon reasoning, multi-agent coordination, safety, and measurement validity into a single, unified taxonomy of LLM agent limitations. We identify six failure clusters: (1) tool invocation and parameter-level errors, (2) planning and constraint-satisfaction failures, (3) long-horizon degradation from context accumulation, (4) multi-agent coordination failures, (5) safety and security failures under adversarial or underspecified conditions, and (6) measurement validity problems. The taxonomy was derived iteratively by grouping independently reported error categories into themes corresponding to distinct stages of the agent reasoning-to-action pipeline. Across the literature, we find that failures compound nonlinearly with task length, that strong performance on individual sub-tasks does not reliably translate into end-to-end success, and that additional scaffolding does not consistently improve reliability. At the same time, substantial progress has been demonstrated in single-turn tool use, short-horizon web navigation, and narrowly scoped coding tasks.
+PY  - 2026
+DO  - 10.48550/arXiv.2607.05775
+T2  - arXiv preprint (This article has been withdrawn by the authors because fundamental errors were identified in the underlying dataset, rendering the main findings unreliable)
+AU  - Wael Albayaydh
+AU  - Rui Zhao
+AU  - Ivan Flechais
+M3  - preprint
+LA  - en
+DB  - arXiv R3
+LB  - TA-Unclear
+ID  - R00132
+N1  - sr-screener TA [R00132]: UNCLEAR (Unclear - needs next stage / team decision) - Agent failure synthesis; multi-agent coordination only one cluster | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Hierarchical Large Language Models in Cloud Edge End Architecture for Heterogeneous Robot Cluster Control
+AB  - Despite their powerful semantic understanding and code generation capabilities, Large Language Models (LLMs) still face challenges when dealing with complex tasks. Multi agent strategy generation and motion control are highly complex domains that inherently require experts from multiple fields to collaborate. To enhance multi agent strategy generation and motion control, we propose an innovative architecture that employs the concept of a cloud edge end hierarchical structure. By leveraging multiple large language models with distinct areas of expertise, we can efficiently generate strategies and perform task decomposition. Introducing the cosine similarity approach,aligning task decomposition instructions with robot task sequences at the vector level, we can identify subtasks with incomplete task decomposition and iterate on them multiple times to ultimately generate executable machine task sequences.The robot is guided through these task sequences to complete tasks of higher complexity. With this architecture, we implement the process of natural language control of robots to perform complex tasks, and successfully address the challenge of multi agent execution of open tasks in open scenarios and the problem of task decomposition.
+PY  - 2024
+DO  - 10.48550/arXiv.2402.03703
+T2  - arXiv preprint
+AU  - Zhirong Luan
+AU  - Yujun Lai
+AU  - Rundong Huang
+AU  - Yan Yan
+AU  - Jingwei Wang
+AU  - Jizhou Lu
+AU  - Badong Chen
+M3  - preprint
+LA  - en
+DB  - arXiv R3
+LB  - TA-Unclear
+ID  - R00148
+N1  - sr-screener TA [R00148]: UNCLEAR (Unclear - needs next stage / team decision) - Hierarchical multiple LLMs for robot control; coordination angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - AgentArk: Distilling Multi-Agent Intelligence into a Single LLM Agent
+AB  - While large language model (LLM) multi-agent systems achieve superior reasoning performance through iterative debate, practical deployment is limited by their high computational cost and error propagation. This paper proposes AgentArk, a novel framework to distill multi-agent dynamics into the weights of a single model, effectively transforming explicit test-time interactions into implicit model capabilities. This equips a single agent with the intelligence of multi-agent systems while remaining computationally efficient. Specifically, we investigate three hierarchical distillation strategies across various models, tasks, scaling, and scenarios: reasoning-enhanced fine-tuning; trajectory-based augmentation; and process-aware distillation. By shifting the burden of computation from inference to training, the distilled models preserve the efficiency of one agent while exhibiting strong reasoning and self-correction performance of multiple agents. They further demonstrate enhanced robustness and generalization across diverse reasoning tasks. We hope this work can shed light on future research on efficient and robust multi-agent development. Our code is at https://github.com/AIFrontierLab/AgentArk.
+PY  - 2026
+DO  - 10.48550/arXiv.2602.03955
+T2  - arXiv preprint (Accepted by NeurIPS 2026)
+AU  - Yinyi Luo
+AU  - Yiqiao Jin
+AU  - Weichen Yu
+AU  - Mengqi Zhang
+AU  - Srijan Kumar
+AU  - Xiaoxiao Li
+AU  - Weijie Xu
+AU  - Xin Chen
+AU  - Jindong Wang
+M3  - preprint
+LA  - en
+DB  - arXiv R3
+LB  - TA-Unclear
+ID  - R00150
+N1  - sr-screener TA [R00150]: UNCLEAR (Unclear - needs next stage / team decision) - Distils multi-agent debate into single agent; coordination angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Cognitive Multi-Agent Search and Rescue: Language-Grounded Hierarchical Reinforcement Learning for Collaborative Robotics
+AB  - Effective search and rescue (SAR) operations require autonomous systems capable of coordinating multiple heterogeneous agents, adapting to dynamic hazards, and aligning with human mission intent. Existing language-guided reinforcement learning (RL) methods primarily focus on single-agent instruction following and lack mechanisms for team-level coordination in complex, partially observable environments. This paper presents a Cognitive Multi-Agent Framework based on Language-Grounded Hierarchical Reinforcement Learning (LG-HRL) that integrates natural-language understanding, hierarchical policy decomposition, and a shared cognitive workspace to achieve cohesive multi-agent behavior in SAR scenarios. Human instructions are interpreted by a large language model (LLM) and transformed into structured semantic cues that guide high-level strategy selection and role assignment across UAV and UGV agents. A formal Language-Grounded Multi-Agent Hierarchical Decision Process (LG-MAHDP) is introduced to model the interplay between semantic grounding, hierarchical control, and distributed coordination. Comprehensive experiments in a simulated disaster environment show that LG-HRL improves learning speed by 2.3 times, increases coordination coherence by 37%, and enhances subgoal accuracy and hazard avoidance by 46% and 31%, respectively. The system achieves 20-30% higher victim rescue rates, demonstrates emergent role specialization, and adapts immediately to human verbal updates. Ablation studies confirm that both the shared cognitive workspace and language grounding are critical to overall system performance. Overall, this work establishes a new paradigm for language-guided multi-agent SAR robotics, demonstrating that semantic grounding combined with hierarchical reasoning enables safer, more efficient, and more interpretable autonomous rescue operations.
+PY  - 2026
+DO  - 10.48550/arXiv.2611.13161
+T2  - arXiv preprint (33 pages, 8 Figures)
+AU  - Sepideh Ravanbakhsh
+AU  - Hamidreza Moradi
+M3  - preprint
+LA  - en
+DB  - arXiv R3
+LB  - TA-Unclear
+ID  - R00151
+N1  - sr-screener TA [R00151]: UNCLEAR (Unclear - needs next stage / team decision) - LLM-guided role assignment for multi-agent SAR; coordination partly RL-based | A: exclude/E5 | B: unclear/UNC | by QC
+ER  - 
+
+TY  - JOUR
+TI  - Meta-Thinking in LLMs via Multi-Agent Reinforcement Learning: A Survey
+AB  - This survey explores the development of meta-thinking capabilities in Large Language Models (LLMs) from a Multi-Agent Reinforcement Learning (MARL) perspective. Meta-thinking self-reflection, assessment, and control of thinking processes is an important next step in enhancing LLM reliability, flexibility, and performance, particularly for complex or high-stakes tasks. The survey begins by analyzing current LLM limitations, such as hallucinations and the lack of internal self-assessment mechanisms. It then talks about newer methods, including RL from human feedback (RLHF), self-distillation, and chain-of-thought prompting, and each of their limitations. The crux of the survey is to talk about how multi-agent architectures, namely supervisor-agent hierarchies, agent debates, and theory of mind frameworks, can emulate human-like introspective behavior and enhance LLM robustness. By exploring reward mechanisms, self-play, and continuous learning methods in MARL, this survey gives a comprehensive roadmap to building introspective, adaptive, and trustworthy LLMs. Evaluation metrics, datasets, and future research avenues, including neuroscience-inspired architectures and hybrid symbolic reasoning, are also discussed.
+PY  - 2025
+DO  - 10.48550/arXiv.2504.14520
+T2  - arXiv preprint (Submitted to IEEE Transactions on Artificial Intelligence)
+AU  - Ahsan Bilal
+AU  - Muhammad Ahmed Mohsin
+AU  - Muhammad Umer
+AU  - Muhammad Awais Khan Bangash
+AU  - Muhammad Ali Jamshed
+M3  - preprint
+LA  - en
+DB  - arXiv R3
+LB  - TA-Unclear
+ID  - R00154
+N1  - sr-screener TA [R00154]: UNCLEAR (Unclear - needs next stage / team decision) - Survey covering supervisor-agent hierarchies and agent debates for LLMs; coordination focus unclear | A: exclude/E5 | B: unclear/UNC | by ADJ
+ER  - 
+
+TY  - JOUR
+TI  - Multi-Agent Coordination across Diverse Applications: A Survey
+AB  - Multi-agent coordination studies the underlying mechanism enabling the trending spread of diverse multi-agent systems (MAS) and has received increasing attention, driven by the expansion of emerging applications and rapid AI advances. This survey outlines the current state of coordination research across applications through a unified understanding that answers four fundamental coordination questions: (1) what is coordination; (2) why coordination; (3) who to coordinate with; and (4) how to coordinate. Our purpose is to explore existing ideas and expertise in coordination and their connections across diverse applications, while identifying and highlighting emerging and promising research directions. First, general coordination problems that are essential to varied applications are identified and analyzed. Second, a number of MAS applications are surveyed, ranging from widely studied domains, e.g., search and rescue, warehouse automation and logistics, and transportation systems, to emerging fields including humanoid and anthropomorphic robots, satellite systems, and large language models (LLMs). Finally, open challenges about the scalability, heterogeneity, and learning mechanisms of MAS are analyzed and discussed. In particular, we identify the hybridization of hierarchical and decentralized coordination, human-MAS coordination, and LLM-based MAS as promising future directions.
+PY  - 2025
+DO  - 10.48550/arXiv.2502.14743
+T2  - arXiv preprint (23 pages, 4 figures, 2 tables)
+AU  - Lijun Sun
+AU  - Yijun Yang
+AU  - Qiqi Duan
+AU  - Yuhui Shi
+AU  - Chao Lyu
+AU  - Yu-Cheng Chang
+AU  - Chin-Teng Lin
+AU  - Yang Shen
+M3  - preprint
+LA  - en
+DB  - arXiv R3
+LB  - TA-Unclear
+ID  - R00155
+N1  - sr-screener TA [R00155]: UNCLEAR (Unclear - needs next stage / team decision) - Coordination survey; LLM-based MAS only one application | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Creativity in LLM-based Multi-Agent Systems: A Survey
+AB  - Large language model (LLM)-driven multi-agent systems (MAS) are transforming how humans and AIs collaboratively generate ideas and artifacts. While existing surveys provide comprehensive overviews of MAS infrastructures, they largely overlook the dimension of \emph{creativity}, including how novel outputs are generated and evaluated, how creativity informs agent personas, and how creative workflows are coordinated. This is the first survey dedicated to creativity in MAS. We focus on text and image generation tasks, and present: (1) a taxonomy of agent proactivity and persona design; (2) an overview of generation techniques, including divergent exploration, iterative refinement, and collaborative synthesis, as well as relevant datasets and evaluation metrics; and (3) a discussion of key challenges, such as inconsistent evaluation standards, insufficient bias mitigation, coordination conflicts, and the lack of unified benchmarks. This survey offers a structured framework and roadmap for advancing the development, evaluation, and standardization of creative MAS.
+PY  - 2025
+DO  - 10.48550/arXiv.2505.21116
+T2  - arXiv preprint (23 pages)
+AU  - Yi-Cheng Lin
+AU  - Kang-Chieh Chen
+AU  - Zhe-Yan Li
+AU  - Tzu-Heng Wu
+AU  - Tzu-Hsuan Wu
+AU  - Kuan-Yu Chen
+AU  - Hung-yi Lee
+AU  - Yun-Nung Chen
+M3  - preprint
+LA  - en
+DB  - arXiv R3
+LB  - TA-Unclear
+ID  - R00159
+N1  - sr-screener TA [R00159]: UNCLEAR (Unclear - needs next stage / team decision) - Creative MAS survey; coordination of workflows partly covered | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - SciSage: A Multi-Agent Framework for High-Quality Scientific Survey Generation
+AB  - The rapid growth of scientific literature demands robust tools for automated survey-generation. However, current large language model (LLM)-based methods often lack in-depth analysis, structural coherence, and reliable citations. To address these limitations, we introduce SciSage, a multi-agent framework employing a reflect-when-you-write paradigm. SciSage features a hierarchical Reflector agent that critically evaluates drafts at outline, section, and document levels, collaborating with specialized agents for query interpretation, content retrieval, and refinement. We also release SurveyScope, a rigorously curated benchmark of 46 high-impact papers (2020-2025) across 11 computer science domains, with strict recency and citation-based quality controls. Evaluations demonstrate that SciSage outperforms state-of-the-art baselines (LLM x MapReduce-V2, AutoSurvey), achieving +1.73 points in document coherence and +32% in citation F1 scores. Human evaluations reveal mixed outcomes (3 wins vs. 7 losses against human-written surveys), but highlight SciSage's strengths in topical breadth and retrieval efficiency. Overall, SciSage offers a promising foundation for research-assistive writing tools.
+PY  - 2025
+DO  - 10.48550/arXiv.2506.12689
+T2  - arXiv preprint
+AU  - Xiaofeng Shi
+AU  - Qian Kou
+AU  - Yuduo Li
+AU  - Ning Tang
+AU  - Jinxin Xie
+AU  - Longbin Yu
+AU  - Songjing Wang
+AU  - Hua Zhou
+M3  - preprint
+LA  - en
+DB  - arXiv R3
+LB  - TA-Unclear
+ID  - R00160
+N1  - sr-screener TA [R00160]: UNCLEAR (Unclear - needs next stage / team decision) - Multi-agent survey generation; coordination angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - TRiSM for Agentic AI: A review of Trust, Risk, and Security Management in LLM-based Agentic Multi-Agent Systems
+AB  - Agentic AI systems, built upon large language models (LLMs) and deployed in multi-agent configurations, are redefining intelligence, autonomy, collaboration, and decision-making across enterprise and societal domains. This review presents a structured analysis of Trust, Risk, and Security Management (TRiSM) in the context of LLM-based Agentic Multi-Agent Systems (AMAS). We begin by examining the conceptual foundations of Agentic AI and highlight its architectural distinctions from traditional AI agents. We then adapt and extend the AI TRiSM framework for Agentic AI, structured around key pillars: Explainability, ModelOps, Security, Privacy and their Lifecycle Governance , each contextualized to the challenges of AMAS. A risk taxonomy is proposed to capture the unique threats and vulnerabilities of Agentic AI, ranging from coordination failures to prompt-based adversarial manipulation. To make coordination and tool use measurable in practice, we propose two metrics: the Component Synergy Score (CSS), which captures inter-agent enablement, and the Tool Utilization Efficacy (TUE), which evaluates whether tools are invoked correctly and efficiently. We further discuss strategies for improving explainability in Agentic AI, as well as approaches to enhancing security and privacy through encryption, adversarial robustness, and regulatory compliance. The review concludes with a research roadmap for the responsible development and deployment of Agentic AI, highlighting key directions to align emerging systems with TRiSM principles-ensuring safety, transparency, and accountability in their operation.
+PY  - 2026
+DO  - 10.1016/j.aiopen.2026.02.006
+T2  - AI Open
+AU  - Shaina Raza
+AU  - Ranjan Sapkota
+AU  - Manoj Karkee
+AU  - Christos Emmanouilidis
+M3  - article
+LA  - en
+DB  - OpenAlex R3
+LB  - TA-Unclear
+ID  - R00176
+N1  - sr-screener TA [R00176]: UNCLEAR (Unclear - needs next stage / team decision) - Multi-agent trust/risk review; coordination angle partial | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review
+AB  - Large language models and autonomous AI agents have evolved rapidly, resulting in a diverse array of evaluation benchmarks, frameworks, and collaboration protocols. Driven by the growing need for standardized evaluation and integration, we systematically consolidate these fragmented efforts into a unified framework. However, the landscape remains fragmented and lacks a unified taxonomy or comprehensive survey. Therefore, we present a side-by-side comparison of benchmarks developed between 2019 and 2025 that evaluate these models and agents across multiple domains. In addition, we propose a taxonomy of approximately 60 benchmarks that cover general and academic knowledge reasoning, mathematical problem-solving, code generation and software engineering, factual grounding and retrieval, domain-specific evaluations, multimodal and embodied tasks, task orchestration, and interactive assessments. Furthermore, we review AI-agent frameworks introduced between 2023 and 2025 that integrate large language models with modular toolkits to enable autonomous decision-making and multi-step reasoning. Moreover, we present real-world applications of autonomous AI agents in materials science, biomedical research, academic ideation, software engineering, synthetic data generation, chemical reasoning, mathematical problem-solving, geographic information systems, multimedia, healthcare, and finance. We then survey key agent-to-agent collaboration protocols, namely the Agent Communication Protocol (ACP), the Model Context Protocol (MCP), and the Agent-to-Agent Protocol (A2A). Finally, we discuss recommendations for future research, focusing on advanced reasoning strategies, failure modes in multi-agent LLM systems, automated scientific discovery, dynamic tool integration via reinforcement learning, integrated search capabilities, and security vulnerabilities in agent protocols.
+PY  - 2026
+DO  - 10.1109/access.2026.3698694
+T2  - IEEE Access
+AU  - Mohamed Amine Ferrag
+AU  - Norbert Tihanyi
+AU  - Merouane Abdelkader Debbah
+M3  - article
+LA  - en
+DB  - OpenAlex R3
+LB  - TA-Unclear
+ID  - R00182
+N1  - sr-screener TA [R00182]: UNCLEAR (Unclear - needs next stage / team decision) - Broad agent review; covers collaboration protocols | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - MAServeBench: Benchmarking Multi-Agent LLM Serving Systems with Hierarchical Collaboration Workloads
+AB  - Large language model (LLM)-based multi-agent systems (MAS) coordinate specialized agents to solve complex tasks, turning each user request into interdependent model and tool operations. Unlike independent requests, these operations become ready at different times and consume evolving context as agents coordinate and exchange results. This creates changing patterns of concurrency, computation, and memory demand that can expose different bottlenecks in LLM serving hardware. Yet benchmarking these effects requires capturing the collaboration rules that generate serving workloads, beyond the requests observed during execution. We present MAServeBench, a benchmark that treats multi-agent collaboration as a configurable dimension of serving workloads for LLM serving and hardware evaluation. Its composable stages capture how agents coordinate and exchange context in documented MAS workflows, enabling native executions to generate different workloads even when task inputs and tools remain unchanged. Hierarchical Semantic Traces preserve realized operations and dependencies for reproducible fixed-work replay and as inputs to architecture simulators. Task-linked measurements connect these workloads to serving execution and GPU/NPU hardware behavior, revealing why serving efficiency does not always translate into timely task completion. The benchmark code is available at https://github.com/ShengxuanQiu/MAServeBench.
+PY  - 2026
+DO  - 10.48550/arxiv.2610.40293
+T2  - arXiv
+AU  - Shengxuan Qiu
+AU  - Haochen Huang
+AU  - Shuzhang Zhong
+AU  - Zizhuo Fu
+AU  - Zebin Yang
+AU  - Meng Li
+M3  - preprint
+LA  - en
+DB  - OpenAlex R3
+LB  - TA-Unclear
+ID  - R00184
+N1  - sr-screener TA [R00184]: UNCLEAR (Unclear - needs next stage / team decision) - Serving benchmark modelling multi-agent collaboration workloads | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - LLM-Hanabi: Evaluating Multi-Agent Gameplays with Theory-of-Mind and Rationale Inference in Imperfect Information Collaboration Game
+AB  - Effective multi-agent collaboration requires agents to infer the rationale behind others' actions, a capability rooted in Theory-of-Mind (ToM). While recent Large Language Models (LLMs) excel at logical inference, their ability to infer rationale in dynamic, collaborative settings remains under-explored. This study introduces LLM-Hanabi, a novel benchmark that uses the cooperative game Hanabi to evaluate the rationale inference and ToM of LLMs. Our framework features an automated evaluation system that measures both game performance and ToM proficiency. Across a range of models, we find a significant positive correlation between ToM and in-game success. Notably, first-order ToM (interpreting others' intent) correlates more strongly with performance than second-order ToM (predicting others' interpretations). These findings highlight that for effective AI collaboration, the ability to accurately interpret a partner's rationale is more critical than higher-order reasoning. We conclude that prioritizing first-order ToM is a promising direction for enhancing the collaborative capabilities of future models.
+PY  - 2025
+DO  - 10.48550/arxiv.2510.04980
+T2  - arXiv
+AU  - Liang, Fangzhou
+AU  - Tianshi Zheng
+AU  - Chunkit Chan
+AU  - Yauwai Yim
+AU  - Yangqiu Song
+M3  - preprint
+LA  - en
+DB  - OpenAlex R3
+LB  - TA-Unclear
+ID  - R00186
+N1  - sr-screener TA [R00186]: UNCLEAR (Unclear - needs next stage / team decision) - LLM cooperative game benchmark; coordination angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - MSCoRe: A Benchmark for Multi-Stage Collaborative Reasoning in LLM Agents
+AB  - Large Language Models (LLMs) have excelled in question-answering (QA) tasks within single domains. However, their reasoning and coordination capabilities in complex, multi-stage scenarios remain underexplored. Existing benchmarks typically focus on isolated tasks or narrow domains, overlooking models' abilities for multi-stage collaboration and optimization without explicit external guidance. To bridge this gap, we propose \textbf{MSCoRe}, a novel benchmark comprising 126696 domain-specific QA instances spanning scenarios in automotive, pharmaceutical, electronics, and energy sectors. The dataset is created using a structured three-phase pipeline: dynamic sampling, iterative question-answer generation, and a multi-level quality assessment to ensure data quality. Tasks are further categorized into three difficulty levels according to stage coverage and complexity. With MSCoRe, we have conducted a comprehensive evaluation of various state-of-the-art LLM agents. The commercial models performed best across all tasks and scenarios, but a notable gap in ROUGE scores remains between simple and complex tasks. We also tested the models' robustness and found that their performance is negatively affected by noisy data. MSCoRe provides a valuable new resource for the community to evaluate and improve multi-stage reasoning in LLM agents. The code and data are available at https://github.com/D3E0-source/MSCoRE.
+PY  - 2025
+DO  - 10.48550/arxiv.2509.17628
+T2  - arXiv
+AU  - Lei, Yuzhen
+AU  - Hongbin Xie
+AU  - Zhao, Jiaxing
+AU  - Liu, Shuangxue
+AU  - Xuan Song
+M3  - preprint
+LA  - en
+DB  - OpenAlex R3
+LB  - TA-Unclear
+ID  - R00188
+N1  - sr-screener TA [R00188]: UNCLEAR (Unclear - needs next stage / team decision) - Multi-stage collaborative reasoning benchmark; coordination unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Agentic Large Language Models, a Survey
+AB  - Background: There is great interest in agentic LLMs, large language models that act as agents. Objectives: We review the growing body of work in this area and provide a research agenda. Methods: Agentic LLMs are LLMs that (1) reason, (2) act, and (3) interact. We organize the literature according to these three categories. Results: The research in the first category focuses on reasoning, reflection, and retrieval, aiming to improve decision making; the second category focuses on action models, robots, and tools, aiming for agents that act as useful assistants; the third category focuses on multi-agent systems, aiming for collaborative task solving and simulating interaction to study emergent social behavior. We find that works mutually benefit from results in other categories: retrieval enables tool use, reflection improves multi-agent collaboration, and reasoning benefits all categories. Conclusions: We discuss applications of agentic LLMs and provide an agenda for further research. Important applications are in medical diagnosis, logistics and financial market analysis. Meanwhile, self-reflective agents playing roles and interacting with one another augment the process of scientific research itself. Further, agentic LLMs provide a solution for the problem of LLMs running out of training data: inference-time behavior generates new training states, such that LLMs can keep learning without needing ever larger datasets. We note that there is risk associated with LLM assistants taking action in the real world—safety, liability and security are open problems—while agentic LLMs are also likely to benefit society.
+PY  - 2025
+DO  - 10.1613/jair.1.18675
+T2  - Journal of Artificial Intelligence Research
+AU  - Aske Plaat
+AU  - Max J. van Duijn
+AU  - Bas van Stein
+AU  - Mike Preuß
+AU  - Peter van der Putten
+AU  - Kees Joost Batenburg
+M3  - article
+LA  - en
+DB  - OpenAlex R3
+LB  - TA-Unclear
+ID  - R00190
+N1  - sr-screener TA [R00190]: UNCLEAR (Unclear - needs next stage / team decision) - Agentic LLM survey with multi-agent section | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Multi-User Large Language Model Agents
+AB  - Large language models (LLMs) and LLM-based agents are increasingly deployed as assistants in planning and decision making, yet most existing systems are implicitly optimized for a single-principal interaction paradigm, in which the model is designed to satisfy the objectives of one dominant user whose instructions are treated as the sole source of authority and utility. However, as they are integrated into team workflows and organizational tools, they are increasingly required to serve multiple users simultaneously, each with distinct roles, preferences, and authority levels, leading to multi-user, multi-principal settings with unavoidable conflicts, information asymmetry, and privacy constraints. In this work, we present the first systematic study of multi-user LLM agents. We begin by formalizing multi-user interaction with LLM agents as a multi-principal decision problem, where a single agent must account for multiple users with potentially conflicting interests and associated challenges. We then introduce a unified multi-user interaction protocol and design three targeted stress-testing scenarios to evaluate current LLMs' capabilities in instruction following, privacy preservation, and coordination. Our results reveal systematic gaps: frontier LLMs frequently fail to maintain stable prioritization under conflicting user objectives, exhibit increasing privacy violations over multi-turn interactions, and suffer from efficiency bottlenecks when coordination requires iterative information gathering.
+PY  - 2026
+DO  - 10.48550/arxiv.2604.08567
+T2  - arXiv
+AU  - Shu Yang
+AU  - Shenzhe Zhu
+AU  - Hao Zhu
+AU  - José Ramón Enríquez
+AU  - Di Wang
+AU  - Alex Pentland
+AU  - Michiel A. Bakker
+AU  - Jiaxin Pei
+M3  - preprint
+LA  - en
+DB  - OpenAlex R3
+LB  - TA-Unclear
+ID  - R00196
+N1  - sr-screener TA [R00196]: UNCLEAR (Unclear - needs next stage / team decision) - Multi-user LLM agents with coordination tests; unclear if multi-agent orchestration | A: exclude/E6 | B: exclude/E6 | by QC
+ER  - 
+
+TY  - JOUR
+TI  - A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents
+AB  - Reasoning is a fundamental cognitive process underlying inference, problem-solving, and decision-making. While large language models (LLMs) demonstrate strong reasoning capabilities in closed-world settings, they struggle in open-ended and dynamic environments. Agentic reasoning marks a paradigm shift by reframing LLMs as autonomous agents that plan, act, and learn through continual interaction. In this survey, we organize agentic reasoning along three complementary dimensions. First, we characterize environmental dynamics through three layers: foundational agentic reasoning, which establishes core single-agent capabilities including planning, tool use, and search in stable environments; self-evolving agentic reasoning, which studies how agents refine these capabilities through feedback, memory, and adaptation; and collective multi-agent reasoning, which extends intelligence to collaborative settings involving coordination, knowledge sharing, and shared goals. Across these layers, we distinguish in-context reasoning, which scales test-time interaction through structured orchestration, from post-training reasoning, which optimizes behaviors via reinforcement learning and supervised fine-tuning. We further review representative agentic reasoning frameworks across real-world applications and benchmarks, including science, robotics, healthcare, autonomous research, and mathematics. This survey synthesizes agentic reasoning methods into a unified roadmap bridging thought and action, and outlines open challenges and future directions, including personalization, long-horizon interaction, world modeling, scalable multi-agent training, and governance for real-world deployment.
+PY  - 2026
+DO  - 10.48550/arxiv.2601.12538
+T2  - Transactions on machine learning research
+AU  - Tianxin Wei
+AU  - Ting-Wei Li
+AU  - Zhining Liu
+AU  - Xuying Ning
+AU  - Ze Yang
+AU  - Jiaru Zou
+AU  - Zhichen Zeng
+AU  - Ruizhong Qiu
+AU  - Xiao Lin
+AU  - Dongqi Fu
+AU  - Zihao Li
+AU  - Mengting Ai
+M3  - article
+LA  - en
+DB  - OpenAlex R3
+LB  - TA-Unclear
+ID  - R00198
+N1  - sr-screener TA [R00198]: UNCLEAR (Unclear - needs next stage / team decision) - Agentic reasoning survey with collective multi-agent coordination | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Safeguarding LLM-Based Multi-Agent Systems: A Systematic Survey
+AB  - Large language model-based multi-agent systems (LLM-MAS) are emerging as a powerful tool for solving complex tasks through the coordination of multiple specialised agents. However, their collaborative and increasingly autonomous nature not only brings efficiency but also introduces security risks, as components like inter-agent communication and shared memory create new attack surfaces. Hence, malicious agents can influence other agents and propagate harmful information, instructions, or decisions across the system. Existing individual agent defense methods are therefore insufficient to address these system-level threats. Despite growing research interest, existing reviews characterise the threats to LLM-MAS but do not classify the defenses proposed against them. To bridge this gap, we present a survey and taxonomy of LLM-MAS defense. We first define the problem and clarify how it differs from conventional LLM and single-agent defense. We then develop a structured taxonomy that organises existing approaches along three complementary dimensions: threat surface, defense mechanism, and remediation strategy. Based on this taxonomy, we systematically review representative defense methods, analyse their underlying motivations and design principles, and highlight their strengths and limitations. Finally, we identify key open challenges and promising research directions.
+PY  - 2026
+DO  - 10.20944/preprints202611.1189.v1
+T2  - Preprints.org
+AU  - Madeline Abio
+AU  - Junjun Pan
+AU  - Yixin Liu
+AU  - Shirui Pan
+M3  - preprint
+LA  - en
+DB  - OpenAlex R3
+LB  - TA-Unclear
+ID  - R00202
+N1  - sr-screener TA [R00202]: UNCLEAR (Unclear - needs next stage / team decision) - LLM-MAS defense survey; inter-agent communication, coordination angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - From Failure Attribution to Reliability Enhancement in LLM-based Multi-Agent Systems: A Survey
+PY  - 2026
+DO  - 10.13140/rg.2.2.25988.49281
+AU  - Qingquan Zhang
+AU  - Biao Liu
+AU  - Jingyi Lei
+AU  - Zengrui Lu
+AU  - Yuhang Huang
+AU  - Linyi Yang
+AU  - Bo Yuan
+M3  - article
+LA  - en
+DB  - OpenAlex R3
+LB  - TA-Unclear
+ID  - R00206
+N1  - sr-screener TA [R00206]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; title suggests LLM multi-agent failure attribution | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Forecasting Cybersecurity Incidents Using Geopolitical Data and Large Language Models
+AB  - Predicting security incidents is a profound task critical for informing proactive defensive measures and cyber-insurance policies. Prior work tackling this problem mainly utilized structured, manually defined features based on network measurements (e.g., protocol misconfigurations). Still, despite leading to promising performance, the network-based features may fail to capture aspects related to adversaries' motives. To fill this gap, our work leverages geopolitical data mined from public sources--which may help capture attacker motives--to forecast security incidents. Specifically, our approach relies on news articles and transcribed podcasts that are fed to large language models to automatically produce rich representations. The representations are then fed to a classifier trained to forecast future incidents based on historical ones. Our evaluation with a large incidents dataset (>15,700 records) demonstrates substantial accuracy (71.4% ROC AUC) with geopolitical data alone. Notably, combining geopolitical data and network measurements outperforms the state-of-the-art technique based on network features alone (81.3% vs.77.5% ROC AUC). Our analysis also helps shed light on when geopolitical data is most helpful and the data sources that are most useful for accurate forecasting.
+PY  - 2026
+DO  - 10.48550/arXiv.2610.04798
+T2  - arXiv preprint
+AU  - Mark Fesenko
+AU  - Abdullah Garra
+AU  - Yaniv Harel
+AU  - Mahmood Sharif
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00218
+N1  - sr-screener TA [R00218]: UNCLEAR (Unclear - needs next stage / team decision) - LLMs with geopolitical data forecast cyber incidents; policy angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Ontological Trajectory Forecasting via Finite Semigroup Iteration and Lie Algebra Approximation in Geopolitical Knowledge Graphs
+AB  - We present EL-DRUIN, an ontological reasoning system for geopolitical intelligence analysis that combines formal ontology, finite semigroup algebra, and Lie algebra approximation to forecast long-run relationship trajectories. Current LLM-based political analysis systems operate as summarisation engines, producing outputs bounded by textual pattern matching. EL-DRUIN departs from this paradigm by modelling geopolitical relationships as states in a finite set of named Dynamic Patterns, composing patterns via a semigroup operation whose structure constants are defined by an explicit composition table, and embedding each pattern as a vector in an 8-dimensional semantic Lie algebra space. Forward simulation iterates this semigroup operation, yielding reachable pattern sets at each discrete timestep; convergence to idempotent absorbing states (fixed points of the composition) constitutes the predicted long-run attractor. Bayesian posterior weights combine ontology-derived confidence priors with a Lie similarity term measuring the cosine similarity between the vector sum of composing patterns and the target pattern vector, providing interpretable, calibrated probabilities that are not self-reported by a language model. Bifurcation points -- steps at which two candidate attractors have near-equal posterior mass -- are detected and exposed to downstream analysis. We demonstrate the framework on six geopolitical scenarios including US-China technology decoupling and the Taiwan Strait military coercion trajectory. The architecture is publicly available as an open-source system with a Streamlit frontend exposing full computation traces, Bayesian posterior breakdowns, and 8D ontological state vectors.
+PY  - 2026
+DO  - 10.48550/arXiv.2604.10087
+T2  - arXiv preprint (18 pages. Code and system available at https://github.com/wuqihang-brave/El-druin)
+AU  - Qihang Wu
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00221
+N1  - sr-screener TA [R00221]: UNCLEAR (Unclear - needs next stage / team decision) - Geopolitical forecasting system; unclear whether LLMs are used | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - An LLM-based Delphi Study to Predict GenAI Evolution
+AB  - Predicting the future trajectory of complex and rapidly evolving systems remains a significant challenge, particularly in domains where data is scarce or unreliable. This study introduces a novel approach to qualitative forecasting by leveraging Large Language Models to conduct Delphi studies. The methodology was applied to explore the future evolution of Generative Artificial Intelligence, revealing insights into key factors such as geopolitical tensions, economic disparities, regulatory frameworks, and ethical considerations. The results highlight how LLM-based Delphi studies can facilitate structured scenario analysis, capturing diverse perspectives while mitigating issues such as respondent fatigue. However, limitations emerge in terms of knowledge cutoffs, inherent biases, and sensitivity to initial conditions. While the approach provides an innovative means for structured foresight, this method could be also considered as a novel form of reasoning. further research is needed to refine its ability to manage heterogeneity, improve reliability, and integrate external data sources.
+PY  - 2025
+DO  - 10.48550/arXiv.2502.21092
+T2  - arXiv preprint
+AU  - Francesco Bertolotti
+AU  - Luca Mari
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00223
+N1  - sr-screener TA [R00223]: UNCLEAR (Unclear - needs next stage / team decision) - LLM Delphi foresight on GenAI; geopolitical/regulatory factors surface, policy focus unclear | A: unclear/UNC | B: exclude/E6 | by ADJ
+ER  - 
+
+TY  - JOUR
+TI  - Restricting the Model, Missing the System: Measurement and Accountability in Offensive AI Governance
+AB  - We show that the instruments used to measure AI offensive capability fail in two ways: (i) they overstate harm, and (ii) they credit the model with capability that belongs to the surrounding system. We argue that restricting access to a model is therefore necessary but not sufficient and that policy and procurement also need system-level, harm-grounded capability assessment. In June 2026, two frontier models were suspended under US export controls, reportedly prompted by a jailbreak that asked a model to read a codebase and fix its flaws. This finding measured an elicitation \emph{system} of model, prompt, and task. We support our argument with a study of an open-source framework in which lightweight large language model (LLM) agents coordinate through shared memory and evolutionary optimization, providing two pieces of evidence. First, jailbreak metrics overstate harm: over 225 swarm-generated attacks per target, LLM-as-judge scoring rated Claude Sonnet 4 compromised in 40% of attacks, yet manual verification found actionable harmful content in none, against a 45.8\% Effective Harm Rate for GPT-4o. Second, scaffolded evaluations misattribute capability: on a planted-vulnerability target, a full pipeline built around a 1.2B-parameter model recovers 9 of 9 weaknesses, while the same model without the hand-crafted components recovers 0 of 9 by crash verification and 2 of 9 by cited source line. Offensive capability is a property of model, scaffold, and evaluation protocol together. The duty to assess it should lie with whoever controls the system, shapes its behaviour, and can foresee what it will do. In our setting, that is the party who builds the harness around the model, a role that current regulation does not clearly cover.
+PY  - 2026
+DO  - 10.48550/arXiv.2605.09504
+T2  - arXiv preprint
+AU  - Michael Alexander Riegler
+AU  - Finn Schwall
+AU  - Annika Willoch Olstad
+AU  - Birk Sebastian Frostelid Torpmann-Hagen
+AU  - Sushant Gautam
+AU  - Klas H. Pettersen
+AU  - Inga Strümke
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00229
+N1  - sr-screener TA [R00229]: UNCLEAR (Unclear - needs next stage / team decision) - AI governance with export controls; infrastructure angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - LibVulnWatch: A Deep Assessment Agent System and Leaderboard for Uncovering Hidden Vulnerabilities in Open-Source AI Libraries
+AB  - Open-source AI libraries are foundational to modern AI systems, yet they present significant, underexamined risks spanning security, licensing, maintenance, supply chain integrity, and regulatory compliance. We introduce LibVulnWatch, a system that leverages recent advances in large language models and agentic workflows to perform deep, evidence-based evaluations of these libraries. Built on a graph-based orchestration of specialized agents, the framework extracts, verifies, and quantifies risk using information from repositories, documentation, and vulnerability databases. LibVulnWatch produces reproducible, governance-aligned scores across five critical domains, publishing results to a public leaderboard for ongoing ecosystem monitoring. Applied to 20 widely used libraries, including ML frameworks, LLM inference engines, and agent orchestration tools, our approach covers up to 88% of OpenSSF Scorecard checks while surfacing up to 19 additional risks per library, such as critical RCE vulnerabilities, missing SBOMs, and regulatory gaps. By integrating advanced language technologies with the practical demands of software risk assessment, this work demonstrates a scalable, transparent mechanism for continuous supply chain evaluation and informed library selection.
+PY  - 2025
+DO  - 10.48550/arXiv.2505.08842
+T2  - arXiv preprint (ACL 2025 Student Research Workshop and ICML 2025 TAIG Workshop)
+AU  - Zekun Wu
+AU  - Seonglae Cho
+AU  - Umar Mohammed
+AU  - Cristian Munoz
+AU  - Kleyton Costa
+AU  - Xin Guan
+AU  - Theo King
+AU  - Ze Wang
+AU  - Emre Kazim
+AU  - Adriano Koshiyama
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00230
+N1  - sr-screener TA [R00230]: UNCLEAR (Unclear - needs next stage / team decision) - Agent orchestration assessing AI library supply chain and compliance risk | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Seven Security Challenges in Cross-domain Multi-agent LLM Systems
+AB  - Large language models (LLMs) are rapidly evolving into autonomous agents that cooperate across organizational boundaries, enabling joint disaster response, supply-chain optimization, and other tasks that demand decentralized expertise without surrendering data ownership. Yet, cross-domain collaboration shatters the unified trust assumptions behind current alignment and containment techniques. An agent benign in isolation may, when receiving messages from an untrusted peer, leak secrets or violate policy, producing risks driven by emergent multi-agent dynamics rather than classical software bugs. This position paper maps the security agenda for cross-domain multi-agent LLM systems. We introduce seven categories of novel security challenges, for each of which we also present plausible attacks, security evaluation metrics, and future research guidelines.
+PY  - 2025
+DO  - 10.48550/arXiv.2505.23847
+T2  - arXiv preprint
+AU  - Ronny Ko
+AU  - Jiseong Jeong
+AU  - Shuyuan Zheng
+AU  - Chuan Xiao
+AU  - Tae-Wan Kim
+AU  - Makoto Onizuka
+AU  - Won-Yong Shin
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00233
+N1  - sr-screener TA [R00233]: UNCLEAR (Unclear - needs next stage / team decision) - Cross-domain multi-agent LLM security; coordination angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Adaptations of AI models for querying the LandMatrix database in natural language
+AB  - The Land Matrix initiative (https://landmatrix.org) and its global observatory aim to provide reliable data on large-scale land acquisitions to inform debates and actions in sectors such as agriculture, extraction, or energy in low- and middle-income countries. Although these data are recognized in the academic world, they remain underutilized in public policy, mainly due to the complexity of access and exploitation, which requires technical expertise and a good understanding of the database schema. The objective of this work is to simplify access to data from different database systems. The methods proposed in this article are evaluated using data from the Land Matrix. This work presents various comparisons of Large Language Models (LLMs) as well as combinations of LLM adaptations (Prompt Engineering, RAG, Agents) to query different database systems (GraphQL and REST queries). The experiments are reproducible, and a demonstration is available online: https://github.com/tetis-nlp/landmatrix-graphql-python.
+PY  - 2024
+DO  - 10.48550/arXiv.2412.12961
+T2  - arXiv preprint
+AU  - Fatiha Ait Kbir
+AU  - Jérémy Bourgoin
+AU  - Rémy Decoupes
+AU  - Marie Gradeler
+AU  - Roberto Interdonato
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00242
+N1  - sr-screener TA [R00242]: UNCLEAR (Unclear - needs next stage / team decision) - LLM agents querying land-acquisition policy data; policy angle unclear | A: exclude/E6 | B: exclude/E6 | by QC
+ER  - 
+
+TY  - JOUR
+TI  - Can A Society of Generative Agents Simulate Human Behavior and Inform Public Health Policy? A Case Study on Vaccine Hesitancy
+AB  - Can we simulate a sandbox society with generative agents to model human behavior, thereby reducing the over-reliance on real human trials for assessing public policies? In this work, we investigate the feasibility of simulating health-related decision-making, using vaccine hesitancy, defined as the delay in acceptance or refusal of vaccines despite the availability of vaccination services (MacDonald, 2015), as a case study. To this end, we introduce the VacSim framework with 100 generative agents powered by Large Language Models (LLMs). VacSim simulates vaccine policy outcomes with the following steps: 1) instantiate a population of agents with demographics based on census data; 2) connect the agents via a social network and model vaccine attitudes as a function of social dynamics and disease-related information; 3) design and evaluate various public health interventions aimed at mitigating vaccine hesitancy. To align with real-world results, we also introduce simulation warmup and attitude modulation to adjust agents' attitudes. We propose a series of evaluations to assess the reliability of various LLM simulations. Experiments indicate that models like Llama and Qwen can simulate aspects of human behavior but also highlight real-world alignment challenges, such as inconsistent responses with demographic profiles. This early exploration of LLM-driven simulations is not meant to serve as definitive policy guidance; instead, it serves as a call for action to examine social simulation for policy development.
+PY  - 2025
+DO  - 10.48550/arXiv.2503.09639
+T2  - arXiv preprint (Accepted to COLM 2025)
+AU  - Abe Bohan Hou
+AU  - Hongru Du
+AU  - Yichen Wang
+AU  - Jingyu Zhang
+AU  - Zixiao Wang
+AU  - Paul Pu Liang
+AU  - Daniel Khashabi
+AU  - Lauren Gardner
+AU  - Tianxing He
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00243
+N1  - sr-screener TA [R00243]: UNCLEAR (Unclear - needs next stage / team decision) - LLM agent society simulating health policy outcomes; policy angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - LLM Powered Social Digital Twins: A Framework for Simulating Population Behavioral Response to Policy Interventions
+AB  - Predicting how populations respond to policy interventions is a fundamental challenge in computational social science and public policy. Traditional approaches rely on aggregate statistical models that capture historical correlations but lack mechanistic interpretability and struggle with novel policy scenarios. We present a general framework for constructing Social Digital Twins - virtual population replicas where Large Language Models (LLMs) serve as cognitive engines for individual agents. Each agent, characterized by demographic and psychographic attributes, receives policy signals and outputs multi-dimensional behavioral probability vectors. A calibration layer maps aggregated agent responses to observable population-level metrics, enabling validation against real-world data and deployment for counterfactual policy analysis. We instantiate this framework in the domain of pandemic response, using COVID-19 as a case study with rich observational data. On a held-out test period, our calibrated digital twin achieves a 20.7% improvement in macro-averaged prediction error over gradient boosting baselines across six behavioral categories. Counterfactual experiments demonstrate monotonic and bounded responses to policy variations, establishing behavioral plausibility. The framework is domain-agnostic: the same architecture applies to transportation policy, economic interventions, environmental regulations, or any setting where policy affects population behavior. We discuss implications for policy simulation, limitations of the approach, and directions for extending LLM-based digital twins beyond pandemic response.
+PY  - 2026
+DO  - 10.48550/arXiv.2601.06111
+T2  - arXiv preprint (13 pages, 1 figure, 4 tables)
+AU  - Fatima Koaik
+AU  - Aayush Gupta
+AU  - Farahan Raza Sheikh
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00245
+N1  - sr-screener TA [R00245]: UNCLEAR (Unclear - needs next stage / team decision) - LLM agents simulating population response to policy interventions | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Hive: A Multi-Agent Infrastructure for Algorithm- and Task-Level Scaling
+AB  - Large language models are increasingly deployed as complex agentic systems that scale with task complexity. While prior work has extensively explored model- and system-level scaling, algorithm- and task-level scaling remain largely unaddressed, constraining the full potential of agentic systems. At the algorithm level, allocating additional inference-time computation can enhance workflow capacity but introduces cross-path redundancy: overlapping computations across multiple reasoning branches. At the task level, complex tasks can be decomposed into subproblems and delegated across multiple agents for improved scalability and parallelism. However, existing infrastructures' scheduling is unaware of the existence of multiple agents, missing opportunities to optimize resource allocation. We propose Hive, a multi-agent infrastructure that enables algorithm- and task-level scaling. Hive features a description frontend that captures per-agent behavior and supports test-time scaling algorithms. Leveraging this specification, our backend introduces two key mechanisms: Logits Cache that reuses intermediate logits across redundant sampling paths to mitigate cross-path redundancy at the algorithm level, and Agent-Aware Scheduling that efficiently allocates compute and KV-cache resources according to agent contributions at the task level. Experiments show that Logits Cache achieves an average speedup of $1.11\times$-$1.76\times$ for re-sampling, and Agent-Aware Scheduling reduces the hotspot miss rate by $33\%$-$51\%$.
+PY  - 2026
+DO  - 10.48550/arXiv.2604.17353
+T2  - arXiv preprint
+AU  - Zizhang Luo
+AU  - Yuhao Luo
+AU  - Youwei Xiao
+AU  - Yansong Xu
+AU  - Runlin Guo
+AU  - Yun Liang
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00247
+N1  - sr-screener TA [R00247]: UNCLEAR (Unclear - needs next stage / team decision) - Multi-agent infrastructure with task delegation; coordination angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Agent-to-Agent Finance: Blockchain Payments and Trust Infrastructure for Autonomous AI Agents
+AB  - Autonomous artificial intelligence (AI) agents are beginning to occupy a position between analytical tools and transacting counterparties. They can interpret goals, call external tools, negotiate with other agents, access data and computation, and in some settings initiate payments or blockchain transactions. This development creates a distinct problem for financial markets: if software agents can act economically under delegated authority, market participants need infrastructure for identity, authorisation, payment, verification, reputation and accountability. This chapter develops the concept of agent-to-agent finance as the layer of machine-mediated financial interaction in which autonomous agents discover counterparties, purchase services, express transaction intent, execute payments and generate auditable evidence. The argument is not that blockchain is a universal substrate for finance, but that programmable settlement, smart wallets, decentralised registries and verifiable computation can address specific coordination frictions created by autonomous agents. Drawing on recent work on blockchain agent-to-agent payments, ERC-8004 agent registries, provenance-based wallets, deterministic inference, decentralised finance (DeFi) intent mining, and official evidence on AI adoption in financial services, the chapter situates agent-to-agent finance as an emerging form of financial market infrastructure. It argues that the decisive design question is bounded autonomy: how to expand the set of economic actions that agents can safely perform without making markets more opaque, fragile or unaccountable.
+PY  - 2026
+DO  - 10.48550/arXiv.2607.00245
+T2  - arXiv preprint (24 pages, 3 figures, 7 tables. Revised version)
+AU  - Hui Gong
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00248
+N1  - sr-screener TA [R00248]: UNCLEAR (Unclear - needs next stage / team decision) - Agent-to-agent coordination infrastructure; LLM coordination focus unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Rebooting Microreboot: Architectural Support for Safe, Parallel Recovery in Microservice Systems
+AB  - Microreboot enables fast recovery by restarting only the failing component, but in modern microservices naive restarts are unsafe: dense dependencies mean rebooting one service can disrupt many callers. Autonomous remediation agents compound this by actuating raw infrastructure commands without safety guarantees. We make microreboot practical by separating planning from actuation: a three-agent architecture (diagnosis, planning, verification) proposes typed remediation plans over a seven-action ISA with explicit side-effect semantics, and a small microkernel validates and executes each plan transactionally. Agents are explicitly untrusted; safety derives from the ISA and microkernel. To determine where restart is safe, we infer recovery boundaries online from distributed traces, computing minimal restart groups and ordering constraints. On industrial traces (Alibaba, Meta) and DeathStarBench with fault injection, recovery-group inference runs in 21 ms at P99; typed actuation reduces agent-caused harm by 95% in simulation and achieves 0% harm online. The primary value is safety, not speed: LLM inference overhead increases TTR for services with fast auto-restart.
+PY  - 2026
+DO  - 10.48550/arXiv.2604.09963
+T2  - arXiv preprint (18 pages, 1 figure, 4 tables. Published at ARCS 2026)
+AU  - Laurent Bindschaedler
+M3  - preprint
+LA  - en
+DB  - arXiv R4
+LB  - TA-Unclear
+ID  - R00250
+N1  - sr-screener TA [R00250]: UNCLEAR (Unclear - needs next stage / team decision) - Three-agent diagnosis/planning/verification architecture; coordination angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Artificial Intelligence Driven Decision Framework for Hexagonal Counter Wargame Based on Vassal Engine
+AB  - Hexagonal grid wargame simulations are an important tool for military training and strategic decision-making. This research uses the classic wargame "A Victory Lost" (AVL) as a carrier, focusing on its command sign extraction, control area, supply lines, and unique battle result tables, and constructs a reinforcement learning environment based on the Vassal engine. On this basis, a comparative experiment with the assistance of a large language model (LLM) for decision-making was designed and implemented. This research quantitatively analyzing the impact of LLM on win rate, score progress, and tactical turning points. Experimental results show that LLM assistance can significantly improve the win rate of the using side and change the timing of the turning points of the battle situation. This research also provides a reusable technical path for the development of AI in Vassal modules. It verifies the effectiveness and limitations of large language models in complex turn-based decision support and lays a foundation for subsequent parameter optimization and multi‑agent collaboration.
+PY  - 2026
+DO  - 10.47297/taposatwsp2633-456906.20260707
+T2  - Theory and Practice of Science and Technology
+AU  - Ziheng Huang
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00255
+N1  - sr-screener TA [R00255]: UNCLEAR (Unclear - needs next stage / team decision) - LLM-assisted wargame decision support; unclear if geopolitical | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - LLM as a Mastermind: A Survey of Strategic Reasoning with Large Language Models
+AB  - This paper presents a comprehensive survey of the current status and opportunities for Large Language Models (LLMs) in strategic reasoning, a sophisticated form of reasoning that necessitates understanding and predicting adversary actions in multi-agent settings while adjusting strategies accordingly. Strategic reasoning is distinguished by its focus on the dynamic and uncertain nature of interactions among multi-agents, where comprehending the environment and anticipating the behavior of others is crucial. We explore the scopes, applications, methodologies, and evaluation metrics related to strategic reasoning with LLMs, highlighting the burgeoning development in this area and the interdisciplinary approaches enhancing their decision-making performance. It aims to systematize and clarify the scattered literature on this subject, providing a systematic review that underscores the importance of strategic reasoning as a critical cognitive capability and offers insights into future research directions and potential improvements.
+PY  - 2024
+DO  - 10.48550/arxiv.2404.01230
+T2  - arXiv
+AU  - Yadong Zhang
+AU  - Shaoguang Mao
+AU  - Tao Ge
+AU  - Xun Wang
+AU  - Adrian de Wynter
+AU  - Yan Xia
+AU  - Wenshan Wu
+AU  - Song, Ting
+AU  - Man Lan
+AU  - Furu Wei
+M3  - preprint
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00256
+N1  - sr-screener TA [R00256]: UNCLEAR (Unclear - needs next stage / team decision) - LLM strategic reasoning in multi-agent settings; coordination and geopolitics unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - A framework of large language model commander agent for spatial reasoning in combat simulation
+AB  - Large language models (LLMs) demonstrate strong reasoning and planning capabilities in static textual contexts, yet they struggle significantly with dynamic decision-making tasks involving spatial elements, such as point selection in military simulations. These limitations arise from their reduced capacity to integrate real-time geographic data and adapt to spatial conditions, which can lead to crucial errors in positioning decisions. Such deficiencies may result in missed opportunities for tactical advantages, increased vulnerability, and diminished overall effectiveness in combat scenarios. To mitigate these issues, this paper presents the Geo-Commander framework, an innovative multi-task agent to combat simulations by integrate the ReAct reasoning mechanism and spatial encoding. The Geo-Choice module of this framework employs hexagonal grid encoding for preliminary location screening, enabling the agent to establish spatial constraints early in the decision-making process. The ReAct chain of this framework incorporates detailed geographic insights into the reasoning loop, yielding interpretable decisions for point selection. We validate the framework through experiments that reveal substantial performance improvements in both static point selections and real-time dynamic command tasks within a tank detachment combat simulation environment. Results indicate that Geo-Commander consistently surpasses control groups across various metrics, including selection quality, win rate, and overall combat effectiveness. These performance metrics highlight the framework’s potential to meet the demands of dynamic combat environments, ultimately confirming the feasibility of integrating spatial reasoning within LLM frameworks and opening avenues for advancements in multi-agent geospatial intelligence systems and battlefield decision-making support.
+PY  - 2026
+DO  - 10.1038/s41598-026-43365-3
+T2  - Scientific Reports
+AU  - Yi-bo Chen
+AU  - Yang Ping
+AU  - Zhou Shuhang
+AU  - Caleb Jojo
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00257
+N1  - sr-screener TA [R00257]: UNCLEAR (Unclear - needs next stage / team decision) - LLM commander agent in combat simulation; wargaming angle plausible but tactical, multi-agent hinted | A: exclude/E6 | B: unclear/UNC | by ADJ
+ER  - 
+
+TY  - JOUR
+TI  - SocioVerse: A World Model for Social Simulation Powered by LLM Agents and A Pool of 10 Million Real-World Users
+AB  - Social simulation is transforming traditional social science research by modeling human behavior through interactions between virtual individuals and their environments. With recent advances in large language models (LLMs), this approach has shown growing potential in capturing individual differences and predicting group behaviors. However, existing methods face alignment challenges related to the environment, target users, interaction mechanisms, and behavioral patterns. To this end, we introduce SocioVerse, an LLM-agent-driven world model for social simulation. Our framework features four powerful alignment components and a user pool of 10 million real individuals. To validate its effectiveness, we conducted large-scale simulation experiments across three distinct domains: politics, news, and economics. Results demonstrate that SocioVerse can reflect large-scale population dynamics while ensuring diversity, credibility, and representativeness through standardized procedures and minimal manual adjustments.
+PY  - 2025
+DO  - 10.48550/arxiv.2504.10157
+T2  - arXiv
+AU  - Xinnong Zhang
+AU  - Jiayu Lin
+AU  - Xinyi Mou
+AU  - Shiyue Yang
+AU  - Xiawei Liu
+AU  - Libo Sun
+AU  - Hanjia Lyu
+AU  - Yihang Yang
+AU  - Weihong Qi
+AU  - Yue Chen
+AU  - Li, Guanying
+AU  - Ling Yan
+M3  - preprint
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00261
+N1  - sr-screener TA [R00261]: UNCLEAR (Unclear - needs next stage / team decision) - LLM-agent social simulation incl. politics; policy angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - What if LLMs Have Different World Views: Simulating Alien Civilizations with LLM-based Agents
+AB  - This study introduces "CosmoAgent," an innovative artificial intelligence system that utilizes Large Language Models (LLMs) to simulate complex interactions between human and extraterrestrial civilizations. This paper introduces a mathematical model for quantifying the levels of civilization development and further employs a state transition matrix approach to evaluate their trajectories. Through this methodology, our study quantitatively analyzes the growth trajectories of civilizations, providing insights into future decision-making at critical points of growth and saturation. Furthermore, this paper acknowledges the vast diversity of potential living conditions across the universe, which could foster unique cosmologies, ethical codes, and worldviews among different civilizations. Recognizing the Earth-centric bias inherent in current LLM designs, we propose the novel concept of using LLM agents with diverse ethical paradigms and simulating interactions between entities with distinct moral principles. This innovative research not only introduces a novel method for comprehending potential inter-civilizational dynamics but also holds practical value in enabling entities with divergent value systems to strategize, prevent conflicts, and engage in games under conditions of asymmetric information. The accompanying code is available at https://github.com/MingyuJ666/Simulating-Alien-Civilizations-with-LLM-based-Agents.
+PY  - 2024
+DO  - 10.48550/arxiv.2402.13184
+T2  - arXiv
+AU  - Zhaoqian Xue
+AU  - Beichen Wang
+AU  - Zhu, Suiyuan
+AU  - Kai Mei
+AU  - Tang, Hua
+AU  - Wenyue Hua
+AU  - Mengnan Du
+AU  - Yongfeng Zhang
+M3  - preprint
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00263
+N1  - sr-screener TA [R00263]: UNCLEAR (Unclear - needs next stage / team decision) - LLM agents simulating civilization interactions; IR relevance unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - THE ROLE OF ARTIFICIAL INTELLIGENCE IN INTERNATIONAL RELATIONS AND THE TRANSFORMATION OF DIGITAL DIPLOMACY
+AB  - This article provides a comprehensive analysis of the integration of Artificial Intelligence (AI) technologies into the modern system of international relations and diplomatic activities. The research highlights the capabilities of AI algorithms in handling Big Data, their role in modeling foreign policy strategies, and forecasting geopolitical crises. The study examines the stages of transformation in digital diplomacy from traditional methods to algorithmic forms, as well as the effectiveness of using neural networks in the "Soft Power" policies of states. Furthermore, the paper scientifically evaluates the impact of the struggle for technological supremacy on international security, data manipulation issues, and ethical dilemmas in cyber-diplomacy. The findings of the research include practical recommendations for developing digital competencies within the diplomatic field to navigate the complexities of the digital age effectively.
+PY  - 2026
+DO  - 10.5281/zenodo.20116501
+T2  - International Journal of Political Sciences and Economics
+AU  - Kenjabek Aliyev
+AU  - Munirakhon Mukhitdinova Ravshanovna
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00264
+N1  - sr-screener TA [R00264]: UNCLEAR (Unclear - needs next stage / team decision) - AI in international relations and diplomacy; unclear if LLMs used | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - MINDGAMES: A Live Arena for Evaluating Social and Strategic Reasoning in Multi-Agent LLMs
+AB  - Large language models (LLMs) are increasingly deployed as interactive agents, yet their capacity for social and strategic reasoning over extended interaction remains poorly understood. Existing evaluations rely on static vignettes or single-game benchmarks that cannot capture the sustained, multi-faceted reasoning that real-world multi-agent settings demand. We introduce Mindgames, a multi-game arena and evaluation platform for LLM agents that operationalizes complementary reasoning demands relevant to ``theory of mind'': belief attribution under hidden information, opponent modeling through repeated strategic interaction, cooperative inference under knowledge asymmetries, and sustained deception in social deduction. Built on TextArena, Mindgames provides a unified interaction interface, TrueSkill-based rating, and full trajectory logging across four game environments. We instantiate Mindgames through a 2025 competition cycle hosted at a major AI conference, which assessed 944 submitted agents from 76 teams across four games: Colonel Blotto, Iterated Prisoner's Dilemma, Codenames, and Secret Mafia. Our analysis surfaces both agent-level and evaluation-level limitations: brittle rule adherence remains a major bottleneck, top-performing systems repeatedly rely on explicit structural scaffolding, and leaderboard validity differs sharply across environments. In particular, failure-heavy environments can reward robustness to opponent errors as much as strategic ability, with Secret Mafia exhibiting a pronounced error-survival confound in this cycle. We release a dataset of 29,571 multi-agent games with turn-level observations, actions, and rewards, together with MG-Ref, a deterministic offline tournament protocol that scores new agents against a frozen reference pool of top-ranked, low-error Stage~II submissions under the same error-attribution lens used in this analysis.
+PY  - 2026
+DO  - 10.48550/arxiv.2605.29512
+T2  - arXiv
+AU  - Kevin Wang
+AU  - Anna Thöni
+AU  - Benjamin Kempinski
+AU  - Bobby Cheng
+AU  - Jianzhu Yao
+AU  - Benjamin Finch
+AU  - Leon Guertler
+AU  - Viraj Nadkarni
+AU  - Yihan Jiang
+AU  - Aliaksei Korshuk
+AU  - Alexander Buyantuev
+AU  - Ilya Makarov
+M3  - preprint
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00265
+N1  - sr-screener TA [R00265]: UNCLEAR (Unclear - needs next stage / team decision) - Multi-agent LLM game arena; coordination angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - AI Use Cases for Diplomats: Applying Artificial Intelligence to Diplomacy
+AB  - In today’s rapidly changing world, diplomacy is undergoing a revolutionary transformation. Imagine ambassadors using artificial intelligence (AI) to analyze millions of social media posts in real time, crisis responses guided by predictive analytics, and complex negotiations enhanced by unprecedented data‑driven insights. This isn’t the future—it’s diplomacy today, reimagined through AI. Drawing on over 21 years of experience integrating technology into foreign affairs, Donald Kilburg, a retired U.S. diplomat, reveals how AI is revolutionizing diplomatic engagement, crisis management, and public diplomacy. From enhancing communication strategies to optimizing consular services, each chapter presents a vivid exploration of AI’s potential to amplify the effectiveness of diplomatic missions across the globe. Readers will discover practical strategies for implementing AI in diplomatic operations, gain insights into the future of AI‑driven global governance, and learn when—crucially—not to use AI at all. Through vivid case studies and real‑world examples, this book illuminates both the opportunities and ethical complexities at the intersection of technology and international relations. Whether you’re a diplomatic practitioner, a student of international affairs, or fascinated by technology’s impact on global relationships, this groundbreaking guide charts the course for diplomacy’s next evolution—where human wisdom and AI converge to address our world’s most pressing challenges.
+PY  - 2025
+DO  - 10.1201/9781003612308
+T2  - Chapman & Hall/CRC eBooks
+AU  - Donald Kilburg
+M3  - book
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00266
+N1  - sr-screener TA [R00266]: UNCLEAR (Unclear - needs next stage / team decision) - Book on AI in diplomacy; unclear if LLM-focused | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Political-LLM: Large Language Models in Political Science
+AB  - In recent years, large language models (LLMs) have been widely adopted in political science tasks such as election prediction, sentiment analysis, policy impact assessment, and misinformation detection. Meanwhile, the need to systematically understand how LLMs can further revolutionize the field also becomes urgent. In this work, we--a multidisciplinary team of researchers spanning computer science and political science--present the first principled framework termed Political-LLM to advance the comprehensive understanding of integrating LLMs into computational political science. Specifically, we first introduce a fundamental taxonomy classifying the existing explorations into two perspectives: political science and computational methodologies. In particular, from the political science perspective, we highlight the role of LLMs in automating predictive and generative tasks, simulating behavior dynamics, and improving causal inference through tools like counterfactual generation; from a computational perspective, we introduce advancements in data preparation, fine-tuning, and evaluation methods for LLMs that are tailored to political contexts. We identify key challenges and future directions, emphasizing the development of domain-specific datasets, addressing issues of bias and fairness, incorporating human expertise, and redefining evaluation criteria to align with the unique requirements of computational political science. Political-LLM seeks to serve as a guidebook for researchers to foster an informed, ethical, and impactful use of Artificial Intelligence in political science. Our online resource is available at: http://political-llm.org/.
+PY  - 2024
+DO  - 10.48550/arxiv.2412.06864
+T2  - arXiv
+AU  - Lincan Li
+AU  - Jiaqi Li
+AU  - Catherine Chen
+AU  - Fred Gui
+AU  - Hongjia Yang
+AU  - Yu, Chenxiao
+AU  - Zhengguang Wang
+AU  - Jianing Cai
+AU  - Junlong Aaron Zhou
+AU  - Bolin Shen
+AU  - Qian, Alex
+AU  - Weixin Chen
+M3  - preprint
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00267
+N1  - sr-screener TA [R00267]: UNCLEAR (Unclear - needs next stage / team decision) - LLMs in political science incl. policy impact; geopolitics unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Large Language Models for Energy Market Analytics: An Exploratory Feasibility Study Across Geopolitical Monitoring, Commodity Summarisation, and Renewable Forecasting
+AB  - Large Language Models (LLMs) offer opportunities for processing heterogeneous information streams relevant to energy-market decision-making, but their practical role in forecasting-oriented analytical workflows remains uncertain. This paper presents an exploratory feasibility study of LLM use across four energy-market tasks: geopolitical event monitoring for Dutch Title Transfer Facility (TTF) market context using Global Database of Events, Language, and Tone (GDELT)-based data, structured summarisation of commodity-intelligence articles, prompt-engineered solar-power and grid-load forecasting for Austria, and a short-horizon exploratory TTF price-estimation case. The study is positioned as a pilot investigation and hybrid workflow blueprint rather than as a statistically conclusive forecasting benchmark. A four-layer reference architecture was devised, including structured market data, semi-structured news intelligence, web-scraping concepts, and implemented Twitter/X and GDELT monitoring layers. The empirical cases indicate that LLMs are most useful for text-heavy reasoning, event-context integration, source triage, and structured interpretation. In the 20-article summarisation corpus, Gemini 1.5 Pro achieved higher commodity-direction accuracy than GPT-4, while GPT-4 showed stronger output-format stability. In selected solar case checks, OpenAI models produced plausible generation curves close to the Fraunhofer ISE Energy Charts reference, while Energy Charts remained more accurate for aggregate load estimation in the available benchmark comparison. The two-day TTF experiment illustrated that LLMs can incorporate qualitative geopolitical context into short-horizon reasoning, but it did not establish reliable price-forecasting capability. The Twitter/X monitoring layer is retained as a documented negative pathway, showing the limitations of informal social-media scraping for reproducible market intelligence.
+PY  - 2026
+DO  - 10.3390/bdcc10060166
+T2  - Big Data and Cognitive Computing
+AU  - Alex Krempaský
+AU  - Erik Kajáti
+AU  - Peter Papcun
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00269
+N1  - sr-screener TA [R00269]: UNCLEAR (Unclear - needs next stage / team decision) - LLMs for energy markets incl. geopolitical monitoring; focus unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Do People Listen to Cassandra? Persuasion and Accuracy in Geopolitical Forecasts
+AB  - In a world marked by persistent uncertainty, accurately predicting the future is vital. While certain people ("superforecasters") and practices (aggregation) can produce more accurate forecasts, the utility of these forecasts depends on whether they are persuasive enough to be heeded. This study investigates the relationship between persuasion and accuracy in geopolitical forecasts. In a forecasting competition, 153 forecasters predicted future global events and explained their rationales. Next, 474 evaluators rated these rationales for persuasiveness. Using a neural network-based language model, we found that although forecasting rationales contained valid cues for accuracy, evaluators were no more persuaded by accurate forecasts. Further analyses using large language models revealed that psychological attributes indicating expertise, trustworthiness, and emotional composure were associated with both persuasion and accuracy, while eloquence and confidence, though persuasive, were unrelated to accuracy. We conclude that people are sensitive to valid cues, but are misled by invalid ones, impairing overall calibration.
+PY  - 2025
+DO  - 10.1177/01461672251375500
+T2  - Personality and Social Psychology Bulletin
+AU  - Yhonatan S. Shemesh
+AU  - Avi Gamoran
+AU  - David Leiser
+AU  - Michael Gilead
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00271
+N1  - sr-screener TA [R00271]: UNCLEAR (Unclear - needs next stage / team decision) - Geopolitical forecast rationales analysed with LLMs; LLM role is secondary | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Applying Large Language Model Analysis and Backend Web Services in Regulatory Technologies for Continuous Compliance Checks
+AB  - Regulatory technologies (RegTechs) are a set of electronic and digital technologies applied to check compliance in industrial processes. Such applications also aim to simplify the process of data collection and exchange according to the expected format over the cloud or the internet. Industrial processes are required to meet basic regulatory requirements according to law and follow a set of industry practices. Industry practices must be compliant with the basic regulatory requirements. Such applications also need a high level of privacy to protect the individual participant’s data from competitors but are revealed to the relevant regulatory agencies. However, there cannot be a standard data procurement method, as the industrial processes are different for individual businesses and often involve various stages of data collection with different aims. Also, the regulatory requirements may be changed over time. These challenges can be addressed over an online system that uses large language models (LLM) to perform continuous compliance checks. With LLMs, RegTech can be easily scaled up to meet new requirements. It can also help with data analysis and reformatting for different stakeholders in RegTech, such as producers, supply chains, regulators, and financial institutions. It can check for acceptable values with regards to RegTech through either numeric comparisons or enumerations matching. In this paper, we propose a comprehensive RegTech framework backed by LLM and web services. We propose a method to measure the accuracy of LLM in returning appropriate responses for RegTech queries and herein analyze several LLMs to conclude that they are satisfactory for basic tasks, but a dedicated LLM is needed for RegTech. Furthermore, we test the LLM’s tool-calling capabilities to identify and use dedicated functions in the form of web services to enhance the analytical accuracy and consistency of RegTech-related prompts.
+PY  - 2025
+DO  - 10.3390/fi17030100
+T2  - Future Internet
+AU  - Jinying Li
+AU  - Ananda Maiti
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00276
+N1  - sr-screener TA [R00276]: UNCLEAR (Unclear - needs next stage / team decision) - LLM regulatory compliance checks; policy angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Leveraging natural language processing for automated regulatory compliance in financial reporting
+AB  - Natural Language Processing (NLP) is revolutionizing regulatory compliance in the financial sector by automating the interpretation and implementation of complex regulatory frameworks. Financial institutions face mounting challenges in parsing extensive regulatory requirements amid continuously evolving Basel III, Dodd-Frank, and FASB guidelines. This article explores how financial institutions can leverage NLP technologies to transform traditional manual compliance processes into automated, efficient systems. Through advanced techniques including domain-specific language models, semantic analysis, and knowledge graphs, NLP systems process regulatory documents with substantially higher accuracy than conventional review methods. The implementation architecture integrates data acquisition, analytical processing, and business integration layers to create end-to-end compliance traceability. Real-world implementations demonstrate significant improvements in processing time, accuracy, and cost savings. Despite challenges including regulatory ambiguity and cross-jurisdictional variations, the strategic implementation of NLP solutions with human-in-the-loop frameworks and ethical considerations offers transformative potential for regulatory compliance, reducing operational risks while strengthening financial institutions' ability to meet global reporting obligations in an increasingly complex regulatory landscape.
+PY  - 2025
+DO  - 10.30574/gjeta.2025.23.3.0187
+T2  - Global Journal of Engineering and Technology Advances
+AU  - Sonali Kothari
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00279
+N1  - sr-screener TA [R00279]: UNCLEAR (Unclear - needs next stage / team decision) - NLP for regulatory compliance; policy/legal document analysis plausible, LLM and policy angle unclear | A: unclear/UNC | B: exclude/E6 | by ADJ
+ER  - 
+
+TY  - JOUR
+TI  - Digital innovation and supply chain risk: A large language model-based analysis
+PY  - 2025
+DO  - 10.1016/j.pacfin.2025.102799
+T2  - Pacific-Basin Finance Journal
+AU  - Siyu Fan
+AU  - Dongmin Kong
+AU  - Yifei Wu
+AU  - Honghai Yu
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00286
+N1  - sr-screener TA [R00286]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; title suggests LLM supply chain risk analysis | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Measuring firm-level supply chain risk using a generative large language model
+PY  - 2025
+DO  - 10.1016/j.frl.2025.107111
+T2  - Finance research letters
+AU  - Siyu Fan
+AU  - Yifei Wu
+AU  - Ruochen Yang
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00289
+N1  - sr-screener TA [R00289]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; title suggests LLM supply chain risk measurement | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Uncovering the risks of digital supply chains: A large language model framework for semantic identification and validation
+PY  - 2025
+DO  - 10.1016/j.ijpe.2025.109858
+T2  - International Journal of Production Economics
+AU  - Jiaqi Fang
+AU  - Bixiang Su
+AU  - Shuzhen Wang
+AU  - Bill Wang
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00291
+N1  - sr-screener TA [R00291]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; LLM digital supply chain risk framework | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Large language model-driven analysis of supply risk dynamics in global electric vehicle supply chain
+PY  - 2026
+DO  - 10.1016/j.eiar.2026.108378
+T2  - Environmental Impact Assessment Review
+AU  - Lanxin Zhang
+AU  - Xin Sun
+AU  - Mao Xu
+AU  - Yuyao Yang
+AU  - Tingting Zhang
+AU  - Zongguo Wen
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00292
+N1  - sr-screener TA [R00292]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; LLM supply risk analysis of EV supply chain | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Leveraging large language models for enhanced risk management in green supply chains
+PY  - 2026
+DO  - 10.1007/s10696-026-09655-8
+T2  - Flexible Services and Manufacturing Journal
+AU  - Yan Liu
+AU  - Susheng Wang
+AU  - Peng Zhang
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00294
+N1  - sr-screener TA [R00294]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; LLM supply chain risk management title | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Agent-OM: Leveraging LLM Agents for Ontology Matching
+AB  - Ontology matching (OM) enables semantic interoperability between different ontologies and resolves their conceptual heterogeneity by aligning related entities. OM systems currently have two prevailing design paradigms: conventional knowledge-based expert systems and newer machine learning-based predictive systems. While large language models (LLMs) and LLM agents have revolutionised data engineering and have been applied creatively in many domains, their potential for OM remains underexplored. This study introduces a novel agent-powered LLM-based design paradigm for OM systems. With consideration of several specific challenges in leveraging LLM agents for OM, we propose a generic framework, namely Agent-OM (Agent for Ontology Matching), consisting of two Siamese agents for retrieval and matching, with a set of OM tools. Our framework is implemented in a proof-of-concept system. Evaluations of three Ontology Alignment Evaluation Initiative (OAEI) tracks over state-of-the-art OM systems show that our system can achieve results very close to the long-standing best performance on simple OM tasks and can significantly improve the performance on complex and few-shot OM tasks.
+PY  - 2024
+DO  - 10.14778/3712221.3712222
+T2  - Proceedings of the VLDB Endowment
+AU  - Zhangcheng Qiang
+AU  - Weiqing Wang
+AU  - Kerry L. Taylor
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00304
+N1  - sr-screener TA [R00304]: UNCLEAR (Unclear - needs next stage / team decision) - Two LLM agents for ontology matching; coordination angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - General-Purpose Cloud Compute For Agentic AI: Architectural Evolution For Scalable Inference, Reasoning, and Orchestration
+AB  - The rapid evolution of generative artificial intelligence is transforming the requirements placed on cloud infrastructure. While graphics processing units (GPUs) remain central to accelerating large language model (LLM) inference, the emergence of Agentic AI systems introduces demands that extend well beyond accelerator throughput. Agentic AI performs iterative reasoning, long-horizon planning, memory retrieval, tool invocation, and multi-agent collaboration, requiring continuous coordination across compute, networking, storage, and virtualization layers that traditional inference-only workloads never exercised. This paper examines how general-purpose cloud compute has architecturally evolved to support these coordination demands. It synthesizes recent literature on agentic reasoning frameworks, LLM inference-serving systems, memory-augmented agent architectures, and composable infrastructure technologies such as Compute Express Link (CXL) to develop the Agentic AI Compute Stack, a five-layer conceptual framework describing how general-purpose compute operates as the orchestration backbone connecting enterprise applications to AI accelerators. The paper further analyzes workload-aware scheduling, heterogeneous CPU-GPU coordination, and memory-management techniques as the specific architectural mechanisms that determine whether agentic workloads scale efficiently. It argues that the future scalability of Agentic AI depends on optimizing the complete infrastructure stack rather than accelerator performance in isolation, and that this reframing carries direct implications for how cloud providers architect, schedule, and provision the infrastructure underneath autonomous AI systems. The discussion concludes by identifying open architectural questions for infrastructure research as agentic workloads continue to grow in scale and autonomy.
+PY  - 2026
+DO  - 10.51483/ijaiml.6.9s.2026.1500-1512
+T2  - International Journal of Artificial Intelligence and Machine Learning
+AU  - Priyadarshni Shanmugavadivelu
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00305
+N1  - sr-screener TA [R00305]: UNCLEAR (Unclear - needs next stage / team decision) - Cloud compute for agentic and multi-agent orchestration; angle unclear | A: unclear/UNC | B: exclude/E6 | by QC
+ER  - 
+
+TY  - JOUR
+TI  - When Intelligence Overloads Infrastructure: A Forecast Model for AI-Driven Bottlenecks
+AB  - The exponential growth of AI agents and connected devices fundamentally transforms the structure and capacity demands of global digital infrastructure. This paper introduces a unified forecasting model that projects AI agent populations to increase up to 100 between 2026 and 2036+, reaching trillions of instances globally. In parallel, bandwidth demand is expected to surge from 100 EB/day in 2026 to ~ 8,000 EB/day by 2036 (~81x) in a single decade. Through this growth model, we identify critical bottleneck domains across access networks, edge gateways, interconnection exchanges, and cloud infrastructures. Simulations reveal that edge and peering systems will experience saturation as early as 2030, with more than 70% utilization of projected maximum capacity by 2033. To address these constraints, we propose a coevolutionary shift in compute-network design, emphasizing distributed inference, AI-native traffic engineering, and intent-aware orchestration. Security, scalability, and coordination challenges are examined with a focus on sustaining intelligent connectivity throughout the next digital decade.
+PY  - 2026
+DO  - 10.1109/mcom.001.2500558
+T2  - IEEE Communications Magazine
+AU  - Gamal Refai-Ahmed
+AU  - Mallik Tatipamula
+AU  - Victor V. Zhirnov
+AU  - Ahmed Refaey Hussein
+AU  - Abdallah A. Shami
+M3  - article
+LA  - en
+DB  - OpenAlex R4
+LB  - TA-Unclear
+ID  - R00313
+N1  - sr-screener TA [R00313]: UNCLEAR (Unclear - needs next stage / team decision) - Digital infrastructure bottleneck forecasting; resilience angle unclear | A: unclear/UNC | B: exclude/E6 | by QC
+ER  - 
+
+TY  - JOUR
+TI  - The platform as ecosystem: Configurations and dynamics of governance and power
+AB  - Digital ‘platforms’ owned and operated by powerful Big Tech companies have shaped and impacted social, economic, and political life in significant ways. Yet, platforms remain an ambiguous phenomenon. What exactly are these platforms? How can we identify and understand the features of their power? The platform as ecosystem explains how not merely the platforms themselves but especially their larger ‘ecosystems’ are important for understanding the unique features of platform governance and power. Platform ecosystems have become the dominant technological, organisational, and governance model for digital platforms over the past fifteen years. These ecosystems comprise many different types of users including end-consumers, software developers, marketers and advertisers, and business partners who build software tools, products, and services of their own ‘on top’ of the interfaces provided and controlled by leading platforms. These users each help build and expand platform ecosystems while negotiating governance and control by central platforms. This dissertation examines different aspects of platform ecosystems to determine how platforms’ material foundations or infrastructures relate to governance and power. It develops several novel empirical and historical approaches for studying the distinct material and relational features of digital platform ecosystems. This reveals how platforms derive considerable power from their ecosystems and provides unique empirical and historical insights into the technological, organisational, and evolutionary features of platform (and mobile app) ecosystems. These approaches and insights are relevant to digital media and platform researchers and help policymakers, regulators, and authorities worldwide dealing with the challenges of governing digital economies and societies.
+PY  - 2022
+DO  - 10.33540/1284
+T2  - Utrecht University Repository (Utrecht University)
+AU  - Fernando van der Vlist
+M3  - dissertation
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00322
+N1  - sr-screener TA [R00322]: UNCLEAR (Unclear - needs next stage / team decision) - Platform infrastructure and power topic fits; dissertation type uncertain | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - The making of cloud computing: an antecedent of scalability
+AB  - This paper offers a historically situated analysis of cloud computing. Cloud computing is a paradigm for provisioning computing infrastructure that now has enormous reach. It is defined by its unique scalability. This unique scalability has proven to be enormously impactful in the digital economy and beyond, shaping the emergence of platform ecosystems, the development of AI, and the process of digitalization in the 21st century. As important as it is to grapple with this scalability, it is easy to reify. This paper examines emergent sociotechnical practices that sought to make the computer more flexible. The study focuses on specific efforts within the Research Department of a major US technology company. The analysis of scalability I offer is based on interviews with former engineers in this Lab as well as archival material. I trace projects and practices as teams forayed into making a relatively fixed machine more dynamic and more scalable. This paper advances emerging literatures on cloud computing and digital infrastructure by offering a grounded analysis of scalability-in-the-making.
+PY  - 2026
+DO  - 10.1080/1369118x.2026.2750569
+T2  - Information Communication & Society
+AU  - Devika Narayan
+M3  - article
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00324
+N1  - sr-screener TA [R00324]: UNCLEAR (Unclear - needs next stage / team decision) - Historical cloud computing analysis; power or dependency angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - From supply chains to interdependent logistics infrastructure
+AB  - Background: High-technology supply chains are interdependent logistics infrastructures in which digital, energy, manufacturing, cloud and orbital layers are tightly coupled. This paper examines how such layering changes supply chain resilience and systemic vulnerability. Methods: The paper develops an analytical–conceptual framework linking supply chain resilience, interdependent infrastructure theory and network topology. It introduces Topological Phase Vulnerability (TPV), capturing proximity to structural fragility thresholds, and the Shock Amplification Coefficient (SAC), conceptualizing disruption amplification as a function of centrality concentration, cross-layer coupling and reconfiguration capacity. The framework is supported by a fuzzy-inspired diagnostic scorecard and stylized assessment of alternative infrastructure configurations. Orbital computing is an extreme illustrative context because it combines dependence on advanced semiconductor fabrication, hyperscale cloud orchestration, energy systems, launch capacity and logistics coordination. Results: Highly centralized configurations are more likely to transform local disruptions into cross-layer cascades, whereas modular and distributed configurations are more likely to contain disruption through redundancy, substitutability and rerouting. Conclusions: Resilience in next-generation logistics infrastructure depends not only on capacity or component reliability, but also on topology. Centrality dispersion, modularity and reconfiguration capacity are critical design principles for reducing shock amplification in high-technology supply chains.
+PY  - 2026
+T2  - University of Maribor digital library (University of Maribor)
+AU  - Klavdij Logožar
+M3  - report
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00325
+N1  - sr-screener TA [R00325]: UNCLEAR (Unclear - needs next stage / team decision) - Semiconductor and cloud supply chain resilience; type listed as report | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - The Internet of Landlords: Digital Platforms and New Mechanisms of Rentier Capitalism
+AB  - Digital platforms are a nearly ubiquitous form of intermediary and infrastructure in society. By positioning platforms in the geographical political economy/ecology literature, this paper provides a critical analysis of platforms as a dominant form of rentier in contemporary capitalism. In doing so, I extend this work on rent theory beyond applications to land and nature so that it also includes platforms and data. I argue that the rapid rise of the “X‐as‐a‐service” business model across nearly all sectors of the economy is creating rentier relations by another name. This model is premised on the platform latching onto and inserting itself into the production, circulation, or consumption process, thus creating opportunities to capture value. To better understand the operations and implications of platforms, I outline three key mechanisms: data extraction, digital enclosure, and capital convergence.
+PY  - 2020
+DO  - 10.1111/anti.12595
+T2  - Antipode
+AU  - Jathan Sadowski
+M3  - article
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00332
+N1  - sr-screener TA [R00332]: UNCLEAR (Unclear - needs next stage / team decision) - Platforms as rentier infrastructure; infrastructure power angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Orchestrating scalability: how patents render cloud imaginaries in CAV innovation
+AB  - This article explores how cloud computing enables and shapes the scaling of connected and autonomous vehicles (CAVs), positioning cloud infrastructure as a technology, strategy, and imaginary central to the scaling of AI. Using a dataset of 69,421 global patent families, we analyse how diverse actors – including automotive manufacturers, chipmakers, electronics companies, autonomous vehicle firms, and telecom/mapping providers – mobilise cloud technologies to expand AI capabilities, manage resources, and coordinate complex socio-technical systems. Approaching patents through ‘sociotechnical imaginaries’, we show how they simultaneously codify technical innovations while projecting visions of scalable, cloud-enabled CAV futures. Our analysis identifies four thematic clusters – vehicle communication, machine vision, network architectures, and edge computing – through which cloud technologies are operationalised and imagined. We argue that the cloud functions as a technology of orchestration, with cloudification exemplifying AI’s industrialisation as it moves from laboratory research to globally scalable systems. The article contributes to debates on scale by highlighting the interplay between technical, organisational, and imaginative dimensions in shaping AI-enabled mobility.
+PY  - 2026
+DO  - 10.1080/1369118x.2026.2631709
+T2  - Information Communication & Society
+AU  - Alex Gekker
+AU  - Sam Hind
+AU  - Gabriel Pereira
+AU  - Fernando van der Vlist
+M3  - article
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00338
+N1  - sr-screener TA [R00338]: UNCLEAR (Unclear - needs next stage / team decision) - Cloud infrastructure and AI scaling via patents; power angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - SCALING AI IN THE CLOUD: THE DISRUPTION OF “CLOUDIFICATION” IN CONNECTED AND AUTONOMOUS VEHICLES
+AB  - This paper examines the case of Connected and Autonomous Vehicles (CAVs)—cars integrating “smart” digital components—to explore how “cloudification” has emerged as a key infrastructural transformation in the industrialization of AI. CAVs illustrate the “industrialization” of AI as it moves beyond specialized applications to acquire infrastructural characteristics across multiple industries. The paper builds upon insights from three fields: platform studies, science and technology studies (STS), and innovation studies. We conducted a large-scale analysis of patents related to CAVs, using both topic modelling and a large language model to inductively identify and explore patterns in a vast material. The mixed-methods analysis of patent documents enables us to understand both the strategies and imaginaries of cloudification in CAV technology and innovation discourse. The paper offers evidence of the cloudification of the automotive sector across two levels. First, on a high-level, we offer a mapping of this evolving ecosystem, identifying key connections between industry players, emerging cloud-based innovations, and the research hubs driving these developments. Second, on a granular level, the patents reveal distinct cloud business strategies among leading CAV firms, for example in how the cloud is enacted in practice. Ultimately, the paper contributes an in-depth analysis of the cloudification of CAVs, which exemplifies the broader industrialization of AI—an expansion of computational infrastructures that extends beyond traditional technology sectors to transform mobility and global economies.
+PY  - 2026
+DO  - 10.5210/spir.v2024i0.14916
+T2  - AoIR Selected Papers of Internet Research
+AU  - Alex Gekker
+AU  - Sam Hind
+AU  - Gabriel Pereira
+AU  - Fernando van der Vlist
+M3  - article
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00339
+N1  - sr-screener TA [R00339]: UNCLEAR (Unclear - needs next stage / team decision) - Cloudification of AI infrastructure in vehicles; power angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - What is platform governance?
+AB  - Following a host of high-profile scandals, the political influence of platform companies (the global corporations that that operate online ‘platforms’ such as Facebook, WhatsApp, YouTube, and many other online services) is slowly being re-evaluated. Amidst growing calls to regulate these companies and make them more democratically accountable, and a host of policy interventions that are actively being pursued in Europe and beyond, a better understanding of how platform practices, policies, and affordances (in effect, how platforms govern) interact with the external political forces trying to shape those practices and policies is needed. Building on digital media and communication scholarship as well as governance literature from political science and international relations, the aim of this article is to map an interdisciplinary research agenda for platform governance, a concept intended to capture the layers of governance relationships structuring interactions between key parties in today's platform society, including platform companies, users, advertisers, governments, and other political actors.
+PY  - 2019
+DO  - 10.1080/1369118x.2019.1573914
+T2  - Information Communication & Society
+AU  - Robert Gorwa
+M3  - article
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00343
+N1  - sr-screener TA [R00343]: UNCLEAR (Unclear - needs next stage / team decision) - Platform governance agenda; infrastructure angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Mobile Gaming Production Networks, Platform Business Groups, and the Market Power of China’s Tencent
+AB  - The games industry is one of many that have undergone significant restructuring due to the emergence of digital platforms. Since the early 2010s, the industry has shifted rapidly to focus on mobile games as opposed to console and personal computer games. Mobile platforms, particularly application (app) stores that serve as digital distribution platforms for mobile content such as games, have become central to the organization of the industry. Although the existing literature on mobile platforms has tended to focus on the dominant distribution platforms such as Apple’s App Store and Google’s Play Store that prevail in the United States and European countries, the shift to mobile gaming is arguably being led by the Chinese market, where domestic third-party app stores predominate. China is also home to the world’s largest gaming company, Tencent. This article explores the evolving nature of games industry production networks, with a specific focus on the Chinese market and Tencent’s rise to a dominant position in particular. Conceptually, the article combines insights from the platform ecosystem and global production network literatures to demonstrate how Tencent has used strategies of vertical and horizontal integration to create a specific organizational form—the platform business group. This bestows competitive advantages to Tencent that in turn underpin its market power, high levels of value capture, and the wider trend toward duopoly or oligopoly in the sector. The conceptual framing also explains how these developments are heavily shaped by the distinctive regulatory and market characteristics of the Chinese games industry.
+PY  - 2021
+DO  - 10.1080/24694452.2021.1933887
+T2  - Annals of the American Association of Geographers
+AU  - Neil M. Coe
+AU  - Chun Yang
+M3  - article
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00348
+N1  - sr-screener TA [R00348]: UNCLEAR (Unclear - needs next stage / team decision) - Platform and app-store market power of Tencent; platforms as infrastructure unclear | A: exclude/E6 | B: exclude/E6 | by QC
+ER  - 
+
+TY  - JOUR
+TI  - The Gradient of Generative AI Release: Methods and Considerations
+AB  - As increasingly powerful generative AI systems are developed, the release method greatly varies. We propose a framework to assess six levels of access to generative AI systems: fully closed; gradual or staged access; hosted access; cloud-based or API access; downloadable access; and fully open. Each level, from fully closed to fully open, can be viewed as an option along a gradient. We outline key considerations across this gradient: release methods come with tradeoffs, especially around the tension between concentrating power and mitigating risks. Diverse and multidisciplinary perspectives are needed to examine and mitigate risk in generative AI systems from conception to deployment. We show trends in generative system release over time, noting closedness among large companies for powerful systems and openness among organizations founded on principles of openness. We also enumerate safety controls and guardrails for generative systems and necessary investments to improve future releases.
+PY  - 2023
+DO  - 10.1145/3593013.3593981
+T2  - ACM Conference on Fairness, Accountability, and Transparency (FAccT)
+AU  - Irene Solaiman
+M3  - conference-paper
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00358
+N1  - sr-screener TA [R00358]: UNCLEAR (Unclear - needs next stage / team decision) - Generative AI release access and power concentration; infrastructure angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Who gets to verify AI? Provenance, authority and accountability in digital government
+AB  - Artificial intelligence (AI) is increasingly used to produce official notices, images and other communication in government settings, and regulators, standards bodies and technology firms have responded mainly through labelling and provenance requirements. Existing research on AI-content labelling, however, is dispersed across human–computer interaction, technical and legal literatures, and rarely treats labelling and provenance as a single governance system that distributes verification work and authority across citizens, platforms, providers and regulators. This article asks how AI-content transparency requirements are structured across the content lifecycle, and under what conditions they produce accountability rather than symbolic compliance. A structured comparative document analysis was conducted on 11 Chinese, European and transnational regulatory, technical and management instruments, including China’s labelling rules and mandatory standard, the EU AI Act, the C2PA specification, the NIST AI Risk Management Framework and relevant ISO standards, drawing on science and technology studies, infrastructure studies and algorithmic-accountability research. The analysis distinguishes three transparency functions that cannot substitute for one another: public legibility, infrastructural verifiability and institutional answerability. Visible labels can shift the work of verification onto citizens; provenance systems can concentrate epistemic authority in platforms, vendors and standards bodies; and audit records support accountability only when institutions have access, interpretive capacity and the authority to act. These functions are connected through a five-stage lifecycle model covering generation, publication, distribution, review and regulation, and six recurring failure modes explain how formal compliance can coexist with system-level failure. The article contributes a framework that treats content provenance as a governance infrastructure rather than a neutral technical fix, and specifies the institutional conditions under which AI-content labelling can support, rather than only signal, public accountability.
+PY  - 2026
+DO  - 10.21203/rs.3.rs-10445068/v1
+T2  - Research Square
+AU  - Shuai Wang
+AU  - Suqin Wei
+AU  - Peilin Li
+AU  - Sai-Keong Chan
+AU  - Yi Liu
+M3  - preprint
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00363
+N1  - sr-screener TA [R00363]: UNCLEAR (Unclear - needs next stage / team decision) - Provenance as governance infrastructure; dependency or power angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Layered Control Architectures for AI Safety: A Cybersecurity-Oriented Systems Framework
+AB  - As artificial intelligence (AI) systems become increasingly autonomous, scalable, and embedded in critical digital infrastructure, AI safety has emerged as a significant consideration for cybersecurity, system reliability, and institutional trust. Advances in large language models and agentic systems expand the threat surface to include misalignment, large-scale misuse, opaque decision-making, and cross-border risk propagation, while existing debates remain fragmented across technical, ethical, and geopolitical domains. This paper conducts a structured comparative analysis of AI safety perspectives from ten influential thinkers, examining them across five dimensions and reframing their insights through a cybersecurity lens spanning national governance, industry standards, and firm-level design. Building on this synthesis, the study proposes a layered control architecture that organizes technical safeguards, governance mechanisms, and human oversight into a defense-in-depth structure. The framework is conceptual and theory-building, intended to clarify system-level security reasoning and support future empirical refinement across diverse institutional contexts.
+PY  - 2026
+DO  - 10.3390/systems14040447
+T2  - Systems
+AU  - Young Bae Choi
+AU  - Paul C. Hong
+AU  - Young Soo Park
+M3  - article
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00365
+N1  - sr-screener TA [R00365]: UNCLEAR (Unclear - needs next stage / team decision) - AI safety and governance for critical digital infrastructure with geopolitical framing; infrastructure angle unclear | A: exclude/E6 | B: exclude/E6 | by QC
+ER  - 
+
+TY  - JOUR
+TI  - Artificial imaginaries: Generative AIs as an advanced form of capitalism
+AB  - In this essay, we characterize three paradoxical imaginaries that structure the development of generative artificial intelligence (genAI). At the institutional level, these technologies develop in a context that celebrates openness and liberality. Yet, both in the US and in Europe, they serve to centralize power and resources. At the organizational level, while the imaginary is that these technologies make work more interesting, we show that they rather produce anxiety and a new class of precarious workers. At the epistemic level, generative artificial intelligence promises access to unlimited knowledge. This knowledge may appear robust, as these technologies become performative. However, the knowledge they produce is doubtful. Overall, these technologies centralize power and exclude, they standardize knowledge, and they produce, reproduce, amplify and extend various structures of domination.
+PY  - 2024
+DO  - 10.1016/j.cpa.2024.102723
+T2  - Critical Perspectives on Accounting
+AU  - Élise Berlinski
+AU  - Jérémy Moralès
+AU  - Samuel Sponem
+M3  - article
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00375
+N1  - sr-screener TA [R00375]: UNCLEAR (Unclear - needs next stage / team decision) - GenAI centralising power and resources in US/Europe; infrastructure or dependency angle unclear. | A: unclear/UNC | B: exclude/E6 | by ADJ
+ER  - 
+
+TY  - JOUR
+TI  - Assembling platform governance as private ordering in the age of generative AI: platform interdependence in policy evolution
+AB  - The rise of generative AI, such as ChatGPT, has transformed platform governance, affecting not only their own frameworks but also those of interconnected platforms like Twitter/X, TikTok, and Facebook. This study explores the evolution, interdependence, and assembling of platform governance through a comparative analysis of policy documents, including Community Guidelines, Privacy Policies, and Terms of Service. By examining OpenAI’s policies alongside those of major social media platforms from 2022 to 2024, we trace the co-evolution of platform values such as privacy, engagement, and accountability. Using longitudinal lexical and time-series analyses, we identify three prominent value patterns: positively-aligned values, divergent values, and floating values. These findings suggest that OpenAI’s policy have a significant influence on other platforms, particularly in aligning privacy and accountability while revealing divergences in values such as user choice and platform power. Drawing on assemblage thinking, we argue that governance is an ongoing process contingent on the interplay between heterogeneous entities, where platforms engage in private ordering to shape and legitimize their governance structures. The study highlights the interconnectedness of platform governance and the complex ways in which generative AI reshapes policy frameworks across the digital ecosystem. We conclude by reflecting on the implications for both platforms and policymakers, emphasizing the need for coordinated regulation in the face of evolving AI governance.
+PY  - 2025
+DO  - 10.1080/1369118x.2025.2513672
+T2  - Information Communication & Society
+AU  - Chris Chao Su
+AU  - Ngai Keung Chan
+M3  - article
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00378
+N1  - sr-screener TA [R00378]: UNCLEAR (Unclear - needs next stage / team decision) - Platform power and OpenAI policy influence; unclear whether platforms are analysed as infrastructure | A: exclude/E6 | B: exclude/E6 | by QC
+ER  - 
+
+TY  - JOUR
+TI  - Addressing Ethical Challenges in Cyberspace Governance: Recommendations for the Digital Sovereignty Era
+PY  - 2026
+DO  - 10.1007/s44206-025-00241-3
+T2  - Digital Society
+AU  - Ahmet Küçükuncular
+M3  - article
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00395
+N1  - sr-screener TA [R00395]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; digital sovereignty era title suggests strand (a) | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - Rethinking geographies of sovereignty: Towards a conceptual framework of situated sovereignty
+AB  - We engage with debates on shifting geographies of sovereignty in the digital age by providing a conceptual framework for “situated sovereignty”. Our contribution draws on a review of the scholarly literature and current sovereignty practices. We aim to move beyond state‐centred and territorial understandings of sovereignty. A common discussion is the necessity of reconfiguring notions of sovereignty. However, hardly any studies have discussed the sociospatial configurations of practising sovereignty in the digital present. We conceptualise practices of sovereignty along intersecting strands of scholarly literature that have scarcely been related, drawing from political geography, science and technology studies, and critical digitalisation studies. Reviewing the literature, we identify three fields framing current practices of sovereignty—(i) state and territory, (ii) civic engagement, and (iii) digitalisation—based on which we develop a conceptual framework of situated sovereignty. Our framework addresses the situated role of sovereignty practices from a spatial point of view. We propose pragmatism, legitimacy, and governance as three analytical themes for better understanding current and future shifting geographies of sovereignty and enhancing sovereignty studies.
+PY  - 2023
+DO  - 10.1111/gec3.12728
+T2  - Geography Compass
+AU  - Bastian Lange
+AU  - Marco Pütz
+AU  - Bianca Herlo
+M3  - article
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00396
+N1  - sr-screener TA [R00396]: UNCLEAR (Unclear - needs next stage / team decision) - Sovereignty in digital age; infrastructure dependence angle unclear | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - The Fight for Digital Sovereignty: What It Is, and Why It Matters, Especially for the EU
+PY  - 2020
+DO  - 10.1007/s13347-020-00423-6
+T2  - Philosophy & Technology
+AU  - Luciano Floridi
+M3  - editorial
+LA  - en
+DB  - OpenAlex R5 citation chasing
+LB  - TA-Unclear
+ID  - R00397
+N1  - sr-screener TA [R00397]: UNCLEAR (Unclear - needs next stage / team decision) - No abstract; EU digital sovereignty title, editorial type | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+
+TY  - JOUR
+TI  - LLMs for Supply Chain Management
+AB  - The development of large language models (LLMs) has provided new tools for research in supply chain management (SCM). In this paper, we introduce a retrieval-augmented generation (RAG) framework that dynamically integrates external knowledge into the inference process, and develop a domain-specialized SCM LLM, which demonstrates expert-level competence by passing standardized SCM examinations and beer game tests. We further employ the use of LLMs to conduct horizontal and vertical supply chain games, in order to analyze competition and cooperation within supply chains. Our experiments show that RAG significantly improves performance on SCM tasks. Moreover, game-theoretic analysis reveals that the LLM can reproduce insights from the classical SCM literature, while also uncovering novel behaviors and offering fresh perspectives on phenomena such as the bullwhip effect. This paper opens the door for exploring cooperation and competition for complex supply chain network through the lens of LLMs.
+PY  - 2025
+DO  - 10.48550/arXiv.2505.18597
+T2  - arXiv preprint
+AU  - Haojie Wang
+AU  - Jiuyun Jiang
+AU  - L. Jeff Hong
+AU  - Guangxin Jiang
+M3  - preprint
+LA  - en
+DB  - Web search
+LB  - TA-Unclear
+ID  - R00405
+N1  - sr-screener TA [R00405]: UNCLEAR (Unclear - needs next stage / team decision) - LLMs for supply chain management; unclear if risk or policy is the subject | A: unclear/UNC | B: unclear/UNC | by A+B
+ER  - 
+

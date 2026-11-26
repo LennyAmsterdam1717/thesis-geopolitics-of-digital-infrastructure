@@ -1,0 +1,41 @@
+{
+ "label": "B:b009@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00401",
+   "d": "include",
+   "code": "INC",
+   "why": "Failure taxonomy of inter-agent communication in multi-agent LLM debate systems"
+  },
+  {
+   "id": "R00402",
+   "d": "include",
+   "code": "INC",
+   "why": "Failure analysis of multi-agent LLM systems, inter-agent misalignment"
+  },
+  {
+   "id": "R00403",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Frontier AI governance proposal; unclear whether infrastructure or dependency angle"
+  },
+  {
+   "id": "R00404",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM agentic framework for semiconductor supply chain under export bans"
+  },
+  {
+   "id": "R00405",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLMs for supply chain management; unclear if geopolitical or risk-mapping focus"
+  },
+  {
+   "id": "R00406",
+   "d": "include",
+   "code": "INC",
+   "why": "Failure taxonomy for agent-to-agent coordination, delegation and verification"
+  }
+ ]
+}

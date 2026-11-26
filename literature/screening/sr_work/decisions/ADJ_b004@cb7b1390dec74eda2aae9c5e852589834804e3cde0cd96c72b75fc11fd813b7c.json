@@ -1,0 +1,23 @@
+{
+ "label": "ADJ:b004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00151",
+   "d": "exclude",
+   "code": "E5",
+   "why": "RL-based UAV/UGV agents; LLM only parses instructions, not multi-LLM-agent coordination"
+  },
+  {
+   "id": "R00154",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Survey covering supervisor-agent hierarchies and agent debates for LLMs; coordination focus unclear"
+  },
+  {
+   "id": "R00197",
+   "d": "exclude",
+   "code": "E6",
+   "why": "No abstract; general LLM agent survey title, no multi-agent or coordination signal"
+  }
+ ]
+}

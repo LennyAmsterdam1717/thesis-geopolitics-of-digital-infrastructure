@@ -1,0 +1,306 @@
+{
+ "label": "QC:q003@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00005",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Export-control geopolitics; unclear if chips/digital components are central"
+  },
+  {
+   "id": "R00017",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Critical minerals and clean energy, not digital infrastructure"
+  },
+  {
+   "id": "R00037",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Japanese-language record"
+  },
+  {
+   "id": "R00045",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General extraterritorial law, no digital infrastructure angle"
+  },
+  {
+   "id": "R00050",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Patent damages law, not digital infrastructure"
+  },
+  {
+   "id": "R00056",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General global value chains, no digital/semiconductor focus"
+  },
+  {
+   "id": "R00057",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General GVC measurement, non-digital trade economics"
+  },
+  {
+   "id": "R00060",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General GVC development report, no infrastructure power angle"
+  },
+  {
+   "id": "R00068",
+   "d": "exclude",
+   "code": "E6",
+   "very": "",
+   "why": "AI techniques in power distribution networks"
+  },
+  {
+   "id": "R00069",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Smart maintenance methods, no geopolitics or agents"
+  },
+  {
+   "id": "R00070",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agricultural monitoring system engineering"
+  },
+  {
+   "id": "R00073",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Italian-language record, no abstract"
+  },
+  {
+   "id": "R00088",
+   "d": "exclude",
+   "code": "E4",
+   "why": "Supercomputer architecture description, no power or governance analysis"
+  },
+  {
+   "id": "R00090",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Public perceptions of AI, no infrastructure angle"
+  },
+  {
+   "id": "R00118",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Technical data centre tutorial, no power or dependency angle"
+  },
+  {
+   "id": "R00146",
+   "d": "exclude",
+   "code": "E5",
+   "why": "Multi-agent soccer RL; LLM only generates task scaffolding"
+  },
+  {
+   "id": "R00151",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM-guided role assignment for multi-agent SAR; coordination partly RL-based"
+  },
+  {
+   "id": "R00185",
+   "d": "exclude",
+   "code": "E5",
+   "why": "Multi-agent used for benchmark generation, no coordination study"
+  },
+  {
+   "id": "R00194",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General single-agent LLM agent survey"
+  },
+  {
+   "id": "R00212",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Jailbreak/guardrail co-evolution, not geopolitics or orchestration"
+  },
+  {
+   "id": "R00240",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Web agent economic benchmark, not geopolitics or multi-agent"
+  },
+  {
+   "id": "R00242",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM agents querying land-acquisition policy data; policy angle unclear"
+  },
+  {
+   "id": "R00282",
+   "d": "exclude",
+   "code": "E6",
+   "why": "GDPR/LLM compliance, no infrastructure or power angle"
+  },
+  {
+   "id": "R00284",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Export price markup economics using LLM for text extraction"
+  },
+  {
+   "id": "R00285",
+   "d": "exclude",
+   "code": "E6",
+   "why": "AI fraud detection and compliance in finance"
+  },
+  {
+   "id": "R00287",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM software supply-chain security, not geopolitics"
+  },
+  {
+   "id": "R00288",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM software supply-chain security taxonomy"
+  },
+  {
+   "id": "R00295",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Software supply-chain data security risk, not geopolitical"
+  },
+  {
+   "id": "R00297",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM agents for software engineering survey"
+  },
+  {
+   "id": "R00299",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agentic RL survey, no coordination or geopolitics"
+  },
+  {
+   "id": "R00305",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Cloud compute for agentic and multi-agent orchestration; angle unclear"
+  },
+  {
+   "id": "R00309",
+   "d": "exclude",
+   "code": "E4",
+   "why": "AI-RAN compute architecture engineering"
+  },
+  {
+   "id": "R00313",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Digital infrastructure bottleneck forecasting; resilience angle unclear"
+  },
+  {
+   "id": "R00331",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform firm political economy, not infrastructure dependency"
+  },
+  {
+   "id": "R00334",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform value/labour in production networks"
+  },
+  {
+   "id": "R00335",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Labour platform value networks, not digital infrastructure"
+  },
+  {
+   "id": "R00336",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Report from think tank, grey literature"
+  },
+  {
+   "id": "R00344",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Edu-business platform case study"
+  },
+  {
+   "id": "R00347",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform capitalism theory, no infrastructure dependency"
+  },
+  {
+   "id": "R00357",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Content moderation book"
+  },
+  {
+   "id": "R00359",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform algorithmic transparency, no infrastructure angle"
+  },
+  {
+   "id": "R00368",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Everyday AI use interviews"
+  },
+  {
+   "id": "R00370",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Generative AI and journalism institutions"
+  },
+  {
+   "id": "R00372",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform governance with GenAI case study, not infrastructure"
+  },
+  {
+   "id": "R00373",
+   "d": "exclude",
+   "code": "E6",
+   "why": "AI ethics governance comparison, no infrastructure indicated"
+  },
+  {
+   "id": "R00374",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Worker-led AI governance, no infrastructure angle"
+  },
+  {
+   "id": "R00377",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Data annotation labour governance, not infrastructure"
+  },
+  {
+   "id": "R00379",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Copyright and style imitation"
+  },
+  {
+   "id": "R00380",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Chatbot content moderation audit"
+  },
+  {
+   "id": "R00381",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Generative AI governance lessons, no infrastructure angle"
+  }
+ ]
+}

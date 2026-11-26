@@ -1,0 +1,305 @@
+{
+ "label": "A:b007@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00301",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Single data-science agent; no multi-agent coordination or geopolitics"
+  },
+  {
+   "id": "R00302",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Single agent website hacking; cybersecurity only"
+  },
+  {
+   "id": "R00303",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM agent-based transport simulation; no policy or geopolitics"
+  },
+  {
+   "id": "R00304",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Two LLM agents for ontology matching; coordination angle unclear"
+  },
+  {
+   "id": "R00305",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Cloud compute orchestration for multi-agent AI; power or coordination angle unclear"
+  },
+  {
+   "id": "R00306",
+   "d": "include",
+   "code": "INC",
+   "why": "Agent infrastructure: protocols and governance shaping agent-to-agent interactions"
+  },
+  {
+   "id": "R00307",
+   "d": "include",
+   "code": "INC",
+   "why": "AI infrastructure sovereignty; data centres, control, jurisdiction"
+  },
+  {
+   "id": "R00308",
+   "d": "exclude",
+   "code": "E4",
+   "why": "Heterogeneous computing hardware for inference; no power analysis"
+  },
+  {
+   "id": "R00309",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Telecom RAN compute architecture; no governance or dependency"
+  },
+  {
+   "id": "R00310",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Review of agentic AI with multi-agent coordination; focus unclear"
+  },
+  {
+   "id": "R00311",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM cybersecurity for critical infrastructure; no geopolitical or dependency angle"
+  },
+  {
+   "id": "R00312",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Review of agentic AI with multi-agent coordination; focus unclear"
+  },
+  {
+   "id": "R00313",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Digital infrastructure bottlenecks forecast; resilience angle, power unclear"
+  },
+  {
+   "id": "R00314",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Technical HPC inference service; no governance analysis"
+  },
+  {
+   "id": "R00315",
+   "d": "include",
+   "code": "INC",
+   "why": "Facebook platform-as-infrastructure, governance and control mechanisms"
+  },
+  {
+   "id": "R00316",
+   "d": "include",
+   "code": "INC",
+   "why": "Platform power and governance over digital infrastructure; book"
+  },
+  {
+   "id": "R00317",
+   "d": "include",
+   "code": "INC",
+   "why": "Cloud infrastructure and platform dominance"
+  },
+  {
+   "id": "R00318",
+   "d": "include",
+   "code": "INC",
+   "why": "Platform infrastructure partnerships as nodes of power"
+  },
+  {
+   "id": "R00319",
+   "d": "include",
+   "code": "INC",
+   "why": "Technical dependency and platform monopolization in mobile ecosystem"
+  },
+  {
+   "id": "R00320",
+   "d": "include",
+   "code": "INC",
+   "why": "Cloud data centres and monopolization in computing industry"
+  },
+  {
+   "id": "R00321",
+   "d": "include",
+   "code": "INC",
+   "why": "Concentration of AI compute in Amazon, Google, Microsoft"
+  },
+  {
+   "id": "R00322",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Platform infrastructure and power topic fits; dissertation type uncertain"
+  },
+  {
+   "id": "R00323",
+   "d": "include",
+   "code": "INC",
+   "why": "Big Cloud market dominance in AI infrastructure"
+  },
+  {
+   "id": "R00324",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Historical cloud computing analysis; power or dependency angle unclear"
+  },
+  {
+   "id": "R00325",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Semiconductor and cloud supply chain resilience; type listed as report"
+  },
+  {
+   "id": "R00326",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Cloud PaaS power dependencies; focus on labour, infrastructure angle unclear"
+  },
+  {
+   "id": "R00327",
+   "d": "include",
+   "code": "INC",
+   "why": "Data centre economy: governance, sovereignty, resource dependencies"
+  },
+  {
+   "id": "R00328",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Netflix cloud and AI case study; no power or governance"
+  },
+  {
+   "id": "R00329",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Generic cloud digital transformation business chapter"
+  },
+  {
+   "id": "R00330",
+   "d": "include",
+   "code": "INC",
+   "why": "Cloud providers' sovereignty and dependency in university AI infrastructure"
+  },
+  {
+   "id": "R00331",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform firm political economy; no infrastructure angle"
+  },
+  {
+   "id": "R00332",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Platforms as rentier infrastructure; infrastructure power angle unclear"
+  },
+  {
+   "id": "R00333",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Platform infrastructuralization and power concentration governance"
+  },
+  {
+   "id": "R00334",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Uber and Airbnb production networks; no digital infrastructure focus"
+  },
+  {
+   "id": "R00335",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Digital labour platforms value networks; not infrastructure"
+  },
+  {
+   "id": "R00336",
+   "d": "exclude",
+   "code": "E2",
+   "why": "Think-tank report, no abstract content"
+  },
+  {
+   "id": "R00337",
+   "d": "include",
+   "code": "INC",
+   "why": "Compute as asset; Big Cloud dominance"
+  },
+  {
+   "id": "R00338",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Cloud infrastructure and AI scaling via patents; power angle unclear"
+  },
+  {
+   "id": "R00339",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Cloudification of AI infrastructure in vehicles; power angle unclear"
+  },
+  {
+   "id": "R00340",
+   "d": "include",
+   "code": "INC",
+   "why": "EU AI Act, cloud dependency on Big Tech"
+  },
+  {
+   "id": "R00341",
+   "d": "include",
+   "code": "INC",
+   "why": "Big Cloud control of computing infrastructure assets"
+  },
+  {
+   "id": "R00342",
+   "d": "include",
+   "code": "INC",
+   "why": "Political economy of AI, cloud infrastructure power"
+  },
+  {
+   "id": "R00343",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Platform governance agenda; infrastructure angle unclear"
+  },
+  {
+   "id": "R00344",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Pearson higher-education platform case; no infrastructure power"
+  },
+  {
+   "id": "R00345",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Media policy and content moderation; no infrastructure"
+  },
+  {
+   "id": "R00346",
+   "d": "exclude",
+   "code": "E6",
+   "why": "AI governance architecture; no infrastructure or dependency angle"
+  },
+  {
+   "id": "R00347",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform capitalism theory; no digital infrastructure focus"
+  },
+  {
+   "id": "R00348",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Mobile gaming market power; not infrastructure"
+  },
+  {
+   "id": "R00349",
+   "d": "include",
+   "code": "INC",
+   "why": "Geography of cloud GPU compute and AI governance geopolitics"
+  },
+  {
+   "id": "R00350",
+   "d": "include",
+   "code": "INC",
+   "why": "EU technological sovereignty and AI capital, state power"
+  }
+ ]
+}

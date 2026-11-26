@@ -1,0 +1,121 @@
+[
+ {
+  "label": "ADJ:b001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "context": {
+   "review_id": "468c885e-051f-4f80-a40f-14083906939c",
+   "dataset": "9c9233f663acc419acb336de30fe774a36c16d64aadcfc826d3d770b8505f14d",
+   "stage": "ta",
+   "protocol_hash": "6935712ceb2413b9b103ba4a48b9b4c0c41e517aafdd76fa458390db0702d453",
+   "config_hash": "f9d7d525c06932bbf25a49abb36c199768e5104dffeda0f2dbbc111ac8ac3bf8",
+   "content_id": "d699a431c6cd8d1a81ea9594d00ace42ebbf37e0a97fdf7e3cd63b7d198e523d",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/screening_protocol.md",
+   "context_id": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+  },
+  "prompt_file": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/prompts_adj/ADJ_b001.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "ADJ:b004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "context": {
+   "review_id": "468c885e-051f-4f80-a40f-14083906939c",
+   "dataset": "9c9233f663acc419acb336de30fe774a36c16d64aadcfc826d3d770b8505f14d",
+   "stage": "ta",
+   "protocol_hash": "6935712ceb2413b9b103ba4a48b9b4c0c41e517aafdd76fa458390db0702d453",
+   "config_hash": "f9d7d525c06932bbf25a49abb36c199768e5104dffeda0f2dbbc111ac8ac3bf8",
+   "content_id": "d699a431c6cd8d1a81ea9594d00ace42ebbf37e0a97fdf7e3cd63b7d198e523d",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/screening_protocol.md",
+   "context_id": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+  },
+  "prompt_file": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/prompts_adj/ADJ_b004.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "ADJ:b005@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "context": {
+   "review_id": "468c885e-051f-4f80-a40f-14083906939c",
+   "dataset": "9c9233f663acc419acb336de30fe774a36c16d64aadcfc826d3d770b8505f14d",
+   "stage": "ta",
+   "protocol_hash": "6935712ceb2413b9b103ba4a48b9b4c0c41e517aafdd76fa458390db0702d453",
+   "config_hash": "f9d7d525c06932bbf25a49abb36c199768e5104dffeda0f2dbbc111ac8ac3bf8",
+   "content_id": "d699a431c6cd8d1a81ea9594d00ace42ebbf37e0a97fdf7e3cd63b7d198e523d",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/screening_protocol.md",
+   "context_id": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+  },
+  "prompt_file": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/prompts_adj/ADJ_b005.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "ADJ:b006@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "context": {
+   "review_id": "468c885e-051f-4f80-a40f-14083906939c",
+   "dataset": "9c9233f663acc419acb336de30fe774a36c16d64aadcfc826d3d770b8505f14d",
+   "stage": "ta",
+   "protocol_hash": "6935712ceb2413b9b103ba4a48b9b4c0c41e517aafdd76fa458390db0702d453",
+   "config_hash": "f9d7d525c06932bbf25a49abb36c199768e5104dffeda0f2dbbc111ac8ac3bf8",
+   "content_id": "d699a431c6cd8d1a81ea9594d00ace42ebbf37e0a97fdf7e3cd63b7d198e523d",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/screening_protocol.md",
+   "context_id": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+  },
+  "prompt_file": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/prompts_adj/ADJ_b006.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "ADJ:b007@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "context": {
+   "review_id": "468c885e-051f-4f80-a40f-14083906939c",
+   "dataset": "9c9233f663acc419acb336de30fe774a36c16d64aadcfc826d3d770b8505f14d",
+   "stage": "ta",
+   "protocol_hash": "6935712ceb2413b9b103ba4a48b9b4c0c41e517aafdd76fa458390db0702d453",
+   "config_hash": "f9d7d525c06932bbf25a49abb36c199768e5104dffeda0f2dbbc111ac8ac3bf8",
+   "content_id": "d699a431c6cd8d1a81ea9594d00ace42ebbf37e0a97fdf7e3cd63b7d198e523d",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/screening_protocol.md",
+   "context_id": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+  },
+  "prompt_file": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/prompts_adj/ADJ_b007.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "ADJ:b008@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "context": {
+   "review_id": "468c885e-051f-4f80-a40f-14083906939c",
+   "dataset": "9c9233f663acc419acb336de30fe774a36c16d64aadcfc826d3d770b8505f14d",
+   "stage": "ta",
+   "protocol_hash": "6935712ceb2413b9b103ba4a48b9b4c0c41e517aafdd76fa458390db0702d453",
+   "config_hash": "f9d7d525c06932bbf25a49abb36c199768e5104dffeda0f2dbbc111ac8ac3bf8",
+   "content_id": "d699a431c6cd8d1a81ea9594d00ace42ebbf37e0a97fdf7e3cd63b7d198e523d",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/screening_protocol.md",
+   "context_id": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+  },
+  "prompt_file": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/prompts_adj/ADJ_b008.txt",
+  "model": "sonnet"
+ },
+ {
+  "label": "ADJ:b009@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "context": {
+   "review_id": "468c885e-051f-4f80-a40f-14083906939c",
+   "dataset": "9c9233f663acc419acb336de30fe774a36c16d64aadcfc826d3d770b8505f14d",
+   "stage": "ta",
+   "protocol_hash": "6935712ceb2413b9b103ba4a48b9b4c0c41e517aafdd76fa458390db0702d453",
+   "config_hash": "f9d7d525c06932bbf25a49abb36c199768e5104dffeda0f2dbbc111ac8ac3bf8",
+   "content_id": "d699a431c6cd8d1a81ea9594d00ace42ebbf37e0a97fdf7e3cd63b7d198e523d",
+   "config_scope": "stage-v1",
+   "revision": 1,
+   "protocol_path": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/screening_protocol.md",
+   "context_id": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+  },
+  "prompt_file": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/prompts_adj/ADJ_b009.txt",
+  "model": "sonnet"
+ }
+]

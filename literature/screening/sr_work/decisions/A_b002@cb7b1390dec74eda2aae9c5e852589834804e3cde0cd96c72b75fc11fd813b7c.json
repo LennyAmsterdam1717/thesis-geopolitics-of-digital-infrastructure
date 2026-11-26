@@ -1,0 +1,305 @@
+{
+ "label": "A:b002@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00051",
+   "d": "include",
+   "code": "INC",
+   "why": "China export control law analysis, 2021"
+  },
+  {
+   "id": "R00052",
+   "d": "include",
+   "code": "INC",
+   "why": "US semiconductor strategy and asymmetric interdependence"
+  },
+  {
+   "id": "R00053",
+   "d": "include",
+   "code": "INC",
+   "why": "Semiconductor value chain asymmetric interdependence, China autonomy"
+  },
+  {
+   "id": "R00054",
+   "d": "include",
+   "code": "INC",
+   "why": "Semiconductor GVC asymmetric interdependence US-China"
+  },
+  {
+   "id": "R00055",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General GVC literature review, not digital infrastructure"
+  },
+  {
+   "id": "R00056",
+   "d": "exclude",
+   "code": "E6",
+   "why": "No abstract; general GVC trade policy title"
+  },
+  {
+   "id": "R00057",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General GVC trade measurement, non-digital"
+  },
+  {
+   "id": "R00058",
+   "d": "include",
+   "code": "INC",
+   "why": "US-China chip war, interdependence and strategic autonomy"
+  },
+  {
+   "id": "R00059",
+   "d": "include",
+   "code": "INC",
+   "why": "China semiconductor supply chain security and autonomy"
+  },
+  {
+   "id": "R00060",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General GVC development report, not digital infrastructure"
+  },
+  {
+   "id": "R00061",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Corporate capital structure finance, no power or dependency analysis"
+  },
+  {
+   "id": "R00062",
+   "d": "include",
+   "code": "INC",
+   "why": "Cloud infrastructure dependence of AI on Big Tech"
+  },
+  {
+   "id": "R00063",
+   "d": "include",
+   "code": "INC",
+   "why": "Big-tech AI partnerships, power imbalance and dependency"
+  },
+  {
+   "id": "R00064",
+   "d": "include",
+   "code": "INC",
+   "why": "Cloud platform infrastructural power in AI"
+  },
+  {
+   "id": "R00065",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Global South AI legal framework; compute and datacentre angle unclear"
+  },
+  {
+   "id": "R00066",
+   "d": "include",
+   "code": "INC",
+   "why": "Cloud as AI infrastructure, Big Tech political economy"
+  },
+  {
+   "id": "R00067",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital sovereignty, cloud infrastructural dependence"
+  },
+  {
+   "id": "R00068",
+   "d": "exclude",
+   "code": "E6",
+   "why": "AI in power distribution networks review"
+  },
+  {
+   "id": "R00069",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Smart maintenance scheduling method, not geopolitics"
+  },
+  {
+   "id": "R00070",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agricultural monitoring system engineering"
+  },
+  {
+   "id": "R00071",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "AI as infrastructure with lock-in and dependencies; power angle unclear"
+  },
+  {
+   "id": "R00072",
+   "d": "include",
+   "code": "INC",
+   "why": "Compute governance, concentrated supply chain, export controls"
+  },
+  {
+   "id": "R00073",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Language Italian, no abstract"
+  },
+  {
+   "id": "R00074",
+   "d": "include",
+   "code": "INC",
+   "why": "China AI strategy, chips and governance export"
+  },
+  {
+   "id": "R00075",
+   "d": "include",
+   "code": "INC",
+   "why": "Hardware-level AI compute governance, treaty verification"
+  },
+  {
+   "id": "R00076",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Technical AI governance; infrastructure or compute angle unclear"
+  },
+  {
+   "id": "R00077",
+   "d": "include",
+   "code": "INC",
+   "why": "AI chips, compute concentration, export controls and industrial policy"
+  },
+  {
+   "id": "R00078",
+   "d": "include",
+   "code": "INC",
+   "why": "Compute governance and evasion via distributed training"
+  },
+  {
+   "id": "R00079",
+   "d": "include",
+   "code": "INC",
+   "why": "GPU telemetry for compute governance"
+  },
+  {
+   "id": "R00080",
+   "d": "include",
+   "code": "INC",
+   "why": "Global compute governance, export controls, supply chain"
+  },
+  {
+   "id": "R00081",
+   "d": "exclude",
+   "code": "E4",
+   "why": "DFT chip test engineering only"
+  },
+  {
+   "id": "R00082",
+   "d": "include",
+   "code": "INC",
+   "why": "Public supercomputers, technological sovereignty, governance"
+  },
+  {
+   "id": "R00083",
+   "d": "include",
+   "code": "INC",
+   "why": "Sovereign AI supercomputers landscape and governance"
+  },
+  {
+   "id": "R00084",
+   "d": "include",
+   "code": "INC",
+   "why": "AI supercomputer ownership and global distribution, policy"
+  },
+  {
+   "id": "R00085",
+   "d": "include",
+   "code": "INC",
+   "why": "AI data centres and public supercomputers, value capture"
+  },
+  {
+   "id": "R00086",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General AI in public administration review"
+  },
+  {
+   "id": "R00087",
+   "d": "include",
+   "code": "INC",
+   "why": "AI data centres and public supercomputers, value capture"
+  },
+  {
+   "id": "R00088",
+   "d": "exclude",
+   "code": "E4",
+   "why": "Supercomputer system architecture description"
+  },
+  {
+   "id": "R00089",
+   "d": "exclude",
+   "code": "E4",
+   "why": "Supercomputer architecture and benchmarks"
+  },
+  {
+   "id": "R00090",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Public perceptions of AI survey"
+  },
+  {
+   "id": "R00091",
+   "d": "include",
+   "code": "INC",
+   "why": "AI sovereignty and digital public infrastructure India Brazil"
+  },
+  {
+   "id": "R00092",
+   "d": "include",
+   "code": "INC",
+   "why": "EU cloud sovereignty and strategic dependencies"
+  },
+  {
+   "id": "R00093",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital sovereignty, Gaia-X cloud project"
+  },
+  {
+   "id": "R00094",
+   "d": "include",
+   "code": "INC",
+   "why": "EuroStack digital sovereignty, chips, cloud dependence"
+  },
+  {
+   "id": "R00095",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital sovereignty, cloud, national infrastructures"
+  },
+  {
+   "id": "R00096",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Digital sovereignty chapter; abstract garbled, content unclear"
+  },
+  {
+   "id": "R00097",
+   "d": "include",
+   "code": "INC",
+   "why": "Gaia-X cloud dependence on US providers, sovereignty"
+  },
+  {
+   "id": "R00098",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Digital sovereignty in finance regulation; infrastructure angle unclear"
+  },
+  {
+   "id": "R00099",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital sovereignty metrics, infrastructure dependencies"
+  },
+  {
+   "id": "R00100",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital sovereignty concept essay, 2020"
+  }
+ ]
+}

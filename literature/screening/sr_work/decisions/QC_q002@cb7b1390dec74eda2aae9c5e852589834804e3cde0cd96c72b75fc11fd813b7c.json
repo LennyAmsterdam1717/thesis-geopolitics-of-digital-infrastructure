@@ -1,0 +1,65 @@
+{
+ "label": "QC:q002@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00362",
+   "d": "exclude",
+   "code": "E6",
+   "why": "AI project management and governance across sectors; no power or dependency angle"
+  },
+  {
+   "id": "R00364",
+   "d": "exclude",
+   "code": "E6",
+   "why": "AI adoption in public administration; no infrastructure power or dependency analysis"
+  },
+  {
+   "id": "R00365",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "AI safety and governance for critical digital infrastructure with geopolitical framing; infrastructure angle unclear"
+  },
+  {
+   "id": "R00366",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Enterprise shadow AI cybersecurity risk; no geopolitical or infrastructure dependency angle"
+  },
+  {
+   "id": "R00367",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Header language is Turkish, not English"
+  },
+  {
+   "id": "R00376",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Disability inclusion in generative AI policy; no infrastructure or power-dependency angle"
+  },
+  {
+   "id": "R00378",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Platform power and OpenAI policy influence; unclear whether platforms are analysed as infrastructure"
+  },
+  {
+   "id": "R00382",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Copyright and information commons in AI governance; no infrastructure angle"
+  },
+  {
+   "id": "R00383",
+   "d": "exclude",
+   "code": "E6",
+   "why": "UK AI policy framing and agenda-setting; no infrastructure, compute or dependency focus"
+  },
+  {
+   "id": "R00384",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Conceptual scale work in AI governance and journalism; infrastructure only mentioned in passing"
+  }
+ ]
+}

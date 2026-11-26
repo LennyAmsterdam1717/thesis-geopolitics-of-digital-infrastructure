@@ -1,0 +1,5859 @@
+[
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/A_b001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "A:b001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00001",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Generative AI governance under EU AI Act, no infrastructure or dependency angle"
+   },
+   {
+    "id": "R00002",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI governance special issue mentions infrastructures; unclear if infrastructure power analysed"
+   },
+   {
+    "id": "R00003",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty and technological dependencies in public procurement"
+   },
+   {
+    "id": "R00004",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Chinese business geopolitics, no digital infrastructure angle in title"
+   },
+   {
+    "id": "R00005",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Export control geopolitics for military technology; digital or chip angle unclear"
+   },
+   {
+    "id": "R00006",
+    "d": "include",
+    "code": "INC",
+    "why": "US export controls on Chinese semiconductors, chokepoints"
+   },
+   {
+    "id": "R00007",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor supply chain controls and dependence in East Asia"
+   },
+   {
+    "id": "R00008",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cleantech geopolitics; mentions digital infrastructure and semiconductors only partly"
+   },
+   {
+    "id": "R00009",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor interdependence as weaponized chokepoint"
+   },
+   {
+    "id": "R00010",
+    "d": "include",
+    "code": "INC",
+    "why": "AI geopolitics, compute, semiconductors, export controls"
+   },
+   {
+    "id": "R00011",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Energy transition geopolitics, not digital infrastructure"
+   },
+   {
+    "id": "R00012",
+    "d": "include",
+    "code": "INC",
+    "why": "US-China chip export controls and adaptation"
+   },
+   {
+    "id": "R00013",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor geopolitics, export controls, strategic autonomy"
+   },
+   {
+    "id": "R00014",
+    "d": "include",
+    "code": "INC",
+    "why": "Weaponized interdependence in semiconductors, chokepoints"
+   },
+   {
+    "id": "R00015",
+    "d": "include",
+    "code": "INC",
+    "why": "Submarine cables, weaponized interdependence, private infrastructure"
+   },
+   {
+    "id": "R00016",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; weaponized interdependence in financial infrastructure, digital angle unclear"
+   },
+   {
+    "id": "R00017",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Critical minerals and climate governance, not digital infrastructure"
+   },
+   {
+    "id": "R00018",
+    "d": "include",
+    "code": "INC",
+    "why": "Sovereign AI, compute, weaponized interdependence"
+   },
+   {
+    "id": "R00019",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General trade and sanctions interdependence, not digital infrastructure"
+   },
+   {
+    "id": "R00020",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Critical minerals and Greenland, non-digital goods"
+   },
+   {
+    "id": "R00021",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Landlocked economies trade diversification, not digital infrastructure"
+   },
+   {
+    "id": "R00022",
+    "d": "include",
+    "code": "INC",
+    "why": "Frontier semiconductor governance, ASML and TSMC chokehold"
+   },
+   {
+    "id": "R00023",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor chokepoints and geopolitical power"
+   },
+   {
+    "id": "R00024",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor supply chain networks and weaponized interdependence"
+   },
+   {
+    "id": "R00025",
+    "d": "include",
+    "code": "INC",
+    "why": "EU supply security including semiconductors, weaponised supply chains"
+   },
+   {
+    "id": "R00026",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor supply chain vulnerability and geopolitical resilience review"
+   },
+   {
+    "id": "R00027",
+    "d": "include",
+    "code": "INC",
+    "why": "Huawei and China chip self-sufficiency under Entity List"
+   },
+   {
+    "id": "R00028",
+    "d": "include",
+    "code": "INC",
+    "why": "US-China chip supply chains, export controls"
+   },
+   {
+    "id": "R00029",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor supply chain restructuring, security, chokepoints"
+   },
+   {
+    "id": "R00030",
+    "d": "include",
+    "code": "INC",
+    "why": "TSMC geoeconomics, export controls, chip rivalry"
+   },
+   {
+    "id": "R00031",
+    "d": "include",
+    "code": "INC",
+    "why": "Geopolitical risk, export controls in semiconductor supply chains"
+   },
+   {
+    "id": "R00032",
+    "d": "include",
+    "code": "INC",
+    "why": "EU Chips Act and semiconductor sovereignty"
+   },
+   {
+    "id": "R00033",
+    "d": "include",
+    "code": "INC",
+    "why": "EU Chips Act industrial policy evaluation"
+   },
+   {
+    "id": "R00034",
+    "d": "include",
+    "code": "INC",
+    "why": "European Chips Act, strategic dependence, resilience"
+   },
+   {
+    "id": "R00035",
+    "d": "include",
+    "code": "INC",
+    "why": "CHIPS Act industrial policy and security assessment"
+   },
+   {
+    "id": "R00036",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests CHIPS Act geopolitics"
+   },
+   {
+    "id": "R00037",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Japanese-language record"
+   },
+   {
+    "id": "R00038",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests EU Chips Act policy"
+   },
+   {
+    "id": "R00039",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; quantum act policy, infrastructure angle unclear"
+   },
+   {
+    "id": "R00040",
+    "d": "include",
+    "code": "INC",
+    "why": "CHIPS Act review, supply chain resilience, national security"
+   },
+   {
+    "id": "R00041",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests Chips Act strategic autonomy"
+   },
+   {
+    "id": "R00042",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "US export control extraterritorial law; chip or digital focus not stated"
+   },
+   {
+    "id": "R00043",
+    "d": "include",
+    "code": "INC",
+    "why": "US-China tech war export controls on emerging technologies"
+   },
+   {
+    "id": "R00044",
+    "d": "include",
+    "code": "INC",
+    "why": "US export control law on high-tech and China response"
+   },
+   {
+    "id": "R00045",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General extraterritorial US law, no digital infrastructure focus"
+   },
+   {
+    "id": "R00046",
+    "d": "include",
+    "code": "INC",
+    "why": "US export controls on emerging technology toward China"
+   },
+   {
+    "id": "R00047",
+    "d": "include",
+    "code": "INC",
+    "why": "China digital sovereignty and extraterritorial regulation"
+   },
+   {
+    "id": "R00048",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "China export restrictions as geopolitical tool; digital focus unclear"
+   },
+   {
+    "id": "R00049",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "China export control regime and technological governance; abstract fragmentary"
+   },
+   {
+    "id": "R00050",
+    "d": "exclude",
+    "code": "E6",
+    "why": "US patent damages law, no digital infrastructure angle"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/B_b001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "B:b001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00001",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI Act governance of generative AI; infrastructure or dependency angle unclear"
+   },
+   {
+    "id": "R00002",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Generative AI governance across infrastructures; dependency or power angle unclear"
+   },
+   {
+    "id": "R00003",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty and dependencies on non-European AI providers via procurement"
+   },
+   {
+    "id": "R00004",
+    "d": "exclude",
+    "code": "E6",
+    "why": "No abstract; title suggests general China business geopolitics, not digital infrastructure"
+   },
+   {
+    "id": "R00005",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Military technology export control; no digital or semiconductor infrastructure focus"
+   },
+   {
+    "id": "R00006",
+    "d": "include",
+    "code": "INC",
+    "why": "US export controls and China semiconductor chokepoints"
+   },
+   {
+    "id": "R00007",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor supply chain controls and dependence in East Asia"
+   },
+   {
+    "id": "R00008",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cleantech geopolitics; semiconductor and digital infrastructure only mentioned, depth unclear"
+   },
+   {
+    "id": "R00009",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor weaponized interdependence and chokepoints"
+   },
+   {
+    "id": "R00010",
+    "d": "include",
+    "code": "INC",
+    "why": "AI geopolitics via compute, semiconductors, chokepoints, export controls"
+   },
+   {
+    "id": "R00011",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Energy transition geopolitics, not digital or semiconductor infrastructure"
+   },
+   {
+    "id": "R00012",
+    "d": "include",
+    "code": "INC",
+    "why": "US-China chip export controls and strategic adaptation"
+   },
+   {
+    "id": "R00013",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor geopolitics, export controls, strategic autonomy"
+   },
+   {
+    "id": "R00014",
+    "d": "include",
+    "code": "INC",
+    "why": "Weaponized interdependence, chokepoints in semiconductors and export controls"
+   },
+   {
+    "id": "R00015",
+    "d": "include",
+    "code": "INC",
+    "why": "Submarine cable infrastructure in weaponized interdependence"
+   },
+   {
+    "id": "R00016",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; weaponized interdependence in financial and ledger infrastructure"
+   },
+   {
+    "id": "R00017",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Critical minerals and clean energy, not digital infrastructure"
+   },
+   {
+    "id": "R00018",
+    "d": "include",
+    "code": "INC",
+    "why": "Sovereign AI, compute, weaponized interdependence at cognitive layer"
+   },
+   {
+    "id": "R00019",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General trade and sanctions interdependence, no digital infrastructure focus"
+   },
+   {
+    "id": "R00020",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Critical minerals and Greenland, not digital infrastructure"
+   },
+   {
+    "id": "R00021",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Trade diversification of landlocked economies, not digital infrastructure"
+   },
+   {
+    "id": "R00022",
+    "d": "include",
+    "code": "INC",
+    "why": "Frontier semiconductor governance, ASML/TSMC chokehold and export restrictions"
+   },
+   {
+    "id": "R00023",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor supply chain chokepoints and geopolitical power"
+   },
+   {
+    "id": "R00024",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor supply chain network weaponization"
+   },
+   {
+    "id": "R00025",
+    "d": "include",
+    "code": "INC",
+    "why": "EU supply security including semiconductors, weaponisation of supply chains"
+   },
+   {
+    "id": "R00026",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor supply chain geopolitical vulnerabilities and resilience review"
+   },
+   {
+    "id": "R00027",
+    "d": "include",
+    "code": "INC",
+    "why": "Huawei in China's semiconductor supply chain, Entity List"
+   },
+   {
+    "id": "R00028",
+    "d": "include",
+    "code": "INC",
+    "why": "US-China chip supply chain export controls"
+   },
+   {
+    "id": "R00029",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor supply chain restructuring, chokepoints, industrial policy"
+   },
+   {
+    "id": "R00030",
+    "d": "include",
+    "code": "INC",
+    "why": "TSMC geoeconomics, export controls, chip rivalry"
+   },
+   {
+    "id": "R00031",
+    "d": "include",
+    "code": "INC",
+    "why": "Geopolitical risk, export controls, chokepoints in semiconductor supply chains"
+   },
+   {
+    "id": "R00032",
+    "d": "include",
+    "code": "INC",
+    "why": "EU Chips Act and semiconductor sovereignty dependence"
+   },
+   {
+    "id": "R00033",
+    "d": "include",
+    "code": "INC",
+    "why": "EU Chips Act industrial policy evaluation"
+   },
+   {
+    "id": "R00034",
+    "d": "include",
+    "code": "INC",
+    "why": "European Chips Act, strategic autonomy, supply-chain dependence"
+   },
+   {
+    "id": "R00035",
+    "d": "include",
+    "code": "INC",
+    "why": "CHIPS Act subsidies, security, import reliance"
+   },
+   {
+    "id": "R00036",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests CHIPS Act techno-geopolitics"
+   },
+   {
+    "id": "R00037",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Japanese-language record"
+   },
+   {
+    "id": "R00038",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests EU Chips Act governance"
+   },
+   {
+    "id": "R00039",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; European Quantum Act, infrastructure angle unclear"
+   },
+   {
+    "id": "R00040",
+    "d": "include",
+    "code": "INC",
+    "why": "CHIPS Act review, supply chain resilience, national security"
+   },
+   {
+    "id": "R00041",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests Chips Act strategic autonomy"
+   },
+   {
+    "id": "R00042",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "US export control law extraterritoriality; digital or chip focus not stated"
+   },
+   {
+    "id": "R00043",
+    "d": "include",
+    "code": "INC",
+    "why": "US-China tech war export controls on emerging technologies"
+   },
+   {
+    "id": "R00044",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "US export control law toward China high-tech; digital focus unclear"
+   },
+   {
+    "id": "R00045",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General extraterritorial US law, no digital infrastructure focus"
+   },
+   {
+    "id": "R00046",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "US export controls on emerging technology; digital or chip focus unclear"
+   },
+   {
+    "id": "R00047",
+    "d": "include",
+    "code": "INC",
+    "why": "China's digital sovereignty and extraterritorial regulation"
+   },
+   {
+    "id": "R00048",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "China export restrictions as geopolitical tool; digital angle unclear"
+   },
+   {
+    "id": "R00049",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "China export controls and technological governance; abstract truncated"
+   },
+   {
+    "id": "R00050",
+    "d": "exclude",
+    "code": "E6",
+    "why": "US patent law damages, not digital infrastructure"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/A_b002@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "A:b002@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00051",
+    "d": "include",
+    "code": "INC",
+    "why": "China export control law analysis, 2021"
+   },
+   {
+    "id": "R00052",
+    "d": "include",
+    "code": "INC",
+    "why": "US semiconductor strategy and asymmetric interdependence"
+   },
+   {
+    "id": "R00053",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor value chain asymmetric interdependence, China autonomy"
+   },
+   {
+    "id": "R00054",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor GVC asymmetric interdependence US-China"
+   },
+   {
+    "id": "R00055",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General GVC literature review, not digital infrastructure"
+   },
+   {
+    "id": "R00056",
+    "d": "exclude",
+    "code": "E6",
+    "why": "No abstract; general GVC trade policy title"
+   },
+   {
+    "id": "R00057",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General GVC trade measurement, non-digital"
+   },
+   {
+    "id": "R00058",
+    "d": "include",
+    "code": "INC",
+    "why": "US-China chip war, interdependence and strategic autonomy"
+   },
+   {
+    "id": "R00059",
+    "d": "include",
+    "code": "INC",
+    "why": "China semiconductor supply chain security and autonomy"
+   },
+   {
+    "id": "R00060",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General GVC development report, not digital infrastructure"
+   },
+   {
+    "id": "R00061",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Corporate capital structure finance, no power or dependency analysis"
+   },
+   {
+    "id": "R00062",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud infrastructure dependence of AI on Big Tech"
+   },
+   {
+    "id": "R00063",
+    "d": "include",
+    "code": "INC",
+    "why": "Big-tech AI partnerships, power imbalance and dependency"
+   },
+   {
+    "id": "R00064",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud platform infrastructural power in AI"
+   },
+   {
+    "id": "R00065",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Global South AI legal framework; compute and datacentre angle unclear"
+   },
+   {
+    "id": "R00066",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud as AI infrastructure, Big Tech political economy"
+   },
+   {
+    "id": "R00067",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty, cloud infrastructural dependence"
+   },
+   {
+    "id": "R00068",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI in power distribution networks review"
+   },
+   {
+    "id": "R00069",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Smart maintenance scheduling method, not geopolitics"
+   },
+   {
+    "id": "R00070",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agricultural monitoring system engineering"
+   },
+   {
+    "id": "R00071",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI as infrastructure with lock-in and dependencies; power angle unclear"
+   },
+   {
+    "id": "R00072",
+    "d": "include",
+    "code": "INC",
+    "why": "Compute governance, concentrated supply chain, export controls"
+   },
+   {
+    "id": "R00073",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Language Italian, no abstract"
+   },
+   {
+    "id": "R00074",
+    "d": "include",
+    "code": "INC",
+    "why": "China AI strategy, chips and governance export"
+   },
+   {
+    "id": "R00075",
+    "d": "include",
+    "code": "INC",
+    "why": "Hardware-level AI compute governance, treaty verification"
+   },
+   {
+    "id": "R00076",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Technical AI governance; infrastructure or compute angle unclear"
+   },
+   {
+    "id": "R00077",
+    "d": "include",
+    "code": "INC",
+    "why": "AI chips, compute concentration, export controls and industrial policy"
+   },
+   {
+    "id": "R00078",
+    "d": "include",
+    "code": "INC",
+    "why": "Compute governance and evasion via distributed training"
+   },
+   {
+    "id": "R00079",
+    "d": "include",
+    "code": "INC",
+    "why": "GPU telemetry for compute governance"
+   },
+   {
+    "id": "R00080",
+    "d": "include",
+    "code": "INC",
+    "why": "Global compute governance, export controls, supply chain"
+   },
+   {
+    "id": "R00081",
+    "d": "exclude",
+    "code": "E4",
+    "why": "DFT chip test engineering only"
+   },
+   {
+    "id": "R00082",
+    "d": "include",
+    "code": "INC",
+    "why": "Public supercomputers, technological sovereignty, governance"
+   },
+   {
+    "id": "R00083",
+    "d": "include",
+    "code": "INC",
+    "why": "Sovereign AI supercomputers landscape and governance"
+   },
+   {
+    "id": "R00084",
+    "d": "include",
+    "code": "INC",
+    "why": "AI supercomputer ownership and global distribution, policy"
+   },
+   {
+    "id": "R00085",
+    "d": "include",
+    "code": "INC",
+    "why": "AI data centres and public supercomputers, value capture"
+   },
+   {
+    "id": "R00086",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General AI in public administration review"
+   },
+   {
+    "id": "R00087",
+    "d": "include",
+    "code": "INC",
+    "why": "AI data centres and public supercomputers, value capture"
+   },
+   {
+    "id": "R00088",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Supercomputer system architecture description"
+   },
+   {
+    "id": "R00089",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Supercomputer architecture and benchmarks"
+   },
+   {
+    "id": "R00090",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Public perceptions of AI survey"
+   },
+   {
+    "id": "R00091",
+    "d": "include",
+    "code": "INC",
+    "why": "AI sovereignty and digital public infrastructure India Brazil"
+   },
+   {
+    "id": "R00092",
+    "d": "include",
+    "code": "INC",
+    "why": "EU cloud sovereignty and strategic dependencies"
+   },
+   {
+    "id": "R00093",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty, Gaia-X cloud project"
+   },
+   {
+    "id": "R00094",
+    "d": "include",
+    "code": "INC",
+    "why": "EuroStack digital sovereignty, chips, cloud dependence"
+   },
+   {
+    "id": "R00095",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty, cloud, national infrastructures"
+   },
+   {
+    "id": "R00096",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Digital sovereignty chapter; abstract garbled, content unclear"
+   },
+   {
+    "id": "R00097",
+    "d": "include",
+    "code": "INC",
+    "why": "Gaia-X cloud dependence on US providers, sovereignty"
+   },
+   {
+    "id": "R00098",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Digital sovereignty in finance regulation; infrastructure angle unclear"
+   },
+   {
+    "id": "R00099",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty metrics, infrastructure dependencies"
+   },
+   {
+    "id": "R00100",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty concept essay, 2020"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/B_b002@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "B:b002@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00051",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Chinese export control law; unclear if digital/semiconductor focus"
+   },
+   {
+    "id": "R00052",
+    "d": "include",
+    "code": "INC",
+    "why": "US semiconductor strategy, asymmetric interdependence"
+   },
+   {
+    "id": "R00053",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor value chain interdependence, China autonomy"
+   },
+   {
+    "id": "R00054",
+    "d": "include",
+    "code": "INC",
+    "why": "Semiconductor GVC asymmetric interdependence, US-China"
+   },
+   {
+    "id": "R00055",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General GVC review, not digital infrastructure"
+   },
+   {
+    "id": "R00056",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Generic GVC trade policy, no digital/semiconductor cue"
+   },
+   {
+    "id": "R00057",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General GVC trade measurement"
+   },
+   {
+    "id": "R00058",
+    "d": "include",
+    "code": "INC",
+    "why": "US-China chip war, strategic autonomy"
+   },
+   {
+    "id": "R00059",
+    "d": "include",
+    "code": "INC",
+    "why": "China semiconductor supply chain insecurity and autonomy"
+   },
+   {
+    "id": "R00060",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General GVC development report, not digital infrastructure"
+   },
+   {
+    "id": "R00061",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Corporate capital structure in semiconductor firms"
+   },
+   {
+    "id": "R00062",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud infrastructure dependence of AI on Big Tech"
+   },
+   {
+    "id": "R00063",
+    "d": "include",
+    "code": "INC",
+    "why": "Big-tech AI partnerships, power imbalance and dependency"
+   },
+   {
+    "id": "R00064",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud infrastructural power in AI political economy"
+   },
+   {
+    "id": "R00065",
+    "d": "include",
+    "code": "INC",
+    "why": "Global South AI compute, geopolitics, legal infrastructure"
+   },
+   {
+    "id": "R00066",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud as AI infrastructure, Big Tech political economy"
+   },
+   {
+    "id": "R00067",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty, infrastructural dependence on Big Tech"
+   },
+   {
+    "id": "R00068",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI in power distribution networks review"
+   },
+   {
+    "id": "R00069",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Smart maintenance scheduling method"
+   },
+   {
+    "id": "R00070",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agricultural monitoring system engineering"
+   },
+   {
+    "id": "R00071",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI as infrastructure lock-in; dependency angle mainly environmental"
+   },
+   {
+    "id": "R00072",
+    "d": "include",
+    "code": "INC",
+    "why": "Compute governance, concentrated supply chain, export controls"
+   },
+   {
+    "id": "R00073",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Language is Italian"
+   },
+   {
+    "id": "R00074",
+    "d": "include",
+    "code": "INC",
+    "why": "China AI export strategy, chips, governance"
+   },
+   {
+    "id": "R00075",
+    "d": "include",
+    "code": "INC",
+    "why": "Hardware-level compute governance, treaty verification"
+   },
+   {
+    "id": "R00076",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Technical AI governance; infrastructure angle unclear"
+   },
+   {
+    "id": "R00077",
+    "d": "include",
+    "code": "INC",
+    "why": "Chips, compute concentration, industrial policy, export controls"
+   },
+   {
+    "id": "R00078",
+    "d": "include",
+    "code": "INC",
+    "why": "Compute governance, chip tracking, evasion"
+   },
+   {
+    "id": "R00079",
+    "d": "include",
+    "code": "INC",
+    "why": "GPU telemetry for compute infrastructure governance"
+   },
+   {
+    "id": "R00080",
+    "d": "include",
+    "code": "INC",
+    "why": "Global compute governance, export controls, supply chain"
+   },
+   {
+    "id": "R00081",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Chip design-for-test engineering"
+   },
+   {
+    "id": "R00082",
+    "d": "include",
+    "code": "INC",
+    "why": "Public supercomputers, technological sovereignty, governance"
+   },
+   {
+    "id": "R00083",
+    "d": "include",
+    "code": "INC",
+    "why": "Sovereign AI supercomputers, governance models"
+   },
+   {
+    "id": "R00084",
+    "d": "include",
+    "code": "INC",
+    "why": "AI supercomputer ownership and global distribution"
+   },
+   {
+    "id": "R00085",
+    "d": "include",
+    "code": "INC",
+    "why": "European AI data centres, ownership and value capture"
+   },
+   {
+    "id": "R00086",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI in public administration, no infrastructure angle"
+   },
+   {
+    "id": "R00087",
+    "d": "include",
+    "code": "INC",
+    "why": "European AI data centres, ownership and value capture"
+   },
+   {
+    "id": "R00088",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Supercomputer architecture description"
+   },
+   {
+    "id": "R00089",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Supercomputer system architecture and benchmarks"
+   },
+   {
+    "id": "R00090",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Public perceptions of AI survey"
+   },
+   {
+    "id": "R00091",
+    "d": "include",
+    "code": "INC",
+    "why": "AI sovereignty and digital public infrastructure, India Brazil"
+   },
+   {
+    "id": "R00092",
+    "d": "include",
+    "code": "INC",
+    "why": "EU cloud sovereignty, strategic dependencies"
+   },
+   {
+    "id": "R00093",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty, Gaia-X cloud project"
+   },
+   {
+    "id": "R00094",
+    "d": "include",
+    "code": "INC",
+    "why": "EuroStack digital sovereignty, strategic autonomy"
+   },
+   {
+    "id": "R00095",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty, national digital infrastructures, cloud"
+   },
+   {
+    "id": "R00096",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "EU digital sovereignty chapter; garbled abstract"
+   },
+   {
+    "id": "R00097",
+    "d": "include",
+    "code": "INC",
+    "why": "Gaia-X cloud dependence on US providers"
+   },
+   {
+    "id": "R00098",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Digital sovereignty in crypto-finance regulation; infrastructure angle unclear"
+   },
+   {
+    "id": "R00099",
+    "d": "include",
+    "code": "INC",
+    "why": "EU digital sovereignty metrics, dependencies, infrastructures"
+   },
+   {
+    "id": "R00100",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty concept and policy discourse"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/A_b003@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "A:b003@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00101",
+    "d": "include",
+    "code": "INC",
+    "why": "EU digital sovereignty capacities across stack layers"
+   },
+   {
+    "id": "R00102",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Language is Ukrainian, not English"
+   },
+   {
+    "id": "R00103",
+    "d": "include",
+    "code": "INC",
+    "why": "EU technological sovereignty and digital policy"
+   },
+   {
+    "id": "R00104",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty and strategic autonomy, geopoliticisation of EU digital policy"
+   },
+   {
+    "id": "R00105",
+    "d": "include",
+    "code": "INC",
+    "why": "Academic reference on EU digital sovereignty and infrastructure"
+   },
+   {
+    "id": "R00106",
+    "d": "include",
+    "code": "INC",
+    "why": "Technological sovereignty and strategic autonomy, digital infrastructure"
+   },
+   {
+    "id": "R00107",
+    "d": "include",
+    "code": "INC",
+    "why": "Metrology infrastructure and technological sovereignty, semiconductors"
+   },
+   {
+    "id": "R00108",
+    "d": "include",
+    "code": "INC",
+    "why": "Subsea cable dependencies and strategic autonomy"
+   },
+   {
+    "id": "R00109",
+    "d": "include",
+    "code": "INC",
+    "why": "Legal perspective on technological sovereignty and strategic autonomy"
+   },
+   {
+    "id": "R00110",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital infrastructure and technological sovereignty in middle-power geopolitics"
+   },
+   {
+    "id": "R00111",
+    "d": "include",
+    "code": "INC",
+    "why": "Technological sovereignty, control of data and infrastructure"
+   },
+   {
+    "id": "R00112",
+    "d": "include",
+    "code": "INC",
+    "why": "No abstract; title on AI infrastructure political economy and dependency"
+   },
+   {
+    "id": "R00113",
+    "d": "include",
+    "code": "INC",
+    "why": "NVIDIA AI chips, strategic control, export and antitrust politics"
+   },
+   {
+    "id": "R00114",
+    "d": "include",
+    "code": "INC",
+    "why": "Political economy of AI compute infrastructure and control"
+   },
+   {
+    "id": "R00115",
+    "d": "include",
+    "code": "INC",
+    "why": "Sovereign AI dependencies across chips, compute, cloud"
+   },
+   {
+    "id": "R00116",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI regulation geopolitics and concentration; infrastructure angle unclear"
+   },
+   {
+    "id": "R00117",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Energy financing for AI data centres; political-economy angle unclear"
+   },
+   {
+    "id": "R00118",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Technical data-centre survey, no abstract, no power or dependency angle"
+   },
+   {
+    "id": "R00119",
+    "d": "include",
+    "code": "INC",
+    "why": "Law, export controls and political economy of AI production"
+   },
+   {
+    "id": "R00120",
+    "d": "include",
+    "code": "INC",
+    "why": "Politics and power of AI infrastructure, democratising compute"
+   },
+   {
+    "id": "R00121",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent orchestration vs single agent comparison"
+   },
+   {
+    "id": "R00122",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent workflow orchestration system for LLM agents"
+   },
+   {
+    "id": "R00123",
+    "d": "include",
+    "code": "INC",
+    "why": "Learned multi-agent orchestration design"
+   },
+   {
+    "id": "R00124",
+    "d": "include",
+    "code": "INC",
+    "why": "Reward modeling for multi-agent orchestrators"
+   },
+   {
+    "id": "R00125",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark for multi-agent orchestration prompting"
+   },
+   {
+    "id": "R00126",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent coordination structure and orchestration"
+   },
+   {
+    "id": "R00127",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM-orchestrated multi-agent framework with central orchestration layer"
+   },
+   {
+    "id": "R00128",
+    "d": "include",
+    "code": "INC",
+    "why": "Plan-execute-verify multi-agent orchestration framework"
+   },
+   {
+    "id": "R00129",
+    "d": "include",
+    "code": "INC",
+    "why": "Protocol-layer coordination for multi-agent LLMs, failure reduction"
+   },
+   {
+    "id": "R00130",
+    "d": "include",
+    "code": "INC",
+    "why": "Failure localization in multi-agent LLM systems"
+   },
+   {
+    "id": "R00131",
+    "d": "include",
+    "code": "INC",
+    "why": "Cooperation and coordination failures among LLM agents"
+   },
+   {
+    "id": "R00132",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Agent failure synthesis; multi-agent coordination only one cluster"
+   },
+   {
+    "id": "R00133",
+    "d": "include",
+    "code": "INC",
+    "why": "Failure management including inter-agent coordination in MAS"
+   },
+   {
+    "id": "R00134",
+    "d": "include",
+    "code": "INC",
+    "why": "Improving coordination among LLM multi-agent systems"
+   },
+   {
+    "id": "R00135",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM agent coordination and division of labor evaluation"
+   },
+   {
+    "id": "R00136",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent team coordination, coordinator and safety-lead roles"
+   },
+   {
+    "id": "R00137",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of LLM cooperation and competition in multi-agent systems"
+   },
+   {
+    "id": "R00138",
+    "d": "include",
+    "code": "INC",
+    "why": "Co-training LLMs for multi-agent collaboration"
+   },
+   {
+    "id": "R00139",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of LLM multi-agent collaboration via communication"
+   },
+   {
+    "id": "R00140",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of LLM multi-agent interaction and team collaboration"
+   },
+   {
+    "id": "R00141",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of collaboration mechanisms: protocol, memory, routing"
+   },
+   {
+    "id": "R00142",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of coordination and self-organization in multi-agent LLMs"
+   },
+   {
+    "id": "R00143",
+    "d": "include",
+    "code": "INC",
+    "why": "Planning agent and coding agent collaboration framework"
+   },
+   {
+    "id": "R00144",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark comparing multi-agent collaboration with single LLM"
+   },
+   {
+    "id": "R00145",
+    "d": "include",
+    "code": "INC",
+    "why": "Hierarchical organisation and coordination of multi-agent systems"
+   },
+   {
+    "id": "R00146",
+    "d": "exclude",
+    "code": "E5",
+    "why": "Multi-agent RL soccer; LLMs only generate task scaffolding"
+   },
+   {
+    "id": "R00147",
+    "d": "include",
+    "code": "INC",
+    "why": "Planner agent coordinates department agents in multi-agent system"
+   },
+   {
+    "id": "R00148",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Hierarchical multiple LLMs for robot control; coordination angle unclear"
+   },
+   {
+    "id": "R00149",
+    "d": "include",
+    "code": "INC",
+    "why": "Error attribution in LLM multi-agent interaction traces"
+   },
+   {
+    "id": "R00150",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Distils multi-agent debate into single agent; coordination angle unclear"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/B_b003@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "B:b003@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00101",
+    "d": "include",
+    "code": "INC",
+    "why": "EU digital sovereignty across semiconductor/network/AI stack, 2022"
+   },
+   {
+    "id": "R00102",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Language is Ukrainian, not English"
+   },
+   {
+    "id": "R00103",
+    "d": "include",
+    "code": "INC",
+    "why": "EU technological sovereignty, infrastructure gaps, strategic autonomy"
+   },
+   {
+    "id": "R00104",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty and strategic autonomy geopolitics in EU"
+   },
+   {
+    "id": "R00105",
+    "d": "include",
+    "code": "INC",
+    "why": "Academic reference on EU digital sovereignty, infrastructure, cloud"
+   },
+   {
+    "id": "R00106",
+    "d": "include",
+    "code": "INC",
+    "why": "Technological sovereignty, digital infrastructure and strategic autonomy"
+   },
+   {
+    "id": "R00107",
+    "d": "include",
+    "code": "INC",
+    "why": "Metrology infrastructure and technological sovereignty, semiconductor examples"
+   },
+   {
+    "id": "R00108",
+    "d": "include",
+    "code": "INC",
+    "why": "Subsea cable dependencies and strategic autonomy case study"
+   },
+   {
+    "id": "R00109",
+    "d": "include",
+    "code": "INC",
+    "why": "Legal perspective on technological sovereignty and strategic autonomy"
+   },
+   {
+    "id": "R00110",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital infrastructure, technological sovereignty, middle-power strategic autonomy"
+   },
+   {
+    "id": "R00111",
+    "d": "include",
+    "code": "INC",
+    "why": "Technological sovereignty, control of data and infrastructure"
+   },
+   {
+    "id": "R00112",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests AI infrastructure dependency in Vietnam"
+   },
+   {
+    "id": "R00113",
+    "d": "include",
+    "code": "INC",
+    "why": "NVIDIA AI chips, strategic control, export-related regulation"
+   },
+   {
+    "id": "R00114",
+    "d": "include",
+    "code": "INC",
+    "why": "Political economy and control of AI compute infrastructure"
+   },
+   {
+    "id": "R00115",
+    "d": "include",
+    "code": "INC",
+    "why": "Sovereign AI dependencies across chips, compute, cloud"
+   },
+   {
+    "id": "R00116",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI regulation geopolitics, concentration; infrastructure angle unclear"
+   },
+   {
+    "id": "R00117",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI data centre energy financing and security; geopolitical angle unclear"
+   },
+   {
+    "id": "R00118",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Data centre engineering survey, no abstract, no power or dependency angle"
+   },
+   {
+    "id": "R00119",
+    "d": "include",
+    "code": "INC",
+    "why": "Law, export controls, power in AI global value chains"
+   },
+   {
+    "id": "R00120",
+    "d": "include",
+    "code": "INC",
+    "why": "Politics and power of AI infrastructures, compute democratization"
+   },
+   {
+    "id": "R00121",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent orchestration versus single-agent LLM comparison"
+   },
+   {
+    "id": "R00122",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent workflow orchestration and scheduling system"
+   },
+   {
+    "id": "R00123",
+    "d": "include",
+    "code": "INC",
+    "why": "Learned multi-agent orchestration design"
+   },
+   {
+    "id": "R00124",
+    "d": "include",
+    "code": "INC",
+    "why": "Reward modeling for multi-agent orchestration"
+   },
+   {
+    "id": "R00125",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark for multi-agent orchestration prompting"
+   },
+   {
+    "id": "R00126",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent coordination structure and orchestration framework"
+   },
+   {
+    "id": "R00127",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM orchestration layer coordinating multi-agent pipeline"
+   },
+   {
+    "id": "R00128",
+    "d": "include",
+    "code": "INC",
+    "why": "Plan-execute-verify multi-agent orchestration framework"
+   },
+   {
+    "id": "R00129",
+    "d": "include",
+    "code": "INC",
+    "why": "Protocol for multi-agent coordination, failure taxonomy"
+   },
+   {
+    "id": "R00130",
+    "d": "include",
+    "code": "INC",
+    "why": "Failure localization in LLM multi-agent systems"
+   },
+   {
+    "id": "R00131",
+    "d": "include",
+    "code": "INC",
+    "why": "Cooperation and coordination failures among LLM agents"
+   },
+   {
+    "id": "R00132",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Agent failure synthesis; multi-agent coordination only one cluster"
+   },
+   {
+    "id": "R00133",
+    "d": "include",
+    "code": "INC",
+    "why": "Failure management encoding inter-agent coordination"
+   },
+   {
+    "id": "R00134",
+    "d": "include",
+    "code": "INC",
+    "why": "Improving coordination among LLM multi-agent systems"
+   },
+   {
+    "id": "R00135",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM agent coordination and division of labor evaluation"
+   },
+   {
+    "id": "R00136",
+    "d": "include",
+    "code": "INC",
+    "why": "Agent teams, coordinator agent, orchestration framework"
+   },
+   {
+    "id": "R00137",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of LLM multi-agent cooperation and competition"
+   },
+   {
+    "id": "R00138",
+    "d": "include",
+    "code": "INC",
+    "why": "Co-training LLMs for multi-agent collaborative discussion"
+   },
+   {
+    "id": "R00139",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of LLM multi-agent collaboration"
+   },
+   {
+    "id": "R00140",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of LLM multi-agent interaction and team collaboration"
+   },
+   {
+    "id": "R00141",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of multi-agent collaboration protocols and routing"
+   },
+   {
+    "id": "R00142",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of coordination and self-organization in multi-agent LLMs"
+   },
+   {
+    "id": "R00143",
+    "d": "include",
+    "code": "INC",
+    "why": "Planning and coding agents collaborate with tool use"
+   },
+   {
+    "id": "R00144",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark comparing multi-agent collaboration with single LLMs"
+   },
+   {
+    "id": "R00145",
+    "d": "include",
+    "code": "INC",
+    "why": "Hierarchical organization and coordination of multi-agent systems"
+   },
+   {
+    "id": "R00146",
+    "d": "exclude",
+    "code": "E5",
+    "why": "MARL soccer; LLM only as world model, no LLM agent coordination"
+   },
+   {
+    "id": "R00147",
+    "d": "include",
+    "code": "INC",
+    "why": "Planner agent coordinates department agents in multi-agent system"
+   },
+   {
+    "id": "R00148",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Hierarchical multiple LLMs for robots; coordination angle unclear"
+   },
+   {
+    "id": "R00149",
+    "d": "include",
+    "code": "INC",
+    "why": "Error attribution in LLM multi-agent interaction traces"
+   },
+   {
+    "id": "R00150",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Distills multi-agent debate into single agent; coordination angle unclear"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/A_b004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "A:b004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00151",
+    "d": "exclude",
+    "code": "E5",
+    "why": "RL agents coordinate; LLM only parses instructions"
+   },
+   {
+    "id": "R00152",
+    "d": "include",
+    "code": "INC",
+    "why": "Centralized hierarchical LLM multi-agent coordination"
+   },
+   {
+    "id": "R00153",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent collaboration mechanisms"
+   },
+   {
+    "id": "R00154",
+    "d": "exclude",
+    "code": "E5",
+    "why": "Survey on LLM meta-thinking via MARL, no orchestration focus"
+   },
+   {
+    "id": "R00155",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Coordination survey; LLM-based MAS only one application"
+   },
+   {
+    "id": "R00156",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent communication and structure"
+   },
+   {
+    "id": "R00157",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent coordination in driving"
+   },
+   {
+    "id": "R00158",
+    "d": "include",
+    "code": "INC",
+    "why": "Communication-centric survey of LLM multi-agent systems"
+   },
+   {
+    "id": "R00159",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Creative MAS survey; coordination of workflows partly covered"
+   },
+   {
+    "id": "R00160",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-agent survey generation; coordination angle unclear"
+   },
+   {
+    "id": "R00161",
+    "d": "include",
+    "code": "INC",
+    "why": "Single vs orchestrated multi-agent architectures compared"
+   },
+   {
+    "id": "R00162",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Portuguese-language record"
+   },
+   {
+    "id": "R00163",
+    "d": "include",
+    "code": "INC",
+    "why": "Single-agent vs multi-agent orchestration benchmark"
+   },
+   {
+    "id": "R00164",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of multi-agent orchestration patterns"
+   },
+   {
+    "id": "R00165",
+    "d": "include",
+    "code": "INC",
+    "why": "Evaluation of multi-agent pipeline coordination failures"
+   },
+   {
+    "id": "R00166",
+    "d": "include",
+    "code": "INC",
+    "why": "Orchestration frameworks for multi-agent LLM systems"
+   },
+   {
+    "id": "R00167",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM scheduler orchestrating multiple agents"
+   },
+   {
+    "id": "R00168",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent orchestration architecture with controlled inter-agent communication"
+   },
+   {
+    "id": "R00169",
+    "d": "include",
+    "code": "INC",
+    "why": "Orchestrating multi-agent LLM applications chapter"
+   },
+   {
+    "id": "R00170",
+    "d": "include",
+    "code": "INC",
+    "why": "Orchestration patterns for multi-agent LLMs"
+   },
+   {
+    "id": "R00171",
+    "d": "include",
+    "code": "INC",
+    "why": "Coordination failures in multi-agent LLM systems review"
+   },
+   {
+    "id": "R00172",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title on LLM multi-agent coordination"
+   },
+   {
+    "id": "R00173",
+    "d": "include",
+    "code": "INC",
+    "why": "Coordination collapse in multi-agent LLM systems"
+   },
+   {
+    "id": "R00174",
+    "d": "include",
+    "code": "INC",
+    "why": "Failure taxonomy of multi-agent LLM coordination"
+   },
+   {
+    "id": "R00175",
+    "d": "include",
+    "code": "INC",
+    "why": "Coordination as architectural layer, LLM multi-agent"
+   },
+   {
+    "id": "R00176",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-agent trust/risk review; coordination angle partial"
+   },
+   {
+    "id": "R00177",
+    "d": "include",
+    "code": "INC",
+    "why": "Coordination pattern for multi-agent LLM code generation"
+   },
+   {
+    "id": "R00178",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent workflow and interaction"
+   },
+   {
+    "id": "R00179",
+    "d": "include",
+    "code": "INC",
+    "why": "Decentralized consensus coordination of LLM agents"
+   },
+   {
+    "id": "R00180",
+    "d": "include",
+    "code": "INC",
+    "why": "Task allocation and coordination challenges in LLM MAS"
+   },
+   {
+    "id": "R00181",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of multi-agent LLM collaboration"
+   },
+   {
+    "id": "R00182",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Broad agent review; covers collaboration protocols"
+   },
+   {
+    "id": "R00183",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-agent privacy benchmark; coordination angle unclear"
+   },
+   {
+    "id": "R00184",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Serving benchmark modelling multi-agent collaboration workloads"
+   },
+   {
+    "id": "R00185",
+    "d": "exclude",
+    "code": "E5",
+    "why": "Multi-agent used as evaluation tool, no coordination study"
+   },
+   {
+    "id": "R00186",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM cooperative game benchmark; coordination angle unclear"
+   },
+   {
+    "id": "R00187",
+    "d": "include",
+    "code": "INC",
+    "why": "Evaluation of coordination and routing in multi-agent LLMs"
+   },
+   {
+    "id": "R00188",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-stage collaborative reasoning benchmark; coordination unclear"
+   },
+   {
+    "id": "R00189",
+    "d": "include",
+    "code": "INC",
+    "why": "Hierarchical supervisor multi-agent LLM framework"
+   },
+   {
+    "id": "R00190",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Agentic LLM survey with multi-agent section"
+   },
+   {
+    "id": "R00191",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Hierarchical multi-agent LLM for catalysis; coordination unclear"
+   },
+   {
+    "id": "R00192",
+    "d": "include",
+    "code": "INC",
+    "why": "Hierarchical multi-agent LLM coordination framework"
+   },
+   {
+    "id": "R00193",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey covering multi-agent coordination and protocols"
+   },
+   {
+    "id": "R00194",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General single-agent LLM agent survey"
+   },
+   {
+    "id": "R00195",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Chemistry LLM and agents review"
+   },
+   {
+    "id": "R00196",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single agent serving multiple users"
+   },
+   {
+    "id": "R00197",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; LLM agents survey, multi-agent coverage unknown"
+   },
+   {
+    "id": "R00198",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Agentic reasoning survey with collective multi-agent coordination"
+   },
+   {
+    "id": "R00199",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent systems"
+   },
+   {
+    "id": "R00200",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Medical LLM MAS survey; agent interaction dimension"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/B_b004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "B:b004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00151",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM interprets instructions; coordination mainly via hierarchical RL agents, LLM role unclear"
+   },
+   {
+    "id": "R00152",
+    "d": "include",
+    "code": "INC",
+    "why": "Centralized hierarchical LLM multi-agent coordination framework"
+   },
+   {
+    "id": "R00153",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent collaboration and coordination protocols"
+   },
+   {
+    "id": "R00154",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "MARL survey touching supervisor hierarchies and debate; coordination focus unclear"
+   },
+   {
+    "id": "R00155",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "General multi-agent coordination survey; LLM-based MAS only one part"
+   },
+   {
+    "id": "R00156",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent systems including communication"
+   },
+   {
+    "id": "R00157",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent driving systems, language-driven coordination"
+   },
+   {
+    "id": "R00158",
+    "d": "include",
+    "code": "INC",
+    "why": "Communication-centric survey of LLM multi-agent systems"
+   },
+   {
+    "id": "R00159",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Creativity-focused MAS survey; coordination of workflows partly addressed"
+   },
+   {
+    "id": "R00160",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-agent survey generation; coordination analysis unclear"
+   },
+   {
+    "id": "R00161",
+    "d": "include",
+    "code": "INC",
+    "why": "Compares single-agent vs LLM-orchestrated multi-agent architectures"
+   },
+   {
+    "id": "R00162",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Abstract and article in Portuguese"
+   },
+   {
+    "id": "R00163",
+    "d": "include",
+    "code": "INC",
+    "why": "Single-agent vs multi-agent orchestration comparison"
+   },
+   {
+    "id": "R00164",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmarks multi-agent orchestration patterns"
+   },
+   {
+    "id": "R00165",
+    "d": "include",
+    "code": "INC",
+    "why": "Evaluation of multi-agent pipeline failures across agent interactions"
+   },
+   {
+    "id": "R00166",
+    "d": "include",
+    "code": "INC",
+    "why": "Orchestration frameworks coordinating multiple LLM agents"
+   },
+   {
+    "id": "R00167",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM scheduler orchestrating multiple agents"
+   },
+   {
+    "id": "R00168",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent orchestration architecture with inter-agent communication"
+   },
+   {
+    "id": "R00169",
+    "d": "include",
+    "code": "INC",
+    "why": "Chapter on orchestrating multi-agent LLM applications"
+   },
+   {
+    "id": "R00170",
+    "d": "include",
+    "code": "INC",
+    "why": "Orchestration patterns for multi-agent LLMs"
+   },
+   {
+    "id": "R00171",
+    "d": "include",
+    "code": "INC",
+    "why": "Review of multi-agent coordination failures and conflict resolution"
+   },
+   {
+    "id": "R00172",
+    "d": "include",
+    "code": "INC",
+    "why": "No abstract; title is LLM multi-agent coordination reliability"
+   },
+   {
+    "id": "R00173",
+    "d": "include",
+    "code": "INC",
+    "why": "Coordination failure analysis in multi-agent LLM systems"
+   },
+   {
+    "id": "R00174",
+    "d": "include",
+    "code": "INC",
+    "why": "Failure taxonomy for multi-agent LLM coordination topology"
+   },
+   {
+    "id": "R00175",
+    "d": "include",
+    "code": "INC",
+    "why": "Coordination as architectural layer; forecasting application too"
+   },
+   {
+    "id": "R00176",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Trust/risk review of multi-agent LLMs; coordination partly covered"
+   },
+   {
+    "id": "R00177",
+    "d": "include",
+    "code": "INC",
+    "why": "Coordination pattern for multi-agent LLM code generation"
+   },
+   {
+    "id": "R00178",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent workflow and interaction"
+   },
+   {
+    "id": "R00179",
+    "d": "include",
+    "code": "INC",
+    "why": "Decentralized consensus coordination of LLM agents"
+   },
+   {
+    "id": "R00180",
+    "d": "include",
+    "code": "INC",
+    "why": "Open problems incl. task allocation in LLM multi-agent systems"
+   },
+   {
+    "id": "R00181",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of multi-agent LLM collaboration and coordination"
+   },
+   {
+    "id": "R00182",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Broad agent review; covers agent collaboration protocols partially"
+   },
+   {
+    "id": "R00183",
+    "d": "include",
+    "code": "INC",
+    "why": "Benchmark of multi-agent LLM collaboration and consensus"
+   },
+   {
+    "id": "R00184",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Serving benchmark modelling multi-agent collaboration workloads; hardware focus"
+   },
+   {
+    "id": "R00185",
+    "d": "exclude",
+    "code": "E5",
+    "why": "Multi-agent used for benchmark generation, no coordination angle"
+   },
+   {
+    "id": "R00186",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-agent cooperative game ToM; coordination angle unclear"
+   },
+   {
+    "id": "R00187",
+    "d": "include",
+    "code": "INC",
+    "why": "Evaluates coordination and routing in multi-agent framework"
+   },
+   {
+    "id": "R00188",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-stage collaborative reasoning benchmark; multi-agent coordination unclear"
+   },
+   {
+    "id": "R00189",
+    "d": "include",
+    "code": "INC",
+    "why": "Hierarchical supervisor-based multi-agent coordination framework"
+   },
+   {
+    "id": "R00190",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Agentic LLM survey with multi-agent section; coordination share unclear"
+   },
+   {
+    "id": "R00191",
+    "d": "include",
+    "code": "INC",
+    "why": "Hierarchical multi-agent vs single-agent comparison"
+   },
+   {
+    "id": "R00192",
+    "d": "include",
+    "code": "INC",
+    "why": "Hierarchical multi-agent LLM coordination framework"
+   },
+   {
+    "id": "R00193",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey covering multi-agent coordination strategies and protocols"
+   },
+   {
+    "id": "R00194",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General single-agent LLM agent survey"
+   },
+   {
+    "id": "R00195",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Chemistry LLM and agent review"
+   },
+   {
+    "id": "R00196",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single agent serving multiple users, not multi-agent orchestration"
+   },
+   {
+    "id": "R00197",
+    "d": "exclude",
+    "code": "E6",
+    "why": "No abstract; general LLM agent survey title"
+   },
+   {
+    "id": "R00198",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Agentic reasoning survey with collective multi-agent coordination layer"
+   },
+   {
+    "id": "R00199",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM-based multi-agent systems"
+   },
+   {
+    "id": "R00200",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of medical LLM multi-agent systems, agent interaction taxonomy"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/A_b005@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "A:b005@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00201",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent architecture and coordination"
+   },
+   {
+    "id": "R00202",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM-MAS defense survey; inter-agent communication, coordination angle unclear"
+   },
+   {
+    "id": "R00203",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent systems with coordinator roles, centralized/decentralized"
+   },
+   {
+    "id": "R00204",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey on orchestration and optimization of LLM multi-agent systems"
+   },
+   {
+    "id": "R00205",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey on collaboration and failure attribution in LLM multi-agent systems"
+   },
+   {
+    "id": "R00206",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests LLM multi-agent failure attribution"
+   },
+   {
+    "id": "R00207",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM multi-agent wargame system with geopolitical crisis case"
+   },
+   {
+    "id": "R00208",
+    "d": "include",
+    "code": "INC",
+    "why": "Position paper on LLM strategic wargames and crisis response"
+   },
+   {
+    "id": "R00209",
+    "d": "include",
+    "code": "INC",
+    "why": "Scoping review of language models in wargames"
+   },
+   {
+    "id": "R00210",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM wargame strategic reasoning benchmark; geopolitical subject unclear"
+   },
+   {
+    "id": "R00211",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM agents in military and diplomatic wargame simulations"
+   },
+   {
+    "id": "R00212",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Jailbreak and guardrail co-evolution, no geopolitical or coordination subject"
+   },
+   {
+    "id": "R00213",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM escalation in geopolitical wargames, national security"
+   },
+   {
+    "id": "R00214",
+    "d": "include",
+    "code": "INC",
+    "why": "LLMs in national security, wargaming and international relations"
+   },
+   {
+    "id": "R00215",
+    "d": "include",
+    "code": "INC",
+    "why": "LLMs in geopolitical crisis simulations"
+   },
+   {
+    "id": "R00216",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM agents in international relations security dilemma games"
+   },
+   {
+    "id": "R00217",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM agents forecasting international events benchmark"
+   },
+   {
+    "id": "R00218",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLMs with geopolitical data forecast cyber incidents; policy angle unclear"
+   },
+   {
+    "id": "R00219",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent LLM geopolitical event forecasting with coordination"
+   },
+   {
+    "id": "R00220",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM benchmark for geopolitical event forecasting"
+   },
+   {
+    "id": "R00221",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Geopolitical forecasting system; unclear whether LLMs are used"
+   },
+   {
+    "id": "R00222",
+    "d": "include",
+    "code": "INC",
+    "why": "Language models for geopolitical forecasting and strategic doctrine"
+   },
+   {
+    "id": "R00223",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM Delphi foresight on GenAI incl. geopolitics; focus unclear"
+   },
+   {
+    "id": "R00224",
+    "d": "include",
+    "code": "INC",
+    "why": "LLMs forecasting violent conflict for policy"
+   },
+   {
+    "id": "R00225",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Oil price volatility prediction from news, not geopolitics"
+   },
+   {
+    "id": "R00226",
+    "d": "include",
+    "code": "INC",
+    "why": "US chip export controls and China open AI ecosystem"
+   },
+   {
+    "id": "R00227",
+    "d": "include",
+    "code": "INC",
+    "why": "Sovereign compute feasibility, export controls, AI compute governance"
+   },
+   {
+    "id": "R00228",
+    "d": "include",
+    "code": "INC",
+    "why": "Legal analysis of DeepSeek, chip export controls, geopolitics"
+   },
+   {
+    "id": "R00229",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI governance with export controls; infrastructure angle unclear"
+   },
+   {
+    "id": "R00230",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Agent orchestration assessing AI library supply chain and compliance risk"
+   },
+   {
+    "id": "R00231",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM agent framework for supply chain risk analysis"
+   },
+   {
+    "id": "R00232",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agent software supply-chain security taxonomy, not geopolitical"
+   },
+   {
+    "id": "R00233",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cross-domain multi-agent LLM security; coordination angle unclear"
+   },
+   {
+    "id": "R00234",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single-agent OpenClaw security analysis"
+   },
+   {
+    "id": "R00235",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single-agent OpenClaw security threat analysis"
+   },
+   {
+    "id": "R00236",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General LLM vulnerability survey"
+   },
+   {
+    "id": "R00237",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agent skill poisoning attack, not geopolitics or coordination"
+   },
+   {
+    "id": "R00238",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-LLM-agent framework for economic and public policy analysis"
+   },
+   {
+    "id": "R00239",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM safety alignment simulation, no policy subject"
+   },
+   {
+    "id": "R00240",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Web agent economic-task benchmark, single agent"
+   },
+   {
+    "id": "R00241",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent LLM system for policy deliberation"
+   },
+   {
+    "id": "R00242",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM natural-language database querying, no policy analysis"
+   },
+   {
+    "id": "R00243",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM agent society simulating health policy outcomes; policy angle unclear"
+   },
+   {
+    "id": "R00244",
+    "d": "exclude",
+    "code": "E6",
+    "why": "RL with language agents for resource allocation, not policy subject"
+   },
+   {
+    "id": "R00245",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM agents simulating population response to policy interventions"
+   },
+   {
+    "id": "R00246",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Hardware orchestration of agent workloads, no governance or coordination"
+   },
+   {
+    "id": "R00247",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-agent infrastructure with task delegation; coordination angle unclear"
+   },
+   {
+    "id": "R00248",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Agent-to-agent coordination infrastructure; LLM coordination focus unclear"
+   },
+   {
+    "id": "R00249",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Wireless GPU computing system engineering"
+   },
+   {
+    "id": "R00250",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Three-agent diagnosis/planning/verification architecture; coordination angle unclear"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/B_b005@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "B:b005@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00201",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM multi-agent architecture and coordination"
+   },
+   {
+    "id": "R00202",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM-MAS defence survey; inter-agent communication, coordination angle unclear"
+   },
+   {
+    "id": "R00203",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of LLM MAS with coordinator/negotiator roles, centralized/decentralized taxonomy"
+   },
+   {
+    "id": "R00204",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey on configuration and optimization of LLM multi-agent architectures"
+   },
+   {
+    "id": "R00205",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of collaboration and failure attribution in LLM multi-agent systems"
+   },
+   {
+    "id": "R00206",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests LLM multi-agent failure survey"
+   },
+   {
+    "id": "R00207",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM multi-agent wargame system with geopolitical crisis case"
+   },
+   {
+    "id": "R00208",
+    "d": "include",
+    "code": "INC",
+    "why": "Position paper on LM strategic wargames for policy and crisis"
+   },
+   {
+    "id": "R00209",
+    "d": "include",
+    "code": "INC",
+    "why": "Scoping review of language models in strategic wargames"
+   },
+   {
+    "id": "R00210",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM wargame strategic reasoning benchmark with wargame agent"
+   },
+   {
+    "id": "R00211",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM agents in military and diplomatic wargame simulations"
+   },
+   {
+    "id": "R00212",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Jailbreak/guardrail co-evolution; wargame only as analogy"
+   },
+   {
+    "id": "R00213",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM escalation in geopolitical wargame scenarios"
+   },
+   {
+    "id": "R00214",
+    "d": "include",
+    "code": "INC",
+    "why": "LLMs in national security, wargaming and international relations"
+   },
+   {
+    "id": "R00215",
+    "d": "include",
+    "code": "INC",
+    "why": "LLMs in geopolitical crisis simulations compared with humans"
+   },
+   {
+    "id": "R00216",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM agents in international relations security dilemma games"
+   },
+   {
+    "id": "R00217",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM agent benchmark for international event forecasting"
+   },
+   {
+    "id": "R00218",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLMs on geopolitical data for cyber incident forecasting; angle unclear"
+   },
+   {
+    "id": "R00219",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent coordination for geopolitical event forecasting"
+   },
+   {
+    "id": "R00220",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM benchmark for geopolitical event forecasting"
+   },
+   {
+    "id": "R00221",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Geopolitical forecasting system; role of LLMs unclear"
+   },
+   {
+    "id": "R00222",
+    "d": "include",
+    "code": "INC",
+    "why": "Language model framework for geopolitical forecasting"
+   },
+   {
+    "id": "R00223",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM Delphi on GenAI evolution; not geopolitics subject"
+   },
+   {
+    "id": "R00224",
+    "d": "include",
+    "code": "INC",
+    "why": "LLMs for conflict forecasting with geopolitical context"
+   },
+   {
+    "id": "R00225",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Oil price volatility prediction from news; no geopolitics focus"
+   },
+   {
+    "id": "R00226",
+    "d": "include",
+    "code": "INC",
+    "why": "US chip export controls and China's open AI ecosystem"
+   },
+   {
+    "id": "R00227",
+    "d": "include",
+    "code": "INC",
+    "why": "Sovereign LLM training, compute governance, export controls"
+   },
+   {
+    "id": "R00228",
+    "d": "include",
+    "code": "INC",
+    "why": "Legal/policy analysis of DeepSeek, chip export controls, geopolitics"
+   },
+   {
+    "id": "R00229",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Offensive AI governance with export controls; infrastructure angle unclear"
+   },
+   {
+    "id": "R00230",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Graph-orchestrated agents assessing AI library supply chain risk"
+   },
+   {
+    "id": "R00231",
+    "d": "include",
+    "code": "INC",
+    "why": "Agentic LLM framework for supply chain risk analysis"
+   },
+   {
+    "id": "R00232",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agent software runtime security taxonomy, not geopolitical supply chains"
+   },
+   {
+    "id": "R00233",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cross-domain multi-agent LLM security; coordination angle unclear"
+   },
+   {
+    "id": "R00234",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single-agent OpenClaw security analysis"
+   },
+   {
+    "id": "R00235",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single-agent OpenClaw threat analysis"
+   },
+   {
+    "id": "R00236",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General LLM vulnerability survey"
+   },
+   {
+    "id": "R00237",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agent skill poisoning attack; software supply chain only"
+   },
+   {
+    "id": "R00238",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-LLM agent framework for public policy analysis"
+   },
+   {
+    "id": "R00239",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM safety alignment simulation; not policy subject"
+   },
+   {
+    "id": "R00240",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single-agent web economic task benchmark"
+   },
+   {
+    "id": "R00241",
+    "d": "include",
+    "code": "INC",
+    "why": "Multi-agent LLM system for policy deliberation"
+   },
+   {
+    "id": "R00242",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Natural-language database querying of land data"
+   },
+   {
+    "id": "R00243",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM agent society simulating public health policy; policy angle unclear"
+   },
+   {
+    "id": "R00244",
+    "d": "exclude",
+    "code": "E6",
+    "why": "RL resource allocation with language agents; no strand"
+   },
+   {
+    "id": "R00245",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM agents simulating population response to policy"
+   },
+   {
+    "id": "R00246",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Hardware compute scheduling and TCO; no power analysis"
+   },
+   {
+    "id": "R00247",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-agent infrastructure with agent-aware scheduling; coordination unclear"
+   },
+   {
+    "id": "R00248",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Agent-to-agent transactions and trust infrastructure; coordination angle"
+   },
+   {
+    "id": "R00249",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Wireless GPU systems engineering, no power analysis"
+   },
+   {
+    "id": "R00250",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Three-agent diagnosis-planning-verification architecture; coordination unclear"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/A_b006@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "A:b006@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00251",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Survey of FM agent deployment optimisation; no power, orchestration or geopolitics"
+   },
+   {
+    "id": "R00252",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Energy and cost profiling of single agents; no governance or dependency angle"
+   },
+   {
+    "id": "R00253",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Technical KV cache infrastructure vision; no power or governance"
+   },
+   {
+    "id": "R00254",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Article language is Chinese"
+   },
+   {
+    "id": "R00255",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM-assisted wargame decision support; unclear if geopolitical"
+   },
+   {
+    "id": "R00256",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM strategic reasoning in multi-agent settings; coordination and geopolitics unclear"
+   },
+   {
+    "id": "R00257",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Tactical combat simulation single commander agent, no geopolitics"
+   },
+   {
+    "id": "R00258",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Non-LLM hierarchical reinforcement learning for combat simulation"
+   },
+   {
+    "id": "R00259",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Wargaming epistemology theory, no LLMs"
+   },
+   {
+    "id": "R00260",
+    "d": "include",
+    "code": "INC",
+    "why": "LLMs in national security, wargaming and international relations"
+   },
+   {
+    "id": "R00261",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM-agent social simulation incl. politics; policy angle unclear"
+   },
+   {
+    "id": "R00262",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM and MARL for diplomacy and international relations forecasting"
+   },
+   {
+    "id": "R00263",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM agents simulating civilization interactions; IR relevance unclear"
+   },
+   {
+    "id": "R00264",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI in international relations and diplomacy; unclear if LLMs used"
+   },
+   {
+    "id": "R00265",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-agent LLM game arena; coordination angle unclear"
+   },
+   {
+    "id": "R00266",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Book on AI in diplomacy; unclear if LLM-focused"
+   },
+   {
+    "id": "R00267",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLMs in political science incl. policy impact; geopolitics unclear"
+   },
+   {
+    "id": "R00268",
+    "d": "exclude",
+    "code": "E5",
+    "why": "LLM multi-agent network simulation, no coordination or policy angle"
+   },
+   {
+    "id": "R00269",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLMs for energy markets incl. geopolitical monitoring; focus unclear"
+   },
+   {
+    "id": "R00270",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM framework for geopolitical event forecasting"
+   },
+   {
+    "id": "R00271",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Geopolitical forecast rationales analysed with LLMs; LLM role is secondary"
+   },
+   {
+    "id": "R00272",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM forecasters for foreign policy geopolitical forecasting"
+   },
+   {
+    "id": "R00273",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Financial sentiment LLM; no geopolitical subject"
+   },
+   {
+    "id": "R00274",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Stock forecasting with sparse networks; not geopolitics"
+   },
+   {
+    "id": "R00275",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM temporal event forecasting on Middle East events"
+   },
+   {
+    "id": "R00276",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM regulatory compliance checks; policy angle unclear"
+   },
+   {
+    "id": "R00277",
+    "d": "include",
+    "code": "INC",
+    "why": "Export controls on quantum computing, supply chain governance"
+   },
+   {
+    "id": "R00278",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Non-LLM XAI for compliance, no infrastructure or geopolitics"
+   },
+   {
+    "id": "R00279",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "NLP for regulatory document compliance in finance; LLM and policy angle unclear"
+   },
+   {
+    "id": "R00280",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Financial reporting compliance model, no LLMs"
+   },
+   {
+    "id": "R00281",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM road CAD design, out of scope"
+   },
+   {
+    "id": "R00282",
+    "d": "exclude",
+    "code": "E6",
+    "why": "GDPR and LLM privacy, no infrastructure or power angle"
+   },
+   {
+    "id": "R00283",
+    "d": "include",
+    "code": "INC",
+    "why": "LLMs in trade documentation and compliance across supply chains"
+   },
+   {
+    "id": "R00284",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM used only to build AI indicators for export economics"
+   },
+   {
+    "id": "R00285",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Fraud detection AI, not geopolitical or LLM agents"
+   },
+   {
+    "id": "R00286",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests LLM supply chain risk analysis"
+   },
+   {
+    "id": "R00287",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM software supply chain security dataset, cybersecurity engineering"
+   },
+   {
+    "id": "R00288",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM software supply chain security taxonomy, not geopolitical"
+   },
+   {
+    "id": "R00289",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests LLM supply chain risk measurement"
+   },
+   {
+    "id": "R00290",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM-based global supply chain risk assessment"
+   },
+   {
+    "id": "R00291",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; LLM digital supply chain risk framework"
+   },
+   {
+    "id": "R00292",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; LLM supply risk analysis of EV supply chain"
+   },
+   {
+    "id": "R00293",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM causal inference for supply chain risk incl. geopolitical"
+   },
+   {
+    "id": "R00294",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; LLM supply chain risk management title"
+   },
+   {
+    "id": "R00295",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Software supply chain data security, not geopolitical"
+   },
+   {
+    "id": "R00296",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-agent LLM research framework; coordination angle unclear"
+   },
+   {
+    "id": "R00297",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Software engineering LLM agent survey"
+   },
+   {
+    "id": "R00298",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agent OS scheduling and resource management, no coordination study"
+   },
+   {
+    "id": "R00299",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agentic RL survey, single-agent focus"
+   },
+   {
+    "id": "R00300",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agentic skills survey, single-agent tool use"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/B_b006@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "B:b006@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00251",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agent service deployment and inference optimisation; no power, dependency or coordination angle"
+   },
+   {
+    "id": "R00252",
+    "d": "exclude",
+    "code": "E6",
+    "why": "System-level cost and energy analysis of single agents"
+   },
+   {
+    "id": "R00253",
+    "d": "exclude",
+    "code": "E6",
+    "why": "KV cache systems vision; no governance or dependency analysis"
+   },
+   {
+    "id": "R00254",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Article in Chinese (lang zh)"
+   },
+   {
+    "id": "R00255",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM-assisted wargame decisions; unclear whether geopolitical or only tactical game"
+   },
+   {
+    "id": "R00256",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Survey of LLM strategic reasoning in multi-agent settings; coordination angle unclear"
+   },
+   {
+    "id": "R00257",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM commander agent in combat simulation; wargaming link unclear"
+   },
+   {
+    "id": "R00258",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Hierarchical RL wargaming agents, no LLMs"
+   },
+   {
+    "id": "R00259",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Wargaming epistemology theory, no LLM or agents"
+   },
+   {
+    "id": "R00260",
+    "d": "include",
+    "code": "INC",
+    "why": "LLMs in national security, wargaming and international relations"
+   },
+   {
+    "id": "R00261",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM-agent social simulation incl. politics; geopolitical subject unclear"
+   },
+   {
+    "id": "R00262",
+    "d": "include",
+    "code": "INC",
+    "why": "MARL plus LLM agents for diplomacy and international relations forecasting"
+   },
+   {
+    "id": "R00263",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM agents simulating inter-civilisation conflict and strategy; IR relevance unclear"
+   },
+   {
+    "id": "R00264",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI in international relations and diplomacy; unclear whether LLMs are used"
+   },
+   {
+    "id": "R00265",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-agent LLM game arena; coordination analysis unclear"
+   },
+   {
+    "id": "R00266",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Book on AI use in diplomacy; unclear whether LLM-based"
+   },
+   {
+    "id": "R00267",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLMs in political science incl. policy assessment; geopolitical focus unclear"
+   },
+   {
+    "id": "R00268",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM agents simulating email networks and phishing; no geopolitics or coordination"
+   },
+   {
+    "id": "R00269",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLMs for energy markets incl. geopolitical monitoring; geopolitical focus partial"
+   },
+   {
+    "id": "R00270",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM framework for predicting geopolitical events"
+   },
+   {
+    "id": "R00271",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Geopolitical forecasts analysed with LLMs; LLM role is analytic only"
+   },
+   {
+    "id": "R00272",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM forecasters for foreign policy geopolitical outcomes"
+   },
+   {
+    "id": "R00273",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Financial sentiment analysis with LLMs, no geopolitical subject"
+   },
+   {
+    "id": "R00274",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Stock forecasting with sparse networks and LLM features"
+   },
+   {
+    "id": "R00275",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM event forecasting on Middle East dataset; geopolitical framing unclear"
+   },
+   {
+    "id": "R00276",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM regulatory compliance checks; policy or export-control angle unclear"
+   },
+   {
+    "id": "R00277",
+    "d": "include",
+    "code": "INC",
+    "why": "Export controls on quantum computing, governance and supply chain"
+   },
+   {
+    "id": "R00278",
+    "d": "exclude",
+    "code": "E6",
+    "why": "XAI for compliance; no LLMs, no infrastructure or geopolitics"
+   },
+   {
+    "id": "R00279",
+    "d": "exclude",
+    "code": "E6",
+    "why": "NLP for financial reporting compliance; not geopolitical or export control"
+   },
+   {
+    "id": "R00280",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Financial reporting compliance model, no LLM agents or geopolitics"
+   },
+   {
+    "id": "R00281",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM road CAD design; out of scope"
+   },
+   {
+    "id": "R00282",
+    "d": "exclude",
+    "code": "E6",
+    "why": "GDPR and LLMs; regulation without infrastructure or dependency angle"
+   },
+   {
+    "id": "R00283",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "GenAI in trade documentation and compliance; supply-chain or policy angle unclear"
+   },
+   {
+    "id": "R00284",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Export markup economics; LLM only used for indicator extraction"
+   },
+   {
+    "id": "R00285",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI fraud detection and compliance; no geopolitical or infrastructure angle"
+   },
+   {
+    "id": "R00286",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests LLM supply chain risk analysis"
+   },
+   {
+    "id": "R00287",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM application supply chain dependency analysis; security versus dependency angle unclear"
+   },
+   {
+    "id": "R00288",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM supply chain composition and risk taxonomy; dependency angle unclear"
+   },
+   {
+    "id": "R00289",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests LLM supply chain risk measurement"
+   },
+   {
+    "id": "R00290",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM-based global supply chain risk assessment"
+   },
+   {
+    "id": "R00291",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests LLM digital supply chain risk identification"
+   },
+   {
+    "id": "R00292",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests LLM supply risk analysis for EV supply chain"
+   },
+   {
+    "id": "R00293",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM causal inference for supply chain risk incl. geopolitical disruptions"
+   },
+   {
+    "id": "R00294",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title suggests LLM supply chain risk management"
+   },
+   {
+    "id": "R00295",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Software supply chain risk with LLMs; geopolitical or dependency angle unclear"
+   },
+   {
+    "id": "R00296",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Autonomous research assistant framework; no coordination, geopolitics or infrastructure"
+   },
+   {
+    "id": "R00297",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM agents for software engineering survey"
+   },
+   {
+    "id": "R00298",
+    "d": "exclude",
+    "code": "E5",
+    "why": "Agent OS scheduling and resources; no inter-agent coordination angle"
+   },
+   {
+    "id": "R00299",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agentic RL survey, single-agent focus"
+   },
+   {
+    "id": "R00300",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agentic skills survey, single-agent focus"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/A_b007@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "A:b007@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00301",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single data-science agent; no multi-agent coordination or geopolitics"
+   },
+   {
+    "id": "R00302",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single agent website hacking; cybersecurity only"
+   },
+   {
+    "id": "R00303",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM agent-based transport simulation; no policy or geopolitics"
+   },
+   {
+    "id": "R00304",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Two LLM agents for ontology matching; coordination angle unclear"
+   },
+   {
+    "id": "R00305",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cloud compute orchestration for multi-agent AI; power or coordination angle unclear"
+   },
+   {
+    "id": "R00306",
+    "d": "include",
+    "code": "INC",
+    "why": "Agent infrastructure: protocols and governance shaping agent-to-agent interactions"
+   },
+   {
+    "id": "R00307",
+    "d": "include",
+    "code": "INC",
+    "why": "AI infrastructure sovereignty; data centres, control, jurisdiction"
+   },
+   {
+    "id": "R00308",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Heterogeneous computing hardware for inference; no power analysis"
+   },
+   {
+    "id": "R00309",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Telecom RAN compute architecture; no governance or dependency"
+   },
+   {
+    "id": "R00310",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Review of agentic AI with multi-agent coordination; focus unclear"
+   },
+   {
+    "id": "R00311",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM cybersecurity for critical infrastructure; no geopolitical or dependency angle"
+   },
+   {
+    "id": "R00312",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Review of agentic AI with multi-agent coordination; focus unclear"
+   },
+   {
+    "id": "R00313",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Digital infrastructure bottlenecks forecast; resilience angle, power unclear"
+   },
+   {
+    "id": "R00314",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Technical HPC inference service; no governance analysis"
+   },
+   {
+    "id": "R00315",
+    "d": "include",
+    "code": "INC",
+    "why": "Facebook platform-as-infrastructure, governance and control mechanisms"
+   },
+   {
+    "id": "R00316",
+    "d": "include",
+    "code": "INC",
+    "why": "Platform power and governance over digital infrastructure; book"
+   },
+   {
+    "id": "R00317",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud infrastructure and platform dominance"
+   },
+   {
+    "id": "R00318",
+    "d": "include",
+    "code": "INC",
+    "why": "Platform infrastructure partnerships as nodes of power"
+   },
+   {
+    "id": "R00319",
+    "d": "include",
+    "code": "INC",
+    "why": "Technical dependency and platform monopolization in mobile ecosystem"
+   },
+   {
+    "id": "R00320",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud data centres and monopolization in computing industry"
+   },
+   {
+    "id": "R00321",
+    "d": "include",
+    "code": "INC",
+    "why": "Concentration of AI compute in Amazon, Google, Microsoft"
+   },
+   {
+    "id": "R00322",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Platform infrastructure and power topic fits; dissertation type uncertain"
+   },
+   {
+    "id": "R00323",
+    "d": "include",
+    "code": "INC",
+    "why": "Big Cloud market dominance in AI infrastructure"
+   },
+   {
+    "id": "R00324",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Historical cloud computing analysis; power or dependency angle unclear"
+   },
+   {
+    "id": "R00325",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Semiconductor and cloud supply chain resilience; type listed as report"
+   },
+   {
+    "id": "R00326",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cloud PaaS power dependencies; focus on labour, infrastructure angle unclear"
+   },
+   {
+    "id": "R00327",
+    "d": "include",
+    "code": "INC",
+    "why": "Data centre economy: governance, sovereignty, resource dependencies"
+   },
+   {
+    "id": "R00328",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Netflix cloud and AI case study; no power or governance"
+   },
+   {
+    "id": "R00329",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Generic cloud digital transformation business chapter"
+   },
+   {
+    "id": "R00330",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud providers' sovereignty and dependency in university AI infrastructure"
+   },
+   {
+    "id": "R00331",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform firm political economy; no infrastructure angle"
+   },
+   {
+    "id": "R00332",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Platforms as rentier infrastructure; infrastructure power angle unclear"
+   },
+   {
+    "id": "R00333",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Platform infrastructuralization and power concentration governance"
+   },
+   {
+    "id": "R00334",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Uber and Airbnb production networks; no digital infrastructure focus"
+   },
+   {
+    "id": "R00335",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Digital labour platforms value networks; not infrastructure"
+   },
+   {
+    "id": "R00336",
+    "d": "exclude",
+    "code": "E2",
+    "why": "Think-tank report, no abstract content"
+   },
+   {
+    "id": "R00337",
+    "d": "include",
+    "code": "INC",
+    "why": "Compute as asset; Big Cloud dominance"
+   },
+   {
+    "id": "R00338",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cloud infrastructure and AI scaling via patents; power angle unclear"
+   },
+   {
+    "id": "R00339",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cloudification of AI infrastructure in vehicles; power angle unclear"
+   },
+   {
+    "id": "R00340",
+    "d": "include",
+    "code": "INC",
+    "why": "EU AI Act, cloud dependency on Big Tech"
+   },
+   {
+    "id": "R00341",
+    "d": "include",
+    "code": "INC",
+    "why": "Big Cloud control of computing infrastructure assets"
+   },
+   {
+    "id": "R00342",
+    "d": "include",
+    "code": "INC",
+    "why": "Political economy of AI, cloud infrastructure power"
+   },
+   {
+    "id": "R00343",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Platform governance agenda; infrastructure angle unclear"
+   },
+   {
+    "id": "R00344",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Pearson higher-education platform case; no infrastructure power"
+   },
+   {
+    "id": "R00345",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Media policy and content moderation; no infrastructure"
+   },
+   {
+    "id": "R00346",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI governance architecture; no infrastructure or dependency angle"
+   },
+   {
+    "id": "R00347",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform capitalism theory; no digital infrastructure focus"
+   },
+   {
+    "id": "R00348",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Mobile gaming market power; not infrastructure"
+   },
+   {
+    "id": "R00349",
+    "d": "include",
+    "code": "INC",
+    "why": "Geography of cloud GPU compute and AI governance geopolitics"
+   },
+   {
+    "id": "R00350",
+    "d": "include",
+    "code": "INC",
+    "why": "EU technological sovereignty and AI capital, state power"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/B_b007@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "B:b007@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00301",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single data-science agent, no coordination or geopolitics"
+   },
+   {
+    "id": "R00302",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single agent website hacking, no strand"
+   },
+   {
+    "id": "R00303",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Transport LLM-ABM simulation, not policy/geopolitics"
+   },
+   {
+    "id": "R00304",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Two LLM agents for ontology matching; coordination angle unclear"
+   },
+   {
+    "id": "R00305",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Cloud compute architecture engineering, no power or dependency"
+   },
+   {
+    "id": "R00306",
+    "d": "include",
+    "code": "INC",
+    "why": "Protocols and infrastructure shaping multi-agent interactions"
+   },
+   {
+    "id": "R00307",
+    "d": "include",
+    "code": "INC",
+    "why": "AI infrastructure sovereignty, data centres and control"
+   },
+   {
+    "id": "R00308",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Heterogeneous computing hardware for inference"
+   },
+   {
+    "id": "R00309",
+    "d": "exclude",
+    "code": "E4",
+    "why": "AI-RAN network architecture engineering"
+   },
+   {
+    "id": "R00310",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of multi-agent collaboration and coordination failure"
+   },
+   {
+    "id": "R00311",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Cybersecurity LLM review for critical infrastructure, no geopolitics"
+   },
+   {
+    "id": "R00312",
+    "d": "include",
+    "code": "INC",
+    "why": "Survey of multi-agent collaboration and coordination failure"
+   },
+   {
+    "id": "R00313",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Bandwidth bottleneck forecast, no power or governance"
+   },
+   {
+    "id": "R00314",
+    "d": "exclude",
+    "code": "E6",
+    "why": "HPC inference service engineering"
+   },
+   {
+    "id": "R00315",
+    "d": "include",
+    "code": "INC",
+    "why": "Platform-as-infrastructure, governance and control"
+   },
+   {
+    "id": "R00316",
+    "d": "include",
+    "code": "INC",
+    "why": "Platform power and state-like control of infrastructure"
+   },
+   {
+    "id": "R00317",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud infrastructure and platform dominance"
+   },
+   {
+    "id": "R00318",
+    "d": "include",
+    "code": "INC",
+    "why": "Platform infrastructure power and governance"
+   },
+   {
+    "id": "R00319",
+    "d": "include",
+    "code": "INC",
+    "why": "Technical dependency and platform monopolization"
+   },
+   {
+    "id": "R00320",
+    "d": "include",
+    "code": "INC",
+    "why": "Data centres, cloud and monopolization"
+   },
+   {
+    "id": "R00321",
+    "d": "include",
+    "code": "INC",
+    "why": "Compute concentration in Big Tech, AI infrastructure"
+   },
+   {
+    "id": "R00322",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Dissertation on platform infrastructure and power; type eligibility unclear"
+   },
+   {
+    "id": "R00323",
+    "d": "include",
+    "code": "INC",
+    "why": "Big Cloud compute market dominance"
+   },
+   {
+    "id": "R00324",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cloud history; power or dependency angle unclear"
+   },
+   {
+    "id": "R00325",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Supply chain interdependence incl. semiconductors; type report, abstract conceptual"
+   },
+   {
+    "id": "R00326",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud PaaS power dependencies"
+   },
+   {
+    "id": "R00327",
+    "d": "include",
+    "code": "INC",
+    "why": "Data centre economy, governance and digital sovereignty"
+   },
+   {
+    "id": "R00328",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Netflix cloud/AI case, no power or governance"
+   },
+   {
+    "id": "R00329",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Cloud business benefits chapter, no power angle"
+   },
+   {
+    "id": "R00330",
+    "d": "include",
+    "code": "INC",
+    "why": "Cloud provider sovereignty and dependence in universities"
+   },
+   {
+    "id": "R00331",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform business model political economy, no infrastructure angle"
+   },
+   {
+    "id": "R00332",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Platforms as infrastructure and rent; infrastructure power unclear"
+   },
+   {
+    "id": "R00333",
+    "d": "include",
+    "code": "INC",
+    "why": "Platform infrastructuralization, power concentration and regulation"
+   },
+   {
+    "id": "R00334",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Uber/Airbnb production networks, not digital infrastructure"
+   },
+   {
+    "id": "R00335",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Digital labour platforms value networks"
+   },
+   {
+    "id": "R00336",
+    "d": "exclude",
+    "code": "E2",
+    "why": "Think-tank policy report, no abstract"
+   },
+   {
+    "id": "R00337",
+    "d": "include",
+    "code": "INC",
+    "why": "Compute as asset, Big Cloud dominance"
+   },
+   {
+    "id": "R00338",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cloud infrastructure in CAV patents; power angle unclear"
+   },
+   {
+    "id": "R00339",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cloudification of AI infrastructure; power angle unclear"
+   },
+   {
+    "id": "R00340",
+    "d": "include",
+    "code": "INC",
+    "why": "EU AI Act, dependency on Big Tech cloud"
+   },
+   {
+    "id": "R00341",
+    "d": "include",
+    "code": "INC",
+    "why": "Big Cloud control of digital assets"
+   },
+   {
+    "id": "R00342",
+    "d": "include",
+    "code": "INC",
+    "why": "AI political economy, cloud infrastructure power"
+   },
+   {
+    "id": "R00343",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Platform governance agenda; infrastructure angle unclear"
+   },
+   {
+    "id": "R00344",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Pearson higher-education platform case, no infrastructure power"
+   },
+   {
+    "id": "R00345",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Media policy and content moderation, no infrastructure"
+   },
+   {
+    "id": "R00346",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI governance architecture, no infrastructure or dependency"
+   },
+   {
+    "id": "R00347",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform capitalism theory, no infrastructure focus"
+   },
+   {
+    "id": "R00348",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Mobile gaming production networks and Tencent"
+   },
+   {
+    "id": "R00349",
+    "d": "include",
+    "code": "INC",
+    "why": "Global geography of AI compute and geopolitics"
+   },
+   {
+    "id": "R00350",
+    "d": "include",
+    "code": "INC",
+    "why": "EU technological sovereignty and AI financing"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/A_b008@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "A:b008@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00351",
+    "d": "include",
+    "code": "INC",
+    "why": "State-enabled Microsoft data centres, infrastructural power and dependence"
+   },
+   {
+    "id": "R00352",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty and technological dependence in AI"
+   },
+   {
+    "id": "R00353",
+    "d": "include",
+    "code": "INC",
+    "why": "AI structural power, dependency on infrastructures, systematic review"
+   },
+   {
+    "id": "R00354",
+    "d": "include",
+    "code": "INC",
+    "why": "AI structural power, dependency on infrastructures, systematic review"
+   },
+   {
+    "id": "R00355",
+    "d": "include",
+    "code": "INC",
+    "why": "EU dependencies on third-country servers and compute, data regulation"
+   },
+   {
+    "id": "R00356",
+    "d": "include",
+    "code": "INC",
+    "why": "Big Tech power, dependence on American digital infrastructures"
+   },
+   {
+    "id": "R00357",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Content moderation on platforms; no infrastructure dependency angle"
+   },
+   {
+    "id": "R00358",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Generative AI release access and power concentration; infrastructure angle unclear"
+   },
+   {
+    "id": "R00359",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform transparency and algorithmic observability, not infrastructure dependency"
+   },
+   {
+    "id": "R00360",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform transparency accountability chapter, no infrastructure angle"
+   },
+   {
+    "id": "R00361",
+    "d": "include",
+    "code": "INC",
+    "why": "Media dependence on AI company infrastructure, EU law and cloud"
+   },
+   {
+    "id": "R00362",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI project management and generic governance, no power or dependency"
+   },
+   {
+    "id": "R00363",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Provenance as governance infrastructure; dependency or power angle unclear"
+   },
+   {
+    "id": "R00364",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI adoption in public administration, no infrastructure power analysis"
+   },
+   {
+    "id": "R00365",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI safety cybersecurity framework, conceptual, no dependency analysis"
+   },
+   {
+    "id": "R00366",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Shadow AI enterprise cybersecurity risk review"
+   },
+   {
+    "id": "R00367",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Header language is Turkish"
+   },
+   {
+    "id": "R00368",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Everyday AI use interviews in India, no infrastructure power"
+   },
+   {
+    "id": "R00369",
+    "d": "include",
+    "code": "INC",
+    "why": "Publishers' dependency on platform companies' AI"
+   },
+   {
+    "id": "R00370",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Generative AI and journalism institutions, no infrastructure angle"
+   },
+   {
+    "id": "R00371",
+    "d": "include",
+    "code": "INC",
+    "why": "Concentrated control of compute and data infrastructures in GenAI governance"
+   },
+   {
+    "id": "R00372",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform governance with GenAI boundary resource, no infrastructure dependency"
+   },
+   {
+    "id": "R00373",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI ethics governance comparison; no infrastructure angle evident"
+   },
+   {
+    "id": "R00374",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Worker power in AI governance, labour issue"
+   },
+   {
+    "id": "R00375",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "GenAI centralizing power and resources; infrastructure angle unclear"
+   },
+   {
+    "id": "R00376",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Disability inclusion in generative AI governance"
+   },
+   {
+    "id": "R00377",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Data annotation and content alignment labour in China"
+   },
+   {
+    "id": "R00378",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform policy documents and values, no infrastructure dependency"
+   },
+   {
+    "id": "R00379",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Copyright and style copying by generative AI"
+   },
+   {
+    "id": "R00380",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Chatbot discriminatory content moderation audit"
+   },
+   {
+    "id": "R00381",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Social media lessons for GenAI regulation, no infrastructure angle"
+   },
+   {
+    "id": "R00382",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Information commons and copyright in AI governance"
+   },
+   {
+    "id": "R00383",
+    "d": "exclude",
+    "code": "E6",
+    "why": "UK AI policy framing, no infrastructure angle"
+   },
+   {
+    "id": "R00384",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Scalar view of AI governance in journalism"
+   },
+   {
+    "id": "R00385",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Commentary on GenAI governance gap, no infrastructure angle"
+   },
+   {
+    "id": "R00386",
+    "d": "include",
+    "code": "INC",
+    "why": "AI infrastructure concentration, algorithmic dependencies, Global South"
+   },
+   {
+    "id": "R00387",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM audit on political discourse; geopolitical/policy angle and agent use unclear"
+   },
+   {
+    "id": "R00388",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty over infrastructures, 2019"
+   },
+   {
+    "id": "R00389",
+    "d": "include",
+    "code": "INC",
+    "why": "Data and digital sovereignty review"
+   },
+   {
+    "id": "R00390",
+    "d": "include",
+    "code": "INC",
+    "why": "EU digital sovereignty policy analysis"
+   },
+   {
+    "id": "R00391",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty models, systematic analysis"
+   },
+   {
+    "id": "R00392",
+    "d": "include",
+    "code": "INC",
+    "why": "Sovereignty and strategic autonomy in AI and cybersecurity"
+   },
+   {
+    "id": "R00393",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty and Big Tech control of AI"
+   },
+   {
+    "id": "R00394",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty review, governance challenges"
+   },
+   {
+    "id": "R00395",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; digital sovereignty era title suggests strand (a)"
+   },
+   {
+    "id": "R00396",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Sovereignty in digital age; infrastructure dependence angle unclear"
+   },
+   {
+    "id": "R00397",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; EU digital sovereignty title, editorial type"
+   },
+   {
+    "id": "R00398",
+    "d": "include",
+    "code": "INC",
+    "why": "AI sovereignty, dependence and procurement exit in small states"
+   },
+   {
+    "id": "R00399",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Header language is Portuguese"
+   },
+   {
+    "id": "R00400",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM-driven multi-agent simulation for supply chain partner selection"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/B_b008@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "B:b008@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00351",
+    "d": "include",
+    "code": "INC",
+    "why": "State-enabled Microsoft data centres, infrastructural power and dependence"
+   },
+   {
+    "id": "R00352",
+    "d": "include",
+    "code": "INC",
+    "why": "State sovereignty dependence on AI technology"
+   },
+   {
+    "id": "R00353",
+    "d": "include",
+    "code": "INC",
+    "why": "AI structural power, infrastructure dependence, governance review"
+   },
+   {
+    "id": "R00354",
+    "d": "include",
+    "code": "INC",
+    "why": "AI structural power, infrastructure dependence, governance review"
+   },
+   {
+    "id": "R00355",
+    "d": "include",
+    "code": "INC",
+    "why": "EU dependencies on third-country servers and compute, regulation"
+   },
+   {
+    "id": "R00356",
+    "d": "include",
+    "code": "INC",
+    "why": "Big Tech power, dependence on American digital infrastructures"
+   },
+   {
+    "id": "R00357",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Content moderation by platforms, no infrastructure dependency angle"
+   },
+   {
+    "id": "R00358",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Generative AI release access levels, power concentration; infrastructure angle unclear"
+   },
+   {
+    "id": "R00359",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform transparency/observability, no infrastructure dependency"
+   },
+   {
+    "id": "R00360",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform transparency and accountability, not infrastructure"
+   },
+   {
+    "id": "R00361",
+    "d": "include",
+    "code": "INC",
+    "why": "Media dependence on AI companies' infrastructure, EU law"
+   },
+   {
+    "id": "R00362",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Project management of AI-enabled infrastructure, no power or dependency"
+   },
+   {
+    "id": "R00363",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Provenance as governance infrastructure, concentration in platforms; infrastructure angle unclear"
+   },
+   {
+    "id": "R00364",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI adoption in public institutions, no geopolitical or dependency angle"
+   },
+   {
+    "id": "R00365",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI safety control architecture, cybersecurity framework"
+   },
+   {
+    "id": "R00366",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Shadow AI enterprise cybersecurity risk review"
+   },
+   {
+    "id": "R00367",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Header language Turkish"
+   },
+   {
+    "id": "R00368",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Everyday AI use interviews, no power or dependency"
+   },
+   {
+    "id": "R00369",
+    "d": "include",
+    "code": "INC",
+    "why": "News dependency on platform companies' AI"
+   },
+   {
+    "id": "R00370",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Generative AI and journalism institutions, no infrastructure angle"
+   },
+   {
+    "id": "R00371",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI governance crisis with compute centralisation; infrastructure focus unclear"
+   },
+   {
+    "id": "R00372",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform governance with GenAI boundary resources, single case"
+   },
+   {
+    "id": "R00373",
+    "d": "exclude",
+    "code": "E6",
+    "why": "No abstract; AI ethics governance comparison, no infrastructure signal"
+   },
+   {
+    "id": "R00374",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Worker power in AI governance, no infrastructure"
+   },
+   {
+    "id": "R00375",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Essay on genAI imaginaries, no infrastructure analysis"
+   },
+   {
+    "id": "R00376",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Disability and generative AI governance"
+   },
+   {
+    "id": "R00377",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Data annotation labour and AI governance in China"
+   },
+   {
+    "id": "R00378",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform policy documents co-evolution, no infrastructure"
+   },
+   {
+    "id": "R00379",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Copyright and style copying by generative AI"
+   },
+   {
+    "id": "R00380",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Chatbot discriminatory content moderation audit"
+   },
+   {
+    "id": "R00381",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Social media lessons for AI governance, no infrastructure"
+   },
+   {
+    "id": "R00382",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Information commons and copyright for genAI"
+   },
+   {
+    "id": "R00383",
+    "d": "exclude",
+    "code": "E6",
+    "why": "UK AI policy framing, no infrastructure angle"
+   },
+   {
+    "id": "R00384",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Scalar view of AI governance in journalism"
+   },
+   {
+    "id": "R00385",
+    "d": "exclude",
+    "code": "E6",
+    "why": "No abstract; commentary on GenAI governance gap, no infrastructure signal"
+   },
+   {
+    "id": "R00386",
+    "d": "include",
+    "code": "INC",
+    "why": "AI infrastructure concentration and algorithmic dependencies, Global South"
+   },
+   {
+    "id": "R00387",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Chatbot audit of Turkish political discourse, not infrastructure or agents"
+   },
+   {
+    "id": "R00388",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty over infrastructures, 2019 in range"
+   },
+   {
+    "id": "R00389",
+    "d": "include",
+    "code": "INC",
+    "why": "Data and digital sovereignty review"
+   },
+   {
+    "id": "R00390",
+    "d": "include",
+    "code": "INC",
+    "why": "EU digital sovereignty policy analysis"
+   },
+   {
+    "id": "R00391",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty models, geopolitical governance"
+   },
+   {
+    "id": "R00392",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Sovereignty and strategic autonomy with AI and cybersecurity; commentary"
+   },
+   {
+    "id": "R00393",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty, Big Tech control of AI"
+   },
+   {
+    "id": "R00394",
+    "d": "include",
+    "code": "INC",
+    "why": "Digital sovereignty review, governance challenges"
+   },
+   {
+    "id": "R00395",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; title on digital sovereignty era governance"
+   },
+   {
+    "id": "R00396",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Sovereignty in digital age; infrastructure focus unclear"
+   },
+   {
+    "id": "R00397",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "No abstract; digital sovereignty title, editorial type uncertain"
+   },
+   {
+    "id": "R00398",
+    "d": "include",
+    "code": "INC",
+    "why": "AI sovereignty, dependence on infrastructure and providers, procurement"
+   },
+   {
+    "id": "R00399",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Header language Portuguese"
+   },
+   {
+    "id": "R00400",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM multi-agent simulation for supply-chain partner selection"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/A_b009@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "A:b009@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00401",
+    "d": "include",
+    "code": "INC",
+    "why": "Taxonomy of communication failures in multi-agent LLM debate systems"
+   },
+   {
+    "id": "R00402",
+    "d": "include",
+    "code": "INC",
+    "why": "Failure taxonomy of multi-agent LLM systems, including inter-agent misalignment"
+   },
+   {
+    "id": "R00403",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Frontier AI certification and liability governance; no infrastructure or dependency angle"
+   },
+   {
+    "id": "R00404",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM agentic framework for semiconductor supply chain resilience under export bans"
+   },
+   {
+    "id": "R00405",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLMs for supply chain management; unclear if risk or policy is the subject"
+   },
+   {
+    "id": "R00406",
+    "d": "include",
+    "code": "INC",
+    "why": "Failure taxonomy of agent-to-agent coordination, delegation and verification"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/B_b009@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "B:b009@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00401",
+    "d": "include",
+    "code": "INC",
+    "why": "Failure taxonomy of inter-agent communication in multi-agent LLM debate systems"
+   },
+   {
+    "id": "R00402",
+    "d": "include",
+    "code": "INC",
+    "why": "Failure analysis of multi-agent LLM systems, inter-agent misalignment"
+   },
+   {
+    "id": "R00403",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Frontier AI governance proposal; unclear whether infrastructure or dependency angle"
+   },
+   {
+    "id": "R00404",
+    "d": "include",
+    "code": "INC",
+    "why": "LLM agentic framework for semiconductor supply chain under export bans"
+   },
+   {
+    "id": "R00405",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLMs for supply chain management; unclear if geopolitical or risk-mapping focus"
+   },
+   {
+    "id": "R00406",
+    "d": "include",
+    "code": "INC",
+    "why": "Failure taxonomy for agent-to-agent coordination, delegation and verification"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/ADJ_b001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "ADJ:b001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00001",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Generative AI governance under EU AI Act; infrastructure or dependency angle unclear"
+   },
+   {
+    "id": "R00005",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Export controls on military weapons subcomponents; no digital, AI or semiconductor infrastructure focus"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/ADJ_b004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "ADJ:b004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00151",
+    "d": "exclude",
+    "code": "E5",
+    "why": "RL-based UAV/UGV agents; LLM only parses instructions, not multi-LLM-agent coordination"
+   },
+   {
+    "id": "R00154",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Survey covering supervisor-agent hierarchies and agent debates for LLMs; coordination focus unclear"
+   },
+   {
+    "id": "R00197",
+    "d": "exclude",
+    "code": "E6",
+    "why": "No abstract; general LLM agent survey title, no multi-agent or coordination signal"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/ADJ_b005@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "ADJ:b005@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00223",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM Delphi foresight on GenAI; geopolitical/regulatory factors surface, policy focus unclear"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/ADJ_b006@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "ADJ:b006@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00257",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM commander agent in combat simulation; wargaming angle plausible but tactical, multi-agent hinted"
+   },
+   {
+    "id": "R00279",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "NLP for regulatory compliance; policy/legal document analysis plausible, LLM and policy angle unclear"
+   },
+   {
+    "id": "R00287",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Software/model dependency security of LLM apps; no geopolitical or infrastructure-power angle"
+   },
+   {
+    "id": "R00288",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM supply chain security risk taxonomy; no geopolitical, policy or power analysis"
+   },
+   {
+    "id": "R00295",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Software supply chain data-security risks in communications; no geopolitical or governance angle"
+   },
+   {
+    "id": "R00296",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Autonomous research-assistant pipeline; no multi-agent coordination, geopolitics or infrastructure angle"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/ADJ_b007@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "ADJ:b007@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00305",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Cloud compute architecture engineering; no power, dependency, governance or agent coordination analysis"
+   },
+   {
+    "id": "R00313",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Capacity and bandwidth bottleneck forecast; no power, dependency or governance angle"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/ADJ_b008@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "ADJ:b008@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00375",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "GenAI centralising power and resources in US/Europe; infrastructure or dependency angle unclear."
+   },
+   {
+    "id": "R00387",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Audit of chatbot framing of Turkish political topics; no geopolitics, infrastructure or coordination."
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/ADJ_b009@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "ADJ:b009@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00403",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI governance via certification and tort liability; no infrastructure, compute or dependency angle"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/QC_q001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "QC:q001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00004",
+    "d": "exclude",
+    "code": "E6",
+    "why": "No abstract; title on Chinese business geopolitics, not digital infrastructure"
+   },
+   {
+    "id": "R00011",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Energy transition geopolitics, not digital infrastructure"
+   },
+   {
+    "id": "R00019",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Weaponized interdependence, chokepoints, export restrictions; digital infrastructure angle unclear"
+   },
+   {
+    "id": "R00020",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Critical minerals supply chains, not digital or semiconductor infrastructure"
+   },
+   {
+    "id": "R00021",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Trade diversification of landlocked economies, not digital infrastructure"
+   },
+   {
+    "id": "R00055",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General global value chain review, no digital infrastructure focus"
+   },
+   {
+    "id": "R00061",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Corporate capital structure in semiconductor firms, no power or dependency"
+   },
+   {
+    "id": "R00081",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Chip design-for-test engineering"
+   },
+   {
+    "id": "R00086",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI in public administration overview, no infrastructure or LLM-agent policy analysis"
+   },
+   {
+    "id": "R00089",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Supercomputer system architecture and benchmarks, no governance analysis"
+   },
+   {
+    "id": "R00102",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Language header uk, not English"
+   },
+   {
+    "id": "R00162",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Language header pt, not English"
+   },
+   {
+    "id": "R00195",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLMs and agents in chemistry"
+   },
+   {
+    "id": "R00196",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Multi-user LLM agents with coordination tests; unclear if multi-agent orchestration"
+   },
+   {
+    "id": "R00225",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Oil volatility forecasting from news, not geopolitical agents"
+   },
+   {
+    "id": "R00232",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agent software supply-chain security taxonomy"
+   },
+   {
+    "id": "R00234",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single-agent security analysis of OpenClaw"
+   },
+   {
+    "id": "R00235",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single-agent security threat analysis"
+   },
+   {
+    "id": "R00236",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM vulnerability survey, no strand fit"
+   },
+   {
+    "id": "R00237",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agent skill attack, software supply-chain risk"
+   },
+   {
+    "id": "R00239",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM safety alignment simulation, not policy analysis"
+   },
+   {
+    "id": "R00244",
+    "d": "exclude",
+    "code": "E6",
+    "why": "RL plus language agent for resource allocation, no policy subject"
+   },
+   {
+    "id": "R00246",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Compute scheduling for agent workloads, no agent coordination"
+   },
+   {
+    "id": "R00249",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Wireless GPU access engineering"
+   },
+   {
+    "id": "R00251",
+    "d": "exclude",
+    "code": "E6",
+    "won't": "",
+    "why": "Agent service deployment and inference optimization survey"
+   },
+   {
+    "id": "R00252",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agent energy and compute cost analysis, no power or governance"
+   },
+   {
+    "id": "R00253",
+    "d": "exclude",
+    "code": "E6",
+    "why": "KV cache inference infrastructure systems vision"
+   },
+   {
+    "id": "R00254",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Language header zh, not English"
+   },
+   {
+    "id": "R00258",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Hierarchical reinforcement learning wargaming, no LLMs"
+   },
+   {
+    "id": "R00259",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Wargaming epistemology theory, no LLMs"
+   },
+   {
+    "id": "R00268",
+    "d": "exclude",
+    "code": "E5",
+    "why": "LLM agent network simulation, no coordination or geopolitical angle"
+   },
+   {
+    "id": "R00273",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM financial sentiment analysis"
+   },
+   {
+    "id": "R00274",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Stock forecasting with neural networks"
+   },
+   {
+    "id": "R00278",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Non-LLM explainable AI for compliance"
+   },
+   {
+    "id": "R00280",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Financial reporting compliance model, no LLM or digital infrastructure"
+   },
+   {
+    "id": "R00281",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM road CAD design"
+   },
+   {
+    "id": "R00298",
+    "d": "exclude",
+    "code": "E5",
+    "why": "Agent OS resource scheduling, no multi-agent coordination angle"
+   },
+   {
+    "id": "R00300",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agentic skills survey, single-agent focus"
+   },
+   {
+    "id": "R00301",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single data science agent"
+   },
+   {
+    "id": "R00302",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Single-agent website hacking"
+   },
+   {
+    "id": "R00303",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM agent transport simulation"
+   },
+   {
+    "id": "R00308",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Heterogeneous computing for agent inference, hardware"
+   },
+   {
+    "id": "R00311",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Cybersecurity LLM review for infrastructure protection, engineering"
+   },
+   {
+    "id": "R00314",
+    "d": "exclude",
+    "code": "E6",
+    "why": "HPC inference service engineering"
+   },
+   {
+    "id": "R00328",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Netflix cloud and AI case, no power analysis"
+   },
+   {
+    "id": "R00329",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Cloud business adoption chapter"
+   },
+   {
+    "id": "R00345",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Media policy and content moderation, no infrastructure angle"
+   },
+   {
+    "id": "R00346",
+    "d": "exclude",
+    "code": "E6",
+    "why": "International AI governance architecture, no infrastructure angle"
+   },
+   {
+    "id": "R00348",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Platform and app-store market power of Tencent; platforms as infrastructure unclear"
+   },
+   {
+    "id": "R00360",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform transparency accountability, no infrastructure or dependency"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/QC_q002@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "QC:q002@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00362",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI project management and governance across sectors; no power or dependency angle"
+   },
+   {
+    "id": "R00364",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI adoption in public administration; no infrastructure power or dependency analysis"
+   },
+   {
+    "id": "R00365",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "AI safety and governance for critical digital infrastructure with geopolitical framing; infrastructure angle unclear"
+   },
+   {
+    "id": "R00366",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Enterprise shadow AI cybersecurity risk; no geopolitical or infrastructure dependency angle"
+   },
+   {
+    "id": "R00367",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Header language is Turkish, not English"
+   },
+   {
+    "id": "R00376",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Disability inclusion in generative AI policy; no infrastructure or power-dependency angle"
+   },
+   {
+    "id": "R00378",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Platform power and OpenAI policy influence; unclear whether platforms are analysed as infrastructure"
+   },
+   {
+    "id": "R00382",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Copyright and information commons in AI governance; no infrastructure angle"
+   },
+   {
+    "id": "R00383",
+    "d": "exclude",
+    "code": "E6",
+    "why": "UK AI policy framing and agenda-setting; no infrastructure, compute or dependency focus"
+   },
+   {
+    "id": "R00384",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Conceptual scale work in AI governance and journalism; infrastructure only mentioned in passing"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/QC_q003@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "QC:q003@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00005",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Export-control geopolitics; unclear if chips/digital components are central"
+   },
+   {
+    "id": "R00017",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Critical minerals and clean energy, not digital infrastructure"
+   },
+   {
+    "id": "R00037",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Japanese-language record"
+   },
+   {
+    "id": "R00045",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General extraterritorial law, no digital infrastructure angle"
+   },
+   {
+    "id": "R00050",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Patent damages law, not digital infrastructure"
+   },
+   {
+    "id": "R00056",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General global value chains, no digital/semiconductor focus"
+   },
+   {
+    "id": "R00057",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General GVC measurement, non-digital trade economics"
+   },
+   {
+    "id": "R00060",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General GVC development report, no infrastructure power angle"
+   },
+   {
+    "id": "R00068",
+    "d": "exclude",
+    "code": "E6",
+    "very": "",
+    "why": "AI techniques in power distribution networks"
+   },
+   {
+    "id": "R00069",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Smart maintenance methods, no geopolitics or agents"
+   },
+   {
+    "id": "R00070",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agricultural monitoring system engineering"
+   },
+   {
+    "id": "R00073",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Italian-language record, no abstract"
+   },
+   {
+    "id": "R00088",
+    "d": "exclude",
+    "code": "E4",
+    "why": "Supercomputer architecture description, no power or governance analysis"
+   },
+   {
+    "id": "R00090",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Public perceptions of AI, no infrastructure angle"
+   },
+   {
+    "id": "R00118",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Technical data centre tutorial, no power or dependency angle"
+   },
+   {
+    "id": "R00146",
+    "d": "exclude",
+    "code": "E5",
+    "why": "Multi-agent soccer RL; LLM only generates task scaffolding"
+   },
+   {
+    "id": "R00151",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM-guided role assignment for multi-agent SAR; coordination partly RL-based"
+   },
+   {
+    "id": "R00185",
+    "d": "exclude",
+    "code": "E5",
+    "why": "Multi-agent used for benchmark generation, no coordination study"
+   },
+   {
+    "id": "R00194",
+    "d": "exclude",
+    "code": "E6",
+    "why": "General single-agent LLM agent survey"
+   },
+   {
+    "id": "R00212",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Jailbreak/guardrail co-evolution, not geopolitics or orchestration"
+   },
+   {
+    "id": "R00240",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Web agent economic benchmark, not geopolitics or multi-agent"
+   },
+   {
+    "id": "R00242",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "LLM agents querying land-acquisition policy data; policy angle unclear"
+   },
+   {
+    "id": "R00282",
+    "d": "exclude",
+    "code": "E6",
+    "why": "GDPR/LLM compliance, no infrastructure or power angle"
+   },
+   {
+    "id": "R00284",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Export price markup economics using LLM for text extraction"
+   },
+   {
+    "id": "R00285",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI fraud detection and compliance in finance"
+   },
+   {
+    "id": "R00287",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM software supply-chain security, not geopolitics"
+   },
+   {
+    "id": "R00288",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM software supply-chain security taxonomy"
+   },
+   {
+    "id": "R00295",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Software supply-chain data security risk, not geopolitical"
+   },
+   {
+    "id": "R00297",
+    "d": "exclude",
+    "code": "E6",
+    "why": "LLM agents for software engineering survey"
+   },
+   {
+    "id": "R00299",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Agentic RL survey, no coordination or geopolitics"
+   },
+   {
+    "id": "R00305",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Cloud compute for agentic and multi-agent orchestration; angle unclear"
+   },
+   {
+    "id": "R00309",
+    "d": "exclude",
+    "code": "E4",
+    "why": "AI-RAN compute architecture engineering"
+   },
+   {
+    "id": "R00313",
+    "d": "unclear",
+    "code": "UNC",
+    "why": "Digital infrastructure bottleneck forecasting; resilience angle unclear"
+   },
+   {
+    "id": "R00331",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform firm political economy, not infrastructure dependency"
+   },
+   {
+    "id": "R00334",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform value/labour in production networks"
+   },
+   {
+    "id": "R00335",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Labour platform value networks, not digital infrastructure"
+   },
+   {
+    "id": "R00336",
+    "d": "exclude",
+    "code": "E2",
+    "why": "Report from think tank, grey literature"
+   },
+   {
+    "id": "R00344",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Edu-business platform case study"
+   },
+   {
+    "id": "R00347",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform capitalism theory, no infrastructure dependency"
+   },
+   {
+    "id": "R00357",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Content moderation book"
+   },
+   {
+    "id": "R00359",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform algorithmic transparency, no infrastructure angle"
+   },
+   {
+    "id": "R00368",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Everyday AI use interviews"
+   },
+   {
+    "id": "R00370",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Generative AI and journalism institutions"
+   },
+   {
+    "id": "R00372",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Platform governance with GenAI case study, not infrastructure"
+   },
+   {
+    "id": "R00373",
+    "d": "exclude",
+    "code": "E6",
+    "why": "AI ethics governance comparison, no infrastructure indicated"
+   },
+   {
+    "id": "R00374",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Worker-led AI governance, no infrastructure angle"
+   },
+   {
+    "id": "R00377",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Data annotation labour governance, not infrastructure"
+   },
+   {
+    "id": "R00379",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Copyright and style imitation"
+   },
+   {
+    "id": "R00380",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Chatbot content moderation audit"
+   },
+   {
+    "id": "R00381",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Generative AI governance lessons, no infrastructure angle"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ },
+ {
+  "source": "/Users/lennypam/Desktop/Folder Ferrari/literature/screening/sr_work/decisions/QC_q004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c.json",
+  "label": "QC:q004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+  "decisions": [
+   {
+    "id": "R00385",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Editorial, no abstract; title shows no infrastructure, dependency or agent angle"
+   },
+   {
+    "id": "R00387",
+    "d": "exclude",
+    "code": "E6",
+    "why": "Audit of chatbot political framing; not multi-agent coordination, geopolitics support or infrastructure"
+   },
+   {
+    "id": "R00399",
+    "d": "exclude",
+    "code": "E3",
+    "why": "Portuguese-language article (topic fits strand a, but language rule fails)"
+   }
+  ],
+  "accepted_context": "cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c"
+ }
+]

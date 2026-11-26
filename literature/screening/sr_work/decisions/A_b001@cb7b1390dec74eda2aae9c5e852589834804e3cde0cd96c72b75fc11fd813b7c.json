@@ -1,0 +1,305 @@
+{
+ "label": "A:b001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00001",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Generative AI governance under EU AI Act, no infrastructure or dependency angle"
+  },
+  {
+   "id": "R00002",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "AI governance special issue mentions infrastructures; unclear if infrastructure power analysed"
+  },
+  {
+   "id": "R00003",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital sovereignty and technological dependencies in public procurement"
+  },
+  {
+   "id": "R00004",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Chinese business geopolitics, no digital infrastructure angle in title"
+  },
+  {
+   "id": "R00005",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Export control geopolitics for military technology; digital or chip angle unclear"
+  },
+  {
+   "id": "R00006",
+   "d": "include",
+   "code": "INC",
+   "why": "US export controls on Chinese semiconductors, chokepoints"
+  },
+  {
+   "id": "R00007",
+   "d": "include",
+   "code": "INC",
+   "why": "Semiconductor supply chain controls and dependence in East Asia"
+  },
+  {
+   "id": "R00008",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Cleantech geopolitics; mentions digital infrastructure and semiconductors only partly"
+  },
+  {
+   "id": "R00009",
+   "d": "include",
+   "code": "INC",
+   "why": "Semiconductor interdependence as weaponized chokepoint"
+  },
+  {
+   "id": "R00010",
+   "d": "include",
+   "code": "INC",
+   "why": "AI geopolitics, compute, semiconductors, export controls"
+  },
+  {
+   "id": "R00011",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Energy transition geopolitics, not digital infrastructure"
+  },
+  {
+   "id": "R00012",
+   "d": "include",
+   "code": "INC",
+   "why": "US-China chip export controls and adaptation"
+  },
+  {
+   "id": "R00013",
+   "d": "include",
+   "code": "INC",
+   "why": "Semiconductor geopolitics, export controls, strategic autonomy"
+  },
+  {
+   "id": "R00014",
+   "d": "include",
+   "code": "INC",
+   "why": "Weaponized interdependence in semiconductors, chokepoints"
+  },
+  {
+   "id": "R00015",
+   "d": "include",
+   "code": "INC",
+   "why": "Submarine cables, weaponized interdependence, private infrastructure"
+  },
+  {
+   "id": "R00016",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; weaponized interdependence in financial infrastructure, digital angle unclear"
+  },
+  {
+   "id": "R00017",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Critical minerals and climate governance, not digital infrastructure"
+  },
+  {
+   "id": "R00018",
+   "d": "include",
+   "code": "INC",
+   "why": "Sovereign AI, compute, weaponized interdependence"
+  },
+  {
+   "id": "R00019",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General trade and sanctions interdependence, not digital infrastructure"
+  },
+  {
+   "id": "R00020",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Critical minerals and Greenland, non-digital goods"
+  },
+  {
+   "id": "R00021",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Landlocked economies trade diversification, not digital infrastructure"
+  },
+  {
+   "id": "R00022",
+   "d": "include",
+   "code": "INC",
+   "why": "Frontier semiconductor governance, ASML and TSMC chokehold"
+  },
+  {
+   "id": "R00023",
+   "d": "include",
+   "code": "INC",
+   "why": "Semiconductor chokepoints and geopolitical power"
+  },
+  {
+   "id": "R00024",
+   "d": "include",
+   "code": "INC",
+   "why": "Semiconductor supply chain networks and weaponized interdependence"
+  },
+  {
+   "id": "R00025",
+   "d": "include",
+   "code": "INC",
+   "why": "EU supply security including semiconductors, weaponised supply chains"
+  },
+  {
+   "id": "R00026",
+   "d": "include",
+   "code": "INC",
+   "why": "Semiconductor supply chain vulnerability and geopolitical resilience review"
+  },
+  {
+   "id": "R00027",
+   "d": "include",
+   "code": "INC",
+   "why": "Huawei and China chip self-sufficiency under Entity List"
+  },
+  {
+   "id": "R00028",
+   "d": "include",
+   "code": "INC",
+   "why": "US-China chip supply chains, export controls"
+  },
+  {
+   "id": "R00029",
+   "d": "include",
+   "code": "INC",
+   "why": "Semiconductor supply chain restructuring, security, chokepoints"
+  },
+  {
+   "id": "R00030",
+   "d": "include",
+   "code": "INC",
+   "why": "TSMC geoeconomics, export controls, chip rivalry"
+  },
+  {
+   "id": "R00031",
+   "d": "include",
+   "code": "INC",
+   "why": "Geopolitical risk, export controls in semiconductor supply chains"
+  },
+  {
+   "id": "R00032",
+   "d": "include",
+   "code": "INC",
+   "why": "EU Chips Act and semiconductor sovereignty"
+  },
+  {
+   "id": "R00033",
+   "d": "include",
+   "code": "INC",
+   "why": "EU Chips Act industrial policy evaluation"
+  },
+  {
+   "id": "R00034",
+   "d": "include",
+   "code": "INC",
+   "why": "European Chips Act, strategic dependence, resilience"
+  },
+  {
+   "id": "R00035",
+   "d": "include",
+   "code": "INC",
+   "why": "CHIPS Act industrial policy and security assessment"
+  },
+  {
+   "id": "R00036",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; title suggests CHIPS Act geopolitics"
+  },
+  {
+   "id": "R00037",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Japanese-language record"
+  },
+  {
+   "id": "R00038",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; title suggests EU Chips Act policy"
+  },
+  {
+   "id": "R00039",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; quantum act policy, infrastructure angle unclear"
+  },
+  {
+   "id": "R00040",
+   "d": "include",
+   "code": "INC",
+   "why": "CHIPS Act review, supply chain resilience, national security"
+  },
+  {
+   "id": "R00041",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; title suggests Chips Act strategic autonomy"
+  },
+  {
+   "id": "R00042",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "US export control extraterritorial law; chip or digital focus not stated"
+  },
+  {
+   "id": "R00043",
+   "d": "include",
+   "code": "INC",
+   "why": "US-China tech war export controls on emerging technologies"
+  },
+  {
+   "id": "R00044",
+   "d": "include",
+   "code": "INC",
+   "why": "US export control law on high-tech and China response"
+  },
+  {
+   "id": "R00045",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General extraterritorial US law, no digital infrastructure focus"
+  },
+  {
+   "id": "R00046",
+   "d": "include",
+   "code": "INC",
+   "why": "US export controls on emerging technology toward China"
+  },
+  {
+   "id": "R00047",
+   "d": "include",
+   "code": "INC",
+   "why": "China digital sovereignty and extraterritorial regulation"
+  },
+  {
+   "id": "R00048",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "China export restrictions as geopolitical tool; digital focus unclear"
+  },
+  {
+   "id": "R00049",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "China export control regime and technological governance; abstract fragmentary"
+  },
+  {
+   "id": "R00050",
+   "d": "exclude",
+   "code": "E6",
+   "why": "US patent damages law, no digital infrastructure angle"
+  }
+ ]
+}

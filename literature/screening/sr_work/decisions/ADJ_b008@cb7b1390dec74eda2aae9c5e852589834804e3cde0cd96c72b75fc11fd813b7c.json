@@ -1,0 +1,17 @@
+{
+ "label": "ADJ:b008@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00375",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "GenAI centralising power and resources in US/Europe; infrastructure or dependency angle unclear."
+  },
+  {
+   "id": "R00387",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Audit of chatbot framing of Turkish political topics; no geopolitics, infrastructure or coordination."
+  }
+ ]
+}

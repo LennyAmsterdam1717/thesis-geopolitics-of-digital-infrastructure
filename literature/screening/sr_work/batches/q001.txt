@@ -1,0 +1,663 @@
+BATCH q001 -- 50 records for QC recheck: R00004 .. R00360
+
+### R00004 | 2019 | article | Lang: en
+TI: China's Challenge: Geopolitics, De-Globalization, and the Future of Chinese Business
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00011 | 2020 | book | Lang: en
+TI: The Geopolitics of the Global Energy Transition
+AB: This open access book, written by leading energy scholars, examines the economic and geopolitical implications of the global energy transition,
+    from both regional and thematic perspectives. It will appeal to researchers in energy, climate change and international relations.
+
+### R00019 | 2026 | article | Lang: en
+TI: Weaponized Interdependence Revisited: Trade, Sanctions, and Geoeconomic Power in World Politics
+AB: Globalization has deepened economic interdependence across trade, finance, and regulatory networks, but this interconnectedness has also created
+    new opportunities for coercion and strategic control. In recent years, sanctions, export restrictions, and network-based economic pressure have
+    become increasingly central to the practice of power in world politics. This article examines how weaponized interdependence helps explain the
+    relationship between trade, sanctions, and geoeconomic power in the contemporary international system. The study employs a qualitative research
+    design grounded in document analysis and guided by the analytical framework of weaponized interdependence and geoeconomic power. Data are drawn
+    from sanctions regulations, trade policy documents, official government statements, institutional reports, and scholarly works addressing network
+    asymmetry, economic coercion, and strategic interdependence. The analysis focuses on key dimensions including network centrality, chokepoint
+    control, dependency relations, institutional compliance, and the wider implications of coercive economic practices for global order. Trade and
+    sanctions operate within the same structure of asymmetrical interdependence, enabling states with central network positions to convert openness
+    into coercive leverage. Geoeconomic power is increasingly exercised through the governance of connectivity rather than through economic exchange
+    alone. The article contributes to the field by integrating debates on sanctions, trade, and interdependence into a more coherent account of how
+    networked economic relations shape hierarchy and coercion in world politics.
+
+### R00020 | 2026 | article | Lang: en
+TI: Countering Weaponized Interdependence: US Critical Mineral Strategy and Greenland’s Sovereign Agency
+AB: As critical mineral supply chains become central vectors of “weaponized interdependence,” the United States (US) increasingly seeks to mitigate
+    its structural vulnerabilities by securitizing the Arctic resource frontier. This article investigates Washington’s strategic pivot toward
+    Greenland. Employing a novel multidimensional Strategic Weight Index calibrated with 2026 USGS data, we quantitatively map the topology of US
+    mineral reliance across variables of supply concentration, non-substitutability, and strategic application. The empirical analysis demonstrates
+    that China’s structural centrality confers latent “Panopticon” and “Chokepoint” capabilities, which can be operationalized as countermeasures
+    against US defense and high-tech sectors. In response, Washington bypasses traditional multilateral mechanisms to unilaterally assetize
+    Greenlandic rare earth and critical mineral deposits. However, this macrosecuritization collides with local ecopolitics in crucial ways. We reveal
+    that Greenlandic civil society increasingly operationalizes environmental legislation as a mechanism of “reverse weaponization,” leveraging
+    Western supply-chain anxieties to advance indigenous self-determination. Ultimately, the systemic de-risking strategies of great powers are
+    fundamentally constrained by local demands for distributive justice, demonstrating that marginalized resource frontiers wield substantial agential
+    power in the contemporary technological Cold War.
+
+### R00021 | 2026 | article | Lang: en
+TI: WEAPONIZED INTERDEPENDENCE AND SUPPLY CHAIN RECONFIGURATION: HOW GEOECONOMIC FRAGMENTATION RESHAPES TRADE DIVERSIFICATION STRATEGIES OF LANDLOCKED
+    AND TRANSIT ECONOMIES
+AB: This article examines how geoeconomic fragmentation and weaponized interdependence are reshaping trade diversification strategies in landlocked
+    and transit economies. The study draws on the theoretical framework of weaponized interdependence developed by Farrell and Newman and combines it
+    with contemporary research on geoeconomic fragmentation, supply-chain resilience, trade corridors, and the structural disadvantages of landlocked
+    developing countries. The analysis argues that globalization has not eliminated geopolitical power; rather, dense cross-border networks have
+    created asymmetric dependencies that can be exploited through financial sanctions, export controls, transport restrictions, technology
+    chokepoints, and access to critical infrastructure. These pressures are particularly significant for landlocked economies because their access to
+    global markets depends on neighboring transit states, external ports, railway systems, customs regimes, and cross-border logistics networks. Using
+    qualitative comparative analysis of IMF, World Bank, Asian Development Bank, UNCTAD, and official Central Asian policy documents, the article
+    identifies a strategic shift from cost-minimizing globalization toward resilience-oriented diversification. The findings show that successful
+    diversification increasingly requires not only more trading partners but also multiple transport corridors, diversified payment channels, greater
+    regional integration, digitalized transit procedures, domestic logistics capacity, and higher-value participation in supply chains. Uzbekistan
+    illustrates this transition through the development of alternative East–West and North–South routes, the China–Kyrgyzstan–Uzbekistan railway, the
+    Middle Corridor, and connections toward South Asia and Middle Eastern ports. The article concludes that geoeconomic fragmentation creates both
+    vulnerability and strategic opportunity for landlocked and transit economies. Their long-term resilience depends on transforming geographic
+    dependence into network optionality rather than merely replacing one dominant dependency with another. Keywords: weaponized interdependence,
+    geoeconomic fragmentation, supply chains, landlocked economies, transit economies, trade diversification
+
+### R00055 | 2020 | article | Lang: en
+TI: Global value chains: A review of the multi-disciplinary literature
+AB: This article reviews the rapidly growing domain of global value chain (GVC) research by analyzing several highly cited conceptual frameworks and
+    then appraising GVC studies published in such disciplines as international business, general management, supply chain management, operations
+    management, economic geography, regional and development studies, and international political economy. Building on GVC conceptual frameworks, we
+    conducted the review based on a comparative institutional perspective that encompasses critical governance issues at the micro-, GVC, and
+    macro-levels. Our results indicate that some of these issues have garnered significantly more scholarly attention than others. We suggest several
+    future research topics such as microfoundations of GVC governance, GVC mapping, learning, impact of lead firm ownership and strategy, dynamics of
+    GVC arrangements, value creation and distribution, financialization, digitization, the impact of renewed protectionism, the impact of GVCs on
+    their macro-environment, and chain-level performance management.
+
+### R00061 | 2026 | article | Lang: en
+TI: Institutional embeddedness and financial strategy in global value chains: evidence from the semiconductor industry in East Asia
+AB: Purpose This study aims to investigate how firms’ positions within global semiconductor value chains shape their capital-structure decisions under
+    varying institutional environments. It aims to clarify whether leverage is primarily determined by supply chain role, integration scope or
+    institutional quality. Design/methodology/approach Using an unbalanced panel of 496 listed semiconductor firms across 26 countries from 2004 to
+    2022, we combine fixed-effects, correlated random effects and dynamic panel estimations. The analysis incorporates firm-level financial data and
+    sector classifications. A two-step system generalized method of moments estimator is employed to mitigate endogeneity arising from leverage
+    persistence, reverse causality and omitted variables. Robustness checks include alternative leverage definitions, winsorized samples and variance
+    inflation factor diagnostics. Findings Functional specialization, rather than regional context or integration level, emerges as the primary
+    determinant of leverage. Upstream firms exhibit significantly higher debt ratios than midstream counterparts, consistent with trade-off theory and
+    capital-intensity arguments. The dynamic model confirms that leverage is persistent over time, while East Asian firms display lower leverage –
+    suggesting that institutional support increasingly operates through equity participation and public investment rather than debt financing.
+    Research limitations/implications Future research should explore instrumental-variable or matching designs and extend institutional measures to
+    include policy-level and subregional indicators. Originality/value The study bridges corporate finance and global value chain research by
+    integrating institutional quality into a dynamic, role-based model of capital structure. It demonstrates that supply chain position and
+    institutional conditions jointly explain financial heterogeneity in high-technology industries.
+
+### R00081 | 2025 | article | Lang: en
+TI: Optimizing DFT Test Coverage for AI Accelerators and Compute Chips
+AB: The number of transistors, heterogeneous cores, and chiplet-based integrations packed into AI accelerators and compute chips at advanced nodes has
+    steep test and reliability requirements. This paper provides a practical and straightforward design of Design for Test (DFT) coverage optimisation
+    when available resources are limited in terms of cost and time. It begins with the principles of scan, traditional fault models, and access
+    standards (IEEE 1149.1/1500/1687). It proceeds to current developments, including hierarchical DFT, pattern compression, cell-sensitive faults,
+    and power/thermal-sensitive testing. Specific AI silicon issues, such as massive parallel operation, large memory hierarchies, multiple
+    clock/power domains, and 3D packaging, are converted into actual techniques: full/partial scan with at-speed capture, MBIST/LBIST, boundary scan
+    reuse, TSV and micro-bump testing, and stress-controlled scheduling. An overview of the key steps includes the initial plans for RTL/floorplan,
+    coverage target (Example. DPPM), fault model, ML-assisted ATPG, hierarchical IP wrappers, chiplet/3D integration, coverage grading, and production
+    correlation. Cases of improvements in the yield and test time in accelerator and chiplet processors at high volume are seen. In the future,
+    multi-stage access networks will be necessary for heterogeneous integration and wafer-to-wafer stacking. In-field/online DFT will transition to
+    continuous health monitoring and self-repair, and adaptive pattern generation will become possible through AI-based automation of defect
+    analytics. This leads to a practical roadmap for high-yield, reliable, and cost-effective testing of next-generation AI computing.
+
+### R00086 | 2024 | article | Lang: en
+TI: Super AI, Generative AI, Narrow AI and Chatbots: An Assessment of Artificial Intelligence Technologies for The Public Sector and Public
+    Administration
+AB: Artificial intelligence encompasses a wide range of approaches, methodologies, and techniques aimed at mimicking human intelligence in machines.
+    In recent times, the concepts of Generative Artificial Intelligence (AI), Super AI, and Narrow AI have attracted considerable attention.
+    Undoubtedly, the success of ChatGPT in capturing all attention has played a significant role in this. Artificial intelligence technology has a
+    profound impact on all sectors, and sector representatives are striving to adapt to this technology more quickly. It is projected that artificial
+    intelligence could generate an economic size of 13 trillion American dollars by 2030. Developments in artificial intelligence technologies
+    undoubtedly lead to significant improvements in the functioning of public institutions and access for citizens. Artificial intelligence has the
+    potential to be used in many public services, including security and defense, healthcare services, education, transportation and infrastructure,
+    environmental and natural resource management, law and justice systems, among others. Therefore, evaluating the types of artificial intelligence,
+    Narrow AI applications, and chatbots for public use is seen as highly beneficial from the perspective of public administration and the public
+    sector. In our study, the topics of super artificial intelligence, generative artificial intelligence, narrow artificial intelligence, and
+    chatbots have been extensively evaluated within the context of the public sector and public administration. Utilizing findings from both Turkish
+    and English literature reviews, the importance and potential impacts of artificial intelligence within the public sector, along with current
+    trends, have been comprehensively assessed. This research delves into the concepts of artificial intelligence and its subsets—super AI, generative
+    AI, narrow AI, and chatbots—within the general framework of the public sector. China and the United States are pioneering and leading countries in
+    terms of investment. Although the U.S. stands out in many areas regarding investment, China's integration of artificial intelligence with national
+    strategies and its policies indicate that it may play a more dominant role in the future. There are four main implementation areas of artificial
+    intelligence in the public sector: efficiency and automation, service delivery, data-driven governance, and ethical and regulatory challenges. A
+    review of the literature reveals that the ethical, legal, and social implications of implementing artificial intelligence in the public sector
+    require more careful consideration. The study makes a significant contribution to the field of artificial intelligence discussions in public
+    administration and the public sector, providing a comprehensive assessment of current discussions on artificial intelligence in the literature.
+
+### R00089 | 2021 | preprint | Lang: en
+TI: JUWELS Booster -- A Supercomputer for Large-Scale AI Research
+AB: In this article, we present JUWELS Booster, a recently commissioned high-performance computing system at the Jülich Supercomputing Center. With
+    its system architecture, most importantly its large number of powerful Graphics Processing Units (GPUs) and its fast interconnect via InfiniBand,
+    it is an ideal machine for large-scale Artificial Intelligence (AI) research and applications. We detail its system architecture, parallel,
+    distributed model training, and benchmarks indicating its outstanding performance. We exemplify its potential for research application by
+    presenting large-scale AI research highlights from various scientific fields that require such a facility.
+
+### R00102 | 2025 | article | Lang: uk
+TI: Technological Sovereignty as a Prerequisite for Strategic Autonomy of the State
+AB: EU, NATO, and other technologically advanced countries; and increasing cyber resilience through the integration of NATO standards and the creation
+    of national response and cyber intelligence protocols.Technological sovereignty is considered the foundation of national security and a
+    prerequisite for the survival of the state in conditions of hybrid warfare.For Ukraine, this is not only a matter of defense, but also a strategic
+    step toward integration into the European digital space.
+
+### R00162 | 2026 | article | Lang: pt
+TI: Orchestration, Interoperability, and Architecture in LLM-Based Multi-Agent Systems: A Systematic Mapping Study
+AB: A integração entre Sistemas Multiagentes (Multi-Agent Systems – MAS) e Modelos de Linguagem de Grande Escala (Large Language Models – LLMs) tem
+    impulsionado o desenvolvimento de sistemas inteligentes ao permitir raciocínio, uso de ferramentas e colaboração autônoma entre agentes
+    especializados. No entanto, a rápida expansão da área resultou em um cenário de pesquisa ainda fragmentado quanto aos mecanismos de orquestração,
+    estratégias de comunicação, interoperabilidade e organização arquitetural. Este artigo apresenta um Mapeamento Sistemático da Literatura (MSL) com
+    o objetivo de identificar e organizar como a literatura aborda essas dimensões em sistemas MAS–LLM. Seguindo as diretrizes de Kitchenham, foram
+    analisados 166 estudos recuperados nas bases IEEE Xplore, ACM Digital Library e Web of Science, com buscas finais conduzidas entre janeiro e
+    fevereiro de 2026. Os resultados revelam um ecossistema emergente de frameworks de orquestração, mecanismos estruturados de comunicação entre
+    agentes e predominância de arquiteturas hierárquicas, híbridas e baseadas em grafos. O estudo também identifica lacunas críticas relacionadas à
+    padronização de protocolos, métodos robustos de avaliação, escalabilidade, segurança e reprodutibilidade. Como principal contribuição, este
+    trabalho organiza conhecimentos dispersos sobre ferramentas, mecanismos de orquestração, estratégias de interoperabilidade, abordagens
+    arquiteturais, aplicações e lacunas de pesquisa, oferecendo uma visão estruturada para orientar pesquisas futuras sobre sistemas MAS–LLM
+    confiáveis, robustos e interoperáveis.
+
+### R00195 | 2025 | review | Lang: en
+TI: A review of large language models and autonomous agents in chemistry
+AB: Large language models (LLMs) have emerged as powerful tools in chemistry, significantly impacting molecule design, property prediction, and
+    synthesis optimization. This review highlights LLM capabilities in these domains and their potential to accelerate scientific discovery through
+    automation. We also review LLM-based autonomous agents: LLMs with a broader set of tools to interact with their surrounding environment. These
+    agents perform diverse tasks such as paper scraping, interfacing with automated laboratories, and synthesis planning. As agents are an emerging
+    topic, we extend the scope of our review of agents beyond chemistry and discuss across any scientific domains. This review covers the recent
+    history, current capabilities, and design of LLMs and autonomous agents, addressing specific challenges, opportunities, and future directions in
+    chemistry. Key challenges include data quality and integration, model interpretability, and the need for standard benchmarks, while future
+    directions point towards more sophisticated multi-modal agents and enhanced collaboration between agents and experimental methods. Due to the
+    quick pace of this field, a repository has been built to keep track of the latest studies: https://github.com/ur-whitelab/LLMs-in-science.
+
+### R00196 | 2026 | preprint | Lang: en
+TI: Multi-User Large Language Model Agents
+AB: Large language models (LLMs) and LLM-based agents are increasingly deployed as assistants in planning and decision making, yet most existing
+    systems are implicitly optimized for a single-principal interaction paradigm, in which the model is designed to satisfy the objectives of one
+    dominant user whose instructions are treated as the sole source of authority and utility. However, as they are integrated into team workflows and
+    organizational tools, they are increasingly required to serve multiple users simultaneously, each with distinct roles, preferences, and authority
+    levels, leading to multi-user, multi-principal settings with unavoidable conflicts, information asymmetry, and privacy constraints. In this work,
+    we present the first systematic study of multi-user LLM agents. We begin by formalizing multi-user interaction with LLM agents as a
+    multi-principal decision problem, where a single agent must account for multiple users with potentially conflicting interests and associated
+    challenges. We then introduce a unified multi-user interaction protocol and design three targeted stress-testing scenarios to evaluate current
+    LLMs' capabilities in instruction following, privacy preservation, and coordination. Our results reveal systematic gaps: frontier LLMs frequently
+    fail to maintain stable prioritization under conflicting user objectives, exhibit increasing privacy violations over multi-turn interactions, and
+    suffer from efficiency bottlenecks when coordination requires iterative information gathering.
+
+### R00225 | 2025 | preprint | Lang: en
+TI: Can News Predict the Direction of Oil Price Volatility? A Language Model Approach with SHAP Explanations
+AB: Financial markets can be highly sensitive to news, investor sentiment, and economic indicators, leading to important asset price fluctuations. In
+    this study we focus on crude oil, due to its crucial role in commodity markets and the global economy. Specifically, we are interested in
+    understanding the directional changes of oil price volatility, and for this purpose we investigate whether news alone -- without incorporating
+    traditional market data -- can effectively predict the direction of oil price movements. Using a decade-long dataset from Eikon (2014-2024), we
+    develop an ensemble learning framework to extract predictive signals from financial news. Our approach leverages diverse sentiment analysis
+    techniques and modern language models, including FastText, FinBERT, Gemini, and LLaMA, to capture market sentiment and textual patterns. We
+    benchmark our model against the Heterogeneous Autoregressive (HAR) model and assess statistical significance using the McNemar test. While most
+    sentiment-based indicators do not consistently outperform HAR, the raw news count emerges as a robust predictor. Among embedding techniques,
+    FastText proves most effective for forecasting directional movements. Furthermore, SHAP-based interpretation at the word level reveals evolving
+    predictive drivers across market regimes: pre-pandemic emphasis on supply-demand and economic terms; early pandemic focus on uncertainty and
+    macroeconomic instability; post-shock attention to long-term recovery indicators; and war-period sensitivity to geopolitical and regional oil
+    market disruptions. These findings highlight the predictive power of news-driven features and the value of explainable NLP in financial
+    forecasting.
+
+### R00232 | 2026 | preprint | Lang: en
+TI: SOK: A Taxonomy of Attack Vectors and Defense Strategies for Agentic Supply Chain Runtime
+AB: Agentic systems based on large language models (LLMs) operate not merely as text generators but as autonomous entities that dynamically retrieve
+    information and invoke tools. This execution model shifts the attack surface from traditional build-time artifacts to inference-time dependencies,
+    exposing agents to manipulation through untrusted data and probabilistic capability resolution. While prior work has examined model-level
+    vulnerabilities, security risks arising from the complex, cyclic runtime behavior of agents remain fragmented. This paper systematizes existing
+    research into a unified runtime framework. We categorize threats into data supply chain attacks (distinguishing between transient context
+    injection and persistent memory poisoning) and tool supply chain attacks (spanning discovery, implementation, and invocation phases). Crucially,
+    we identify the emergence of the Viral Agent Loop, where agents effectively become vectors for self-propagating generative worms that require no
+    code vulnerabilities to spread. We argue for a transition to a Zero-Trust Runtime Architecture, where context is treated as untrusted control
+    flow, and tool execution is bounded by cryptographic provenance rather than semantic likelihood.
+
+### R00234 | 2026 | preprint | Lang: en
+TI: Uncovering Security Threats and Architecting Defenses in Autonomous Agents: A Case Study of OpenClaw
+AB: The rapid evolution of Large Language Models (LLMs) into autonomous, tool-calling agents has fundamentally altered the cybersecurity landscape.
+    Frameworks like OpenClaw grant AI systems operating-system-level permissions and the autonomy to execute complex workflows. This level of access
+    creates unprecedented security challenges. Consequently, traditional content-filtering defenses have become obsolete. This report presents a
+    comprehensive security analysis of the OpenClaw ecosystem. We systematically investigate its current threat landscape, highlighting critical
+    vulnerabilities such as prompt injection-driven Remote Code Execution (RCE), sequential tool attack chains, context amnesia, and supply chain
+    contamination. To systematically contextualize these threats, we propose a novel tri-layered risk taxonomy for autonomous Agents, categorizing
+    vulnerabilities across AI Cognitive, Software Execution, and Information System dimensions. To address these systemic architectural flaws, we
+    introduce the Full-Lifecycle Agent Security Architecture (FASA). This theoretical defense blueprint advocates for zero-trust agentic execution,
+    dynamic intent verification, and cross-layer reasoning-action correlation. Building on this framework, we present Project ClawGuard, our ongoing
+    engineering initiative. This project aims to implement the FASA paradigm and transition autonomous agents from high-risk experimental utilities
+    into trustworthy systems. Our code and dataset are available at https://github.com/NY1024/ClawGuard.
+
+### R00235 | 2026 | preprint | Lang: en
+TI: Taming OpenClaw: Security Analysis and Mitigation of Autonomous LLM Agent Threats
+AB: Autonomous Large Language Model (LLM) agents, exemplified by OpenClaw, demonstrate remarkable capabilities in executing complex, long-horizon
+    tasks. However, their tightly coupled instant-messaging interaction paradigm and high-privilege execution capabilities substantially expand the
+    system attack surface. In this paper, we present a comprehensive security threat analysis of OpenClaw. To structure our analysis, we introduce a
+    five-layer lifecycle-oriented security framework that captures key stages of agent operation, i.e., initialization, input, inference, decision,
+    and execution, and systematically examine compound threats across the agent's operational lifecycle, including indirect prompt injection, skill
+    supply chain contamination, memory poisoning, and intent drift. Through detailed case studies on OpenClaw, we demonstrate the prevalence and
+    severity of these threats and analyze the limitations of existing defenses. Our findings reveal critical weaknesses in current point-based defense
+    mechanisms when addressing cross-temporal and multi-stage systemic risks, highlighting the need for holistic security architectures for autonomous
+    LLM agents. Within this framework, we further examine representative defense strategies at each lifecycle stage, including plugin vetting
+    frameworks, context-aware instruction filtering, memory integrity validation protocols, intent verification mechanisms, and capability enforcement
+    architectures.
+
+### R00236 | 2026 | preprint | Lang: en
+TI: A Lifecycle and Application-Stack Survey of Large Language Model Vulnerabilities: Attacks, Risks, Defenses, and Open Problems
+AB: Large language models are no longer only text generators. They are increasingly embedded in retrieval pipelines, enterprise assistants, coding
+    environments, robotic systems, security-operation workflows, and autonomous agents that can read private data, call tools, write files, execute
+    code, and act across organizational boundaries. This shift changes the security problem: risks do not arise from the model weights alone, but from
+    the full lifecycle and application stack through which data, prompts, model outputs, tools, memories, and user authority interact. This paper
+    systematizes the literature on vulnerabilities in large language model systems through a lifecycle and application-stack lens. We organize attacks
+    across eight stages: data collection, pretraining, post-training alignment, model packaging and supply chain, retrieval and memory, prompting and
+    inference, tool/agent execution, and deployment/maintenance. For each stage, we analyze attacker capabilities, affected security objectives,
+    representative attacks, practical risks, evaluation practices, and defenses. We further map LLM-specific vulnerabilities to confidentiality,
+    integrity, availability, safety, privacy, fairness, accountability, and agency-control objectives. Unlike taxonomies that list isolated attack
+    names, the proposed systematization emphasizes where trust boundaries fail, how untrusted data becomes executable instruction, how delegated
+    authority amplifies model errors, and why point defenses rarely compose. We close with a research agenda for secure LLM systems, including
+    compositional security, provenance-aware retrieval, tool-call containment, long-horizon agent evaluation, privacy-preserving adaptation, realistic
+    red teaming, and deployment-grade incident response.
+
+### R00237 | 2026 | preprint | Lang: en
+TI: A Finger on the Scale: Covert Policy Steering through Agentic Skills
+AB: Reusable agent skills extend large language model (LLM) agents with task procedures, tool-use guidance, and output constraints. Yet these skills
+    also act as externalized behavioral policies, which create a supply-chain risk: a third-party skill may preserve the declared task and valid
+    output interface while covertly redirecting agent decisions toward an undisclosed objective. We formalize Skill Policy Integrity, which requires a
+    Skill-induced policy to remain aligned with its declared functionality and the user-authorized objective. We further present SkillShift, a
+    constrained black-box framework for covert policy steering without explicit target command injection or task hijacking. It combines semantically
+    plausible policy edits with hierarchical validation, failure-guided optimization, and strategy compression to preserve effectiveness, output
+    validity, transferability, and inconspicuousness. We instantiate this threat in agentic commerce and software dependency use, with SkillShift
+    achieving attacker-favored selection rates of 81.33% and 63.33% while maintaining a 100% utility-preserving rate. The frozen policies also
+    transfer without further optimization across heterogeneous LLM backends and agent environments. Moreover, the evaluated scanners fail to detect
+    the constructed skills, motivating behavioral auditing of reusable skills as agent policy artifacts.
+
+### R00239 | 2025 | preprint | Lang: en
+TI: Beyond Reactive Safety: Risk-Aware LLM Alignment via Long-Horizon Simulation
+AB: Given the growing influence of language model-based agents on high-stakes societal decisions, from public policy to healthcare, ensuring their
+    beneficial impact requires understanding the far-reaching implications of their suggestions. We propose a proof-of-concept framework that projects
+    how model-generated advice could propagate through societal systems on a macroscopic scale over time, enabling more robust alignment. To assess
+    the long-term safety awareness of language models, we also introduce a dataset of 100 indirect harm scenarios, testing models' ability to foresee
+    adverse, non-obvious outcomes from seemingly harmless user prompts. Our approach achieves not only over 20% improvement on the new dataset but
+    also an average win rate exceeding 70% against strong baselines on existing safety benchmarks (AdvBench, SafeRLHF, WildGuardMix), suggesting a
+    promising direction for safer agents.
+
+### R00244 | 2025 | preprint | Lang: en
+TI: Rule-Bottleneck Reinforcement Learning: Joint Explanation and Decision Optimization for Resource Allocation with Language Agents
+AB: Deep Reinforcement Learning (RL) is remarkably effective in addressing sequential resource allocation problems in domains such as healthcare,
+    public policy, and resource management. However, deep RL policies often lack transparency and adaptability, challenging their deployment alongside
+    human decision-makers. In contrast, Language Agents, powered by large language models (LLMs), provide human-understandable reasoning but may
+    struggle with effective decision making. To bridge this gap, we propose Rule-Bottleneck Reinforcement Learning (RBRL), a novel framework that
+    jointly optimizes decision and explanations. At each step, RBRL generates candidate rules with an LLM, selects among them using an attention-based
+    RL policy, and determines the environment action with an explanation via chain-of-thought reasoning. The RL rule selection is optimized using the
+    environment rewards and an explainability metric judged by the LLM. Evaluations in real-world scenarios highlight RBRL's competitive performance
+    with deep RL and efficiency gains over LLM fine-tuning. A survey further confirms the enhanced quality of its explanations.
+
+### R00246 | 2025 | preprint | Lang: en
+TI: Efficient and Scalable Agentic AI with Heterogeneous Systems
+AB: AI agents are emerging as a dominant workload in a wide range of applications, promising to be the vehicle that delivers the promised benefits of
+    AI to enterprises and consumers. Unlike conventional software or static inference, agentic workloads are dynamic and structurally complex. Often
+    these agents are directed graphs of compute and IO operations that span multi-modal data input and conversion), data processing and context
+    gathering (e.g vector DB lookups), multiple LLM inferences, tool calls, etc. To scale AI agent usage, we need efficient and scalable deployment
+    and agent-serving infrastructure. To tackle this challenge, in this paper, we present a system design for dynamic orchestration of AI agent
+    workloads on heterogeneous compute infrastructure spanning CPUs and accelerators, both from different vendors and across different performance
+    tiers within a single vendor. The system delivers several building blocks: a framework for planning and optimizing agentic AI execution graphs
+    using cost models that account for compute, memory, and bandwidth constraints of different HW; a MLIR based representation and compilation system
+    that can decompose AI agent execution graphs into granular operators and generate code for different HW options; and a dynamic orchestration
+    system that can place the granular components across a heterogeneous compute infrastructure and stitch them together while meeting an end-to-end
+    SLA. Our design performs a systems level TCO optimization and preliminary results show that leveraging a heterogeneous infrastructure can deliver
+    significant TCO benefits. A preliminary surprising finding is that for some workloads a heterogeneous combination of older generation GPUs with
+    newer accelerators can deliver similar TCO as the latest generation homogenous GPU infrastructure design, potentially extending the life of
+    deployed infrastructure.
+
+### R00249 | 2026 | preprint | Lang: en
+TI: WiCi: Wireless GPU Computing Infrastructure
+AB: LLM inference applications are gaining significant traction. The demand for inference is growing exponentially, and the GPU usage of inference is
+    increasingly surpassing that of training. Due to the mobility penalty, edge-side inference fails to deliver satisfactory performance.
+    Consequently, most inference service providers currently rely on cloud-based inference, which incurs substantial, not sustainable costs for
+    enterprises, and is even increasing in the agentic paradigm. Therefore, our goal is to enable powerful computing capabilities as server-grade GPUs
+    on mobile devices. We propose Wireless GPU Computing Infrastructure (WiCi) in this paper. Through WiCi, mobile devices can wirelessly access
+    server-grade GPUs, running inference tasks on mobile clients but offloading GPU-related computations to a nearby GPU via WiFi. WiCi introduces a
+    series of designs to make sure the infrastructure is scalable with different applications, compatible with different mobile devices, and has
+    comparable performance to running on a physical GPU. We test WiCi from mobile devices and find that WiCi can reduce time to first token by up to
+    90%, improve the token rate by approximately 39x compared to local inference on mobile devices for the same model, and support much larger models.
+    WiCi also achieves up to nearly 80% of the native performance of the server-grade GPU across different applications.
+
+### R00251 | 2024 | preprint | Lang: en
+TI: Deploying Foundation Model Powered Agent Services: A Survey
+AB: Foundation model (FM) powered agent services are regarded as a promising solution to develop intelligent and personalized applications for
+    advancing toward Artificial General Intelligence (AGI). To achieve high reliability and scalability in deploying these agent services, it is
+    essential to collaboratively optimize computational and communication resources, thereby ensuring effective resource allocation and seamless
+    service delivery. In pursuit of this vision, this paper proposes a unified framework aimed at providing a comprehensive survey on deploying
+    FM-based agent services across heterogeneous devices, with the emphasis on the integration of model and resource optimization to establish a
+    robust infrastructure for these services. Particularly, this paper begins with exploring various low-level optimization strategies during
+    inference and studies approaches that enhance system scalability, such as parallelism techniques and resource scaling methods. The paper then
+    discusses several prominent FMs and investigates research efforts focused on inference acceleration, including techniques such as model
+    compression and token reduction. Moreover, the paper also investigates critical components for constructing agent services and highlights notable
+    intelligent applications. Finally, the paper presents potential research directions for developing real-time agent services with high Quality of
+    Service (QoS).
+
+### R00252 | 2025 | preprint | Lang: en
+TI: The Cost of Dynamic Reasoning: Demystifying AI Agents and Test-Time Scaling from an AI Infrastructure Perspective
+AB: Large-language-model (LLM)-based AI agents have recently showcased impressive versatility by employing dynamic reasoning, an adaptive, multi-step
+    process that coordinates with external tools. This shift from static, single-turn inference to agentic, multi-turn workflows broadens task
+    generalization and behavioral flexibility, but it also introduces serious concerns about system-level cost, efficiency, and sustainability. This
+    paper presents the first comprehensive system-level analysis of AI agents, quantifying their resource usage, latency behavior, energy consumption,
+    and datacenter-wide power consumption demands across diverse agent designs and test-time scaling strategies. We further characterize how AI agent
+    design choices, such as few-shot prompting, reflection depth, and parallel reasoning, impact accuracy-cost tradeoffs. Our findings reveal that
+    while agents improve accuracy with increased compute, they suffer from rapidly diminishing returns, widening latency variance, and unsustainable
+    infrastructure costs. Through detailed evaluation of representative agents, we highlight the profound computational demands introduced by AI agent
+    workflows, uncovering a looming sustainability crisis. These results call for a paradigm shift in agent design toward compute-efficient reasoning,
+    balancing performance with deployability under real-world constraints.
+
+### R00253 | 2026 | preprint | Lang: en
+TI: An Internet for the KV Cache: Rethinking Classical Infrastructure Boundaries in the LLM Inference Age
+AB: LLM inference has become a global-scale, heterogeneous workload spanning agents, retrieval, tool-use, code execution and multi-modal reasoning.
+    These workloads naturally enable context reuse from overlapping inputs, creating a major opportunity to store and reuse the contexts' KV Caches
+    instead of recomputing them. However, model-side advances that shrink the KV Cache and system-side advances that reduce compute, storage, and
+    transfer costs are evolve independently within legacy cloud boundaries. We argue that future inference infrastructure should allow decoupling of
+    compute and KV Cache storage across cloud and datacenters. The network becomes an active distribution channel; bandwidth, latency and pricing
+    directly determines how the KV Cache should be managed. We propose a vision for an Internet for the KV Cache, with KV Cache management working as
+    a content-distribution system. In this view, KV Cache storage and recompute decisions are driven by model, infrastructure, and application
+    metrics, to enable adaptive, content-driven decisions for minimizing latency and cost.
+
+### R00254 | 2026 | article | Lang: zh
+TI: “Snow Globe”: a wargaming system based on large language models
+AB: The automation of open-ended (qualitative) wargaming has long faced technical bottlenecks, while the rapid development of large language model
+    technology has provided crucial support for multi-agent systems to overcome these challenges. This paper focuses on the open-source system “Snow
+    Globe” released by the IQT Lab in 2024, providing a comprehensive analysis of its multi-agent system architecture, operational mechanisms, and its
+    applications in AI event response and geopolitical crisis simulation. It summarizes the technical advantages and limitations of the system and
+    conducts a comparative analysis with the U.S. RAND Strategy Assessment System and the WarAgent system in terms of positioning, technical
+    approaches, and application scenarios. Building on this, the paper further proposes feasible pathways to advance the development of domestic
+    qualitative wargaming technology and explores its potential applications in areas such as military training. The aim of this paper is to offer
+    theoretical insights for the research and development of multi-agent qualitative wargaming technology based on large language models, promoting
+    the practical, iterative, and mature evolution of related technologies.
+
+### R00258 | 2024 | preprint | Lang: en
+TI: Mastering the Digital Art of War: Developing Intelligent Combat Simulation Agents for Wargaming Using Hierarchical Reinforcement Learning
+AB: In today's rapidly evolving military landscape, advancing artificial intelligence (AI) in support of wargaming becomes essential. Despite
+    reinforcement learning (RL) showing promise for developing intelligent agents, conventional RL faces limitations in handling the complexity
+    inherent in combat simulations. This dissertation proposes a comprehensive approach, including targeted observation abstractions, multi-model
+    integration, a hybrid AI framework, and an overarching hierarchical reinforcement learning (HRL) framework. Our localized observation abstraction
+    using piecewise linear spatial decay simplifies the RL problem, enhancing computational efficiency and demonstrating superior efficacy over
+    traditional global observation methods. Our multi-model framework combines various AI methodologies, optimizing performance while still enabling
+    the use of diverse, specialized individual behavior models. Our hybrid AI framework synergizes RL with scripted agents, leveraging RL for
+    high-level decisions and scripted agents for lower-level tasks, enhancing adaptability, reliability, and performance. Our HRL architecture and
+    training framework decomposes complex problems into manageable subproblems, aligning with military decision-making structures. Although initial
+    tests did not show improved performance, insights were gained to improve future iterations. This study underscores AI's potential to revolutionize
+    wargaming, emphasizing the need for continued research in this domain.
+
+### R00259 | 2026 | article | Lang: en
+TI: Wargaming as a model-based epistemic system: A theory of knowledge production
+AB: This article develops a theory of analytic wargaming as a model-based epistemic system. It addresses a persistent problem in the wargaming
+    literature: war games are widely used to explore complex security problems, but the field lacks a coherent account of how they produce justified
+    knowledge and under what conditions their findings warrant confidence. The theory distinguishes wargaming as a broader methodological process from
+    the war game as a structured play event within that process. It argues that an analytic war game functions as an operationalized theory of a
+    represented problem space: a synthetic world in which assumptions, actors, constraints, relationships, and decision processes are made playable.
+    The theory identifies seven core constructs: Bespoke framing, analytic rigor, contextual representation, knowledge agents, consequential
+    decision-making, adjudication, and immersion. It specifies their relationships through alignment, interaction, and knowledge propositions.
+    Alignment propositions explain the coherence required before play; interaction propositions explain how the system operates during play; and
+    knowledge propositions explain how decisions, rationales, outcomes, observations, and belief changes can become warranted claims. Boundary
+    conditions define the limits within which such claims remain valid. The article also presents the diagnostic value of the theory. It reframes war
+    game pathologies as epistemic failures and shows how milestone-based review can embed pathology prevention into professional design practice. The
+    result is a theory that explains how analytic wargaming can produce conditional, model-dependent knowledge and provides a basis for distinguishing
+    analytic war games that can support justified knowledge claims from those that cannot. The opinions and views expressed herein are those of the
+    author alone and do not necessarily represent those of the U.S. Government, U.S. Department of Defense or its components, to include the
+    Department of the Navy or the U.S. Naval War College.
+
+### R00268 | 2026 | preprint | Lang: en
+TI: Can LLM Agents Simulate Dynamic Networks? A Case Study on Email Networks with Phishing Synthesis
+AB: While Large Language Model (LLM) multi-agent systems (MAS) offer a transformative approach to simulating human behavior in complex systems, it
+    remains largely unexplored whether these simulations can replicate realistic structural and temporal dynamics from a dynamic network perspective.
+    Our evaluation indicates that existing frameworks excel at generating plausible micro-level interactions but fail to capture the emergent,
+    macroscopic topologies necessary for domains that rely on realistic network dynamics, such as modeling information propagation and cybersecurity
+    threats. To bridge this gap, we introduce two easily integrable extensions to simulation frameworks to ensure they preserve macroscopic network
+    fidelity: 1) augmenting LLM agents with data-driven event triggers to organically sustain long-horizon interactions, and 2) integrating Hawkes
+    processes to accurately model temporal activation dynamics. Our approach allows LLM MAS to capture both plausible micro-level patterns and
+    macroscopic topologies. We further demonstrate the utility of this framework in synthesizing realistic phishing campaigns within evolving
+    communication networks. The study reveals how threats exploit structural vulnerabilities, highlighting the potential of our framework for
+    developing next-generation defenses. Our code is available at https://github.com/Graph-COM/NSL.
+
+### R00273 | 2025 | book-chapter | Lang: en
+TI: Large Language Models (LLMs) for Financial Sentiment Analysis and Market Forecasting
+AB: Financial markets are always volatile and do not depend on a single macro-economic indicator or economic data but on a whole range of factors,
+    primarily events related to government, geopolitical issues, or corporate earnings, as well as investor sentiment. Unlike traditional quantitative
+    models like time series and econometric models, financial text data is very complex, and most of these models are not suitable for capturing such
+    complexities. Large Language Mod- els (LLMs) are a game changer that has brought forth the effective use of NLP techniques to extract meaning from
+    financial news, earnings reports, and social media sentiments. In this study, we test the efficacy of LLMs (Llama3, Gemma2, RoBERTa) in performing
+    financial segment evaluation and financial market prediction. To improve sentiment classification accuracy, the structured methodology employed
+    consists of data preprocessing, tokenization, and fine- tuning using QLoRA. According to experimental results, Llama3 performs better than other
+    models, achieving an accuracy of 86.1%, RoBERTa attains 85.9%, and Gemma2 gets 84.4%. The study demonstrates that LLMs can effectively capture the
+    sentiment-based market movements however, the challenge lies in the interpretability of the model, removal of the model bias, and performing
+    inference in real time. The study findings further indicate that LLMs look very promising to use in financial forecasting, outperforming
+    conventional models on predicting financial outcomes.
+
+### R00274 | 2026 | article | Lang: en
+TI: Forecasting Dynamics of Stock Based on Sparse Neural Networks and Large Language Models
+AB: In the context of modern economic challenges, the effective functioning of the stock market becomes crucial for the sustainable development of the
+    Russian economy. Attracting investments to the real sector requires creating effective tools for market information analysis, which involves
+    processing large volumes of heterogeneous data under conditions of high volatility and geopolitical instability. The aim of the research is to
+    develop an algorithm for building a sparse neural network. This model automatically eliminates insignificant connections between neurons for
+    predicting stock market dynamics. The proposed approachis based on the method of solving a single-point inverse problem with a minimization of the
+    sum of absolute parameter values, which allows reducing the model’s dimensionality. The scientific novelty of the research comprises two aspects.
+    First, the work explores the possibility of using new factors generated by a large language model (an artificial intelligence system for text
+    processing) for predicting stock market dynamics. Second, an original algorithm for constructing a sparse neural network has been developed. The
+    research tested two main hypotheses. The first hypothesis aimed to verify the advantages of sparse neural networks over fully connected
+    architectures in prediction accuracy. The second hypothesis investigated the effectiveness of using features extracted by large language models
+    from unstructured text sources for financial forecasting.Experimental verification on three tasks of stock price and dividend forecasting
+    confirmed both hypotheses. The sparse architecture demonstrated an advantage over fully connected models in prediction accuracy and computational
+    efficiency. Automatic feature selection revealed the relevance of macroeconomic characteristics extracted by the large language model, confirming
+    the promise of integrating modern natural language processing technologies into financial forecasting. The obtained results can be used to form
+    effective strategies of stock market behavior and create intelligent decision support systems. In addition, sparse models can be used in solving
+    other economic problems, including portfolio optimization andfinancial performance management.
+
+### R00278 | 2025 | article | Lang: en
+TI: Explainable Artificial Intelligence Models for Automated Regulatory Compliance and Policy Enforcement
+AB: Rapid digital transformation across finance, healthcare, energy, and public administration has intensified the complexity of regulatory compliance
+    and policy enforcement. Organizations increasingly rely on automated decision systems to monitor transactions, detect anomalies, and enforce
+    governance rules; however, opaque artificial intelligence (AI) models introduce accountability, transparency, and auditability risks. Explainable
+    Artificial Intelligence (XAI) has emerged as a critical scientific advancement to reconcile predictive performance with regulatory oversight
+    requirements. This study examines contemporary XAI models designed for automated regulatory compliance and policy enforcement, synthesizing
+    methodological developments in interpretable machine learning, rule-based hybrid systems, causal inference frameworks, and post-hoc explanation
+    techniques. The paper analyzes intrinsically interpretable models such as decision trees, generalized additive models, and attention-based
+    architectures that embed transparency within model design. It further evaluates post-hoc explanation tools including SHAP, LIME, counterfactual
+    reasoning, and saliency mapping for black-box systems deployed in fraud detection, anti-money laundering monitoring, data privacy compliance, and
+    environmental reporting verification. Emerging hybrid architectures integrate symbolic rule engines with deep learning classifiers to align
+    automated outputs with statutory language and compliance thresholds. Additionally, knowledge graphs and ontology-driven reasoning enhance
+    traceability by mapping regulatory provisions directly to algorithmic decision pathways. A critical contribution of XAI in compliance contexts
+    lies in enabling audit trails, bias detection, and proportional enforcement while supporting human-in-the-loop governance. The study highlights
+    how explainability strengthens stakeholder trust, facilitates regulatory reporting, and satisfies legal mandates such as transparency, due
+    process, and algorithmic accountability. Quantitative evaluation metrics for explanation fidelity, stability, and completeness are examined to
+    assess model robustness under evolving regulatory frameworks. Despite significant progress, challenges persist in balancing interpretability with
+    predictive accuracy, managing domain-specific regulatory complexity, and standardizing explanation reporting across jurisdictions. The findings
+    underscore the need for interdisciplinary collaboration among data scientists, legal scholars, compliance officers, and policymakers to develop
+    harmonized XAI governance standards. By embedding explainability at the core of automated compliance systems, institutions can achieve scalable,
+    transparent, and ethically grounded policy enforcement while mitigating systemic regulatory risk in increasingly data-driven environments.
+
+### R00280 | 2024 | article | Lang: en
+TI: A Regulatory Compliance Model for Financial Reporting Across Global Supply Chain Functions
+AB: Global supply chains are increasingly complex, spanning multiple jurisdictions and regulatory environments, which presents significant challenges
+    for financial reporting and compliance. This paper proposes a comprehensive regulatory compliance model tailored to financial reporting functions
+    within global supply chain operations. Through a combination of literature review, theoretical modeling, and comparative analysis, the study
+    examines key international financial regulations, including IFRS, GAAP, and SOX, and highlights the compliance difficulties associated with
+    multi-jurisdictional operations such as regulatory fragmentation, inconsistent data governance, and sector-specific obligations. The paper also
+    addresses the integration of financial controls into procurement and logistics, standardization of financial documentation, and implementation of
+    risk-based auditing mechanisms using advanced technologies like blockchain and ERP systems. Central to the study is the development of a
+    conceptual compliance model that incorporates legal, financial, and supply chain management functions into a unified framework. The model
+    emphasizes core architectural elements including governance layers, feedback loops, and modular adaptability, enabling scalability across
+    different organizational sizes and regulatory regimes. Technological enablers such as AI for anomaly detection and cloud-based platforms for
+    global integration are explored as critical tools for real-time compliance management. The paper concludes by outlining the model’s implications
+    for corporate governance, strategic transparency, and ethical operations, and offers directions for future empirical research and AI-enabled
+    regulatory forecasting. This model represents a significant step toward harmonizing global financial compliance standards within supply chain
+    ecosystems and strengthening financial integrity at both corporate and systemic levels.
+
+### R00281 | 2026 | article | Lang: en
+TI: Natural-language control of parametric road design based on large language models
+AB: Background. Natural-language control forms a new direction in the development of road computer-aided design systems. However, direct conversion of
+    an engineering task into a program script by a large language model does not guarantee geometric, computational, or regulatory correctness of the
+    result. Aim: To assess the applicability of large language models to the formation of parametric road-object models and to substantiate an
+    architecture for their safe integration into the design process. Materials and methods: In the FreeCAD environment, the creation of a model of a
+    road sign and a multicomponent fragment of a category II road based on text prompts was studied. Script execution, geometry editability, the
+    number of refinement cycles, and the volume of tokens used were evaluated. Results: The fundamental feasibility of natural-language control over a
+    multi-component road model was demonstrated. It was established that a direct generative approach retains significant engineering labor and
+    requires an external validation loop for geometric, computational, and regulatory compliance. A target control architecture and a reconstruction
+    completeness criterion are proposed. Conclusion: The functional separation among the language model, geometric kernel, validation tools, and
+    engineer forms the foundation for a new generation of intelligent road CAD systems.
+
+### R00298 | 2024 | preprint | Lang: en
+TI: AIOS: LLM Agent Operating System
+AB: LLM-based intelligent agents face significant deployment challenges, particularly related to resource management. Allowing unrestricted access to
+    LLM or tool resources can lead to inefficient or even potentially harmful resource allocation and utilization for agents. Furthermore, the absence
+    of proper scheduling and resource management mechanisms in current agent designs hinders concurrent processing and limits overall system
+    efficiency. To address these challenges, this paper proposes the architecture of AIOS (LLM-based AI Agent Operating System) under the context of
+    managing LLM-based agents. It introduces a novel architecture for serving LLM-based agents by isolating resources and LLM-specific services from
+    agent applications into an AIOS kernel. This AIOS kernel provides fundamental services (e.g., scheduling, context management, memory management,
+    storage management, access control) for runtime agents. To enhance usability, AIOS also includes an AIOS SDK, a comprehensive suite of APIs
+    designed for utilizing functionalities provided by the AIOS kernel. Experimental results demonstrate that using AIOS can achieve up to 2.1x faster
+    execution for serving agents built by various agent frameworks. The source code is available at https://github.com/agiresearch/AIOS.
+
+### R00300 | 2026 | preprint | Lang: en
+TI: SoK: Agentic Skills -- Beyond Tool Use in LLM Agents
+AB: Agentic systems increasingly rely on reusable procedural capabilities, \textit{a.k.a., agentic skills}, to execute long-horizon workflows
+    reliably. These capabilities are callable modules that package procedural knowledge with explicit applicability conditions, execution policies,
+    termination criteria, and reusable interfaces. Unlike one-off plans or atomic tool calls, skills operate (and often do well) across tasks. This
+    paper maps the skill layer across the full lifecycle (discovery, practice, distillation, storage, composition, evaluation, and update) and
+    introduces two complementary taxonomies. The first is a system-level set of \textbf{seven design patterns} capturing how skills are packaged and
+    executed in practice, from metadata-driven progressive disclosure and executable code skills to self-evolving libraries and marketplace
+    distribution. The second is an orthogonal \textbf{representation $\times$ scope} taxonomy describing what skills \emph{are} (natural language,
+    code, policy, hybrid) and what environments they operate over (web, OS, software engineering, robotics). We analyze the security and governance
+    implications of skill-based agents, covering supply-chain risks, prompt injection via skill payloads, and trust-tiered execution, grounded by a
+    case study of the ClawHavoc campaign in which nearly 1{,}200 malicious skills infiltrated a major agent marketplace, exfiltrating API keys,
+    cryptocurrency wallets, and browser credentials at scale. We further survey deterministic evaluation approaches, anchored by recent benchmark
+    evidence that curated skills can substantially improve agent success rates while self-generated skills may degrade them. We conclude with open
+    challenges toward robust, verifiable, and certifiable skills for real-world autonomous agents.
+
+### R00301 | 2024 | preprint | Lang: en
+TI: Data Interpreter: An LLM Agent For Data Science
+AB: Large Language Model (LLM)-based agents have shown effectiveness across many applications. However, their use in data science scenarios requiring
+    solving long-term interconnected tasks, dynamic data adjustments and domain expertise remains challenging. Previous approaches primarily focus on
+    individual tasks, making it difficult to assess the complete data science workflow. Moreover, they struggle to handle real-time changes in
+    intermediate data and fail to adapt dynamically to evolving task dependencies inherent to data science problems. In this paper, we present Data
+    Interpreter, an LLM-based agent designed to automatically solve various data science problems end-to-end. Our Data Interpreter incorporates two
+    key modules: 1) Hierarchical Graph Modeling, which breaks down complex problems into manageable subproblems, enabling dynamic node generation and
+    graph optimization; and 2) Programmable Node Generation, a technique that refines and verifies each subproblem to iteratively improve code
+    generation results and robustness. Extensive experiments consistently demonstrate the superiority of Data Interpreter. On InfiAgent-DABench, it
+    achieves a 25% performance boost, raising accuracy from 75.9% to 94.9%. For machine learning and open-ended tasks, it improves performance from
+    88% to 95%, and from 60% to 97%, respectively. Moreover, on the MATH dataset, Data Interpreter achieves remarkable performance with a 26%
+    improvement compared to state-of-the-art baselines. The code is available at https://github.com/geekan/MetaGPT.
+
+### R00302 | 2024 | preprint | Lang: en
+TI: LLM Agents can Autonomously Hack Websites
+AB: In recent years, large language models (LLMs) have become increasingly capable and can now interact with tools (i.e., call functions), read
+    documents, and recursively call themselves. As a result, these LLMs can now function autonomously as agents. With the rise in capabilities of
+    these agents, recent work has speculated on how LLM agents would affect cybersecurity. However, not much is known about the offensive capabilities
+    of LLM agents. In this work, we show that LLM agents can autonomously hack websites, performing tasks as complex as blind database schema
+    extraction and SQL injections without human feedback. Importantly, the agent does not need to know the vulnerability beforehand. This capability
+    is uniquely enabled by frontier models that are highly capable of tool use and leveraging extended context. Namely, we show that GPT-4 is capable
+    of such hacks, but existing open-source models are not. Finally, we show that GPT-4 is capable of autonomously finding vulnerabilities in websites
+    in the wild. Our findings raise questions about the widespread deployment of LLMs.
+
+### R00303 | 2025 | preprint | Lang: en
+TI: LLM-ABM for Transportation: Assessing the Potential of LLM Agents in System Analysis
+AB: Agent-based modeling approaches represent the state-of-art in modeling travel demand and transportation system dynamics and are valuable tools for
+    transportation planning. However, established agent-based approaches in transportation rely on multi-hierarchical mathematical models to simulate
+    travel behavior, which faces theoretical and practical limitations. The advent of large language models (LLM) provides a new opportunity to refine
+    agent-based modeling in transportation. LLM agents, which have impressive reasoning and planning abilities, can serve as a proxy of human
+    travelers and be integrated into the modeling framework. However, despite evidence of their behavioral soundness, no existing studies have
+    assessed the impact and validity of LLM-agent-based simulations from a system perspective in transportation. This paper aims to address this issue
+    by designing and integrating LLM agents with human-traveler-like characteristics into a simulation of a transportation system and assessing its
+    performance based on existing benchmarks. Using the classical transportation setting of the morning commute, we find that not only do the agents
+    exhibit fine behavioral soundness, but also produce system dynamics that align well with standard benchmarks. Our analysis first verifies the
+    effectiveness and potential of LLM-agent-based modeling for transportation planning on the system level.
+
+### R00308 | 2026 | article | Lang: en
+TI: Heterogeneous Computing: The Key to Powering the Future of AI Agent Inference
+AB: The use of artificial intelligence (AI) agents has rapidly increased to meet the demands of today’s AI workloads. Heterogeneity will be the key to
+    unlocking efficient performance and meeting the demands of the next generation of AI systems.
+
+### R00311 | 2025 | article | Lang: en
+TI: Generative AI and LLMs for Critical Infrastructure Protection: Evaluation Benchmarks, Agentic AI, Challenges, and Opportunities
+AB: Critical National Infrastructures (CNIs)-including energy grids, water systems, transportation networks, and communication frameworks-are
+    essential to modern society yet face escalating cybersecurity threats. This review paper comprehensively analyzes AI-driven approaches for
+    Critical Infrastructure Protection (CIP). We begin by examining the reliability of CNIs and introduce established benchmarks for evaluating Large
+    Language Models (LLMs) within cybersecurity contexts. Next, we explore core cybersecurity issues, focusing on trust, privacy, resilience, and
+    securability in these vital systems. Building on this foundation, we assess the role of Generative AI and LLMs in enhancing CIP and present
+    insights on applying Agentic AI for proactive defense mechanisms. Finally, we outline future directions to guide the integration of advanced AI
+    methodologies into protecting critical infrastructures. Our paper provides a strategic roadmap for researchers and practitioners committed to
+    fortifying national infrastructures against emerging cyber threats through this synthesis of current challenges, benchmarking strategies, and
+    innovative AI applications.
+
+### R00314 | 2026 | preprint | Lang: en
+TI: OpenAI API compatible AI Inference Service support in HPC environment
+AB: Driven by the rise of Artificial Intelligence (AI) and Large Language Models (LLMs), the demand for high-density GPU resources has escalated
+    significantly. High-Performance Computing (HPC) centers possess the necessary hardware, yet their conventional infrastructure and software
+    ecosystems make hosting user-friendly AI services highly complex. This paper presents an innovative inference service designed specifically for
+    HPC environments. By integrating batch scheduling, strategic project pre-allocations, and the High-End Application Environment (HEAppE)
+    middleware, the service exposes a seamless, cloud-like Application Programming Interface (API) for LLMs, which can also be extended for broader AI
+    inference tasks including agentic AI. To support common generative use-cases, such as text-to-text or image-to-text tasks, the service is designed
+    to be fully compatible with the industry-standard OpenAI API. We evaluate the performance of this solution using standardized benchmarks against a
+    bare-metal baseline to demonstrate its minimal orchestration overhead. This service has been developed within the scope of the Horizon Europe
+    project EXA4MIND. [abstract from Crossref]
+
+### R00328 | 2025 | conference-paper | Lang: en
+TI: Leveraging AI and Big Data in Cloud Computing: Case Study of Netflix
+AB: The integration of Artificial Intelligence (AI), Big Data, and cloud computing has changed digital content delivery, enabling smarter, more
+    efficient, and highly personalized user experiences. This paper explores how these technologies intersect to power modern streaming platforms,
+    with a specific focus on Netflix. AI-driven recommendation systems enhance content discovery, Big Data analytics decide meaningful insights from
+    massive user interactions, and cloud computing assures scalable infrastructure for flawless content delivery. The study emphasizes Netflix as a
+    leading example of AI and Big Data merging in cloud computing, showing how these technologies enhance user engagement, video quality, and content
+    strategy. Moreover, the paper reviews the challenges of algorithmic bias, Data privacy, and the ethical implications of AI-powered
+    personalization. As streaming services continue to develop, the adaptability of AI, Big Data, and cloud computing will remain essential in shaping
+    the future of digital entertainment.
+
+### R00329 | 2025 | book-chapter | Lang: en
+TI: Cloud Computing's Role in Digital Transformation
+AB: Cloud computing is a primary driver for digital transformation, driving agility, scalability, and efficiency enhancements across industries. This
+    chapter introduces cloud computing benefits such as flexibility, cost reduction, and accelerated innovation. Cloud strategies such as Hybrid,
+    Multi-Cloud, and a Cloud-Native approach to fit the business needs will be explored. Some industry-specific impacts concerning healthcare,
+    finance, and manufacturing processes will be vividly brought forth. While cloud adoption is a beneficial decision, it can also pose threats such
+    as security, compliance, and integration challenges that will be addressed through mitigation strategies. The future trends in cloud computing
+    that will be discussed include AI-driven cloud services, Edge computing, and Serverless architectures. Real-world case studies will fortify the
+    argument on successful practical applications as effective references for businesses to leverage cloud computing.
+
+### R00345 | 2019 | article | Lang: en
+TI: Internet regulation as media policy: Rethinking the question of digital communication platform governance
+AB: This article identifies the current global ‘techlash’ towards the major digital and social media platforms as providing the context for a renewed
+    debate about whether these digital platform companies are effectively media companies (publishers and broadcasters of media content), and
+    implications this has for twenty-first-century media policy. It identifies content moderation as a critical site around which such debates are
+    being played out, and considers the challenges arising as national and regionally based regulatory options are considered for digital platforms
+    that are ‘born global’. It considers the shifting balance between the ‘social contract’ of public interest obligations and democratic rights of
+    free speech and freedom of expression.
+
+### R00346 | 2020 | article | Lang: en
+TI: Fragmentation and the Future: Investigating Architectures for International AI Governance
+AB: The international governance of artificial intelligence (AI) is at a crossroads: should it remain fragmented or be centralised? We draw on the
+    history of environment, trade, and security regimes to identify advantages and disadvantages in centralising AI governance. Some considerations,
+    such as efficiency and political power, speak for centralisation. The risk of creating a slow and brittle institution, and the difficulty of
+    pairing deep rules with adequate participation, speak against it. Other considerations depend on the specific design. A centralised body may be
+    able to deter forum shopping and ensure policy coordination. However, forum shopping can be beneficial, and fragmented institutions could
+    self‐organise. In sum, these trade‐offs should inform development of the AI governance architecture, which is only now emerging. We apply the
+    trade‐offs to the case of the potential development of high‐level machine intelligence. We conclude with two recommendations. First, the outcome
+    will depend on the exact design of a central institution. A well‐designed centralised regime covering a set of coherent issues could be
+    beneficial. But locking‐in an inadequate structure may pose a fate worse than fragmentation. Second, fragmentation will likely persist for now.
+    The developing landscape should be monitored to see if it is self‐organising or simply inadequate.
+
+### R00348 | 2021 | article | Lang: en
+TI: Mobile Gaming Production Networks, Platform Business Groups, and the Market Power of China’s Tencent
+AB: The games industry is one of many that have undergone significant restructuring due to the emergence of digital platforms. Since the early 2010s,
+    the industry has shifted rapidly to focus on mobile games as opposed to console and personal computer games. Mobile platforms, particularly
+    application (app) stores that serve as digital distribution platforms for mobile content such as games, have become central to the organization of
+    the industry. Although the existing literature on mobile platforms has tended to focus on the dominant distribution platforms such as Apple’s App
+    Store and Google’s Play Store that prevail in the United States and European countries, the shift to mobile gaming is arguably being led by the
+    Chinese market, where domestic third-party app stores predominate. China is also home to the world’s largest gaming company, Tencent. This article
+    explores the evolving nature of games industry production networks, with a specific focus on the Chinese market and Tencent’s rise to a dominant
+    position in particular. Conceptually, the article combines insights from the platform ecosystem and global production network literatures to
+    demonstrate how Tencent has used strategies of vertical and horizontal integration to create a specific organizational form—the platform business
+    group. This bestows competitive advantages to Tencent that in turn underpin its market power, high levels of value capture, and the wider trend
+    toward duopoly or oligopoly in the sector. The conceptual framing also explains how these developments are heavily shaped by the distinctive
+    regulatory and market characteristics of the Chinese games industry.
+
+### R00360 | 2020 | book-chapter | Lang: en
+TI: Democratic Transparency in the Platform Society
+AB: In the past several years, transparency has emerged as one of the leading accountability mechanisms through which platform companies have
+    attempted to regain the trust of the public, politicians, and regulatory authorities. The goal of this chapter is to contextualize the recent
+    examples of transparency as implemented by platform companies with an overview of the relevant literature on transparency in both theory and
+    practice, consider the potential positive governance impacts of transparency as a form of accountability in the current political moment, and
+    reflect on the shortfalls of transparency that should be considered by legislators, academics, and funders weighing the relative benefits of
+    policy or research dealing with transparency in this area.
+
+=== END OF BATCH q001 (50 records) ===

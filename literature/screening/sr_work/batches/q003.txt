@@ -1,0 +1,575 @@
+BATCH q003 -- 50 records for QC recheck: R00005 .. R00381
+
+### R00005 | 2026 | article | Lang: en
+TI: Frankenstein Technology: Implications for the Geopolitics of Export Control
+AB: Military technologies have always been critical tools in shaping how nation-States interact. Given this, the enactment of export controls has
+    played a fundamental role in the development of geopolitical blocs around the world. Recently, experts have observed a rise in “Frankenstein”
+    weapons, i.e., military technologies reassembled from export-controlled subcomponents, which are available from multiple foreign suppliers. This
+    paper argues that the core contributor to the increase in the creation of Frankenstein weapons has been nation-States favouring unilateralism over
+    multilateralism in enacting their export control laws. This nationalistic approach by numerous (but especially Western) nation-States has created
+    regulatory gaps, in which private players can more readily subvert the policy reasoning for global export control. We identify that Frankenstein
+    weapons are an emerging norm in the current geopolitical context, and we analyse the predominant causes for that emergence, suggesting a need for
+    drastic reframing of export control policy worldwide.
+
+### R00017 | 2026 | article | Lang: en
+TI: CHOKEPOINTS OF THE ENERGY TRANSITION: US-CHINA WEAPONIZED INTERDEPENDENCE IN CRITICAL MINERALS AND ITS IMPLICATIONS FOR GLOBAL CLIMATE GOVERNANCE
+AB: Contemporary clean energy transition has created a new forms of economic dependence for countries. Solar Panels, lithium-ion batteries, wind
+    turbines and electric vehicles need important minerals, whose refining is highly concentrated in China. This article examine how the United States
+    and China are weaponizing the clean-energy cooperation and outcomes in global climate governance, for their political and economic gains and how
+    this competition is affecting in cooperation and outcomes in global climate governance. This article utilize two theories , Newman's theory of
+    weaponized interdependence and Keohane and Victor's concept of the climate regime complex. This article traces the Chinese’s export restriction on
+    gallium, germanium etc ,as a case through which to investigate the strategic use of supply-chain dependence . The United States and China are
+    increasingly competing to control clean-energy technologies. Moreover, this competition divides the world into rival economic and technological
+    groups , also weakens their cooperation on climate change. including the partnership that helped support the Paris Agreement. It argues that
+    weaponized interdependence turns the energy transition from a global public good into an object of strategic competition. Developing nations are
+    paying more cost , as they were highly depended on low cost Chinese clean-energy technologies, if these Chinese products become expensive
+    developing countries will suffer most to means their climate goals.
+
+### R00037 | 2026 | article | Lang: ja
+TI: The Rise of the Direct Industrial Policy in US : The Case of the Semiconductor and Science Act of 2022 (2022 CHIPS) (1)
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00045 | 2023 | article | Lang: en
+TI: The Impact of the Extraterritorial Application of American Law on China and the Response to it
+AB: The extraterritorial application of American law has a long history of development, which has developed from the original firm territorialism to
+    the " effect principle". Today, under the banner of the "America First" principle, the U.S. continues to expand the range of the extraterritorial
+    application of its laws by expanding the "connection point", to achieve its political objectives, putting on a“legitimacy” cloak. After continuous
+    development, it has been characterized by legal hegemony, extensive connection points, systematic operation, the politicization of applicable
+    objects, and low predictability. The improper extraterritorial application of American law has caused many adverse effects on China, and China has
+    actively responded to them through national legislation, regional cooperation, and enterprise compliance and legal remedy. However, these measures
+    are still insufficient to eliminate all the adverse effects and to safeguard the legitimate rights and interests of our country. Therefore, China
+    should also further improve it by formulating and revising relevant laws and regulations, improving working mechanisms, setting up compensation
+    mechanisms and strengthening foreign-related rule of law talents, making full use of international and domestic laws to effectively curb the
+    improper extraterritorial application of American law, and protect China's overseas interests.
+
+### R00050 | 2020 | article | Lang: en
+TI: Extraterritorial Damages in Patent Law
+AB: In 2018, the Supreme Court in WesternGeco LLC v. ION Geophysical Corp. held that the owner of a U.S. patent could recover its lost profit on sales
+    it would have made outside the United States, but for the defendant's violation of 35 U.S.C. § 271()(2) a rarely used provision of the Patent Act
+    that prohibits, subject to certain conditions, the export of patented components for combination abroad. The Court left open the question of
+    whether owners also can recover extraterritorial damages resulting from the (much more common) setting in which the defendant is accused of an
+    initial act of making, using, or selling the invention within the United States, in violation of section 271(a). Consideration of this question
+    exposes an ostensible tension between two long-established principles of U.S. patent law: first, that owners are, in general, entitled to full
+    compensation for their losses; and second, that patent rights are territorial that is, unenforceable against conduct occurring outside a nation's
+    borders. This Article argues that allowing patent owners to recover damages for extraterritorial losses stemming from violations of section 271(a)
+    does not, in fact, undermine the territoriality principle, as long as courts are consistent in their application of three limiting principles. The
+    first is that the domestic infringement must be the cause-in-fact (or "but-for" cause) of the defendant's subsequent foreign sales. While this
+    requirement might seem obvious, in the present context it means that, if the defendant could have avoided infringing the U.S. patent by
+    outsourcing production, then, as a matter of economic logic, the domestic infringement is not a cause-in-fact of the extraterritorial sales, and
+    at most the patent owner is entitled to a royalty reflecting the lower cost, if any, of domestic manufacture. Second, even if the domestic
+    infringement is the cause-in-fact offoreign sales, the patent owner cannot recover damages unless those sales also are proximately caused by the
+    domestic infringement. Contrary to the views of some commentators, however, there is nothing inherently unforeseeable, indirect, remote, or
+    speculative about foreign sales tied to domestic infringement, and there is no sound public policy reason for categorically excluding them from
+    consideration. The third principle is that courts should not compensate patent owners twice for the same loss. Fortunately, courts in the United
+    States and elsewhere have considerable experience applying, under a range of circumstances, the "single recovery" rule (otherwise known as the
+    rule against double recovery). Taken together, application of these principles should enable courts to avoid the parade of horribles that some
+    commentators fear will result from any slackening of the territoriality principle.
+
+### R00056 | 2021 | article | Lang: en
+TI: Trade policies, firm strategies, and adaptive reconfigurations of global value chains
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00057 | 2022 | preprint | Lang: en
+TI: Global Value Chains: Measurement, Trends and Drivers
+AB: Global value chains (GVCs) have shaped the dynamics of globalisation in recent years. This paper reviews key concepts and tools to measure
+    countries’ involvement in GVCs, explores recent trends and investigates the underlying drivers of GVC participation empirically. The analysis in
+    the paper finds that in the last decade, GVCs have undergone an important transformation, with participation falling on the back of rising trade
+    costs and the trade integration of some large emerging market economies slowing, while the role of recent technological developments remains
+    unclear. In addition, supply chains appear to have become increasingly regional over time. The paper also offers an insight into the role of
+    production chain linkages in the transmission of recent global shocks across countries, uncovering important amplification effects on trade and
+    activity. Finally, it discusses future prospects for GVCs and global trade, including in the light of developments associated with the coronavirus
+    pandemic. [abstract from Crossref]
+
+### R00060 | 2019 | article | Lang: en
+TI: Global Value Chain Development Report 2019: Technological innovation, supply chain trade, and workers in a globalized world
+AB: to better understand the ongoing development and evolution of global value chains and their implications for economic development.The findings,
+    interpretations, and conclusions expressed in this work are those of the authors and do not necessarily reflect the views of the co-
+
+### R00068 | 2021 | article | Lang: en
+TI: Artificial intelligence techniques for enabling Big Data services in distribution networks: A review
+AB: Artificial intelligence techniques lead to data-driven energy services in distribution power systems by extracting value from the data generated
+    by the deployed metering and sensing devices. This paper performs a holistic analysis of artificial intelligence applications to distribution
+    networks, ranging from operation, monitoring and maintenance to planning. The potential artificial intelligence techniques for power system
+    applications and needed data sources are identified and classified. The following data-driven services for distribution networks are analyzed:
+    topology estimation, observability, fraud detection, predictive maintenance, non-technical losses detection, forecasting, energy management
+    systems, aggregated flexibility services and trading. A review of the artificial intelligence methods implemented in each of these services is
+    conducted. Their interdependencies are mapped, proving that multiple services can be offered as a single clustered service to different
+    stakeholders. Furthermore, the dependencies between the AI techniques with each energy service are identified. In recent years there has been a
+    significant rise of deep learning applications for time series prediction tasks. Another finding is that unsupervised learning methods are mainly
+    being applied to customer segmentation, buildings efficiency clustering and consumption profile grouping for non-technical losses detection.
+    Reinforcement learning is being widely applied to energy management systems design, although more testing in real environments is needed.
+    Distribution network sensorization should be enhanced and increased in order to obtain larger amounts of valuable data, enabling better service
+    outcomes. Finally, the future opportunities and challenges for applying artificial intelligence in distribution grids are discussed.
+
+### R00069 | 2020 | article | Lang: en
+TI: Smart Society and Artificial Intelligence: Big Data Scheduling and the Global Standard Method Applied to Smart Maintenance
+AB: The implementation of artificial intelligence (AI) in a smart society, in which the analysis of human habits is mandatory, requires automated data
+    scheduling and analysis using smart applications, a smart infrastructure, smart systems, and a smart network. In this context, which is
+    characterized by a large gap between training and operative processes, a dedicated method is required to manage and extract the massive amount of
+    data and the related information mining. The method presented in this work aims to reduce this gap with near-zero-failure advanced diagnostics
+    (AD) for smart management, which is exploitable in any context of Society 5.0, thus reducing the risk factors at all management levels and
+    ensuring quality and sustainability. We have also developed innovative applications for a human-centered management system to support scheduling
+    in the maintenance of operative processes, for reducing training costs, for improving production yield, and for creating a human–machine
+    cyberspace for smart infrastructure design. The results obtained in 12 international companies demonstrate a possible global standardization of
+    operative processes, leading to the design of a near-zero-failure intelligent system that is able to learn and upgrade itself. Our new method
+    provides guidance for selecting the new generation of intelligent manufacturing and smart systems in order to optimize human–machine interactions,
+    with the related smart maintenance and education.
+
+### R00070 | 2023 | article | Lang: en
+TI: An environment safety monitoring system for agricultural production based on artificial intelligence, cloud computing and big data networks
+AB: Monitoring the agricultural production environment is crucial for optimal crop growth and resource efficiency. Cloud Computing, Artificial
+    Intelligence (AI), and Big Data have revolutionized traditional agriculture, promising improved output and product quality. The popularity of
+    these technologies drives their application in safety monitoring. This system facilitates data collection and transmission among equipment,
+    overcoming challenges of traditional systems like investment, costs, and maintenance. In this paper, cloud computing-based AI optimization
+    technology and big data network were proposed to monitor the safety of the agricultural production environment, and the shortcomings of
+    traditional distance vector hop (DV hop) positioning algorithms were analyzed in depth. RSSI (Received Signal Strength Indication) technology
+    improved the traditional DV Hop location method. The paper analyses direct and indirect transmission for data transmission between WSN and cloud
+    nodes and favors indirect transmission because it consumes less invalid energy. Finally, the article compares several evaluations of alternative
+    algorithms for monitoring system performance, including data transmission reliability, data reception rate, and data delay. The experimental
+    results in this paper showed that in the data reception rate test, the data reception rate of System 2 was 97% at the lowest and 99% at the
+    highest, both exceeding 95%.
+
+### R00073 | 2025 | preprint | Lang: it
+TI: Full-Stack AI Governance
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00088 | 2024 | article | Lang: en
+TI: LEONARDO: A Pan-European Pre-Exascale Supercomputer for HPC and AI applications
+AB: A new pre-exascale computer cluster has been designed to foster scientific progress and competitive innovation across European research systems,
+    it is called LEONARDO. This paper describes thegeneral architecture of the system and focuses on the technologies adopted for its GPU-accelerated
+    partition. High density processing elements, fast data movement capabilities and mature software stack collections allow the machine to run
+    intensive workloads in a flexible and scalable way. Scientific applications from traditional High Performance Computing (HPC) as well as emerging
+    Artificial Intelligence (AI) domains can benefit from this large apparatus in terms of time and energy to solution.
+
+### R00090 | 2022 | article | Lang: en
+TI: Minding the gap(s): public perceptions of AI and socio-technical imaginaries
+AB: Deepening and digging into the social side of AI is a novel but emerging requirement within the AI community. Future research should invest in an
+    “AI for people”, going beyond the undoubtedly much-needed efforts into ethics, explainability and responsible AI. The article addresses this
+    challenge by problematizing the discussion around AI shifting the attention to individuals and their awareness, knowledge and emotional response
+    to AI. First, we outline our main argument relative to the need for a socio-technical perspective in the study of AI social implications. Then, we
+    illustrate the main existing narratives of hopes and fears associated with AI and robots. As building blocks of broader “sociotechnical
+    imaginaries”, narratives are powerful tools that shape how society sees, interprets and organizes technology. An original empirical study within
+    the University of Bologna collects the data to examine the levels of awareness, knowledge and emotional response towards AI, revealing interesting
+    insights to be carried on in future research. Replete with exaggerations, both utopian and dystopian narratives are analysed with respect to some
+    relevant socio-demographic variables (gender, generation and competence). Finally, focusing on two issues—the state of AI anxiety and the point of
+    view of non-experts—opens the floor to problematizing the discourse around AI, sustaining the need for a sociological perspective in the field of
+    AI and discussing future comparative research.
+
+### R00118 | 2026 | article | Lang: en
+TI: Data centers in the age of AI: A tutorial survey on infrastructure, sustainability, and emerging challenges
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00146 | 2025 | preprint | Lang: en
+TI: Generative World Models of Tasks: LLM-Driven Hierarchical Scaffolding for Embodied Agents
+AB: Recent advances in agent development have focused on scaling model size and raw interaction data, mirroring successes in large language models.
+    However, for complex, long-horizon multi-agent tasks such as robotic soccer, this end-to-end approach often fails due to intractable exploration
+    spaces and sparse rewards. We propose that an effective world model for decision-making must model the world's physics and also its task
+    semantics. A systematic review of 2024 research in low-resource multi-agent soccer reveals a clear trend towards integrating symbolic and
+    hierarchical methods, such as Hierarchical Task Networks (HTNs) and Bayesian Strategy Networks (BSNs), with multi-agent reinforcement learning
+    (MARL). These methods decompose complex goals into manageable subgoals, creating an intrinsic curriculum that shapes agent learning. We formalize
+    this trend into a framework for Hierarchical Task Environments (HTEs), which are essential for bridging the gap between simple, reactive behaviors
+    and sophisticated, strategic team play. Our framework incorporates the use of Large Language Models (LLMs) as generative world models of tasks,
+    capable of dynamically generating this scaffolding. We argue that HTEs provide a mechanism to guide exploration, generate meaningful learning
+    signals, and train agents to internalize hierarchical structure, enabling the development of more capable and general-purpose agents with greater
+    sample efficiency than purely end-to-end approaches.
+
+### R00151 | 2026 | preprint | Lang: en
+TI: Cognitive Multi-Agent Search and Rescue: Language-Grounded Hierarchical Reinforcement Learning for Collaborative Robotics
+AB: Effective search and rescue (SAR) operations require autonomous systems capable of coordinating multiple heterogeneous agents, adapting to dynamic
+    hazards, and aligning with human mission intent. Existing language-guided reinforcement learning (RL) methods primarily focus on single-agent
+    instruction following and lack mechanisms for team-level coordination in complex, partially observable environments. This paper presents a
+    Cognitive Multi-Agent Framework based on Language-Grounded Hierarchical Reinforcement Learning (LG-HRL) that integrates natural-language
+    understanding, hierarchical policy decomposition, and a shared cognitive workspace to achieve cohesive multi-agent behavior in SAR scenarios.
+    Human instructions are interpreted by a large language model (LLM) and transformed into structured semantic cues that guide high-level strategy
+    selection and role assignment across UAV and UGV agents. A formal Language-Grounded Multi-Agent Hierarchical Decision Process (LG-MAHDP) is
+    introduced to model the interplay between semantic grounding, hierarchical control, and distributed coordination. Comprehensive experiments in a
+    simulated disaster environment show that LG-HRL improves learning speed by 2.3 times, increases coordination coherence by 37%, and enhances
+    subgoal accuracy and hazard avoidance by 46% and 31%, respectively. The system achieves 20-30% higher victim rescue rates, demonstrates emergent
+    role specialization, and adapts immediately to human verbal updates. Ablation studies confirm that both the shared cognitive workspace and
+    language grounding are critical to overall system performance. Overall, this work establishes a new paradigm for language-guided multi-agent SAR
+    robotics, demonstrating that semantic grounding combined with hierarchical reasoning enables safer, more efficient, and more interpretable
+    autonomous rescue operations.
+
+### R00185 | 2024 | preprint | Lang: en
+TI: Benchmark Self-Evolving: A Multi-Agent Framework for Dynamic LLM Evaluation
+AB: This paper presents a benchmark self-evolving framework to dynamically evaluate rapidly advancing Large Language Models (LLMs), aiming for a more
+    accurate assessment of their capabilities and limitations. We utilize a multi-agent system to manipulate the context or question of original
+    instances, reframing new evolving instances with high confidence that dynamically extend existing benchmarks. Towards a more scalable, robust and
+    fine-grained evaluation, we implement six reframing operations to construct evolving instances testing LLMs against diverse queries, data noise
+    and probing their problem-solving sub-abilities. With this framework, we extend benchmark datasets of four tasks. Experimental results show a
+    general performance decline in most LLMs against their original results. This decline under our scalable and robust evaluations, alongside our
+    fine-grained evaluation, more accurately reflect models' capabilities. Besides, our framework widens performance discrepancies both between
+    different models and within the same model across various tasks, facilitating more informed model selection for specific tasks (Code and data are
+    available at https://github.com/NanshineLoong/Self-Evolving-Benchmark).
+
+### R00194 | 2024 | article | Lang: en
+TI: A survey on large language model based autonomous agents
+AB: Autonomous agents have long been a research focus in academic and industry communities. Previous research often focuses on training agents with
+    limited knowledge within isolated environments, which diverges significantly from human learning processes, and makes the agents hard to achieve
+    human-like decisions. Recently, through the acquisition of vast amounts of Web knowledge, large language models (LLMs) have shown potential in
+    human-level intelligence, leading to a surge in research on LLM-based autonomous agents. In this paper, we present a comprehensive survey of these
+    studies, delivering a systematic review of LLM-based autonomous agents from a holistic perspective. We first discuss the construction of LLM-based
+    autonomous agents, proposing a unified framework that encompasses much of previous work. Then, we present a overview of the diverse applications
+    of LLM-based autonomous agents in social science, natural science, and engineering. Finally, we delve into the evaluation strategies commonly used
+    for LLM-based autonomous agents. Based on the previous studies, we also present several challenges and future directions in this field.
+
+### R00212 | 2026 | preprint | Lang: en
+TI: Hardening Agentic Web Populations Through Multi-Criterion Competitive Co-Evolution: Lessons from Wargame Strategy Optimization
+AB: Agents on the open web will face adversaries that keep adapting, so a defense that is only tested once will eventually be found and broken. We
+    propose treating jailbreak attacks and safety guardrails as two populations that evolve against each other, rather than as a fixed attacker
+    probing a fixed defense. This idea comes directly from wargame strategy optimization, where two-population competitive co-evolution with
+    alternating evolution cycles and cross-play evaluation has already been shown to produce strategies that are robust to a moving opponent, and
+    where a companion line of work has shown that the same machinery can measure how much competitive pressure a population must absorb. However,
+    real-world applications can never rely on a single criterion as a key performance indicator, rather must use multiple conflicting criteria, such
+    as, cost and efficiency. We describe how this mechanism transfers to language model safety, argue why the resulting multi-criteria, competitive
+    and coevolutionary arms race is a genuinely networked, population-level problem rather than a two-agent toy setting, and lay out the open problems
+    that stand between the wargame version of this idea and an agentic web version of it.
+
+### R00240 | 2025 | preprint | Lang: en
+TI: EconWebArena: Benchmarking Autonomous Agents on Economic Tasks in Realistic Web Environments
+AB: We introduce EconWebArena, a benchmark for evaluating autonomous agents on complex, multimodal economic tasks in realistic web environments. The
+    benchmark comprises 360 curated tasks from 82 authoritative websites spanning domains such as macroeconomics, labor, finance, trade, and public
+    policy. Each task challenges agents to navigate live websites, interpret structured and visual content, interact with real interfaces, and extract
+    precise, time-sensitive data through multi-step workflows. We construct the benchmark by prompting multiple large language models (LLMs) to
+    generate candidate tasks, followed by rigorous human curation to ensure clarity, feasibility, and source reliability. Unlike prior work,
+    EconWebArena emphasizes fidelity to authoritative data sources and the need for grounded web-based economic reasoning. We evaluate a diverse set
+    of state-of-the-art multimodal LLMs as web agents, analyze failure cases, and conduct ablation studies to assess the impact of visual grounding,
+    plan-based reasoning, and interaction design. Our results reveal substantial performance gaps and highlight persistent challenges in grounding,
+    navigation, and multimodal understanding, positioning EconWebArena as a rigorous testbed for economic web intelligence.
+
+### R00242 | 2024 | preprint | Lang: en
+TI: Adaptations of AI models for querying the LandMatrix database in natural language
+AB: The Land Matrix initiative (https://landmatrix.org) and its global observatory aim to provide reliable data on large-scale land acquisitions to
+    inform debates and actions in sectors such as agriculture, extraction, or energy in low- and middle-income countries. Although these data are
+    recognized in the academic world, they remain underutilized in public policy, mainly due to the complexity of access and exploitation, which
+    requires technical expertise and a good understanding of the database schema. The objective of this work is to simplify access to data from
+    different database systems. The methods proposed in this article are evaluated using data from the Land Matrix. This work presents various
+    comparisons of Large Language Models (LLMs) as well as combinations of LLM adaptations (Prompt Engineering, RAG, Agents) to query different
+    database systems (GraphQL and REST queries). The experiments are reproducible, and a demonstration is available online:
+    https://github.com/tetis-nlp/landmatrix-graphql-python.
+
+### R00282 | 2025 | article | Lang: en
+TI: GDPR and Large Language Models: Technical and Legal Obstacles
+AB: Large Language Models (LLMs) have revolutionized natural language processing but present significant technical and legal challenges when
+    confronted with the General Data Protection Regulation (GDPR). This paper examines the complexities involved in reconciling the design and
+    operation of LLMs with GDPR requirements. In particular, we analyze how key GDPR provisions—including the Right to Erasure, Right of Access, Right
+    to Rectification, and restrictions on Automated Decision-Making—are challenged by the opaque and distributed nature of LLMs. We discuss issues
+    such as the transformation of personal data into non-interpretable model parameters, difficulties in ensuring transparency and accountability, and
+    the risks of bias and data over-collection. Moreover, the paper explores potential technical solutions such as machine unlearning, explainable AI
+    (XAI), differential privacy, and federated learning, alongside strategies for embedding privacy-by-design principles and automated compliance
+    tools into LLM development. The analysis is further enriched by considering the implications of emerging regulations like the EU’s Artificial
+    Intelligence Act. In addition, we propose a four-layer governance framework that addresses data governance, technical privacy enhancements,
+    continuous compliance monitoring, and explainability and oversight, thereby offering a practical roadmap for GDPR alignment in LLM systems.
+    Through this comprehensive examination, we aim to bridge the gap between the technical capabilities of LLMs and the stringent data protection
+    standards mandated by GDPR, ultimately contributing to more responsible and ethical AI practices.
+
+### R00284 | 2025 | article | Lang: en
+TI: Artificial Intelligence and Enterprise Export Price Markup in China’s Economy: Based on Large Language Models
+AB: China’s exports face long-standing challenges of low quality, low price, and low profit margins. Amid intensifying global economic competition and
+    deeper value chains, breaking the ‘low-value-added lock-in’ to boost export enterprises’ profit margins is urgent for addressing foreign trade
+    bottlenecks. This study systematically examines artificial intelligence (AI)’s effect and mechanism on export enterprises’ price markup. It
+    integrates 2007–2016 data from China’s Customs Database and Shanghai and Shenzhen A-share manufacturing listed companies, combined with AI
+    indicators built by extracting annual report text via large language models. Results show AI significantly raises export enterprises’ price
+    markup, with the ‘intelligent empowerment’ model having a stronger promotional effect than ‘machine replacing human’. Mechanism analysis reveals
+    AI’s dual impacts: positive effects from efficiency improvement and technological innovation, and negative effects from intensified market
+    competition and higher information transparency. Heterogeneity analysis finds AI benefits state-owned enterprises, high-productivity enterprises,
+    quality-competitive enterprises, and those exporting to developed countries more. Additionally, it reduces markup dispersion and improves resource
+    allocation efficiency. Overall, AI drives export enterprises to break low-value-added dilemmas, optimise resource allocation, and further boost
+    China’s export economy.
+
+### R00285 | 2025 | article | Lang: en
+TI: AI IN FRAUD DETECTION AND REGULATORY COMPLIANCE
+AB: The increasing sophistication of financial fraud and the complexity of regulatory requirements have driven organizations to integrate artificial
+    intelligence (AI) into fraud detection and compliance systems. This research explores the application of AI, particularly machine learning and
+    natural language processing, in identifying fraudulent activities across domains such as finance, healthcare, and cybersecurity. It examines
+    rule-based and deep learning models, real-time detection capabilities, and human-in-the-loop systems, supported by case studies from leading
+    institutions. The study also addresses key ethical challenges including data bias, lack of explainability, and privacy risks. It concludes with an
+    overview of emerging trends such as Explainable AI (XAI) and federated learning, emphasizing the importance of transparent, scalable, and adaptive
+    AI solutions in ensuring both fraud prevention and regulatory adherence.
+
+### R00287 | 2025 | preprint | Lang: en
+TI: Understanding the Supply Chain and Risks of Large Language Model Applications
+AB: The rise of Large Language Models (LLMs) has led to the widespread deployment of LLM-based systems across diverse domains. As these systems
+    proliferate, understanding the risks associated with their complex supply chains is increasingly important. LLM-based systems are not standalone
+    as they rely on interconnected supply chains involving pretrained models, third-party libraries, datasets, and infrastructure. Yet, most risk
+    assessments narrowly focus on model or data level, overlooking broader supply chain vulnerabilities. While recent studies have begun to address
+    LLM supply chain risks, there remains a lack of benchmarks for systematic research. To address this gap, we introduce the first comprehensive
+    dataset for analyzing and benchmarking LLM supply chain security. We collect 3,859 real-world LLM applications and perform interdependency
+    analysis, identifying 109,211 models, 2,474 datasets, and 9,862 libraries. We extract model fine-tuning paths, dataset reuse, and library
+    reliance, mapping the ecosystem's structure. To evaluate security, we gather 1,555 risk-related issues-50 for applications, 325 for models, 18 for
+    datasets, and 1,229 for libraries from public vulnerability databases. Using this dataset, we empirically analyze component dependencies and
+    risks. Our findings reveal deeply nested dependencies in LLM applications and significant vulnerabilities across the supply chain, underscoring
+    the need for comprehensive security analysis. We conclude with practical recommendations to guide researchers and developers toward safer, more
+    trustworthy LLM-enabled systems.
+
+### R00288 | 2026 | article | Lang: en
+TI: Lifting the Veil on Composition, Risks, and Mitigations of the Large Language Model Supply Chain
+AB: Large language models (LLMs) have sparked significant impact with regard to both intelligence and productivity. Numerous enterprises have
+    integrated LLMs into their applications to solve their own domain-specific tasks. However, integrating LLMs into specific scenarios is a
+    systematic process that involves substantial components, which are collectively referred to as the LLM supply chain. A comprehensive understanding
+    of LLM supply chain composition, as well as the relationships among its components, is crucial for enabling effective mitigation measures for
+    different related risks. A comprehensive understanding of LLM supply chain composition and the relationships among its components, particularly
+    from a security perspective, is crucial for enabling effective mitigation of associated risks. While existing literature has explored various
+    risks associated with LLMs, there remains a notable gap in systematically characterizing the LLM supply chain from the dual perspectives of
+    contributors and consumers. In this work, we develop a structured taxonomy encompassing risk types, risky actions, and corresponding mitigations
+    across different stakeholders and components of the supply chain. We believe that a thorough review of the LLM supply chain composition, along
+    with its inherent risks and mitigation measures, would be valuable for industry practitioners to avoid potential damages and losses, and
+    enlightening for academic researchers to rethink existing approaches and explore new avenues of research.
+
+### R00295 | 2026 | article | Lang: en
+TI: Risk Analysis of Software Supply Chain in the Communication Industry Under Large Language Models
+AB: The software supply chain of the communication industry under large language models involves multiple aspects, including product development,
+    testing, and operation and maintenance management, which is a full-lifecycle activity. As an emerging technology, large language models have been
+    widely applied in the software supply chains of various industries in recent years. For traditional software supply chains, they pose relatively
+    significant data security risks to both upstream and downstream sectors. Research has shown that both environmental and data risks need to be
+    analyzed and addressed to effectively reduce the frequency of risks and resolve a series of existing issues. This not only enhances the
+    convenience of people's lives but also mitigates risks caused by data leakage.
+
+### R00297 | 2024 | preprint | Lang: en
+TI: From LLMs to LLM-based Agents for Software Engineering: A Survey of Current, Challenges and Future
+AB: With the rise of large language models (LLMs), researchers are increasingly exploring their applications in var ious vertical domains, such as
+    software engineering. LLMs have achieved remarkable success in areas including code generation and vulnerability detection. However, they also
+    exhibit numerous limitations and shortcomings. LLM-based agents, a novel tech nology with the potential for Artificial General Intelligence (AGI),
+    combine LLMs as the core for decision-making and action-taking, addressing some of the inherent limitations of LLMs such as lack of autonomy and
+    self-improvement. Despite numerous studies and surveys exploring the possibility of using LLMs in software engineering, it lacks a clear
+    distinction between LLMs and LLM based agents. It is still in its early stage for a unified standard and benchmarking to qualify an LLM solution
+    as an LLM-based agent in its domain. In this survey, we broadly investigate the current practice and solutions for LLMs and LLM-based agents for
+    software engineering. In particular we summarise six key topics: requirement engineering, code generation, autonomous decision-making, software
+    design, test generation, and software maintenance. We review and differentiate the work of LLMs and LLM-based agents from these six topics,
+    examining their differences and similarities in tasks, benchmarks, and evaluation metrics. Finally, we discuss the models and benchmarks used,
+    providing a comprehensive analysis of their applications and effectiveness in software engineering. We anticipate this work will shed some lights
+    on pushing the boundaries of LLM-based agents in software engineering for future research.
+
+### R00299 | 2026 | article | Lang: en
+TI: The Landscape of Agentic Reinforcement Learning for LLMs: A Survey
+AB: The emergence of agentic reinforcement learning (Agentic RL) marks a paradigm shift from conventional reinforcement learning applied to large
+    language models (LLM RL), reframing LLMs from passive sequence generators into autonomous, decision-making agents embedded in complex, dynamic
+    worlds. This survey formalizes this conceptual shift by contrasting the degenerate single-step Markov Decision Processes (MDPs) of LLM-RL with the
+    temporally extended, partially observable Markov decision processes (POMDPs) that define Agentic RL. Building on this foundation, we propose a
+    comprehensive twofold taxonomy: one organized around core agentic capabilities, including planning, tool use, memory, reasoning, self-improvement,
+    and perception, and the other around their applications across diverse task domains. Central to our thesis is that reinforcement learning serves
+    as the critical mechanism for transforming these capabilities from static, heuristic modules into adaptive, robust agentic behavior. To support
+    and accelerate future research, we consolidate the landscape of open-source environments, benchmarks, and frameworks into a practical compendium.
+    By synthesizing over five hundred recent works, this survey charts the contours of this rapidly evolving field and highlights the opportunities
+    and challenges that will shape the development of scalable, general-purpose AI agents.
+
+### R00305 | 2026 | article | Lang: en
+TI: General-Purpose Cloud Compute For Agentic AI: Architectural Evolution For Scalable Inference, Reasoning, and Orchestration
+AB: The rapid evolution of generative artificial intelligence is transforming the requirements placed on cloud infrastructure. While graphics
+    processing units (GPUs) remain central to accelerating large language model (LLM) inference, the emergence of Agentic AI systems introduces
+    demands that extend well beyond accelerator throughput. Agentic AI performs iterative reasoning, long-horizon planning, memory retrieval, tool
+    invocation, and multi-agent collaboration, requiring continuous coordination across compute, networking, storage, and virtualization layers that
+    traditional inference-only workloads never exercised. This paper examines how general-purpose cloud compute has architecturally evolved to support
+    these coordination demands. It synthesizes recent literature on agentic reasoning frameworks, LLM inference-serving systems, memory-augmented
+    agent architectures, and composable infrastructure technologies such as Compute Express Link (CXL) to develop the Agentic AI Compute Stack, a
+    five-layer conceptual framework describing how general-purpose compute operates as the orchestration backbone connecting enterprise applications
+    to AI accelerators. The paper further analyzes workload-aware scheduling, heterogeneous CPU-GPU coordination, and memory-management techniques as
+    the specific architectural mechanisms that determine whether agentic workloads scale efficiently. It argues that the future scalability of Agentic
+    AI depends on optimizing the complete infrastructure stack rather than accelerator performance in isolation, and that this reframing carries
+    direct implications for how cloud providers architect, schedule, and provision the infrastructure underneath autonomous AI systems. The discussion
+    concludes by identifying open architectural questions for infrastructure research as agentic workloads continue to grow in scale and autonomy.
+
+### R00309 | 2025 | article | Lang: en
+TI: AI-RAN: Transforming RAN with AI-Driven Computing Infrastructure
+AB: The radio access network (RAN) landscape is undergoing a transformative shift from traditional, communication-centric infrastructures towards
+    converged compute-communication platforms. This article introduces AI-RAN which integrates both RAN and artificial intelligence (AI) workloads on
+    the same infrastructure. By doing so, AI-RAN not only meets the performance demands of future networks but also improves asset utilization. We
+    begin by examining how RANs have evolved beyond mobile broadband towards AI-RAN and articulating manifestations of AI-RAN into three forms:
+    AI-for-RAN, AI-on-RAN, and AI-and-RAN. Next, we identify the key requirements and enablers for the convergence of communication and computing in
+    AI-RAN. We then provide a reference architecture for advancing AI-RAN from concept to practice. To illustrate the practical potential of AI-RAN,
+    we present a proofof- concept that concurrently processes RAN and AI workloads utilizing NVIDIA Grace-Hopper GH200 servers. Finally, we conclude
+    the article by outlining future work directions to guide further developments of AI-RAN.
+
+### R00313 | 2026 | article | Lang: en
+TI: When Intelligence Overloads Infrastructure: A Forecast Model for AI-Driven Bottlenecks
+AB: The exponential growth of AI agents and connected devices fundamentally transforms the structure and capacity demands of global digital
+    infrastructure. This paper introduces a unified forecasting model that projects AI agent populations to increase up to 100 between 2026 and
+    2036+, reaching trillions of instances globally. In parallel, bandwidth demand is expected to surge from 100 EB/day in 2026 to ~ 8,000 EB/day by
+    2036 (~81x) in a single decade. Through this growth model, we identify critical bottleneck domains across access networks, edge gateways,
+    interconnection exchanges, and cloud infrastructures. Simulations reveal that edge and peering systems will experience saturation as early as
+    2030, with more than 70% utilization of projected maximum capacity by 2033. To address these constraints, we propose a coevolutionary shift in
+    compute-network design, emphasizing distributed inference, AI-native traffic engineering, and intent-aware orchestration. Security, scalability,
+    and coordination challenges are examined with a focus on sustaining intelligent connectivity throughout the next digital decade.
+
+### R00331 | 2019 | article | Lang: en
+TI: The Rise of the Platform Business Model and the Transformation of Twenty-First-Century Capitalism
+AB: This article explores the changing nature of twenty-first-century capitalism with an emphasis on illuminating the political coalitions and
+    institutional conditions that support and sustain it. Most of the existing literature attributes the changing nature of the firm to developments
+    in markets and technology. By contrast, this article emphasizes the political forces that have driven the transformation of the twentieth-century
+    consolidated firm through the firm as a “network of contracts” and toward the platform firm. Moreover, situating the United States in a
+    comparative perspective highlights the distinctive ways US political-economic institutions have facilitated that transformation and exacerbated
+    the associated inequalities.
+
+### R00334 | 2020 | article | Lang: en
+TI: Uber -production: From global networks to digital platforms
+AB: Uber and Airbnb have advanced into emblematic cases in debates in which the new digital capitalism is framed in terms of the so-called sharing
+    economy. While this strand of inquiry has produced a wealth of insights into the workings and impacts of peer-to-peer platforms, the digital
+    transformation of business-to-business interactions has so far attracted less attention. The present Exchange confronts this challenge by
+    juxtaposing platform conceptions with a pre-eminent framework to conceptualize business-to-business relations: global production networks (GPN).
+    Specifically, this Exchange addresses challenges posed by the platform approach for the GPN framework in the four dimensions: value (from owning
+    assets to granting access), governance (from make-or-buy to employ-or-enable), management (from back-end to front-end) and labour (from jobs to
+    gigs).
+
+### R00335 | 2021 | article | Lang: en
+TI: Driving the digital value network: Economic geographies of global platform capitalism
+AB: This paper applies insights from global value chains (GVC)/global production networks (GPN) frameworks to explore the economic geographies brought
+    into being by digital labour platforms. In particular, these perspectives facilitate analyses of power imbalances and value extraction across
+    territories—an under‐theorized aspect within platform studies. We theorize this dynamic by introducing the descriptor ‘digital value network’
+    (DVN): a digitally mediated nexus of platform operations that produce and distribute value between territories, on the basis of labour
+    transactions. Empirically, we draw on a multi‐year action research project, assessing the operations of platforms and the experiences of platform
+    workers in 54 countries. Our analysis highlights that platforms as lead firms extend GVC/GPN logics of coordination and drivenness in DVN to (i)
+    optimize production capabilities while externalizing ownership and costs, (ii) accumulate both monetary and non‐monetary forms of value, and (iii)
+    concentrate power at the global scale in both existing and new sectors.
+
+### R00336 | 2020 | report | Lang: en
+TI: Platforming Equality: Policy Challenges for the Digital Economy
+AB: This is the final version. Available from Autonomy via the link in this record
+
+### R00344 | 2020 | article | Lang: en
+TI: Making markets through digital platforms: Pearson, edu-business, and the (e)valuation of higher education
+AB: ‘Platform capitalism’ and ‘surveillance capitalism’ describe the new business model and market form of the web. These forms of digital capitalism
+    have begun to infuse the higher education landscape by merging with existing political demands for universities to become more data-driven,
+    competitive, and market-focused. This article presents a case study of the education business Pearson and its expansion of the digital platform as
+    a model for global higher education reform. A key ‘edu-business’ in the ‘global education industry’, Pearson has pivoted to online program
+    management platforms, on-demand digital learning platforms, and intensive mobilization of data analytics to enact its strategic business
+    priorities. These developments position Pearson as an authoritative source for both the evaluation and valuation of HE as a market. The analysis
+    foregrounds the micro-processes involved as Pearson has sought to make, exploit, and maintain market opportunities in HE, demonstrating how the
+    market form of digital capitalism is being reproduced by commercial power-players in the global higher education industry. As an actor in the
+    sociotechnical arrangement of markets, the digital platform is a key participant in HE reforms that are intended to align the public mission of
+    universities with the private interests of digital capitalism.
+
+### R00347 | 2021 | article | Lang: en
+TI: The Platform Conjuncture
+AB: The paper engages the problematic of platform capitalism in the company of Fernand Braudel. Platform capitalism is accordingly located in the
+    opaque zone of the so-called antimarket, “where the great predators roam,” with its characteristic conditions of monopolization, concentrated
+    economic and political power, and cultures of systematic regulatory evasion. The Braudelian schema requires that platform capitalism is situated,
+    both historically and geographically, in this case both as a distinctive conjunctural moment and as an epiphenomenon of variegated and globalizing
+    processes of financialization and neoliberalization. The paper offers an antidote to the mainstream treatment of platforms, with its technological
+    exuberance, its preoccupation with internally generated dynamics, and its exaggerated claims to novelty and indeed revolutionary significance.
+    Thinking conjuncturally about platform capitalism qua Braudelian capitalism does not just counter these problems, it represents a constructive
+    supplement to extant political-economy accounts. It accentuates and problematizes non-repeating historical continuities (against presumptions of a
+    radical technological-organizational break). And it points to constitutive conditions of coexistence (against the imaginary of a separate,
+    self-propelling, and distinct innovation economy). To pose the platform question along with Braudel is to begin with problematics of monopoly
+    power and antimarket behavior, rather than with technological affordances, network capacities, or the market.
+
+### R00357 | 2019 | book | Lang: en
+TI: Custodians of the Internet: Platforms, Content Moderation, and the Hidden Decisions That Shape Social Media
+AB: A revealing and gripping investigation into how social media platforms police what we post online—and the large societal impact of these decisions
+    Most users want their Twitter feed, Facebook page, and YouTube comments to be free of harassment and porn. Whether faced with “fake news” or
+    livestreamed violence, “content moderators”—who censor or promote user†‘posted content—have never been more important. This is especially true
+    when the tools that social media platforms use to curb trolling, ban hate speech, and censor pornography can also silence the speech you need to
+    hear. In this revealing and nuanced exploration, award†‘winning sociologist and cultural observer Tarleton Gillespie provides an overview of
+    current social media practices and explains the underlying rationales for how, when, and why these policies are enforced. In doing so, Gillespie
+    highlights that content moderation receives too little public scrutiny even as it is shapes social norms and creates consequences for public
+    discourse, cultural production, and the fabric of society. Based on interviews with content moderators, creators, and consumers, this accessible,
+    timely book is a must†‘read for anyone who’s ever clicked “like” or “retweet.”
+
+### R00359 | 2020 | article | Lang: en
+TI: Towards platform observability
+AB: The growing power of digital platforms raises the question of democratic control or at least containment. In light of the transforming impact of
+    platforms on markets, the public sphere, elections, and employment conditions, governments, and civil society alike are demanding more
+    transparency and accountability. Shedding light on the principles and practices of algorithmic ordering promises to limit the power of platforms
+    by subjecting their hidden operations to regulatory inspection. This article questions the popular image of an openable ‘black box’. Based on a
+    critical reflection on transparency as a panacea for curtailing platform power, we propose the concept of observability to deal more
+    systematically with the problem of studying complex algorithmic systems. We set out three broad principles as regulatory guidelines for making
+    platforms more accountable. These principles concern the normative and analytical scope, the empirical and temporal dimension, and the necessary
+    capacities for learning and knowledge generation.
+
+### R00368 | 2026 | article | Lang: en
+TI: Beyond disruption and invisibility: Interactional continuity in everyday AI use in India
+AB: Research on the social significance of Artificial Intelligence (AI) in journalism, communication, and organizational contexts is often organized
+    around two emphases: one foregrounds disruption, framing standalone Generative Artificial Intelligence (GenAI) tools as transformative; the other
+    foregrounds invisibility, treating embedded AI as backgrounded. We bridge these emphases with interactional continuity, a user-centered frame that
+    explains cross-modality incorporation at the level of task episodes: AI use stabilizes through sequential placement in ongoing activities, while
+    interface packaging shapes whether it is perceived and named as AI. Grounded in infrastructure theory, platform studies, and digital
+    meaning-making, we examine everyday AI use in the Global South through 28 semi-structured interviews in an Indian workplace. We used iterative
+    AI-assisted and manual coding to identify patterns. Importantly, we found that respondents used AI as episode-level task support within familiar
+    platform routines, illustrating how disruption and invisibility can emerge from task sequencing and interface cues.
+
+### R00370 | 2025 | article | Lang: en
+TI: Generative AI and its disruptive challenge to journalism: an institutional analysis
+AB: This conceptual article examines the transformative impact of generative artificial intelligence (AI) on journalism through the lens of
+    institutionalism. Building on Stephen D. Reese’s definition of institutions as “complex social structures” sustained by interlocking norms, roles,
+    technologies, and collective frames of meaning, the article argues that generative AI marks a pivotal shift in journalism’s institutional
+    coherence. Unlike earlier technological disruptions, generative AI directly intervenes in the core creative processes of journalism, challenging
+    traditional norms of authorship, originality, and professional identity. Drawing on scholarship from institutionalism as it pertains to journalism
+    studies and from Human–Machine Communication (HMC), this study situates generative AI as a transformative force within journalism while also
+    acknowledging it as an emerging institution in its own right. We advance theoretical debates regarding the implications of GenAI for journalism
+    and chart a path for future research into the ethical, epistemic, and operational dimensions of AI-driven journalism.
+
+### R00372 | 2025 | article | Lang: en
+TI: Shifting Dynamics: How Generative AI as a Boundary Resource Reshapes Digital Platform Governance
+AB: Digital platforms are increasingly integrating Generative AI (GenAI) tools as a boundary resource to enhance the quantity and quality of content
+    with the ultimate goal of improving platform viability. As GenAI tools hold unique characteristics compared to traditional boundary resources,
+    platform owners need to adapt their governance mechanisms accordingly. To understand how platform governance evolves over time in response to this
+    novel boundary resource, we draw on the distributed tuning framework and build on insights from an in-depth qualitative study of a digital content
+    platform in the educational sector. We find that the platform owner deployed different logics of GenAI integration over time that were enacted
+    through specific governance mechanisms. The shift in logics and respective governance mechanisms was triggered by a dialectic process of
+    resistance and accommodation between platform actors. In this process, the GenAI-enabled boundary resource not only changed over time but also
+    served as a means for the power dynamics between platform owner and complementors to be reshaped. Our study contributes to both the platform
+    governance literature as well as recent debates around GenAI.
+
+### R00373 | 2024 | article | Lang: en
+TI: Two paths of balancing technology and ethics: A comparative study on AI governance in China and Germany
+AB: [NO ABSTRACT AVAILABLE]
+
+### R00374 | 2025 | article | Lang: en
+TI: Worker-led AI governance: Hollywood writers' strikes and the worker power
+AB: This article theorizes worker-led AI governance through the 2023 Hollywood writers' strike, arguing that workers can shape the governance of
+    generative AI from below. Drawing on the power resources approach, it examines how the Writers Guild of America (WGA) mobilized institutional,
+    structural, and discursive power to negotiate the first enforceable agreement on generative AI in the workplace. Through analysis of strike
+    campaigns, social media discourse, and interviews with organizers, the article explores the parameters for this paradigmatic case of worker-led AI
+    governance. While institutional power was grounded in decades of collective bargaining and historical struggles over technological change,
+    structural power emerged from writers' capacity to stop the production in the sector. Crucially, the article emphasizes the decisive role of
+    discursive power. Through slogans, media interventions, and alliances with fans, writers reframed AI as a labor issue. This case contributes to
+    debates on AI governance by demonstrating how worker power, under specific historical and structural conditions, can struggle for the governance
+    of generative AI.
+
+### R00377 | 2025 | article | Lang: en
+TI: Operationalizing AI governance: data annotation, La Qi and manual alignment in China
+AB: This study examines the labor-intensive iterative alignment processes, or La Qi, within data annotation platforms in China, emphasizing their
+    pivotal role in AI governance. By ensuring AI systems comply with legal, ethical, and political standards, La Qi operates as a meso-level
+    mechanism connecting micro-level annotation work with macro-level governance imperatives. Employing ethnographic methods—including participant
+    observation, field visits, and interviews conducted across six Chinese cities—this research uncovers the nuanced practices integral to data
+    annotation. The findings reveal that La Qi transcends technical precision, embedding broader political and ideological mandates into annotation
+    practices. Functioning as a mechanism of indirect governance, La Qi enables the state to outsource information screening to private firms,
+    reinforcing its influence over digital governance. This study contributes existing scholarship by situating data annotation within structural and
+    institutional contexts, rather than reducing its impacts to individual biases. It extends the notion of alignment from technical domains to
+    socio-political and cultural dimensions, showing how human labor operationalizes governance at the intersection of macro-level directives and
+    micro-level practices.
+
+### R00379 | 2025 | article | Lang: en
+TI: In the style of: exploring industry, creator and legal implications of copying style through generative AI
+AB: This paper addresses the role of copyright in governing how generative AI replicates artistic style. Style is considered to be somewhat intangible
+    and unfixed and is not typically protected by copyright law. Yet, a key affordance of generative AI the ability to create works ‘in the style of’
+    other works. The legal, creator and industry implications of copying style through generative AI have not yet been the focus of critical analysis
+    or platform governance research. Instead, legal and scholarly attention has tended to focus on the implications of coping works to train
+    generative AI models and rights over their outputs. As of mid-2024, there are several high-profile legal disputes worldwide regarding the uses of
+    generative AI in the cultural industries. Over the past two decades, the music industries have figured prominently in legal disputes that impacted
+    how copyright functions in the digital era. In this paper, using a media industries studies approach, we analyze how the music industries’ history
+    of driving copyright expansion may shape the future of generative AI governance across the cultural industries. We offer provocations to encourage
+    dialogs between creators, industry, and critical researchers that historicize debates about copyright and technology, expose the limitations of
+    past approaches to govern copyright on digital platforms, and point to specific institutional dynamics in the music and cultural industries that
+    will influence the development of AI governance regimes.
+
+### R00380 | 2025 | article | Lang: en
+TI: Governance of discriminatory content in conversational AIs: a cross-platform and cross-cultural analysis
+AB: As the widespread adoption of conversational artificial intelligence (AI) systems has raised concerns about social bias, especially towards
+    vulnerable groups, this study explores how these systems respond to and regulate discriminatory content. Through a cross-lingual, cross-platform
+    comparative analysis, this study systematically examines six leading conversational AI systems: ChatGPT, Gemini, Llama, Ernie Bot, ChatGLM, and
+    Tongyi. Using a mixed-method approach, the study reveals that refusal sensitivity and answering strategies vary significantly across systems,
+    languages, and topics. This paper provides new insights into the moderation strategies of conversational AI systems and introduces a framework for
+    auditing AI content moderation concerning social discrimination.
+
+### R00381 | 2025 | article | Lang: en
+TI: On moving fast and breaking things . . . again: social media’s lessons for generative AI governance
+AB: Generative AI systems are increasingly being employed globally, bringing with them both tremendous promise and substantial potential for harm. As
+    is often the case, governance initiatives are lagging behind technological diffusion. This article looks to the very recent past – the rise of
+    social media platforms and their associated algorithmic systems – as a guide for ongoing and future conversations about the governance of
+    generative AI. Specifically, this article identifies a set of missteps that have characterized social media governance that have direct
+    applicability to the generative AI context. In addressing this topic, this paper will explore issues such as the valorization of innovation as a
+    guiding governance principle, the limitations of self-regulation, and the need for a dedicated regulatory body. All of these key components of the
+    failure of social media governance have clear applications to, and lessons for, the governance of generative AI – a context in which the stakes
+    may be even higher.
+
+=== END OF BATCH q003 (50 records) ===

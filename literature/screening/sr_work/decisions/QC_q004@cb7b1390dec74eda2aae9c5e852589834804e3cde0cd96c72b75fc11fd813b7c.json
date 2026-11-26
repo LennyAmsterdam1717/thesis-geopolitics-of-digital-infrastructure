@@ -1,0 +1,23 @@
+{
+ "label": "QC:q004@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00385",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Editorial, no abstract; title shows no infrastructure, dependency or agent angle"
+  },
+  {
+   "id": "R00387",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Audit of chatbot political framing; not multi-agent coordination, geopolitics support or infrastructure"
+  },
+  {
+   "id": "R00399",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Portuguese-language article (topic fits strand a, but language rule fails)"
+  }
+ ]
+}

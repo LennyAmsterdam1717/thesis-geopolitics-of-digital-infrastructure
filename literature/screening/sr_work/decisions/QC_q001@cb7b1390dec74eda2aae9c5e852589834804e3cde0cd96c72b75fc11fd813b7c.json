@@ -1,0 +1,306 @@
+{
+ "label": "QC:q001@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00004",
+   "d": "exclude",
+   "code": "E6",
+   "why": "No abstract; title on Chinese business geopolitics, not digital infrastructure"
+  },
+  {
+   "id": "R00011",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Energy transition geopolitics, not digital infrastructure"
+  },
+  {
+   "id": "R00019",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Weaponized interdependence, chokepoints, export restrictions; digital infrastructure angle unclear"
+  },
+  {
+   "id": "R00020",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Critical minerals supply chains, not digital or semiconductor infrastructure"
+  },
+  {
+   "id": "R00021",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Trade diversification of landlocked economies, not digital infrastructure"
+  },
+  {
+   "id": "R00055",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General global value chain review, no digital infrastructure focus"
+  },
+  {
+   "id": "R00061",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Corporate capital structure in semiconductor firms, no power or dependency"
+  },
+  {
+   "id": "R00081",
+   "d": "exclude",
+   "code": "E4",
+   "why": "Chip design-for-test engineering"
+  },
+  {
+   "id": "R00086",
+   "d": "exclude",
+   "code": "E6",
+   "why": "AI in public administration overview, no infrastructure or LLM-agent policy analysis"
+  },
+  {
+   "id": "R00089",
+   "d": "exclude",
+   "code": "E4",
+   "why": "Supercomputer system architecture and benchmarks, no governance analysis"
+  },
+  {
+   "id": "R00102",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Language header uk, not English"
+  },
+  {
+   "id": "R00162",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Language header pt, not English"
+  },
+  {
+   "id": "R00195",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLMs and agents in chemistry"
+  },
+  {
+   "id": "R00196",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Multi-user LLM agents with coordination tests; unclear if multi-agent orchestration"
+  },
+  {
+   "id": "R00225",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Oil volatility forecasting from news, not geopolitical agents"
+  },
+  {
+   "id": "R00232",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agent software supply-chain security taxonomy"
+  },
+  {
+   "id": "R00234",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Single-agent security analysis of OpenClaw"
+  },
+  {
+   "id": "R00235",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Single-agent security threat analysis"
+  },
+  {
+   "id": "R00236",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM vulnerability survey, no strand fit"
+  },
+  {
+   "id": "R00237",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agent skill attack, software supply-chain risk"
+  },
+  {
+   "id": "R00239",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM safety alignment simulation, not policy analysis"
+  },
+  {
+   "id": "R00244",
+   "d": "exclude",
+   "code": "E6",
+   "why": "RL plus language agent for resource allocation, no policy subject"
+  },
+  {
+   "id": "R00246",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Compute scheduling for agent workloads, no agent coordination"
+  },
+  {
+   "id": "R00249",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Wireless GPU access engineering"
+  },
+  {
+   "id": "R00251",
+   "d": "exclude",
+   "code": "E6",
+   "won't": "",
+   "why": "Agent service deployment and inference optimization survey"
+  },
+  {
+   "id": "R00252",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agent energy and compute cost analysis, no power or governance"
+  },
+  {
+   "id": "R00253",
+   "d": "exclude",
+   "code": "E6",
+   "why": "KV cache inference infrastructure systems vision"
+  },
+  {
+   "id": "R00254",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Language header zh, not English"
+  },
+  {
+   "id": "R00258",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Hierarchical reinforcement learning wargaming, no LLMs"
+  },
+  {
+   "id": "R00259",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Wargaming epistemology theory, no LLMs"
+  },
+  {
+   "id": "R00268",
+   "d": "exclude",
+   "code": "E5",
+   "why": "LLM agent network simulation, no coordination or geopolitical angle"
+  },
+  {
+   "id": "R00273",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM financial sentiment analysis"
+  },
+  {
+   "id": "R00274",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Stock forecasting with neural networks"
+  },
+  {
+   "id": "R00278",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Non-LLM explainable AI for compliance"
+  },
+  {
+   "id": "R00280",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Financial reporting compliance model, no LLM or digital infrastructure"
+  },
+  {
+   "id": "R00281",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM road CAD design"
+  },
+  {
+   "id": "R00298",
+   "d": "exclude",
+   "code": "E5",
+   "why": "Agent OS resource scheduling, no multi-agent coordination angle"
+  },
+  {
+   "id": "R00300",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agentic skills survey, single-agent focus"
+  },
+  {
+   "id": "R00301",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Single data science agent"
+  },
+  {
+   "id": "R00302",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Single-agent website hacking"
+  },
+  {
+   "id": "R00303",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM agent transport simulation"
+  },
+  {
+   "id": "R00308",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Heterogeneous computing for agent inference, hardware"
+  },
+  {
+   "id": "R00311",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Cybersecurity LLM review for infrastructure protection, engineering"
+  },
+  {
+   "id": "R00314",
+   "d": "exclude",
+   "code": "E6",
+   "why": "HPC inference service engineering"
+  },
+  {
+   "id": "R00328",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Netflix cloud and AI case, no power analysis"
+  },
+  {
+   "id": "R00329",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Cloud business adoption chapter"
+  },
+  {
+   "id": "R00345",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Media policy and content moderation, no infrastructure angle"
+  },
+  {
+   "id": "R00346",
+   "d": "exclude",
+   "code": "E6",
+   "why": "International AI governance architecture, no infrastructure angle"
+  },
+  {
+   "id": "R00348",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Platform and app-store market power of Tencent; platforms as infrastructure unclear"
+  },
+  {
+   "id": "R00360",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform transparency accountability, no infrastructure or dependency"
+  }
+ ]
+}

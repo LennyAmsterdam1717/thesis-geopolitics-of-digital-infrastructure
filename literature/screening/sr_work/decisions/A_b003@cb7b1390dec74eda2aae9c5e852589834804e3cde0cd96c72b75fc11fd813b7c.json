@@ -1,0 +1,305 @@
+{
+ "label": "A:b003@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00101",
+   "d": "include",
+   "code": "INC",
+   "why": "EU digital sovereignty capacities across stack layers"
+  },
+  {
+   "id": "R00102",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Language is Ukrainian, not English"
+  },
+  {
+   "id": "R00103",
+   "d": "include",
+   "code": "INC",
+   "why": "EU technological sovereignty and digital policy"
+  },
+  {
+   "id": "R00104",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital sovereignty and strategic autonomy, geopoliticisation of EU digital policy"
+  },
+  {
+   "id": "R00105",
+   "d": "include",
+   "code": "INC",
+   "why": "Academic reference on EU digital sovereignty and infrastructure"
+  },
+  {
+   "id": "R00106",
+   "d": "include",
+   "code": "INC",
+   "why": "Technological sovereignty and strategic autonomy, digital infrastructure"
+  },
+  {
+   "id": "R00107",
+   "d": "include",
+   "code": "INC",
+   "why": "Metrology infrastructure and technological sovereignty, semiconductors"
+  },
+  {
+   "id": "R00108",
+   "d": "include",
+   "code": "INC",
+   "why": "Subsea cable dependencies and strategic autonomy"
+  },
+  {
+   "id": "R00109",
+   "d": "include",
+   "code": "INC",
+   "why": "Legal perspective on technological sovereignty and strategic autonomy"
+  },
+  {
+   "id": "R00110",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital infrastructure and technological sovereignty in middle-power geopolitics"
+  },
+  {
+   "id": "R00111",
+   "d": "include",
+   "code": "INC",
+   "why": "Technological sovereignty, control of data and infrastructure"
+  },
+  {
+   "id": "R00112",
+   "d": "include",
+   "code": "INC",
+   "why": "No abstract; title on AI infrastructure political economy and dependency"
+  },
+  {
+   "id": "R00113",
+   "d": "include",
+   "code": "INC",
+   "why": "NVIDIA AI chips, strategic control, export and antitrust politics"
+  },
+  {
+   "id": "R00114",
+   "d": "include",
+   "code": "INC",
+   "why": "Political economy of AI compute infrastructure and control"
+  },
+  {
+   "id": "R00115",
+   "d": "include",
+   "code": "INC",
+   "why": "Sovereign AI dependencies across chips, compute, cloud"
+  },
+  {
+   "id": "R00116",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "AI regulation geopolitics and concentration; infrastructure angle unclear"
+  },
+  {
+   "id": "R00117",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Energy financing for AI data centres; political-economy angle unclear"
+  },
+  {
+   "id": "R00118",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Technical data-centre survey, no abstract, no power or dependency angle"
+  },
+  {
+   "id": "R00119",
+   "d": "include",
+   "code": "INC",
+   "why": "Law, export controls and political economy of AI production"
+  },
+  {
+   "id": "R00120",
+   "d": "include",
+   "code": "INC",
+   "why": "Politics and power of AI infrastructure, democratising compute"
+  },
+  {
+   "id": "R00121",
+   "d": "include",
+   "code": "INC",
+   "why": "Multi-agent orchestration vs single agent comparison"
+  },
+  {
+   "id": "R00122",
+   "d": "include",
+   "code": "INC",
+   "why": "Multi-agent workflow orchestration system for LLM agents"
+  },
+  {
+   "id": "R00123",
+   "d": "include",
+   "code": "INC",
+   "why": "Learned multi-agent orchestration design"
+  },
+  {
+   "id": "R00124",
+   "d": "include",
+   "code": "INC",
+   "why": "Reward modeling for multi-agent orchestrators"
+  },
+  {
+   "id": "R00125",
+   "d": "include",
+   "code": "INC",
+   "why": "Benchmark for multi-agent orchestration prompting"
+  },
+  {
+   "id": "R00126",
+   "d": "include",
+   "code": "INC",
+   "why": "Multi-agent coordination structure and orchestration"
+  },
+  {
+   "id": "R00127",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM-orchestrated multi-agent framework with central orchestration layer"
+  },
+  {
+   "id": "R00128",
+   "d": "include",
+   "code": "INC",
+   "why": "Plan-execute-verify multi-agent orchestration framework"
+  },
+  {
+   "id": "R00129",
+   "d": "include",
+   "code": "INC",
+   "why": "Protocol-layer coordination for multi-agent LLMs, failure reduction"
+  },
+  {
+   "id": "R00130",
+   "d": "include",
+   "code": "INC",
+   "why": "Failure localization in multi-agent LLM systems"
+  },
+  {
+   "id": "R00131",
+   "d": "include",
+   "code": "INC",
+   "why": "Cooperation and coordination failures among LLM agents"
+  },
+  {
+   "id": "R00132",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Agent failure synthesis; multi-agent coordination only one cluster"
+  },
+  {
+   "id": "R00133",
+   "d": "include",
+   "code": "INC",
+   "why": "Failure management including inter-agent coordination in MAS"
+  },
+  {
+   "id": "R00134",
+   "d": "include",
+   "code": "INC",
+   "why": "Improving coordination among LLM multi-agent systems"
+  },
+  {
+   "id": "R00135",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM agent coordination and division of labor evaluation"
+  },
+  {
+   "id": "R00136",
+   "d": "include",
+   "code": "INC",
+   "why": "Multi-agent team coordination, coordinator and safety-lead roles"
+  },
+  {
+   "id": "R00137",
+   "d": "include",
+   "code": "INC",
+   "why": "Benchmark of LLM cooperation and competition in multi-agent systems"
+  },
+  {
+   "id": "R00138",
+   "d": "include",
+   "code": "INC",
+   "why": "Co-training LLMs for multi-agent collaboration"
+  },
+  {
+   "id": "R00139",
+   "d": "include",
+   "code": "INC",
+   "why": "Benchmark of LLM multi-agent collaboration via communication"
+  },
+  {
+   "id": "R00140",
+   "d": "include",
+   "code": "INC",
+   "why": "Benchmark of LLM multi-agent interaction and team collaboration"
+  },
+  {
+   "id": "R00141",
+   "d": "include",
+   "code": "INC",
+   "why": "Benchmark of collaboration mechanisms: protocol, memory, routing"
+  },
+  {
+   "id": "R00142",
+   "d": "include",
+   "code": "INC",
+   "why": "Benchmark of coordination and self-organization in multi-agent LLMs"
+  },
+  {
+   "id": "R00143",
+   "d": "include",
+   "code": "INC",
+   "why": "Planning agent and coding agent collaboration framework"
+  },
+  {
+   "id": "R00144",
+   "d": "include",
+   "code": "INC",
+   "why": "Benchmark comparing multi-agent collaboration with single LLM"
+  },
+  {
+   "id": "R00145",
+   "d": "include",
+   "code": "INC",
+   "why": "Hierarchical organisation and coordination of multi-agent systems"
+  },
+  {
+   "id": "R00146",
+   "d": "exclude",
+   "code": "E5",
+   "why": "Multi-agent RL soccer; LLMs only generate task scaffolding"
+  },
+  {
+   "id": "R00147",
+   "d": "include",
+   "code": "INC",
+   "why": "Planner agent coordinates department agents in multi-agent system"
+  },
+  {
+   "id": "R00148",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Hierarchical multiple LLMs for robot control; coordination angle unclear"
+  },
+  {
+   "id": "R00149",
+   "d": "include",
+   "code": "INC",
+   "why": "Error attribution in LLM multi-agent interaction traces"
+  },
+  {
+   "id": "R00150",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Distils multi-agent debate into single agent; coordination angle unclear"
+  }
+ ]
+}

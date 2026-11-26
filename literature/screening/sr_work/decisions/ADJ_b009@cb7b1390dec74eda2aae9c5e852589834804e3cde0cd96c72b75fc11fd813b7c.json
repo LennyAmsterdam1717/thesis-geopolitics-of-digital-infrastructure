@@ -1,0 +1,11 @@
+{
+ "label": "ADJ:b009@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00403",
+   "d": "exclude",
+   "code": "E6",
+   "why": "AI governance via certification and tort liability; no infrastructure, compute or dependency angle"
+  }
+ ]
+}

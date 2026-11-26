@@ -1,0 +1,125 @@
+BATCH q002 -- 10 records for QC recheck: R00362 .. R00384
+
+### R00362 | 2025 | article | Lang: en
+TI: Managing AI-Enabled Digital and Cyber-Physical Infrastructure: A Cross-Sector Review of Project Models, Governance, and Transformation Strategies
+AB: The way artificial intelligence (AI) is being integrated into our digital and cyber-physical systems is truly reshaping how organisations operate
+    across sectors such as manufacturing, healthcare, energy, transportation, and smart cities. This change is not just about improving efficiency;
+    it’s about making more intelligent decisions, being more adaptable, and delivering innovative services. AI systems enable us to blend human skills
+    with intelligent automation, helping optimise resources, manage risks, and streamline workflows. However, the rise of AI also brings challenges.
+    We have to navigate ethical dilemmas, protect data privacy, address algorithmic bias, and manage the complexities that come with these
+    technologies. To tackle these issues, it’s crucial to have governance frameworks in place that emphasise transparency, accountability, fairness,
+    and appropriate human oversight. Successful AI implementations often come down to teamwork, focusing on the users' needs, gradually integrating
+    new systems, and effectively managing change. On the flip side, projects can stumble when there’s a lack of alignment, weak data governance, or
+    resistance to cultural change.
+
+### R00364 | 2025 | review | Lang: en
+TI: Integrating AI in Public Governance: A Systematic Review
+AB: Artificial intelligence is becoming a defining force in public governance, yet many institutions still struggle to adopt it in ethical,
+    sustainable, and scalable ways. This article reports on a systematic literature review in line with PRISMA 2020 guidelines, covering 67
+    peer-reviewed studies published between 2014 and 2024. The review shows that AI can help public institutions work faster and more transparently,
+    but it also reveals several common problems. Many organizations still face fragmented data, weak connections between systems, limited digital
+    tools, a lack of staff skills, and ethical risks such as bias and privacy concerns. To address these problems, the study introduces the AI
+    Integration Capability Model, a framework based on the Technology Acceptance Model, Digital-Era Governance, and Dynamic Capabilities theory. The
+    model highlights four institutional pillars: data access and interoperability, digital infrastructure and redesigned processes, workforce skills
+    and learning capacity, and leadership and management reform. Its relevance was tested through a three-round Delphi study with 15 senior experts
+    from Moroccan public institutions, who agreed on the feasibility and urgency of all four pillars. The findings offer policymakers practical
+    guidance for AI adoption and outline a roadmap for aligning innovation with institutional readiness and public trust.
+
+### R00365 | 2026 | article | Lang: en
+TI: Layered Control Architectures for AI Safety: A Cybersecurity-Oriented Systems Framework
+AB: As artificial intelligence (AI) systems become increasingly autonomous, scalable, and embedded in critical digital infrastructure, AI safety has
+    emerged as a significant consideration for cybersecurity, system reliability, and institutional trust. Advances in large language models and
+    agentic systems expand the threat surface to include misalignment, large-scale misuse, opaque decision-making, and cross-border risk propagation,
+    while existing debates remain fragmented across technical, ethical, and geopolitical domains. This paper conducts a structured comparative
+    analysis of AI safety perspectives from ten influential thinkers, examining them across five dimensions and reframing their insights through a
+    cybersecurity lens spanning national governance, industry standards, and firm-level design. Building on this synthesis, the study proposes a
+    layered control architecture that organizes technical safeguards, governance mechanisms, and human oversight into a defense-in-depth structure.
+    The framework is conceptual and theory-building, intended to clarify system-level security reasoning and support future empirical refinement
+    across diverse institutional contexts.
+
+### R00366 | 2026 | article | Lang: en
+TI: From Shadow IT to Shadow AI: A Scoping Review of How Embedded AI and Employee Use Increase Cybersecurity and Data Privacy Risk
+AB: The rapid integration of artificial intelligence into enterprise software has introduced a critical governance challenge: Shadow AI, the unmanaged
+    and often invisible adoption of AI tools and features by employees outside formal IT oversight. Unlike traditional Shadow IT, which centers on
+    unauthorized data storage and infrastructure, Shadow AI operates at the knowledge and decision-making layer, introducing probabilistic risks
+    including data leakage, agentic misalignment, and indirect prompt injection that existing security frameworks are ill-equipped to address. This
+    paper presents a Systematic Literature Review (SLR) synthesizing 38 peer-reviewed and industry sources to investigate three research questions:
+    how organizational visibility gaps into embedded and employee-used AI increase cybersecurity and data privacy risk; what cybersecurity incident
+    types are most commonly associated with ungoverned AI-enabled applications; and what risks employee interactions with AI pose to sensitive,
+    proprietary, and regulated data. The analysis identifies a critical visibility deficit created by AI capabilities embedded within vendor-managed
+    platforms, the semantic opacity of large language model interactions, and employees' utilitarian bypass of security policies. A taxonomy of six
+    AI-specific incident types is presented, encompassing data leakage, prompt injection, credential compromise, agentic misuse, phishing
+    augmentation, and insecure plugin exploitation. Findings demonstrate that existing governance mechanisms, including data loss prevention systems,
+    identity and access management frameworks, and static risk assessments, are structurally misaligned with the dynamic nature of generative AI. The
+    paper recommends a transition to dynamic, risk-based governance integrating continuous monitoring, cross-functional oversight, and AI TRiSM
+    frameworks.
+
+### R00367 | 2026 | article | Lang: tr
+TI: Normative Limits of Generative AI: A Comparative Study of Content Restrictions in Closed-Source and Open-Source Models
+AB: Generative artificial intelligence systems have become objects of urgent legal, ethical, and technical concern. This article offers a comparative
+    analysis of the normative limits placed on the outputs of closed-source and open-source generative AI models. Drawing on literature spanning
+    information technology law, platform governance, and comparative regulatory studies, the study contrasts the architectural, contractual, and
+    statutory mechanisms by which content restrictions are operationalised across the two release paradigms. In closed-source models, normative
+    authority sits with developers who enforce restrictions through API gating, Reinforcement Learning from Human Feedback (RLHF), and usage policies.
+    Open-source models rely on use-restricted licences whose enforceability collapses once weights are publicly disseminated. Statutory regimes such
+    as Regulation (EU) 2024/1689, China's Interim Measures for Generative AI Services, and Türkiye's National AI Strategy 2021-2025 attempt to bridge
+    these asymmetries through risk-based instruments, yet remain calibrated to centralised compute. The article argues that the most pressing
+    normative challenge is the construction of polycentric, multi-stakeholder governance architectures that preserve legitimacy across both paradigms.
+
+### R00376 | 2025 | article | Lang: en
+TI: Governing generative AI for disability and inclusion
+AB: The potential of generative AI for digital accessibility solutions that can benefit the lives of disabled people and enable their participation in
+    society cannot be understated. Against this new world of possibilities, concerns of disability bias in AI have already been highlighted,
+    specifically in how disability data is always-already excluded from datasets and how disability is not considered within the development of such
+    technologies. Such concerns have not yet been properly registered, let alone addressed, in governance and policy, with the launch of generative AI
+    in 2022–2023 to global audiences via rapid take-up of applications such as ChatGPT. Generative AI has ushered in a heightened discourse on
+    potential benefits for assistive technologies, yet it also comes with significant ethical issues and problems for disability. Not surprisingly,
+    given the fast pace of the rollout of generative AI, how they exclude and create disability bias is still little understood. Writing at the
+    theoretical intersections of critical disability studies in conversation with global media policy, Internet studies, media and communication
+    studies, and science and technology studies, we offer a critical analysis of disability and the deployment of generative AI within AI policies and
+    ask, how can we govern generative AI for disability and inclusion?
+
+### R00378 | 2025 | article | Lang: en
+TI: Assembling platform governance as private ordering in the age of generative AI: platform interdependence in policy evolution
+AB: The rise of generative AI, such as ChatGPT, has transformed platform governance, affecting not only their own frameworks but also those of
+    interconnected platforms like Twitter/X, TikTok, and Facebook. This study explores the evolution, interdependence, and assembling of platform
+    governance through a comparative analysis of policy documents, including Community Guidelines, Privacy Policies, and Terms of Service. By
+    examining OpenAI’s policies alongside those of major social media platforms from 2022 to 2024, we trace the co-evolution of platform values such
+    as privacy, engagement, and accountability. Using longitudinal lexical and time-series analyses, we identify three prominent value patterns:
+    positively-aligned values, divergent values, and floating values. These findings suggest that OpenAI’s policy have a significant influence on
+    other platforms, particularly in aligning privacy and accountability while revealing divergences in values such as user choice and platform power.
+    Drawing on assemblage thinking, we argue that governance is an ongoing process contingent on the interplay between heterogeneous entities, where
+    platforms engage in private ordering to shape and legitimize their governance structures. The study highlights the interconnectedness of platform
+    governance and the complex ways in which generative AI reshapes policy frameworks across the digital ecosystem. We conclude by reflecting on the
+    implications for both platforms and policymakers, emphasizing the need for coordinated regulation in the face of evolving AI governance.
+
+### R00382 | 2025 | article | Lang: en
+TI: Generative AI and the information commons: controversy, copyright, and closure
+AB: Knowledge or information commons is a critical concept in communication and information policy necessary to understand generative AI (genAI)
+    governance. We introduce the concept of the commons as an existing problem for AI governance and develop a conceptual framework for commons
+    management solutions for genAI. We then evaluate if commons management informs active AI governance. Focusing on efforts in the United States, we
+    analyse regulatory submissions to the Office of Copyright, drafting a new policy for generative AI. The case selection follows an established link
+    in the field between intellectual property and commons management. Collectively, through mixed computational and qualitative analysis, we argue
+    that submissions demonstrate the importance of commons management to AI governance, but the insufficiency of commons management solutions for AI.
+    We conclude by outlining how common theory must address the challenge of AI.
+
+### R00383 | 2025 | article | Lang: en
+TI: Generative AI, generating crisis: framing opportunity and threat in AI governance
+AB: The public release of high-profile generative AI models in late 2022 and early 2023 spurred widespread concerns over ‘existential threats’ to
+    humanity from AI. This paper explores how this AI ‘crisis’ impacted ongoing approaches to AI, altering policymakers’ strategies to govern these
+    technologies. Drawing on policy analysis approaches that highlight the role of ideas, this paper finds that, in response to perceived crisis and a
+    frame of threat to humanity’s public interest, the UK shifted their governance approach to AI. It suggests that digital agenda-setting power in
+    the policymaking arena is emerging as a distinct site of power in the digital era – one with the potential to mitigate or exacerbate the myriad
+    effects from using digital technologies. Exploring AI policymaking as a site of contestation, between actors, ideas and interests, supports
+    understandings of dimensions of power and control in the digital era.
+
+### R00384 | 2025 | article | Lang: en
+TI: AI Governance as scale work: synthetic journalism across scalar collisions
+AB: Governing Artificial Intelligence (AI) is difficult, in part, because AI systems never stand still in any one place. They are usually made by
+    private companies, hidden within proprietary infrastructures, spanning jurisdictions, behaving in ways that are difficult to predict, and talked
+    about in messy discourses of hype and panic. I suggest here that all this dynamism and uncertainty could be tackled by understanding AI and its
+    governance as multi-scalar phenomena. Drawing on DiCaglio’s idea of a ‘scalar view,’ defining AI as a scalar media technology, and tracing
+    journalism’s encounters with Generative AI as scalar collisions – across practices, organizations, data, audiences, and engineering – I argue that
+    AI governance is ‘scale work’, and that multi-scalar governance offers new ways to understand Generative AI and its stakes.
+
+=== END OF BATCH q002 (10 records) ===

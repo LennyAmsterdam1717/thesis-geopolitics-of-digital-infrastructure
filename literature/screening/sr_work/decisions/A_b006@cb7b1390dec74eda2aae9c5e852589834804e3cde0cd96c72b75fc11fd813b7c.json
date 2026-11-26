@@ -1,0 +1,305 @@
+{
+ "label": "A:b006@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00251",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Survey of FM agent deployment optimisation; no power, orchestration or geopolitics"
+  },
+  {
+   "id": "R00252",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Energy and cost profiling of single agents; no governance or dependency angle"
+  },
+  {
+   "id": "R00253",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Technical KV cache infrastructure vision; no power or governance"
+  },
+  {
+   "id": "R00254",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Article language is Chinese"
+  },
+  {
+   "id": "R00255",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM-assisted wargame decision support; unclear if geopolitical"
+  },
+  {
+   "id": "R00256",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM strategic reasoning in multi-agent settings; coordination and geopolitics unclear"
+  },
+  {
+   "id": "R00257",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Tactical combat simulation single commander agent, no geopolitics"
+  },
+  {
+   "id": "R00258",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Non-LLM hierarchical reinforcement learning for combat simulation"
+  },
+  {
+   "id": "R00259",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Wargaming epistemology theory, no LLMs"
+  },
+  {
+   "id": "R00260",
+   "d": "include",
+   "code": "INC",
+   "why": "LLMs in national security, wargaming and international relations"
+  },
+  {
+   "id": "R00261",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM-agent social simulation incl. politics; policy angle unclear"
+  },
+  {
+   "id": "R00262",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM and MARL for diplomacy and international relations forecasting"
+  },
+  {
+   "id": "R00263",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM agents simulating civilization interactions; IR relevance unclear"
+  },
+  {
+   "id": "R00264",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "AI in international relations and diplomacy; unclear if LLMs used"
+  },
+  {
+   "id": "R00265",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Multi-agent LLM game arena; coordination angle unclear"
+  },
+  {
+   "id": "R00266",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Book on AI in diplomacy; unclear if LLM-focused"
+  },
+  {
+   "id": "R00267",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLMs in political science incl. policy impact; geopolitics unclear"
+  },
+  {
+   "id": "R00268",
+   "d": "exclude",
+   "code": "E5",
+   "why": "LLM multi-agent network simulation, no coordination or policy angle"
+  },
+  {
+   "id": "R00269",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLMs for energy markets incl. geopolitical monitoring; focus unclear"
+  },
+  {
+   "id": "R00270",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM framework for geopolitical event forecasting"
+  },
+  {
+   "id": "R00271",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Geopolitical forecast rationales analysed with LLMs; LLM role is secondary"
+  },
+  {
+   "id": "R00272",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM forecasters for foreign policy geopolitical forecasting"
+  },
+  {
+   "id": "R00273",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Financial sentiment LLM; no geopolitical subject"
+  },
+  {
+   "id": "R00274",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Stock forecasting with sparse networks; not geopolitics"
+  },
+  {
+   "id": "R00275",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM temporal event forecasting on Middle East events"
+  },
+  {
+   "id": "R00276",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM regulatory compliance checks; policy angle unclear"
+  },
+  {
+   "id": "R00277",
+   "d": "include",
+   "code": "INC",
+   "why": "Export controls on quantum computing, supply chain governance"
+  },
+  {
+   "id": "R00278",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Non-LLM XAI for compliance, no infrastructure or geopolitics"
+  },
+  {
+   "id": "R00279",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "NLP for regulatory document compliance in finance; LLM and policy angle unclear"
+  },
+  {
+   "id": "R00280",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Financial reporting compliance model, no LLMs"
+  },
+  {
+   "id": "R00281",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM road CAD design, out of scope"
+  },
+  {
+   "id": "R00282",
+   "d": "exclude",
+   "code": "E6",
+   "why": "GDPR and LLM privacy, no infrastructure or power angle"
+  },
+  {
+   "id": "R00283",
+   "d": "include",
+   "code": "INC",
+   "why": "LLMs in trade documentation and compliance across supply chains"
+  },
+  {
+   "id": "R00284",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM used only to build AI indicators for export economics"
+  },
+  {
+   "id": "R00285",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Fraud detection AI, not geopolitical or LLM agents"
+  },
+  {
+   "id": "R00286",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; title suggests LLM supply chain risk analysis"
+  },
+  {
+   "id": "R00287",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM software supply chain security dataset, cybersecurity engineering"
+  },
+  {
+   "id": "R00288",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM software supply chain security taxonomy, not geopolitical"
+  },
+  {
+   "id": "R00289",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; title suggests LLM supply chain risk measurement"
+  },
+  {
+   "id": "R00290",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM-based global supply chain risk assessment"
+  },
+  {
+   "id": "R00291",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; LLM digital supply chain risk framework"
+  },
+  {
+   "id": "R00292",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; LLM supply risk analysis of EV supply chain"
+  },
+  {
+   "id": "R00293",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM causal inference for supply chain risk incl. geopolitical"
+  },
+  {
+   "id": "R00294",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; LLM supply chain risk management title"
+  },
+  {
+   "id": "R00295",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Software supply chain data security, not geopolitical"
+  },
+  {
+   "id": "R00296",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Multi-agent LLM research framework; coordination angle unclear"
+  },
+  {
+   "id": "R00297",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Software engineering LLM agent survey"
+  },
+  {
+   "id": "R00298",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agent OS scheduling and resource management, no coordination study"
+  },
+  {
+   "id": "R00299",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agentic RL survey, single-agent focus"
+  },
+  {
+   "id": "R00300",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agentic skills survey, single-agent tool use"
+  }
+ ]
+}

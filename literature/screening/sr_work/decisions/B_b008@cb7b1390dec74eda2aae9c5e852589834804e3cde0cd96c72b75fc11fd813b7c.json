@@ -1,0 +1,305 @@
+{
+ "label": "B:b008@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00351",
+   "d": "include",
+   "code": "INC",
+   "why": "State-enabled Microsoft data centres, infrastructural power and dependence"
+  },
+  {
+   "id": "R00352",
+   "d": "include",
+   "code": "INC",
+   "why": "State sovereignty dependence on AI technology"
+  },
+  {
+   "id": "R00353",
+   "d": "include",
+   "code": "INC",
+   "why": "AI structural power, infrastructure dependence, governance review"
+  },
+  {
+   "id": "R00354",
+   "d": "include",
+   "code": "INC",
+   "why": "AI structural power, infrastructure dependence, governance review"
+  },
+  {
+   "id": "R00355",
+   "d": "include",
+   "code": "INC",
+   "why": "EU dependencies on third-country servers and compute, regulation"
+  },
+  {
+   "id": "R00356",
+   "d": "include",
+   "code": "INC",
+   "why": "Big Tech power, dependence on American digital infrastructures"
+  },
+  {
+   "id": "R00357",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Content moderation by platforms, no infrastructure dependency angle"
+  },
+  {
+   "id": "R00358",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Generative AI release access levels, power concentration; infrastructure angle unclear"
+  },
+  {
+   "id": "R00359",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform transparency/observability, no infrastructure dependency"
+  },
+  {
+   "id": "R00360",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform transparency and accountability, not infrastructure"
+  },
+  {
+   "id": "R00361",
+   "d": "include",
+   "code": "INC",
+   "why": "Media dependence on AI companies' infrastructure, EU law"
+  },
+  {
+   "id": "R00362",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Project management of AI-enabled infrastructure, no power or dependency"
+  },
+  {
+   "id": "R00363",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Provenance as governance infrastructure, concentration in platforms; infrastructure angle unclear"
+  },
+  {
+   "id": "R00364",
+   "d": "exclude",
+   "code": "E6",
+   "why": "AI adoption in public institutions, no geopolitical or dependency angle"
+  },
+  {
+   "id": "R00365",
+   "d": "exclude",
+   "code": "E6",
+   "why": "AI safety control architecture, cybersecurity framework"
+  },
+  {
+   "id": "R00366",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Shadow AI enterprise cybersecurity risk review"
+  },
+  {
+   "id": "R00367",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Header language Turkish"
+  },
+  {
+   "id": "R00368",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Everyday AI use interviews, no power or dependency"
+  },
+  {
+   "id": "R00369",
+   "d": "include",
+   "code": "INC",
+   "why": "News dependency on platform companies' AI"
+  },
+  {
+   "id": "R00370",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Generative AI and journalism institutions, no infrastructure angle"
+  },
+  {
+   "id": "R00371",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "AI governance crisis with compute centralisation; infrastructure focus unclear"
+  },
+  {
+   "id": "R00372",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform governance with GenAI boundary resources, single case"
+  },
+  {
+   "id": "R00373",
+   "d": "exclude",
+   "code": "E6",
+   "why": "No abstract; AI ethics governance comparison, no infrastructure signal"
+  },
+  {
+   "id": "R00374",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Worker power in AI governance, no infrastructure"
+  },
+  {
+   "id": "R00375",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Essay on genAI imaginaries, no infrastructure analysis"
+  },
+  {
+   "id": "R00376",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Disability and generative AI governance"
+  },
+  {
+   "id": "R00377",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Data annotation labour and AI governance in China"
+  },
+  {
+   "id": "R00378",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Platform policy documents co-evolution, no infrastructure"
+  },
+  {
+   "id": "R00379",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Copyright and style copying by generative AI"
+  },
+  {
+   "id": "R00380",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Chatbot discriminatory content moderation audit"
+  },
+  {
+   "id": "R00381",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Social media lessons for AI governance, no infrastructure"
+  },
+  {
+   "id": "R00382",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Information commons and copyright for genAI"
+  },
+  {
+   "id": "R00383",
+   "d": "exclude",
+   "code": "E6",
+   "why": "UK AI policy framing, no infrastructure angle"
+  },
+  {
+   "id": "R00384",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Scalar view of AI governance in journalism"
+  },
+  {
+   "id": "R00385",
+   "d": "exclude",
+   "code": "E6",
+   "why": "No abstract; commentary on GenAI governance gap, no infrastructure signal"
+  },
+  {
+   "id": "R00386",
+   "d": "include",
+   "code": "INC",
+   "why": "AI infrastructure concentration and algorithmic dependencies, Global South"
+  },
+  {
+   "id": "R00387",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Chatbot audit of Turkish political discourse, not infrastructure or agents"
+  },
+  {
+   "id": "R00388",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital sovereignty over infrastructures, 2019 in range"
+  },
+  {
+   "id": "R00389",
+   "d": "include",
+   "code": "INC",
+   "why": "Data and digital sovereignty review"
+  },
+  {
+   "id": "R00390",
+   "d": "include",
+   "code": "INC",
+   "why": "EU digital sovereignty policy analysis"
+  },
+  {
+   "id": "R00391",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital sovereignty models, geopolitical governance"
+  },
+  {
+   "id": "R00392",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Sovereignty and strategic autonomy with AI and cybersecurity; commentary"
+  },
+  {
+   "id": "R00393",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital sovereignty, Big Tech control of AI"
+  },
+  {
+   "id": "R00394",
+   "d": "include",
+   "code": "INC",
+   "why": "Digital sovereignty review, governance challenges"
+  },
+  {
+   "id": "R00395",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; title on digital sovereignty era governance"
+  },
+  {
+   "id": "R00396",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Sovereignty in digital age; infrastructure focus unclear"
+  },
+  {
+   "id": "R00397",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; digital sovereignty title, editorial type uncertain"
+  },
+  {
+   "id": "R00398",
+   "d": "include",
+   "code": "INC",
+   "why": "AI sovereignty, dependence on infrastructure and providers, procurement"
+  },
+  {
+   "id": "R00399",
+   "d": "exclude",
+   "code": "E3",
+   "why": "Header language Portuguese"
+  },
+  {
+   "id": "R00400",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM multi-agent simulation for supply-chain partner selection"
+  }
+ ]
+}

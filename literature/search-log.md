@@ -147,3 +147,22 @@ Three of Fabian Ferrari's six DOI seeds were not returned by rounds 1–5: Ferra
 
 All six seeds are among the records (R00001–R00003 other methods; R00062, R00321, R00340 from the search).
 
+
+## Screening – title/abstract (all 406 records, protocol v1.0) – 2026-11-26
+
+- Two blinded AI reviewers (Claude Sonnet 5.5, SR-Screener 1.0.0 `screening-reviewer-agent`; A = infrastructure political economy + LLM agents, B = review methodologist), 9 batches of up to 50 records; third-reviewer adjudication of the 17 advance/exclude conflicts (7 calls); required QC recheck by a senior AI reviewer of 113 exclusions (all joint exclusions in the random sample of 100 plus near-miss records; 4 calls). **29 reviewer calls** in total (18 + 7 + 4), approved by Frank above the 20-call limit after a cost check.
+- **No human calibration pilot** (Frank's choice, 2 Dec deadline); the run used SR-Screener's `--pilot-override` with the reason recorded in `sr_work/pilot_override.json`.
+- Agreement A vs B (advance vs exclude): n = 406, observed 0.958, kappa 0.896, PABAK 0.916 (both advance 284, both exclude 105, A-only 9, B-only 8).
+- Decided by: A+B 383, adjudicator 13, QC 10 (10 joint exclusions advanced by the QC recheck).
+- Logs, RIS files and methods text: `literature/screening/Screening_TA/`.
+
+| PRISMA step (title/abstract) | Count |
+|---|---|
+| Records identified (databases/search 432 + other methods 3) | 435 |
+| Duplicates removed | 29 |
+| Records screened (title/abstract) | 406 |
+| Records excluded (title/abstract) | 106 (E2: 1, E3: 7, E4: 7, E5: 4, E6: 87) |
+| Reports sought for retrieval | **300** (213 include, 87 unclear) |
+
+- All six seeds advanced (R00001 unclear via adjudication; R00002 unclear; R00003, R00062, R00321, R00340 include).
+- **Counts are provisional until Frank verifies** every advanced record and a sample of exclusions.

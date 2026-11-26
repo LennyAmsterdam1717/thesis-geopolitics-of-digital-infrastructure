@@ -1,0 +1,305 @@
+{
+ "label": "B:b005@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00201",
+   "d": "include",
+   "code": "INC",
+   "why": "Survey of LLM multi-agent architecture and coordination"
+  },
+  {
+   "id": "R00202",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM-MAS defence survey; inter-agent communication, coordination angle unclear"
+  },
+  {
+   "id": "R00203",
+   "d": "include",
+   "code": "INC",
+   "why": "Survey of LLM MAS with coordinator/negotiator roles, centralized/decentralized taxonomy"
+  },
+  {
+   "id": "R00204",
+   "d": "include",
+   "code": "INC",
+   "why": "Survey on configuration and optimization of LLM multi-agent architectures"
+  },
+  {
+   "id": "R00205",
+   "d": "include",
+   "code": "INC",
+   "why": "Survey of collaboration and failure attribution in LLM multi-agent systems"
+  },
+  {
+   "id": "R00206",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "No abstract; title suggests LLM multi-agent failure survey"
+  },
+  {
+   "id": "R00207",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM multi-agent wargame system with geopolitical crisis case"
+  },
+  {
+   "id": "R00208",
+   "d": "include",
+   "code": "INC",
+   "why": "Position paper on LM strategic wargames for policy and crisis"
+  },
+  {
+   "id": "R00209",
+   "d": "include",
+   "code": "INC",
+   "why": "Scoping review of language models in strategic wargames"
+  },
+  {
+   "id": "R00210",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM wargame strategic reasoning benchmark with wargame agent"
+  },
+  {
+   "id": "R00211",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM agents in military and diplomatic wargame simulations"
+  },
+  {
+   "id": "R00212",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Jailbreak/guardrail co-evolution; wargame only as analogy"
+  },
+  {
+   "id": "R00213",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM escalation in geopolitical wargame scenarios"
+  },
+  {
+   "id": "R00214",
+   "d": "include",
+   "code": "INC",
+   "why": "LLMs in national security, wargaming and international relations"
+  },
+  {
+   "id": "R00215",
+   "d": "include",
+   "code": "INC",
+   "why": "LLMs in geopolitical crisis simulations compared with humans"
+  },
+  {
+   "id": "R00216",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM agents in international relations security dilemma games"
+  },
+  {
+   "id": "R00217",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM agent benchmark for international event forecasting"
+  },
+  {
+   "id": "R00218",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLMs on geopolitical data for cyber incident forecasting; angle unclear"
+  },
+  {
+   "id": "R00219",
+   "d": "include",
+   "code": "INC",
+   "why": "Multi-agent coordination for geopolitical event forecasting"
+  },
+  {
+   "id": "R00220",
+   "d": "include",
+   "code": "INC",
+   "why": "LLM benchmark for geopolitical event forecasting"
+  },
+  {
+   "id": "R00221",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Geopolitical forecasting system; role of LLMs unclear"
+  },
+  {
+   "id": "R00222",
+   "d": "include",
+   "code": "INC",
+   "why": "Language model framework for geopolitical forecasting"
+  },
+  {
+   "id": "R00223",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM Delphi on GenAI evolution; not geopolitics subject"
+  },
+  {
+   "id": "R00224",
+   "d": "include",
+   "code": "INC",
+   "why": "LLMs for conflict forecasting with geopolitical context"
+  },
+  {
+   "id": "R00225",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Oil price volatility prediction from news; no geopolitics focus"
+  },
+  {
+   "id": "R00226",
+   "d": "include",
+   "code": "INC",
+   "why": "US chip export controls and China's open AI ecosystem"
+  },
+  {
+   "id": "R00227",
+   "d": "include",
+   "code": "INC",
+   "why": "Sovereign LLM training, compute governance, export controls"
+  },
+  {
+   "id": "R00228",
+   "d": "include",
+   "code": "INC",
+   "why": "Legal/policy analysis of DeepSeek, chip export controls, geopolitics"
+  },
+  {
+   "id": "R00229",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Offensive AI governance with export controls; infrastructure angle unclear"
+  },
+  {
+   "id": "R00230",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Graph-orchestrated agents assessing AI library supply chain risk"
+  },
+  {
+   "id": "R00231",
+   "d": "include",
+   "code": "INC",
+   "why": "Agentic LLM framework for supply chain risk analysis"
+  },
+  {
+   "id": "R00232",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agent software runtime security taxonomy, not geopolitical supply chains"
+  },
+  {
+   "id": "R00233",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Cross-domain multi-agent LLM security; coordination angle unclear"
+  },
+  {
+   "id": "R00234",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Single-agent OpenClaw security analysis"
+  },
+  {
+   "id": "R00235",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Single-agent OpenClaw threat analysis"
+  },
+  {
+   "id": "R00236",
+   "d": "exclude",
+   "code": "E6",
+   "why": "General LLM vulnerability survey"
+  },
+  {
+   "id": "R00237",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Agent skill poisoning attack; software supply chain only"
+  },
+  {
+   "id": "R00238",
+   "d": "include",
+   "code": "INC",
+   "why": "Multi-LLM agent framework for public policy analysis"
+  },
+  {
+   "id": "R00239",
+   "d": "exclude",
+   "code": "E6",
+   "why": "LLM safety alignment simulation; not policy subject"
+  },
+  {
+   "id": "R00240",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Single-agent web economic task benchmark"
+  },
+  {
+   "id": "R00241",
+   "d": "include",
+   "code": "INC",
+   "why": "Multi-agent LLM system for policy deliberation"
+  },
+  {
+   "id": "R00242",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Natural-language database querying of land data"
+  },
+  {
+   "id": "R00243",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM agent society simulating public health policy; policy angle unclear"
+  },
+  {
+   "id": "R00244",
+   "d": "exclude",
+   "code": "E6",
+   "why": "RL resource allocation with language agents; no strand"
+  },
+  {
+   "id": "R00245",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "LLM agents simulating population response to policy"
+  },
+  {
+   "id": "R00246",
+   "d": "exclude",
+   "code": "E4",
+   "why": "Hardware compute scheduling and TCO; no power analysis"
+  },
+  {
+   "id": "R00247",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Multi-agent infrastructure with agent-aware scheduling; coordination unclear"
+  },
+  {
+   "id": "R00248",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Agent-to-agent transactions and trust infrastructure; coordination angle"
+  },
+  {
+   "id": "R00249",
+   "d": "exclude",
+   "code": "E4",
+   "why": "Wireless GPU systems engineering, no power analysis"
+  },
+  {
+   "id": "R00250",
+   "d": "unclear",
+   "code": "UNC",
+   "why": "Three-agent diagnosis-planning-verification architecture; coordination unclear"
+  }
+ ]
+}

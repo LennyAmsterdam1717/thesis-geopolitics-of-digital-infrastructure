@@ -1,0 +1,17 @@
+{
+ "label": "ADJ:b007@cb7b1390dec74eda2aae9c5e852589834804e3cde0cd96c72b75fc11fd813b7c",
+ "decisions": [
+  {
+   "id": "R00305",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Cloud compute architecture engineering; no power, dependency, governance or agent coordination analysis"
+  },
+  {
+   "id": "R00313",
+   "d": "exclude",
+   "code": "E6",
+   "why": "Capacity and bandwidth bottleneck forecast; no power, dependency or governance angle"
+  }
+ ]
+}
