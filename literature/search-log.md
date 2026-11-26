@@ -166,3 +166,37 @@ All six seeds are among the records (R00001–R00003 other methods; R00062, R003
 
 - All six seeds advanced (R00001 unclear via adjudication; R00002 unclear; R00003, R00062, R00321, R00340 include).
 - **Counts are provisional until Frank verifies** every advanced record and a sample of exclusions.
+
+## Screening – full text (single reviewer, "go light") – 2026-11-26
+
+- Reviewer: one AI reviewer (Claude Opus 5.5, main session) on pypdf-extracted text, using a per-report card (type cues, strand-term density per 10k words, section headings, conclusion, limitations/future-work passages) and the introduction/conclusion of every borderline report. No second reviewer, no adjudication (Frank's "go light" choice).
+- Protocol: `literature/screening/ft_protocol.md` (v1.0-FT, written before any full text was read; adds the substance, strand (b)/(c) and publication-type rules).
+- Retrieval: legal open-access copies only, by (1) OpenAlex OA PDF locations and arXiv, (2) the UU DSpace repository API (Open Access or embargo-expired Taverne copies) and one UvA repository PDF. A first arXiv pass failed on a URL bug of mine (lowercase DOI → 404) and was re-run.
+- Log: `literature/screening/Screening_FT/FT_single_reviewer_log.csv`. Not retrieved: `literature/screening/not-retrieved.md`.
+
+| PRISMA step (full text) | Count |
+|---|---|
+| Reports sought for retrieval | 300 |
+| Reports not retrieved | 103 (no OA PDF 55; publisher refused automated access 41; HTML only 4; text extraction failed 3) – listed for the UU library, **not excluded** |
+| Reports assessed (full text) | 197 |
+| Reports excluded (full text, with reasons) | 30 (E6 out of scope / not a main subject: 22; E5 multi-agent without coordination or single agent: 5; E2 publication type: 2; E3 language: 1) |
+| Reports included | 167 |
+| Duplicate reports of the same study | 2 (R00214 = R00260; R00312 = R00310) |
+| Studies included (going into the citation check) | 165 |
+
+- **Full-text exclusion reasons:** E3 R00041 (Ukrainian full text). E5 R00150, R00151, R00188, R00196, R00304. E2 R00397 (editorial), R00099 (European Commission JRC report, found at the citation check). E6 R00002 (**seed**, see decisions log), R00019, R00116, R00221, R00223, R00229, R00230, R00242, R00248, R00250, R00257, R00261, R00263, R00266, R00279, R00305, R00313, R00343, R00356, R00358, R00363, R00386. Reasons per report in the FT log.
+
+## Citation check (academic-paper citation-check) – 2026-11-26
+
+- Method: arXiv API (≤ 10 IDs per call) for title, authors, first-version date, comment and journal ref; Crossref for title, authors, container, dates and update/retraction relations; `https://doi.org/api/handles/<DOI>` resolution; DataCite or the DOI registration agency for DOIs that Crossref does not hold. Title similarity ≥ 0.85 and a matching year were required; any doubt was checked by hand. Raw results: `literature/citation-check/citation_check_2026-11-26.json`.
+- Result: **165 PASS** (+ R00099 reclassified), 0 retracted. 6 needed a manual check (subtitles stored separately; DOIs registered at DataCite; arXiv 2024 vs journal 2025) and passed. 1 reclassified: R00099 is a public-body report (DOI registered at the EU Publications Office) → grey literature, background.
+
+| PRISMA step (final) | Count |
+|---|---|
+| Studies included via search | 163 |
+| Studies included via other methods (seeds) | 2 (R00001, R00003) |
+| Failed citation check / reclassified | 1 (R00099 → background; already counted as a full-text E2 exclusion above) |
+| **Studies in `papers.csv`** | **165** (98 peer-reviewed or accepted, 67 preprints; themes 1–5: 77, themes 6–7: 97, both: 9) |
+
+- Note on the "other methods" row: of the three seeds added via other methods, R00001 and R00003 are included and R00002 is excluded at full text; R00062, R00321 and R00340 came from the search. So the split is 163 via search + 2 via other methods = 165.
+- **Provisional until Frank verifies the included set**, and until the 103 non-retrieved reports are checked.

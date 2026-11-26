@@ -1,0 +1,1680 @@
+{
+ "R00003": {
+  "status": "ok-repository",
+  "url": "https://dspace.library.uu.nl/server/api/core/bitstreams/31a3a5d7-5c1a-4418-add6-33da7b05867b/content",
+  "pages": 5
+ },
+ "R00006": {
+  "status": "error",
+  "url": "https://www.tandfonline.com/doi/pdf/10.1080/23311886.2025.2528450?needAccess=true",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00007": {
+  "status": "ok-cached",
+  "pages": 16
+ },
+ "R00009": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00010": {
+  "status": "ok-cached",
+  "pages": 36
+ },
+ "R00012": {
+  "status": "ok-cached",
+  "pages": 31
+ },
+ "R00013": {
+  "status": "ok-cached",
+  "pages": 14
+ },
+ "R00014": {
+  "status": "ok-cached",
+  "pages": 29
+ },
+ "R00015": {
+  "status": "error",
+  "url": "https://www.tandfonline.com/doi/pdf/10.1080/09692290.2022.2069145?needAccess=true",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00018": {
+  "status": "error",
+  "url": "https://doi.org/10.2139/ssrn.7133578",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00022": {
+  "status": "error",
+  "url": "https://www.tandfonline.com/doi/pdf/10.1080/09692290.2026.2715454?needAccess=true",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00023": {
+  "status": "error",
+  "url": "https://doi.org/10.2139/ssrn.7587480",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00024": {
+  "status": "error",
+  "url": "https://academic.oup.com/isq/article-pdf/68/1/sqae003/56263019/sqae003.pdf",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00025": {
+  "status": "ok-cached",
+  "pages": 12
+ },
+ "R00026": {
+  "status": "error",
+  "url": "https://www.tandfonline.com/doi/pdf/10.1080/00207543.2024.2387074?needAccess=true",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00027": {
+  "status": "error",
+  "url": "https://escholarship.org/content/qt5mb033m9/qt5mb033m9.pdf",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00028": {
+  "status": "ok-cached",
+  "pages": 9
+ },
+ "R00029": {
+  "status": "ok-cached",
+  "pages": 10
+ },
+ "R00030": {
+  "status": "error",
+  "url": "https://jiwp.umy.ac.id/index.php/jiwp/article/download/186/156",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00031": {
+  "status": "ok-cached",
+  "pages": 18
+ },
+ "R00032": {
+  "status": "ok-cached",
+  "pages": 10
+ },
+ "R00033": {
+  "status": "ok-cached",
+  "pages": 10
+ },
+ "R00034": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.22798514",
+   "https://doi.org/10.5281/zenodo.22798514",
+   "https://doi.org/10.5281/zenodo.22798515"
+  ]
+ },
+ "R00035": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.2139/ssrn.5234175",
+   "https://doi.org/10.2139/ssrn.5234175"
+  ]
+ },
+ "R00040": {
+  "status": "ok-cached",
+  "pages": 2
+ },
+ "R00043": {
+  "status": "error",
+  "url": "https://nottingham-repository.worktribe.com/file/52461660/1/poaf011",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00044": {
+  "status": "ok-cached",
+  "pages": 10
+ },
+ "R00046": {
+  "status": "ok-cached",
+  "pages": 13
+ },
+ "R00047": {
+  "status": "error",
+  "url": "https://www.cambridge.org/core/services/aop-cambridge-core/content/view/D18D59288E33063AF1EBAF416FACD6A2/9781009531139c3_63-80.pdf/the-spatial-expansion-of-chinas-digital-sovereignty.pdf",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00051": {
+  "status": "ok-cached",
+  "pages": 15
+ },
+ "R00052": {
+  "status": "error",
+  "url": "https://www.mdpi.com/2076-0760/12/8/466/pdf?version=1692619183",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00053": {
+  "status": "error",
+  "url": "https://www.sciencedirect.com/science/article/pii/S0308596120300513/pdf",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00054": {
+  "status": "error",
+  "url": "https://www.tandfonline.com/doi/pdf/10.1080/23792949.2024.2397973?needAccess=true",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00058": {
+  "status": "ok-cached",
+  "pages": 10
+ },
+ "R00059": {
+  "status": "error",
+  "url": "https://www.mdpi.com/2071-1050/16/19/8617/pdf?version=1728034550",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00062": {
+  "status": "ok-repository",
+  "url": "https://pure.uva.nl/ws/files/192299694/van-der-vlist-et-al-2024-big-ai-cloud-infrastructure-dependence-and-the-industrialisation-of-artificial-intelligence.pdf",
+  "pages": 17
+ },
+ "R00063": {
+  "status": "ok-cached",
+  "pages": 16
+ },
+ "R00064": {
+  "status": "ok-cached",
+  "pages": 44
+ },
+ "R00065": {
+  "status": "ok-cached",
+  "pages": 28
+ },
+ "R00066": {
+  "status": "ok-cached",
+  "pages": 5
+ },
+ "R00067": {
+  "status": "ok-cached",
+  "pages": 14
+ },
+ "R00072": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2402.08797",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 104
+ },
+ "R00074": {
+  "status": "ok-cached",
+  "pages": 12
+ },
+ "R00075": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2604.04712",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 23
+ },
+ "R00077": {
+  "status": "ok-cached",
+  "pages": 8
+ },
+ "R00078": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2605.29359",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 13
+ },
+ "R00079": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2602.09369",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 17
+ },
+ "R00080": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2506.20530",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 34
+ },
+ "R00082": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00083": {
+  "status": "ok-cached",
+  "pages": 14
+ },
+ "R00084": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2504.16026",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 48
+ },
+ "R00085": {
+  "status": "error",
+  "url": "https://doi.org/10.2139/ssrn.7173059",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00087": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.21530885",
+   "https://doi.org/10.5281/zenodo.21530885",
+   "https://doi.org/10.5281/zenodo.21530886"
+  ]
+ },
+ "R00091": {
+  "status": "ok-cached",
+  "pages": 11
+ },
+ "R00092": {
+  "status": "ok-cached",
+  "pages": 21
+ },
+ "R00093": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.1111/jcms.13594",
+   "https://doi.org/10.1111/jcms.13594",
+   "https://researchprofiles.ku.dk/da/publications/4e2c789e-261c-43c2-a210-226c2f7c37f4"
+  ]
+ },
+ "R00094": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.2139/ssrn.5298046",
+   "https://doi.org/10.2139/ssrn.5298046"
+  ]
+ },
+ "R00095": {
+  "status": "ok-cached",
+  "pages": 42
+ },
+ "R00097": {
+  "status": "error",
+  "url": "https://www.tandfonline.com/doi/pdf/10.1080/1369118X.2025.2516545?needAccess=true",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00099": {
+  "status": "ok-cached",
+  "pages": 188
+ },
+ "R00100": {
+  "status": "ok-cached",
+  "pages": 19
+ },
+ "R00101": {
+  "status": "ok-cached",
+  "pages": 25
+ },
+ "R00103": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.1177/17816858231204745",
+   "https://doi.org/10.1177/17816858231204745"
+  ]
+ },
+ "R00104": {
+  "status": "ok-cached",
+  "pages": 21
+ },
+ "R00105": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.22922096",
+   "https://doi.org/10.5281/zenodo.22922096",
+   "https://doi.org/10.5281/zenodo.22922097"
+  ]
+ },
+ "R00106": {
+  "status": "error",
+  "url": "https://www.insightturkey.com/article/file/1803/reinforcing-strategic-autonomy-through-technological-power-turkiyes-position-in-the-emerging-technopolar-order",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00107": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.22131735",
+   "https://doi.org/10.5281/zenodo.22131735",
+   "https://doi.org/10.5281/zenodo.22131736"
+  ]
+ },
+ "R00108": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.2139/ssrn.7567081",
+   "https://doi.org/10.2139/ssrn.7567081"
+  ]
+ },
+ "R00109": {
+  "status": "ok-cached",
+  "pages": 7
+ },
+ "R00110": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.19449172",
+   "https://doi.org/10.5281/zenodo.19449172",
+   "https://doi.org/10.5281/zenodo.19449173"
+  ]
+ },
+ "R00111": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00112": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.2139/ssrn.5314114",
+   "https://doi.org/10.2139/ssrn.5314114"
+  ]
+ },
+ "R00113": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00114": {
+  "status": "error",
+  "url": "https://papers.ssrn.com/sol3/Delivery.cfm/7541559.pdf?abstractid=7541559&mirid=1",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00115": {
+  "status": "error",
+  "url": "https://doi.org/10.2139/ssrn.7549639",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00119": {
+  "status": "ok-cached",
+  "pages": 33
+ },
+ "R00120": {
+  "status": "not-pdf",
+  "url": "https://osf.io/uaewn_v1/download"
+ },
+ "R00121": {
+  "status": "error",
+  "url": "https://arxiv.org/pdf/2511.15755",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "R00122": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2508.06948",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 15
+ },
+ "R00123": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2605.14483",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 26
+ },
+ "R00124": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2606.13598",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 36
+ },
+ "R00125": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2606.08878",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 20
+ },
+ "R00126": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2605.25746",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 21
+ },
+ "R00127": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2606.17915",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 7
+ },
+ "R00128": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2603.11445",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 10
+ },
+ "R00129": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2510.12120",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 5
+ },
+ "R00130": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2607.07989",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 25
+ },
+ "R00131": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2604.07821",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 21
+ },
+ "R00133": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2603.21522",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 6
+ },
+ "R00134": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2604.19278",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 35
+ },
+ "R00135": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2508.14635",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 6
+ },
+ "R00136": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2611.17820",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 37
+ },
+ "R00137": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2408.15971",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 31
+ },
+ "R00138": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2502.18439",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 34
+ },
+ "R00139": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2502.20073",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 30
+ },
+ "R00140": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2402.16499",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 21
+ },
+ "R00141": {
+  "status": "extract-failed",
+  "url": "https://arxiv.org/pdf/2610.04672",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "err": "'utf-8' codec can't encode character '\\ud83d' in position 11339: surrogates not allowed"
+ },
+ "R00142": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2507.08616",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 26
+ },
+ "R00143": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2412.20145",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 24
+ },
+ "R00144": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2505.12371",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 65
+ },
+ "R00145": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2604.01020",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 16
+ },
+ "R00147": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2609.15161",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 17
+ },
+ "R00149": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2510.04886",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 33
+ },
+ "R00152": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2601.05890",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 25
+ },
+ "R00153": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2501.06322",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 35
+ },
+ "R00156": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2402.01680",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 15
+ },
+ "R00157": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2502.16804",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 18
+ },
+ "R00158": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2502.14321",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 16
+ },
+ "R00161": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.22957164",
+   "https://doi.org/10.5281/zenodo.22957164",
+   "https://doi.org/10.5281/zenodo.22957165"
+  ]
+ },
+ "R00163": {
+  "status": "ok-cached",
+  "pages": 17
+ },
+ "R00164": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2603.22651",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 16
+ },
+ "R00165": {
+  "status": "ok-cached",
+  "pages": 12
+ },
+ "R00166": {
+  "status": "ok-cached",
+  "pages": 9
+ },
+ "R00167": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2507.06520",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 28
+ },
+ "R00168": {
+  "status": "ok-cached",
+  "pages": 8
+ },
+ "R00169": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00170": {
+  "status": "ok-cached",
+  "pages": 12
+ },
+ "R00171": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00172": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00173": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.20641805",
+   "https://doi.org/10.5281/zenodo.20641805",
+   "https://doi.org/10.5281/zenodo.20641806"
+  ]
+ },
+ "R00174": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.5281/zenodo.20678228",
+   "https://doi.org/10.5281/zenodo.20678228",
+   "https://doi.org/10.5281/zenodo.20678229"
+  ]
+ },
+ "R00175": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2605.03310",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 31
+ },
+ "R00177": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2510.18893",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 11
+ },
+ "R00178": {
+  "status": "ok-cached",
+  "pages": 43
+ },
+ "R00179": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2507.14928",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 9
+ },
+ "R00180": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2402.03578",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 8
+ },
+ "R00181": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2609.31590",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 23
+ },
+ "R00183": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2510.15186",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 27
+ },
+ "R00187": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2412.05449",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 20
+ },
+ "R00189": {
+  "status": "ok-cached",
+  "pages": 7
+ },
+ "R00191": {
+  "status": "ok-cached",
+  "pages": 34
+ },
+ "R00192": {
+  "status": "ok-cached",
+  "pages": 10
+ },
+ "R00193": {
+  "status": "ok-cached",
+  "pages": 55
+ },
+ "R00199": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2412.17481",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 13
+ },
+ "R00200": {
+  "status": "error",
+  "url": "https://www.techrxiv.org/doi/pdf/10.36227/techrxiv.176089343.36199495/v1",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00201": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2504.01963",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 12
+ },
+ "R00203": {
+  "status": "error",
+  "url": "https://www.sciencedirect.com/science/article/pii/S2405959526001189/pdf",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00204": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.20944/preprints202605.2011.v1",
+   "https://doi.org/10.20944/preprints202605.2011.v1"
+  ]
+ },
+ "R00205": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2605.14892",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 89
+ },
+ "R00207": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2404.11446",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 15
+ },
+ "R00208": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2609.16189",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 22
+ },
+ "R00209": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2509.17192",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 49
+ },
+ "R00210": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2506.10264",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 15
+ },
+ "R00211": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2401.03408",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 67
+ },
+ "R00213": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2508.01056",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 9
+ },
+ "R00214": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2407.03453",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 20
+ },
+ "R00215": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2603.02128",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 18
+ },
+ "R00216": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2605.03604",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 29
+ },
+ "R00217": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2407.01231",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 66
+ },
+ "R00219": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2606.31665",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 3
+ },
+ "R00220": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2601.00430",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 18
+ },
+ "R00222": {
+  "status": "error",
+  "url": "https://arxiv.org/pdf/2601.14862",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "R00224": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2505.09852",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 8
+ },
+ "R00226": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2606.15999",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 23
+ },
+ "R00227": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2510.19801",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 11
+ },
+ "R00228": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2610.05238",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 41
+ },
+ "R00231": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2510.01115",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 7
+ },
+ "R00238": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2502.16879",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 24
+ },
+ "R00241": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2609.34890",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 3
+ },
+ "R00260": {
+  "status": "ok-cached",
+  "pages": 20
+ },
+ "R00262": {
+  "status": "ok-cached",
+  "pages": 6
+ },
+ "R00270": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00272": {
+  "status": "ok-cached",
+  "pages": 23
+ },
+ "R00275": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2407.11638",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 36
+ },
+ "R00277": {
+  "status": "ok-cached",
+  "pages": 36
+ },
+ "R00283": {
+  "status": "ok-cached",
+  "pages": 6
+ },
+ "R00290": {
+  "status": "ok-cached",
+  "pages": 4
+ },
+ "R00293": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.3233/atde261408",
+   "https://doi.org/10.3233/atde261408"
+  ]
+ },
+ "R00306": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2501.10114",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 31
+ },
+ "R00307": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2602.10900",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 53
+ },
+ "R00310": {
+  "status": "ok-cached",
+  "pages": 30
+ },
+ "R00312": {
+  "status": "ok-cached",
+  "pages": 36
+ },
+ "R00315": {
+  "status": "ok-cached",
+  "pages": 24
+ },
+ "R00316": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00317": {
+  "status": "error",
+  "url": "https://journals.sagepub.com/doi/pdf/10.1177/0308518X221094028",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00318": {
+  "status": "ok-cached",
+  "pages": 17
+ },
+ "R00319": {
+  "status": "error",
+  "url": "https://journals.sagepub.com/doi/pdf/10.1177/2056305120971632",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00320": {
+  "status": "error",
+  "url": "https://journals.sagepub.com/doi/pdf/10.1177/14614448221149939?download=true",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00321": {
+  "status": "ok-repository",
+  "url": "https://dspace.library.uu.nl/server/api/core/bitstreams/f7bd5f1a-bf2d-42dd-92b5-4b5613f6b57c/content",
+  "pages": 19
+ },
+ "R00323": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.1177/20539517261464567",
+   "https://doi.org/10.1177/20539517261464567"
+  ]
+ },
+ "R00326": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00327": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00330": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00333": {
+  "status": "ok-repository",
+  "url": "https://dspace.library.uu.nl/server/api/core/bitstreams/adf721e2-b9aa-4921-98f0-58bfcef20cf7/content",
+  "pages": 20
+ },
+ "R00337": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.1177/13505084261468195",
+   "https://doi.org/10.1177/13505084261468195"
+  ]
+ },
+ "R00340": {
+  "status": "ok-repository",
+  "url": "https://dspace.library.uu.nl/server/api/core/bitstreams/cfefa460-d270-46d0-85c3-66e9dcfc278a/content",
+  "pages": 20
+ },
+ "R00341": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://research-information.bris.ac.uk/en/publications/55af29fa-8b3d-4c6f-8ae3-b01f37546026",
+   "https://research-information.bris.ac.uk/en/publications/55af29fa-8b3d-4c6f-8ae3-b01f37546026",
+   "https://research-information.bris.ac.uk/en/publications/55af29fa-8b3d-4c6f-8ae3-b01f37546026"
+  ]
+ },
+ "R00342": {
+  "status": "ok-cached",
+  "pages": 22
+ },
+ "R00349": {
+  "status": "ok-cached",
+  "pages": 11
+ },
+ "R00350": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.1177/10245294261429545",
+   "https://doi.org/10.1177/10245294261429545"
+  ]
+ },
+ "R00351": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.1177/29768624251323325",
+   "https://doi.org/10.1177/29768624251323325",
+   "https://hdl.handle.net/11245.1/d04d877b-290f-462f-988e-abf046078c75"
+  ]
+ },
+ "R00352": {
+  "status": "error",
+  "url": "http://vestnikpolit.ru/upload/iblock/ea3/i7r51hdois6j0xarmyqmwsnbzj7ril2w/Politnauki_6_23-itog_31_57.pdf",
+  "err": "<urlopen error [Errno 8] nodename nor servname provided, or not known>"
+ },
+ "R00353": {
+  "status": "ok-cached",
+  "pages": 19
+ },
+ "R00354": {
+  "status": "error",
+  "url": "https://doi.org/10.2139/ssrn.7588739",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00355": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00356": {
+  "status": "ok-cached",
+  "pages": 21
+ },
+ "R00361": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.1016/j.telpol.2025.102990",
+   "https://doi.org/10.1016/j.telpol.2025.102990",
+   "https://handle.uba.uva.nl/personal/pure/en/publications/safeguarding-media-freedom-from-infrastructural-reliance-on-ai-companies(d12f1c35-4a52-4e55-8e2a-87381bf18050).html"
+  ]
+ },
+ "R00369": {
+  "status": "ok-cached",
+  "pages": 23
+ },
+ "R00371": {
+  "status": "error",
+  "url": "https://hdsr.mitpress.mit.edu/pub/yixt9mqu/download/pdf",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00386": {
+  "status": "ok-cached",
+  "pages": 16
+ },
+ "R00388": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.1177/1461444819865984",
+   "https://doi.org/10.1177/1461444819865984"
+  ]
+ },
+ "R00389": {
+  "status": "ok-cached",
+  "pages": 17
+ },
+ "R00390": {
+  "status": "ok-cached",
+  "pages": 26
+ },
+ "R00391": {
+  "status": "ok-cached",
+  "pages": 27
+ },
+ "R00392": {
+  "status": "ok-cached",
+  "pages": 11
+ },
+ "R00393": {
+  "status": "ok-cached",
+  "pages": 10
+ },
+ "R00394": {
+  "status": "ok-cached",
+  "pages": 23
+ },
+ "R00398": {
+  "status": "error",
+  "url": "https://papers.ssrn.com/sol3/Delivery.cfm/7373298.pdf?abstractid=7373298&mirid=1",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00400": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2601.14566",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 23
+ },
+ "R00401": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2610.32060",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 24
+ },
+ "R00402": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2503.13657",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 47
+ },
+ "R00404": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2604.11041",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 14
+ },
+ "R00406": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2610.19342",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 20
+ },
+ "R00001": {
+  "status": "ok-repository",
+  "url": "https://dspace.library.uu.nl/server/api/core/bitstreams/f84f87c2-eb99-44e7-ac8e-d4727032f761/content",
+  "pages": 20
+ },
+ "R00002": {
+  "status": "ok-repository",
+  "url": "https://dspace.library.uu.nl/server/api/core/bitstreams/4e19d591-5fb0-4247-a857-3acdf5d14ca1/content",
+  "pages": 12,
+  "note": "UU repository, Taverne copy; embargo ended 2026-10-01"
+ },
+ "R00005": {
+  "status": "ok-cached",
+  "pages": 19
+ },
+ "R00008": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00016": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.2139/ssrn.4798504",
+   "https://doi.org/10.2139/ssrn.4798504"
+  ]
+ },
+ "R00019": {
+  "status": "ok-cached",
+  "pages": 10
+ },
+ "R00036": {
+  "status": "not-pdf",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC10066984/pdf/41267_2023_Article_620.pdf"
+ },
+ "R00038": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.2139/ssrn.5868963",
+   "https://doi.org/10.2139/ssrn.5868963"
+  ]
+ },
+ "R00039": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.2139/ssrn.5480630",
+   "https://doi.org/10.2139/ssrn.5480630"
+  ]
+ },
+ "R00041": {
+  "status": "ok-cached",
+  "pages": 10
+ },
+ "R00042": {
+  "status": "ok-cached",
+  "pages": 24
+ },
+ "R00048": {
+  "status": "error",
+  "url": "https://orbilu.uni.lu/bitstream/10993/61629/1/China%e2%80%99s%20Use%20of%20Export%20Restrictions%20and%20WTO%20Law%2c%202023.pdf",
+  "err": "<urlopen error [SSL: CERTIFICATE_VERIFY_FAILED] certificate verify failed: unable to get local issuer certificate (_ssl."
+ },
+ "R00049": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00071": {
+  "status": "error",
+  "url": "https://www.mdpi.com/2071-1050/14/8/4829/pdf?version=1650267659",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00076": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2407.14981",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 99
+ },
+ "R00096": {
+  "status": "ok-cached",
+  "pages": 19
+ },
+ "R00098": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.1080/13501763.2023.2295520",
+   "https://doi.org/10.1080/13501763.2023.2295520",
+   "https://research.utwente.nl/files/346810171/Digital_sovereignty_as_control_the_regulation_of_digital_finance_in_the_European_union.pdf"
+  ]
+ },
+ "R00116": {
+  "status": "ok-cached",
+  "pages": 15
+ },
+ "R00117": {
+  "status": "ok-cached",
+  "pages": 16
+ },
+ "R00132": {
+  "status": "error",
+  "url": "https://arxiv.org/pdf/2607.05775",
+  "err": "HTTP Error 404: Not Found"
+ },
+ "R00148": {
+  "status": "extract-failed",
+  "url": "https://arxiv.org/pdf/2402.03703",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "err": "'utf-8' codec can't encode character '\\ud835' in position 10044: surrogates not allowed"
+ },
+ "R00150": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2602.03955",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 35
+ },
+ "R00151": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2611.13161",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 33
+ },
+ "R00154": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2504.14520",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 16
+ },
+ "R00155": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2502.14743",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 23
+ },
+ "R00159": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2505.21116",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 23
+ },
+ "R00160": {
+  "status": "extract-failed",
+  "url": "https://arxiv.org/pdf/2506.12689",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "err": "'utf-8' codec can't encode character '\\ud835' in position 10675: surrogates not allowed"
+ },
+ "R00176": {
+  "status": "ok-cached",
+  "pages": 51
+ },
+ "R00182": {
+  "status": "ok-cached",
+  "pages": 46
+ },
+ "R00184": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2610.40293",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 31
+ },
+ "R00186": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2510.04980",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 9
+ },
+ "R00188": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2509.17628",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 11
+ },
+ "R00190": {
+  "status": "ok-cached",
+  "pages": 75
+ },
+ "R00196": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2604.08567",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 27
+ },
+ "R00198": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2601.12538",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 135
+ },
+ "R00202": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.20944/preprints202611.1189.v1",
+   "https://doi.org/10.20944/preprints202611.1189.v1"
+  ]
+ },
+ "R00206": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00218": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2610.04798",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 15
+ },
+ "R00221": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2604.10087",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 11
+ },
+ "R00223": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2502.21092",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 19
+ },
+ "R00229": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2605.09504",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 14
+ },
+ "R00230": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2505.08842",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 49
+ },
+ "R00233": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2505.23847",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 15
+ },
+ "R00242": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2412.12961",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 8
+ },
+ "R00243": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2503.09639",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 37
+ },
+ "R00245": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2601.06111",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 13
+ },
+ "R00247": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2604.17353",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 13
+ },
+ "R00248": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2607.00245",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 24
+ },
+ "R00250": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2604.09963",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 18
+ },
+ "R00255": {
+  "status": "error",
+  "url": "https://www.wsp-publishing.com/rc-pub/front/front-article/download/169556106/lowqualitypdf/Artificial Intelligence Driven Decision Framework for Hexagonal Counter Wargame Based on Vassal Engine.pdf",
+  "err": "URL can't contain control characters. '/rc-pub/front/front-article/download/169556106/lowqualitypdf/Artificial Intellige"
+ },
+ "R00256": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2404.01230",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 17
+ },
+ "R00257": {
+  "status": "ok-cached",
+  "pages": 30
+ },
+ "R00261": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2504.10157",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 32
+ },
+ "R00263": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2402.13184",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 18
+ },
+ "R00264": {
+  "status": "error",
+  "url": "https://ijmri.de/index.php/ijpse/article/download/7421/7050/13725",
+  "err": "HTTP Error 500: Internal Server Error"
+ },
+ "R00265": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2605.29512",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 48
+ },
+ "R00266": {
+  "status": "ok-cached",
+  "pages": 71
+ },
+ "R00267": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2412.06864",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 54
+ },
+ "R00269": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.3390/bdcc10060166",
+   "https://doi.org/10.3390/bdcc10060166"
+  ]
+ },
+ "R00271": {
+  "status": "not-pdf",
+  "url": "https://pmc.ncbi.nlm.nih.gov/articles/PMC13507494/pdf/"
+ },
+ "R00276": {
+  "status": "error",
+  "url": "https://www.mdpi.com/1999-5903/17/3/100/pdf?version=1740215341",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00279": {
+  "status": "ok-cached",
+  "pages": 9
+ },
+ "R00286": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00289": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00291": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00292": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.2139/ssrn.6068088",
+   "https://doi.org/10.2139/ssrn.6068088",
+   "https://research.rug.nl/en/publications/fac92bcc-aff7-4501-85d2-2529245e484f"
+  ]
+ },
+ "R00294": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00304": {
+  "status": "ok-cached",
+  "pages": 34
+ },
+ "R00305": {
+  "status": "ok-cached",
+  "pages": 13
+ },
+ "R00313": {
+  "status": "ok-cached",
+  "pages": 7
+ },
+ "R00322": {
+  "status": "not-pdf",
+  "url": "https://dspace.library.uu.nl/bitstream/handle/1874/422213/vlist%20-%2062ff7fadc1981.pdf?sequence=1&isAllowed=y"
+ },
+ "R00324": {
+  "status": "error",
+  "url": "https://www.tandfonline.com/doi/pdf/10.1080/1369118X.2026.2750569?needAccess=true",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00325": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00332": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3544976",
+   "https://papers.ssrn.com/sol3/papers.cfm?abstract_id=3544976"
+  ]
+ },
+ "R00338": {
+  "status": "error",
+  "url": "https://www.tandfonline.com/doi/pdf/10.1080/1369118X.2026.2631709?needAccess=true",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00339": {
+  "status": "ok-cached",
+  "pages": 6
+ },
+ "R00343": {
+  "status": "ok-cached",
+  "pages": 29
+ },
+ "R00348": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00358": {
+  "status": "ok-cached",
+  "pages": 22
+ },
+ "R00363": {
+  "status": "ok-cached",
+  "pages": 26
+ },
+ "R00365": {
+  "status": "error",
+  "url": "https://www.mdpi.com/2079-8954/14/4/447/pdf?version=1776678889",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00375": {
+  "status": "no-oa-pdf",
+  "landing": [
+   "https://doi.org/10.1016/j.cpa.2024.102723",
+   "https://doi.org/10.1016/j.cpa.2024.102723",
+   "https://research-information.bris.ac.uk/en/publications/16c19639-2a3d-4410-a802-da05b6db22c2"
+  ]
+ },
+ "R00378": {
+  "status": "error",
+  "url": "https://www.tandfonline.com/doi/pdf/10.1080/1369118X.2025.2513672?needAccess=true",
+  "err": "HTTP Error 403: Forbidden"
+ },
+ "R00395": {
+  "status": "no-oa-pdf",
+  "landing": []
+ },
+ "R00396": {
+  "status": "ok-cached",
+  "pages": 15
+ },
+ "R00397": {
+  "status": "ok-cached",
+  "pages": 10
+ },
+ "R00405": {
+  "status": "ok",
+  "url": "https://arxiv.org/pdf/2505.18597",
+  "version": "submittedVersion",
+  "src": "arXiv",
+  "pages": 30
+ }
+}

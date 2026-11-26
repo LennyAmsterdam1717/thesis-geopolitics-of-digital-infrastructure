@@ -1,0 +1,3767 @@
+{
+ "R00072": {
+  "source": "arXiv API",
+  "id": "2402.08797",
+  "url": "https://arxiv.org/abs/2402.08797",
+  "title": "Computing Power and the Governance of Artificial Intelligence",
+  "authors": [
+   "Girish Sastry",
+   "Lennart Heim",
+   "Haydn Belfield",
+   "Markus Anderljung",
+   "Miles Brundage",
+   "Julian Hazell",
+   "Cullen O'Keefe",
+   "Gillian K. Hadfield",
+   "Richard Ngo",
+   "Konstantin Pilz",
+   "George Gor",
+   "Emma Bluemke",
+   "Sarah Shoker",
+   "Janet Egan",
+   "Robert F. Trager",
+   "Shahar Avin",
+   "Adrian Weller",
+   "Yoshua Bengio",
+   "Diane Coyle"
+  ],
+  "published": "2024-02-13",
+  "comment": "Figures can be accessed at: https://github.com/lheim/CPGAI-Figures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00075": {
+  "source": "arXiv API",
+  "id": "2604.04712",
+  "url": "https://arxiv.org/abs/2604.04712",
+  "title": "Hardware-Level Governance of AI Compute: A Feasibility Taxonomy for Regulatory Compliance and Treaty Verification",
+  "authors": [
+   "Samar Ansari"
+  ],
+  "published": "2026-04-06",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00078": {
+  "source": "arXiv API",
+  "id": "2605.29359",
+  "url": "https://arxiv.org/abs/2605.29359",
+  "title": "Does Distributed Training Undermine Compute Governance?",
+  "authors": [
+   "Robi Rahman"
+  ],
+  "published": "2026-05-28",
+  "comment": "TAIGR workshop in ICML 2026",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00079": {
+  "source": "arXiv API",
+  "id": "2602.09369",
+  "url": "https://arxiv.org/abs/2602.09369",
+  "title": "Timing and Memory Telemetry on GPUs for AI Governance",
+  "authors": [
+   "Saleh K. Monfared",
+   "Fatemeh Ganji",
+   "Dan Holcomb",
+   "Shahin Tajik"
+  ],
+  "published": "2026-02-10",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00080": {
+  "source": "arXiv API",
+  "id": "2506.20530",
+  "url": "https://arxiv.org/abs/2506.20530",
+  "title": "Toward a Global Regime for Compute Governance: Building the Pause Button",
+  "authors": [
+   "Ananthi Al Ramiah",
+   "Raymond Koopmanschap",
+   "Josh Thorsteinson",
+   "Sadruddin Khan",
+   "Jim Zhou",
+   "Shafira Noh",
+   "Joep Meindertsma",
+   "Farhan Shafiq"
+  ],
+  "published": "2025-06-25",
+  "comment": "34 pages, 2 figures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00084": {
+  "source": "arXiv API",
+  "id": "2504.16026",
+  "url": "https://arxiv.org/abs/2504.16026",
+  "title": "Trends in AI Supercomputers",
+  "authors": [
+   "Konstantin F. Pilz",
+   "James Sanders",
+   "Robi Rahman",
+   "Lennart Heim"
+  ],
+  "published": "2025-04-22",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00122": {
+  "source": "arXiv API",
+  "id": "2508.06948",
+  "url": "https://arxiv.org/abs/2508.06948",
+  "title": "Kairos: Low-latency Multi-Agent Serving with Shared LLMs and Excessive Loads in the Public Cloud",
+  "authors": [
+   "Jinyuan Chen",
+   "Jiuchen Shi",
+   "Quan Chen",
+   "Minyi Guo"
+  ],
+  "published": "2025-08-09",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00123": {
+  "source": "arXiv API",
+  "id": "2605.14483",
+  "url": "https://arxiv.org/abs/2605.14483",
+  "title": "COLLATOR: Compositional Multi-Agent Orchestration with Counterfactual Reinforcement Learning",
+  "authors": [
+   "Xudong Chen",
+   "Yixin Liu",
+   "Hua Wei",
+   "Kaize Ding"
+  ],
+  "published": "2026-05-14",
+  "comment": "Submitted to ICLR 2027",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00124": {
+  "source": "arXiv API",
+  "id": "2606.13598",
+  "url": "https://arxiv.org/abs/2606.13598",
+  "title": "Reward Modeling for Multi-Agent Orchestration",
+  "authors": [
+   "King Yeung Tsang",
+   "Zihao Zhao",
+   "Vishal Venkataramani",
+   "Haizhou Shi",
+   "Zixuan Ke",
+   "Semih Yavuz",
+   "Shafiq Joty",
+   "Hao Wang"
+  ],
+  "published": "2026-06-11",
+  "comment": "Preprint; work in progress",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00125": {
+  "source": "arXiv API",
+  "id": "2606.08878",
+  "url": "https://arxiv.org/abs/2606.08878",
+  "title": "PerspectiveGap: A Benchmark for Multi-Agent Orchestration Prompting",
+  "authors": [
+   "Youran Sun",
+   "Xingyu Ren",
+   "Kejia Zhang",
+   "Xinpeng Liu",
+   "Jiaxuan Guo"
+  ],
+  "published": "2026-06-07",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00126": {
+  "source": "arXiv API",
+  "id": "2605.25746",
+  "url": "https://arxiv.org/abs/2605.25746",
+  "title": "Multi-Agent Coordination Adaptation via Structure-Guided Orchestration",
+  "authors": [
+   "Haoran Li",
+   "Shulun Chen",
+   "Shaoyuan Sun",
+   "Hanchen Wang"
+  ],
+  "published": "2026-05-25",
+  "comment": "21 pages",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00127": {
+  "source": "arXiv API",
+  "id": "2606.17915",
+  "url": "https://arxiv.org/abs/2606.17915",
+  "title": "Trustworthy Self-Composable Big-Data-as-a-Service: An LLM-Orchestrated Multi-Agent Framework for Automated Data Engineering, AutoML, MLOps Deployment, and Drift-Aware Lifecycle Optimization",
+  "authors": [
+   "Aueaphum Aueawatthanaphisut",
+   "Badri Raj Lamichhane"
+  ],
+  "published": "2026-06-16",
+  "comment": "7 pages, 3 figures, 5 tables",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00128": {
+  "source": "arXiv API",
+  "id": "2603.11445",
+  "url": "https://arxiv.org/abs/2603.11445",
+  "title": "Verified Multi-Agent Orchestration: A Plan-Execute-Verify-Replan Framework for Complex Query Resolution",
+  "authors": [
+   "Xing Zhang",
+   "Yanwei Cui",
+   "Guanghui Wang",
+   "Wei Qiu",
+   "Ziyuan Li",
+   "Fangwei Han",
+   "Yajing Huang",
+   "Hengzhi Qiu",
+   "Bing Zhu",
+   "Peiyang He"
+  ],
+  "published": "2026-03-12",
+  "comment": "ICLR 2026 Workshop on MALGAI",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00129": {
+  "source": "arXiv API",
+  "id": "2510.12120",
+  "url": "https://arxiv.org/abs/2510.12120",
+  "title": "Towards Engineering Multi-Agent LLMs: A Protocol-Driven Approach",
+  "authors": [
+   "Zhenyu Mao",
+   "Jacky Keung",
+   "Fengji Zhang",
+   "Shuo Liu",
+   "Yifei Wang",
+   "Jialong Li"
+  ],
+  "published": "2025-10-14",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00130": {
+  "source": "arXiv API",
+  "id": "2607.07989",
+  "url": "https://arxiv.org/abs/2607.07989",
+  "title": "Who Broke the System? Failure Localization in LLM-Based Multi-Agent Systems",
+  "authors": [
+   "Yufei Xia",
+   "Anjun Gao",
+   "Yueyang Quan",
+   "Zhuqing Liu",
+   "Minghong Fang"
+  ],
+  "published": "2026-07-08",
+  "comment": "To appear in COLM 2026",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00131": {
+  "source": "arXiv API",
+  "id": "2604.07821",
+  "url": "https://arxiv.org/abs/2604.07821",
+  "title": "More Capable, Less Cooperative? When LLMs Fail At Zero-Cost Collaboration",
+  "authors": [
+   "Advait Yadav",
+   "Sid Black",
+   "Oliver Sourbut"
+  ],
+  "published": "2026-04-09",
+  "comment": "Accepted to the ICML 2026 main conference",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00133": {
+  "source": "arXiv API",
+  "id": "2603.21522",
+  "url": "https://arxiv.org/abs/2603.21522",
+  "title": "Efficient Failure Management for Multi-Agent Systems with Reasoning Trace Representation",
+  "authors": [
+   "Lingzhe Zhang",
+   "Tong Jia",
+   "Mingyu Wang",
+   "Weijie Hong",
+   "Chiming Duan",
+   "Minghua He",
+   "Rongqian Wang",
+   "Xi Peng",
+   "Meiling Wang",
+   "Gong Zhang",
+   "Renhai Chen",
+   "Ying Li"
+  ],
+  "published": "2026-03-23",
+  "comment": "Accepted by FSE'26-IVR",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00134": {
+  "source": "arXiv API",
+  "id": "2604.19278",
+  "url": "https://arxiv.org/abs/2604.19278",
+  "title": "Explicit Trait Inference for Multi-Agent Coordination",
+  "authors": [
+   "Suhaib Abdurahman",
+   "Etsuko Ishii",
+   "Katerina Margatina",
+   "Divya Bhargavi",
+   "Monica Sunkara",
+   "Yi Zhang"
+  ],
+  "published": "2026-04-21",
+  "comment": "Accepted at ACL 2026 Main Conference",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00135": {
+  "source": "arXiv API",
+  "id": "2508.14635",
+  "url": "https://arxiv.org/abs/2508.14635",
+  "title": "Can LLM Agents Solve Collaborative Tasks? A Study on Urgency-Aware Planning and Coordination",
+  "authors": [
+   "Jo\u00e3o Vitor de Carvalho Silva",
+   "Douglas G. Macharet"
+  ],
+  "published": "2025-08-20",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00136": {
+  "source": "arXiv API",
+  "id": "2611.17820",
+  "url": "https://arxiv.org/abs/2611.17820",
+  "title": "Aligning AI Teams",
+  "authors": [
+   "Siddarth Srinivasan",
+   "Morgan Jane Matthews",
+   "Jascha Sohl-Dickstein",
+   "Erik Jones"
+  ],
+  "published": "2026-11-13",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00137": {
+  "source": "arXiv API",
+  "id": "2408.15971",
+  "url": "https://arxiv.org/abs/2408.15971",
+  "title": "BattleAgentBench: A Benchmark for Evaluating Cooperation and Competition Capabilities of Language Models in Multi-Agent Systems",
+  "authors": [
+   "Wei Wang",
+   "Dan Zhang",
+   "Tao Feng",
+   "Boyan Wang",
+   "Jie Tang"
+  ],
+  "published": "2024-08-28",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00138": {
+  "source": "arXiv API",
+  "id": "2502.18439",
+  "url": "https://arxiv.org/abs/2502.18439",
+  "title": "MAPoRL: Multi-Agent Post-Co-Training for Collaborative Large Language Models with Reinforcement Learning",
+  "authors": [
+   "Chanwoo Park",
+   "Seungju Han",
+   "Xingzhi Guo",
+   "Asuman Ozdaglar",
+   "Kaiqing Zhang",
+   "Joo-Kyung Kim"
+  ],
+  "published": "2025-02-25",
+  "comment": "version for ACL",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00139": {
+  "source": "arXiv API",
+  "id": "2502.20073",
+  "url": "https://arxiv.org/abs/2502.20073",
+  "title": "Collab-Overcooked: Benchmarking and Evaluating Large Language Models as Collaborative Agents",
+  "authors": [
+   "Haochen Sun",
+   "Shuwen Zhang",
+   "Lujie Niu",
+   "Lei Ren",
+   "Hao Xu",
+   "Hao Fu",
+   "Fangkun Zhao",
+   "Caixia Yuan",
+   "Xiaojie Wang"
+  ],
+  "published": "2025-02-27",
+  "comment": "Accepted to EMNLP 2025 Main Conference. Camera-Ready Version. 30 pages, 17 figures",
+  "journal_ref": "",
+  "doi": "10.18653/v1/2025.emnlp-main.249",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00140": {
+  "source": "arXiv API",
+  "id": "2402.16499",
+  "url": "https://arxiv.org/abs/2402.16499",
+  "title": "LLMArena: Assessing Capabilities of Large Language Models in Dynamic Multi-Agent Environments",
+  "authors": [
+   "Junzhe Chen",
+   "Xuming Hu",
+   "Shuodi Liu",
+   "Shiyu Huang",
+   "Wei-Wei Tu",
+   "Zhaofeng He",
+   "Lijie Wen"
+  ],
+  "published": "2024-02-26",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00142": {
+  "source": "arXiv API",
+  "id": "2507.08616",
+  "url": "https://arxiv.org/abs/2507.08616",
+  "title": "AgentsNet: Coordination and Collaborative Reasoning in Multi-Agent LLMs",
+  "authors": [
+   "Florian Gr\u00f6tschla",
+   "Luis M\u00fcller",
+   "Jan T\u00f6nshoff",
+   "Mikhail Galkin",
+   "Bryan Perozzi"
+  ],
+  "published": "2025-07-11",
+  "comment": "Preprint",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00143": {
+  "source": "arXiv API",
+  "id": "2412.20145",
+  "url": "https://arxiv.org/abs/2412.20145",
+  "title": "Efficient Multi-Agent Collaboration with Tool Use for Online Planning in Complex Table Question Answering",
+  "authors": [
+   "Wei Zhou",
+   "Mohsen Mesgar",
+   "Annemarie Friedrich",
+   "Heike Adel"
+  ],
+  "published": "2024-12-28",
+  "comment": "Accepted at NAACL 2025 Findings",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00144": {
+  "source": "arXiv API",
+  "id": "2505.12371",
+  "url": "https://arxiv.org/abs/2505.12371",
+  "title": "MedAgentBoard: Benchmarking Multi-Agent Collaboration with Conventional Methods for Diverse Medical Tasks",
+  "authors": [
+   "Yinghao Zhu",
+   "Ziyi He",
+   "Haoran Hu",
+   "Xiaochen Zheng",
+   "Xichen Zhang",
+   "Zixiang Wang",
+   "Junyi Gao",
+   "Liantao Ma",
+   "Lequan Yu"
+  ],
+  "published": "2025-05-18",
+  "comment": "Accepted by NeurIPS 2025 Datasets & Benchmarks Track",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00145": {
+  "source": "arXiv API",
+  "id": "2604.01020",
+  "url": "https://arxiv.org/abs/2604.01020",
+  "title": "OrgAgent: Organize Your Multi-Agent System like a Company",
+  "authors": [
+   "Yiru Wang",
+   "Xinyue Shen",
+   "Yaohui Han",
+   "Michael Backes",
+   "Pin-Yu Chen",
+   "Tsung-Yi Ho"
+  ],
+  "published": "2026-04-01",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00147": {
+  "source": "arXiv API",
+  "id": "2609.15161",
+  "url": "https://arxiv.org/abs/2609.15161",
+  "title": "EMR: Self-Evolving Medical Multi-Agent System via Experience Mining and Reuse",
+  "authors": [
+   "Dongsheng Shi",
+   "Yue Li",
+   "Xin Yi",
+   "Linlin Wang"
+  ],
+  "published": "2026-09-14",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00149": {
+  "source": "arXiv API",
+  "id": "2510.04886",
+  "url": "https://arxiv.org/abs/2510.04886",
+  "title": "Where Did It All Go Wrong? A Hierarchical Look into Multi-Agent Error Attribution",
+  "authors": [
+   "Adi Banerjee",
+   "Anirudh Nair",
+   "Tarik Borogovac"
+  ],
+  "published": "2025-10-06",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00152": {
+  "source": "arXiv API",
+  "id": "2601.05890",
+  "url": "https://arxiv.org/abs/2601.05890",
+  "title": "StackPlanner: A Centralized Hierarchical Multi-Agent System with Task-Experience Memory Management",
+  "authors": [
+   "Ruizhe Zhang",
+   "Xinke Jiang",
+   "Zhibang Yang",
+   "Zhixin Zhang",
+   "Jiaran Gao",
+   "Yuzhen Xiao",
+   "Tao Feng",
+   "Yue Fang",
+   "Yuxuan Liu",
+   "Ruiqing Li",
+   "Hongbin Lai",
+   "Huheng Huang",
+   "Xu Chu",
+   "Junfeng Zhao",
+   "Yasha Wang"
+  ],
+  "published": "2026-01-09",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00153": {
+  "source": "arXiv API",
+  "id": "2501.06322",
+  "url": "https://arxiv.org/abs/2501.06322",
+  "title": "Multi-Agent Collaboration Mechanisms: A Survey of LLMs",
+  "authors": [
+   "Khanh-Tung Tran",
+   "Dung Dao",
+   "Minh-Duong Nguyen",
+   "Quoc-Viet Pham",
+   "Barry O'Sullivan",
+   "Hoang D. Nguyen"
+  ],
+  "published": "2025-01-10",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00156": {
+  "source": "arXiv API",
+  "id": "2402.01680",
+  "url": "https://arxiv.org/abs/2402.01680",
+  "title": "Large Language Model based Multi-Agents: A Survey of Progress and Challenges",
+  "authors": [
+   "Taicheng Guo",
+   "Xiuying Chen",
+   "Yaqi Wang",
+   "Ruidi Chang",
+   "Shichao Pei",
+   "Nitesh V. Chawla",
+   "Olaf Wiest",
+   "Xiangliang Zhang"
+  ],
+  "published": "2024-01-21",
+  "comment": "This work is ongoing and we welcome your contribution!",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00157": {
+  "source": "arXiv API",
+  "id": "2502.16804",
+  "url": "https://arxiv.org/abs/2502.16804",
+  "title": "Multi-Agent Autonomous Driving Systems with Large Language Models: A Survey of Recent Advances",
+  "authors": [
+   "Yaozu Wu",
+   "Dongyuan Li",
+   "Yankai Chen",
+   "Renhe Jiang",
+   "Henry Peng Zou",
+   "Wei-Chieh Huang",
+   "Yangning Li",
+   "Liancheng Fang",
+   "Zhen Wang",
+   "Philip S. Yu"
+  ],
+  "published": "2025-02-24",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00158": {
+  "source": "arXiv API",
+  "id": "2502.14321",
+  "url": "https://arxiv.org/abs/2502.14321",
+  "title": "Beyond Self-Talk: A Communication-Centric Survey of LLM-Based Multi-Agent Systems",
+  "authors": [
+   "Bingyu Yan",
+   "Zhibo Zhou",
+   "Litian Zhang",
+   "Lian Zhang",
+   "Ziyi Zhou",
+   "Dezhuang Miao",
+   "Zhoujun Li",
+   "Chaozhuo Li",
+   "Xiaoming Zhang"
+  ],
+  "published": "2025-02-20",
+  "comment": "The article has been accepted by Frontiers of Computer Science (FCS), with the DOI: {10.1007/s11704-026-50857-y}",
+  "journal_ref": "",
+  "doi": "10.1007/s11704-026-50857-y",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00164": {
+  "source": "arXiv API",
+  "id": "2603.22651",
+  "url": "https://arxiv.org/abs/2603.22651",
+  "title": "Benchmarking Multi-Agent LLM Architectures for Financial Document Processing: A Comparative Study of Orchestration Patterns, Cost-Accuracy Tradeoffs and Production Scaling Strategies",
+  "authors": [
+   "Siddhant Kulkarni",
+   "Yukta Kulkarni"
+  ],
+  "published": "2026-03-24",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00167": {
+  "source": "arXiv API",
+  "id": "2507.06520",
+  "url": "https://arxiv.org/abs/2507.06520",
+  "title": "Gradientsys: A Multi-Agent LLM Scheduler with ReAct Orchestration",
+  "authors": [
+   "Xinyuan Song",
+   "Zeyu Wang",
+   "Siyi Wu",
+   "Tianyu Shi",
+   "Lynn Ai"
+  ],
+  "published": "2025-07-09",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00175": {
+  "source": "arXiv API",
+  "id": "2605.03310",
+  "url": "https://arxiv.org/abs/2605.03310",
+  "title": "Coordination as an Architectural Layer for LLM-Based Multi-Agent Systems",
+  "authors": [
+   "Maksym Nechepurenko",
+   "Pavel Shuvalov"
+  ],
+  "published": "2026-05-05",
+  "comment": "31 pages, 7 figures, 4 tables. Code, traces, and production agents publicly released; see Appendix B for repository pinning",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00177": {
+  "source": "arXiv API",
+  "id": "2510.18893",
+  "url": "https://arxiv.org/abs/2510.18893",
+  "title": "CodeCRDT: Observation-Driven Coordination for Multi-Agent LLM Code Generation",
+  "authors": [
+   "Sergey Pugachev"
+  ],
+  "published": "2025-10-18",
+  "comment": "11 pages, 3 figures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00179": {
+  "source": "arXiv API",
+  "id": "2507.14928",
+  "url": "https://arxiv.org/abs/2507.14928",
+  "title": "Byzantine-Robust Decentralized Coordination of LLM Agents",
+  "authors": [
+   "Yongrae Jo",
+   "Chanik Park"
+  ],
+  "published": "2025-07-20",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00180": {
+  "source": "arXiv API",
+  "id": "2402.03578",
+  "url": "https://arxiv.org/abs/2402.03578",
+  "title": "LLM Multi-Agent Systems: Challenges and Open Problems",
+  "authors": [
+   "Shanshan Han",
+   "Qifan Zhang",
+   "Weizhao Jin",
+   "Zhaozhuo Xu"
+  ],
+  "published": "2024-02-05",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00181": {
+  "source": "arXiv API",
+  "id": "2609.31590",
+  "url": "https://arxiv.org/abs/2609.31590",
+  "title": "AgentWorld: Benchmarking Long-Horizon Collaboration of Multi-agent LLMs",
+  "authors": [
+   "Raphael Shu",
+   "Yusen Zhang",
+   "Young Min Cho",
+   "Jin Mo Yang",
+   "Yuan Yuan",
+   "Wenliang Zheng",
+   "Sharath Chandra Guntuku",
+   "Lyle Ungar",
+   "Zhou Yu",
+   "Rui Zhang"
+  ],
+  "published": "2026-09-25",
+  "comment": "Accepted at COLM 2026. Project website: https://agentworld.io",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00183": {
+  "source": "arXiv API",
+  "id": "2510.15186",
+  "url": "https://arxiv.org/abs/2510.15186",
+  "title": "MAGPIE: A benchmark for Multi-AGent contextual PrIvacy Evaluation",
+  "authors": [
+   "Gurusha Juneja",
+   "Jayanth Naga Sai Pasupulati",
+   "Alon Albalak",
+   "Wenyue Hua",
+   "William Yang Wang"
+  ],
+  "published": "2025-10-16",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00187": {
+  "source": "arXiv API",
+  "id": "2412.05449",
+  "url": "https://arxiv.org/abs/2412.05449",
+  "title": "Towards Effective GenAI Multi-Agent Collaboration: Design and Evaluation for Enterprise Applications",
+  "authors": [
+   "Raphael Shu",
+   "Nilaksh Das",
+   "Michelle Yuan",
+   "Monica Sunkara",
+   "Yi Zhang"
+  ],
+  "published": "2024-12-06",
+  "comment": "Technical report for multi-agent collaboration on AWS Bedrock Agents",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00199": {
+  "source": "arXiv API",
+  "id": "2412.17481",
+  "url": "https://arxiv.org/abs/2412.17481",
+  "title": "A Survey on LLM-based Multi-Agent System: Recent Advances and New Frontiers in Application",
+  "authors": [
+   "Shuaihang Chen",
+   "Yuanxing Liu",
+   "Wei Han",
+   "Weinan Zhang",
+   "Ting Liu"
+  ],
+  "published": "2024-12-23",
+  "comment": "13 pages, 1 figure, 3 tables",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00201": {
+  "source": "arXiv API",
+  "id": "2504.01963",
+  "url": "https://arxiv.org/abs/2504.01963",
+  "title": "LLMs Working in Harmony: A Survey on the Technological Aspects of Building Effective LLM-Based Multi Agent Systems",
+  "authors": [
+   "R. M. Aratchige",
+   "W. M. K. S. Ilmini"
+  ],
+  "published": "2025-03-13",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00205": {
+  "source": "arXiv API",
+  "id": "2605.14892",
+  "url": "https://arxiv.org/abs/2605.14892",
+  "title": "Beyond Individual Intelligence: Surveying Collaboration, Failure Attribution, and Self-Evolution in LLM-based Multi-Agent Systems",
+  "authors": [
+   "Shihao Qi",
+   "Jie Ma",
+   "Rui Xing",
+   "Wei Guo",
+   "Xiao Huang",
+   "Zhitao Gao",
+   "Jianhao Deng",
+   "Jun Liu",
+   "Lingling Zhang",
+   "Bifan Wei",
+   "Boqian Yang",
+   "Pinghui Wang",
+   "Jianwen Sun",
+   "Jing Tao",
+   "Yaqiang Wu",
+   "Hui Liu",
+   "Yu Yao",
+   "Tongliang Liu"
+  ],
+  "published": "2026-05-14",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00207": {
+  "source": "arXiv API",
+  "id": "2404.11446",
+  "url": "https://arxiv.org/abs/2404.11446",
+  "title": "Open-Ended Wargames with Large Language Models",
+  "authors": [
+   "Daniel P. Hogan",
+   "Andrea Brennen"
+  ],
+  "published": "2024-04-17",
+  "comment": "15 pages, 2 figures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00208": {
+  "source": "arXiv API",
+  "id": "2609.16189",
+  "url": "https://arxiv.org/abs/2609.16189",
+  "title": "Position: AI Is Not Ready for Strategic Conflicts",
+  "authors": [
+   "Mark Riedl",
+   "Glenn Matlin"
+  ],
+  "published": "2026-07-31",
+  "comment": "Published at the Social Sim'26 Workshop at COLM 2026. 4 pages body (22 pages total including appendices)",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00209": {
+  "source": "arXiv API",
+  "id": "2509.17192",
+  "url": "https://arxiv.org/abs/2509.17192",
+  "title": "Shall We Play a Game? Language Models for Open-ended Wargames",
+  "authors": [
+   "Glenn Matlin",
+   "Isaac Song",
+   "Yixiong Hao",
+   "Parv Mahajan",
+   "Evan Montoya",
+   "Ryan Bard",
+   "Stuart R. Topp",
+   "Anthony Wen-Ming Zang",
+   "Mohammed Rehan Parwani",
+   "Soham Shetty",
+   "Mark Riedl"
+  ],
+  "published": "2025-09-21",
+  "comment": "49 pages (9-page body), 3 figures. Published at the Social Sim'26 Workshop at COLM 2026 (non-archival)",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00210": {
+  "source": "arXiv API",
+  "id": "2506.10264",
+  "url": "https://arxiv.org/abs/2506.10264",
+  "title": "WGSR-Bench: Wargame-based Game-theoretic Strategic Reasoning Benchmark for Large Language Models",
+  "authors": [
+   "Qiyue Yin",
+   "Pei Xu",
+   "Qiaozhe Li",
+   "Shengda Liu",
+   "Shengqi Shen",
+   "Tong Wang",
+   "Yihong Han",
+   "Xiaonan Zhao",
+   "Likun Yang",
+   "Shiyue Cao",
+   "Shiyu Qiu",
+   "Yuxuan Liu",
+   "Shizhao Yu",
+   "Lei Cui",
+   "Chengxin Yan",
+   "Jie Sun",
+   "Xiangquan Tang",
+   "Kaiqi Huang"
+  ],
+  "published": "2025-06-12",
+  "comment": "15 pages, 17 figures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00211": {
+  "source": "arXiv API",
+  "id": "2401.03408",
+  "url": "https://arxiv.org/abs/2401.03408",
+  "title": "Escalation Risks from Language Models in Military and Diplomatic Decision-Making",
+  "authors": [
+   "Juan-Pablo Rivera",
+   "Gabriel Mukobi",
+   "Anka Reuel",
+   "Max Lamparth",
+   "Chandler Smith",
+   "Jacquelyn Schneider"
+  ],
+  "published": "2024-01-07",
+  "comment": "10 pages body, 57 pages appendix, 46 figures, 11 tables",
+  "journal_ref": "The 2024 ACM Conference on Fairness, Accountability, and Transparency (FAccT 24), June 3-6, 2024, Rio de Janeiro, Brazil",
+  "doi": "10.1145/3630106.3658942",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00213": {
+  "source": "arXiv API",
+  "id": "2508.01056",
+  "url": "https://arxiv.org/abs/2508.01056",
+  "title": "Managing Escalation in Off-the-Shelf Large Language Models",
+  "authors": [
+   "Sebastian Elbaum",
+   "Jonathan Panter"
+  ],
+  "published": "2025-08-01",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00215": {
+  "source": "arXiv API",
+  "id": "2603.02128",
+  "url": "https://arxiv.org/abs/2603.02128",
+  "title": "LLMs as Strategic Actors: Behavioral Alignment, Risk Calibration, and Argumentation Framing in Geopolitical Simulations",
+  "authors": [
+   "Veronika Solopova",
+   "Viktoria Skorik",
+   "Maksym Tereshchenko",
+   "Alina Haidun",
+   "Ostap Vykhopen"
+  ],
+  "published": "2026-03-02",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00216": {
+  "source": "arXiv API",
+  "id": "2605.03604",
+  "url": "https://arxiv.org/abs/2605.03604",
+  "title": "Multi-Agent Strategic Games with LLMs",
+  "authors": [
+   "Maxim Chupilkin"
+  ],
+  "published": "2026-05-05",
+  "comment": "29 pages, 6 figures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00217": {
+  "source": "arXiv API",
+  "id": "2407.01231",
+  "url": "https://arxiv.org/abs/2407.01231",
+  "title": "MIRAI: Evaluating LLM Agents for Event Forecasting",
+  "authors": [
+   "Chenchen Ye",
+   "Ziniu Hu",
+   "Yihe Deng",
+   "Zijie Huang",
+   "Mingyu Derek Ma",
+   "Yanqiao Zhu",
+   "Wei Wang"
+  ],
+  "published": "2024-07-01",
+  "comment": "66 pages, 8 figures, 6 tables; Website: https://mirai-llm.github.io/",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00219": {
+  "source": "arXiv API",
+  "id": "2606.31665",
+  "url": "https://arxiv.org/abs/2606.31665",
+  "title": "ForecastAgentSearch: Towards a Multi-Expert Agent Search System for Geopolitical Event Forecasting",
+  "authors": [
+   "Miaomiao Cai",
+   "He Chang",
+   "Yunshan Ma",
+   "See-kiong Ng"
+  ],
+  "published": "2026-06-30",
+  "comment": "",
+  "journal_ref": "SIGIR 2026 AgentSearch Workshop",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00220": {
+  "source": "arXiv API",
+  "id": "2601.00430",
+  "url": "https://arxiv.org/abs/2601.00430",
+  "title": "Toward Better Temporal Structures for Geopolitical Events Forecasting",
+  "authors": [
+   "Kian Ahrabian",
+   "Eric Boxer",
+   "Jay Pujara"
+  ],
+  "published": "2026-01-01",
+  "comment": "18 pages, 15 figures, 3 tables",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00224": {
+  "source": "arXiv API",
+  "id": "2505.09852",
+  "url": "https://arxiv.org/abs/2505.09852",
+  "title": "Do Large Language Models Know Conflict? Investigating Parametric vs. Non-Parametric Knowledge of LLMs for Conflict Forecasting",
+  "authors": [
+   "Apollinaire Poli Nemkova",
+   "Sarath Chandra Lingareddy",
+   "Sagnik Ray Choudhury",
+   "Mark V. Albert"
+  ],
+  "published": "2025-05-14",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00226": {
+  "source": "arXiv API",
+  "id": "2606.15999",
+  "url": "https://arxiv.org/abs/2606.15999",
+  "title": "U.S. Technological Containment and the Rise of China's Open AI Ecosystem",
+  "authors": [
+   "Wang Jin",
+   "Nadav Kunievsky",
+   "Bowen Lou",
+   "Tianshu Sun",
+   "James Evans"
+  ],
+  "published": "2026-06-14",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00227": {
+  "source": "arXiv API",
+  "id": "2510.19801",
+  "url": "https://arxiv.org/abs/2510.19801",
+  "title": "The Feasibility of Training Sovereign Language Models in the Global South: A Study of Brazil and Mexico",
+  "authors": [
+   "Sandra Malagon",
+   "Monica A. Ulloa Ruiz",
+   "Tatiana Elizabeth Sandoval Plaza",
+   "Gabriel Rafael Rosario Bol\u00edvar",
+   "Valentina Garc\u00eda Mesa",
+   "Ivanna Alvarado Morales"
+  ],
+  "published": "2025-10-22",
+  "comment": "11 pages, 3 figures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00228": {
+  "source": "arXiv API",
+  "id": "2610.05238",
+  "url": "https://arxiv.org/abs/2610.05238",
+  "title": "The Law of DeepSeek",
+  "authors": [
+   "Jyh-An Lee",
+   "Xuan Sun"
+  ],
+  "published": "2026-10-04",
+  "comment": "",
+  "journal_ref": "Transnational Law & Contemporary Problems, Volume 35, Issue 2, 2026",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00231": {
+  "source": "arXiv API",
+  "id": "2510.01115",
+  "url": "https://arxiv.org/abs/2510.01115",
+  "title": "Exploring Network-Knowledge Graph Duality: A Case Study in Agentic Supply Chain Risk Analysis",
+  "authors": [
+   "Evan Heus",
+   "Rick Bookstaber",
+   "Dhruv Sharma"
+  ],
+  "published": "2025-10-01",
+  "comment": "Accepted to the 2nd Workshop on LLMs and Generative AI in Finance: International Conference on AI in Finance(ICAIF) 2025;7 pages, 3 figures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00238": {
+  "source": "arXiv API",
+  "id": "2502.16879",
+  "url": "https://arxiv.org/abs/2502.16879",
+  "title": "A Multi-LLM-Agent-Based Framework for Economic and Public Policy Analysis",
+  "authors": [
+   "Yuzhi Hao",
+   "Danyang Xie"
+  ],
+  "published": "2025-02-24",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00241": {
+  "source": "arXiv API",
+  "id": "2609.34890",
+  "url": "https://arxiv.org/abs/2609.34890",
+  "title": "KITA AI: A Multi-Agent LLM System for Pluralistic Policy Deliberation",
+  "authors": [
+   "Arnau Mayoral-Macau",
+   "Jiaqi Lai",
+   "Manala Tyobeka",
+   "Vukosi Marivate",
+   "William Chandra Tjhi",
+   "Georgina Curto"
+  ],
+  "published": "2026-09-28",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00275": {
+  "source": "arXiv API",
+  "id": "2407.11638",
+  "url": "https://arxiv.org/abs/2407.11638",
+  "title": "A Comprehensive Evaluation of Large Language Models on Temporal Event Forecasting",
+  "authors": [
+   "He Chang",
+   "Chenchen Ye",
+   "Zhulin Tao",
+   "Jie Wu",
+   "Zhengmao Yang",
+   "Yunshan Ma",
+   "Xianglin Huang",
+   "Tat-Seng Chua"
+  ],
+  "published": "2024-07-16",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00306": {
+  "source": "arXiv API",
+  "id": "2501.10114",
+  "url": "https://arxiv.org/abs/2501.10114",
+  "title": "Infrastructure for AI Agents",
+  "authors": [
+   "Alan Chan",
+   "Kevin Wei",
+   "Sihao Huang",
+   "Nitarshan Rajkumar",
+   "Elija Perrier",
+   "Seth Lazar",
+   "Gillian K. Hadfield",
+   "Markus Anderljung"
+  ],
+  "published": "2025-01-17",
+  "comment": "Accepted to TMLR",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00307": {
+  "source": "arXiv API",
+  "id": "2602.10900",
+  "url": "https://arxiv.org/abs/2602.10900",
+  "title": "AI Infrastructure Sovereignty",
+  "authors": [
+   "Sergio Cruzes"
+  ],
+  "published": "2026-02-11",
+  "comment": "27 pages, 7 figures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00400": {
+  "source": "arXiv API",
+  "id": "2601.14566",
+  "url": "https://arxiv.org/abs/2601.14566",
+  "title": "SCSimulator: An Exploratory Visual Analytics Framework for Partner Selection in Supply Chains through LLM-driven Multi-Agent Simulation",
+  "authors": [
+   "Shenghan Gao",
+   "Junye Wang",
+   "Junjie Xiong",
+   "Yun Jiang",
+   "Yun Fang",
+   "Qifan Hu",
+   "Baolong Liu",
+   "Quan Li"
+  ],
+  "published": "2026-01-21",
+  "comment": "ACM IUI 2026",
+  "journal_ref": "",
+  "doi": "10.1145/3742413.3789061",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00401": {
+  "source": "arXiv API",
+  "id": "2610.32060",
+  "url": "https://arxiv.org/abs/2610.32060",
+  "title": "Understanding Communication Failures in Multi-Agent LLM Systems",
+  "authors": [
+   "Priya Pitre",
+   "Jun Hou",
+   "Yi Fang",
+   "Naren Ramakrishnan",
+   "Xuan Wang"
+  ],
+  "published": "2026-10-23",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00402": {
+  "source": "arXiv API",
+  "id": "2503.13657",
+  "url": "https://arxiv.org/abs/2503.13657",
+  "title": "Why Do Multi-Agent LLM Systems Fail?",
+  "authors": [
+   "Mert Cemri",
+   "Melissa Z. Pan",
+   "Shuyi Yang",
+   "Lakshya A. Agrawal",
+   "Bhavya Chopra",
+   "Rishabh Tiwari",
+   "Kurt Keutzer",
+   "Aditya Parameswaran",
+   "Dan Klein",
+   "Kannan Ramchandran",
+   "Matei Zaharia",
+   "Joseph E. Gonzalez",
+   "Ion Stoica"
+  ],
+  "published": "2025-03-17",
+  "comment": "ArXiv v3",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00404": {
+  "source": "arXiv API",
+  "id": "2604.11041",
+  "url": "https://arxiv.org/abs/2604.11041",
+  "title": "From Topology to Trajectory: LLM-Driven World Models For Supply Chain Resilience",
+  "authors": [
+   "Jia Luo"
+  ],
+  "published": "2026-04-13",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00406": {
+  "source": "arXiv API",
+  "id": "2610.19342",
+  "url": "https://arxiv.org/abs/2610.19342",
+  "title": "Why Do Agent Teams Fail Across Boundaries? A Failure Taxonomy for Agent-to-Agent Systems with Private States",
+  "authors": [
+   "Sarath Shekkizhar",
+   "Prathyusha Jwalapuram",
+   "Zixuan Ke",
+   "Vaidehi Patil",
+   "Jiayu Wang",
+   "Srijan Bansal",
+   "Trong Huy Nguyen",
+   "Dingfeng Jiang",
+   "Dongqi Liu",
+   "Ruochen Zhao",
+   "Wei Lu",
+   "Giuseppe Carenini",
+   "Mohit Bansal",
+   "Silvio Savarese",
+   "Shafiq Joty"
+  ],
+  "published": "2026-10-14",
+  "comment": "20 pages, 7 figures, 4 tables. Run logs: https://huggingface.co/datasets/a2a-salesforce/a2-failures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00076": {
+  "source": "arXiv API",
+  "id": "2407.14981",
+  "url": "https://arxiv.org/abs/2407.14981",
+  "title": "Open Problems in Technical AI Governance",
+  "authors": [
+   "Anka Reuel",
+   "Ben Bucknall",
+   "Stephen Casper",
+   "Tim Fist",
+   "Lisa Soder",
+   "Onni Aarne",
+   "Lewis Hammond",
+   "Lujain Ibrahim",
+   "Alan Chan",
+   "Peter Wills",
+   "Markus Anderljung",
+   "Ben Garfinkel",
+   "Lennart Heim",
+   "Andrew Trask",
+   "Gabriel Mukobi",
+   "Rylan Schaeffer",
+   "Mauricio Baker",
+   "Sara Hooker",
+   "Irene Solaiman",
+   "Alexandra Sasha Luccioni",
+   "Nitarshan Rajkumar",
+   "Nicolas Mo\u00ebs",
+   "Jeffrey Ladish",
+   "David Bau",
+   "Paul Bricman",
+   "Neel Guha",
+   "Jessica Newman",
+   "Yoshua Bengio",
+   "Tobin South",
+   "Alex Pentland",
+   "Sanmi Koyejo",
+   "Mykel J. Kochenderfer",
+   "Robert Trager"
+  ],
+  "published": "2024-07-20",
+  "comment": "Ben Bucknall and Anka Reuel contributed equally and share the first author position",
+  "journal_ref": "Transactions on Machine Learning Research, 2025",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": false,
+  "result": "PASS",
+  "manual_check": "arXiv first version 2024 (record year 2025 = journal publication, TMLR); both within the 2019-2026 range"
+ },
+ "R00154": {
+  "source": "arXiv API",
+  "id": "2504.14520",
+  "url": "https://arxiv.org/abs/2504.14520",
+  "title": "Meta-Thinking in LLMs via Multi-Agent Reinforcement Learning: A Survey",
+  "authors": [
+   "Ahsan Bilal",
+   "Muhammad Ahmed Mohsin",
+   "Muhammad Umer",
+   "Muhammad Awais Khan Bangash",
+   "Muhammad Ali Jamshed"
+  ],
+  "published": "2025-04-20",
+  "comment": "Submitted to IEEE Transactions on Artificial Intelligence",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00155": {
+  "source": "arXiv API",
+  "id": "2502.14743",
+  "url": "https://arxiv.org/abs/2502.14743",
+  "title": "Multi-Agent Coordination across Diverse Applications: A Survey",
+  "authors": [
+   "Lijun Sun",
+   "Yijun Yang",
+   "Qiqi Duan",
+   "Yuhui Shi",
+   "Chao Lyu",
+   "Yu-Cheng Chang",
+   "Chin-Teng Lin",
+   "Yang Shen"
+  ],
+  "published": "2025-02-20",
+  "comment": "23 pages, 4 figures, 2 tables",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00159": {
+  "source": "arXiv API",
+  "id": "2505.21116",
+  "url": "https://arxiv.org/abs/2505.21116",
+  "title": "Creativity in LLM-based Multi-Agent Systems: A Survey",
+  "authors": [
+   "Yi-Cheng Lin",
+   "Kang-Chieh Chen",
+   "Zhe-Yan Li",
+   "Tzu-Heng Wu",
+   "Tzu-Hsuan Wu",
+   "Kuan-Yu Chen",
+   "Hung-yi Lee",
+   "Yun-Nung Chen"
+  ],
+  "published": "2025-05-27",
+  "comment": "23 pages",
+  "journal_ref": "Proceedings of the 2025 Conference on Empirical Methods in Natural Language Processing (EMNLP 2025), pages 27572-27595",
+  "doi": "10.18653/v1/2025.emnlp-main.1403",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00184": {
+  "source": "arXiv API",
+  "id": "2610.40293",
+  "url": "https://arxiv.org/abs/2610.40293",
+  "title": "MAServeBench: Benchmarking Multi-Agent LLM Serving Systems with Hierarchical Collaboration Workloads",
+  "authors": [
+   "Shengxuan Qiu",
+   "Haochen Huang",
+   "Shuzhang Zhong",
+   "Zizhuo Fu",
+   "Zebin Yang",
+   "Meng Li"
+  ],
+  "published": "2026-10-29",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00186": {
+  "source": "arXiv API",
+  "id": "2510.04980",
+  "url": "https://arxiv.org/abs/2510.04980",
+  "title": "LLM-Hanabi: Evaluating Multi-Agent Gameplays with Theory-of-Mind and Rationale Inference in Imperfect Information Collaboration Game",
+  "authors": [
+   "Fangzhou Liang",
+   "Tianshi Zheng",
+   "Chunkit Chan",
+   "Yauwai Yim",
+   "Yangqiu Song"
+  ],
+  "published": "2025-10-06",
+  "comment": "EMNLP 2025 Wordplay",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00198": {
+  "source": "arXiv API",
+  "id": "2601.12538",
+  "url": "https://arxiv.org/abs/2601.12538",
+  "title": "A Survey of Agentic Reasoning for Large Language Models: Towards Recursively Self-Improving and Collective Agents",
+  "authors": [
+   "Tianxin Wei",
+   "Ting-Wei Li",
+   "Zhining Liu",
+   "Xuying Ning",
+   "Ze Yang",
+   "Jiaru Zou",
+   "Zhichen Zeng",
+   "Ruizhong Qiu",
+   "Xiao Lin",
+   "Dongqi Fu",
+   "Zihao Li",
+   "Mengting Ai",
+   "Duo Zhou",
+   "Wenxuan Bao",
+   "Yunzhe Li",
+   "Gaotang Li",
+   "Cheng Qian",
+   "Yu Wang",
+   "Xiangru Tang",
+   "Yin Xiao",
+   "Liri Fang",
+   "Hui Liu",
+   "Xianfeng Tang",
+   "Yuji Zhang",
+   "Chi Wang",
+   "Jiaxuan You",
+   "Heng Ji",
+   "Hanghang Tong",
+   "Jingrui He"
+  ],
+  "published": "2026-01-18",
+  "comment": "Accepted by TMLR. Project: https://github.com/weitianxin/Awesome-Agentic-Reasoning",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00218": {
+  "source": "arXiv API",
+  "id": "2610.04798",
+  "url": "https://arxiv.org/abs/2610.04798",
+  "title": "Forecasting Cybersecurity Incidents Using Geopolitical Data and Large Language Models",
+  "authors": [
+   "Mark Fesenko",
+   "Abdullah Garra",
+   "Yaniv Harel",
+   "Mahmood Sharif"
+  ],
+  "published": "2026-10-03",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00233": {
+  "source": "arXiv API",
+  "id": "2505.23847",
+  "url": "https://arxiv.org/abs/2505.23847",
+  "title": "Seven Security Challenges in Cross-domain Multi-agent LLM Systems",
+  "authors": [
+   "Ronny Ko",
+   "Jiseong Jeong",
+   "Shuyuan Zheng",
+   "Chuan Xiao",
+   "Tae-Wan Kim",
+   "Makoto Onizuka",
+   "Won-Yong Shin"
+  ],
+  "published": "2025-05-28",
+  "comment": "",
+  "journal_ref": "npj AI(2026)",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00243": {
+  "source": "arXiv API",
+  "id": "2503.09639",
+  "url": "https://arxiv.org/abs/2503.09639",
+  "title": "Can A Society of Generative Agents Simulate Human Behavior and Inform Public Health Policy? A Case Study on Vaccine Hesitancy",
+  "authors": [
+   "Abe Bohan Hou",
+   "Hongru Du",
+   "Yichen Wang",
+   "Jingyu Zhang",
+   "Zixiao Wang",
+   "Paul Pu Liang",
+   "Daniel Khashabi",
+   "Lauren Gardner",
+   "Tianxing He"
+  ],
+  "published": "2025-03-12",
+  "comment": "Accepted to COLM 2025",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00245": {
+  "source": "arXiv API",
+  "id": "2601.06111",
+  "url": "https://arxiv.org/abs/2601.06111",
+  "title": "LLM Powered Social Digital Twins: A Framework for Simulating Population Behavioral Response to Policy Interventions",
+  "authors": [
+   "Fatima Koaik",
+   "Aayush Gupta",
+   "Farahan Raza Sheikh"
+  ],
+  "published": "2026-01-03",
+  "comment": "13 pages, 1 figure, 4 tables",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00247": {
+  "source": "arXiv API",
+  "id": "2604.17353",
+  "url": "https://arxiv.org/abs/2604.17353",
+  "title": "Hive: A Multi-Agent Infrastructure for Algorithm- and Task-Level Scaling",
+  "authors": [
+   "Zizhang Luo",
+   "Yuhao Luo",
+   "Youwei Xiao",
+   "Yansong Xu",
+   "Runlin Guo",
+   "Yun Liang"
+  ],
+  "published": "2026-04-19",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00256": {
+  "source": "arXiv API",
+  "id": "2404.01230",
+  "url": "https://arxiv.org/abs/2404.01230",
+  "title": "LLM as a Mastermind: A Survey of Strategic Reasoning with Large Language Models",
+  "authors": [
+   "Yadong Zhang",
+   "Shaoguang Mao",
+   "Tao Ge",
+   "Xun Wang",
+   "Adrian de Wynter",
+   "Yan Xia",
+   "Wenshan Wu",
+   "Ting Song",
+   "Man Lan",
+   "Furu Wei"
+  ],
+  "published": "2024-04-01",
+  "comment": "9 pages, 5 figures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00265": {
+  "source": "arXiv API",
+  "id": "2605.29512",
+  "url": "https://arxiv.org/abs/2605.29512",
+  "title": "MINDGAMES: A Live Arena for Evaluating Social and Strategic Reasoning in Multi-Agent LLMs",
+  "authors": [
+   "Kevin Wang",
+   "Anna Th\u00f6ni",
+   "Benjamin Kempinski",
+   "Bobby Cheng",
+   "Jianzhu Yao",
+   "Benjamin Finch",
+   "Leon Guertler",
+   "Viraj Nadkarni",
+   "Yihan Jiang",
+   "Aliaksei Korshuk",
+   "Alexander Buyantuev",
+   "Ilya Makarov",
+   "Siyuan Wu",
+   "Yu-Chi Cheng",
+   "Yan-Ru Ju",
+   "Ti-Rong Wu",
+   "I-Hsuan Chu",
+   "Yu-Yu Yang",
+   "I-Chen Wu",
+   "Yitian Huang",
+   "Qinlu Cao",
+   "Yiheng Sun",
+   "Yuhong Dai",
+   "Hongkun Yao",
+   "Jingxuan Fu",
+   "Jiwei Zhang",
+   "Hao Liao",
+   "Mossimo Ebeling",
+   "Govind Arun",
+   "Sadhvik Bathini",
+   "Mihir S Arya",
+   "Avinash Anish",
+   "Aditya Ranjan",
+   "Kirtana Sunil Phatnani",
+   "Paval KS",
+   "Vrushali Mehta",
+   "Aravind S",
+   "Nikhil Arora",
+   "Tanya Upadhyay",
+   "Amol Bandagale",
+   "Yuan Lu",
+   "ChunEn Hsiao",
+   "YuTing Lin",
+   "Arvin Chung",
+   "Jerry John Thomas",
+   "Mathieu Lauri\u00e8re",
+   "Leshem Choshen",
+   "Yoram Bachrach",
+   "Pramod Viswanath",
+   "Maria Polukarov",
+   "Cheston Tan",
+   "Tal Kachman",
+   "Atlas Wang"
+  ],
+  "published": "2026-05-28",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00267": {
+  "source": "arXiv API",
+  "id": "2412.06864",
+  "url": "https://arxiv.org/abs/2412.06864",
+  "title": "Political-LLM: Large Language Models in Political Science",
+  "authors": [
+   "Lincan Li",
+   "Jiaqi Li",
+   "Catherine Chen",
+   "Fred Gui",
+   "Hongjia Yang",
+   "Chenxiao Yu",
+   "Zhengguang Wang",
+   "Jianing Cai",
+   "Junlong Aaron Zhou",
+   "Bolin Shen",
+   "Alex Qian",
+   "Weixin Chen",
+   "Zhongkai Xue",
+   "Lichao Sun",
+   "Lifang He",
+   "Hanjie Chen",
+   "Kaize Ding",
+   "Zijian Du",
+   "Fangzhou Mu",
+   "Jiaxin Pei",
+   "Jieyu Zhao",
+   "Swabha Swayamdipta",
+   "Willie Neiswanger",
+   "Hua Wei",
+   "Xiyang Hu",
+   "Shixiang Zhu",
+   "Tianlong Chen",
+   "Yingzhou Lu",
+   "Yang Shi",
+   "Lianhui Qin",
+   "Tianfan Fu",
+   "Zhengzhong Tu",
+   "Yuzhe Yang",
+   "Jaemin Yoo",
+   "Jiaheng Zhang",
+   "Ryan Rossi",
+   "Liang Zhan",
+   "Liang Zhao",
+   "Emilio Ferrara",
+   "Yan Liu",
+   "Furong Huang",
+   "Xiangliang Zhang",
+   "Lawrence Rothenberg",
+   "Shuiwang Ji",
+   "Philip S. Yu",
+   "Yue Zhao",
+   "Yushun Dong"
+  ],
+  "published": "2024-12-09",
+  "comment": "54 Pages, 9 Figures",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00405": {
+  "source": "arXiv API",
+  "id": "2505.18597",
+  "url": "https://arxiv.org/abs/2505.18597",
+  "title": "LLMs for Supply Chain Management",
+  "authors": [
+   "Haojie Wang",
+   "Jiuyun Jiang",
+   "L. Jeff Hong",
+   "Guangxin Jiang"
+  ],
+  "published": "2025-05-24",
+  "comment": "",
+  "journal_ref": "",
+  "doi": "",
+  "title_sim": 1.0,
+  "year_match": true,
+  "result": "PASS"
+ },
+ "R00007": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1515/zfw-2024-0046",
+  "url": "https://doi.org/10.1515/zfw-2024-0046",
+  "handle_ok": true,
+  "title": "Geopolitics and geospatial strategies: the rise of regulatory supply chain controls for semiconductor GPN in Japan, South Korea and Taiwan",
+  "authors": [
+   "Yuko Aoyama",
+   "Eunyeong Song",
+   "Shan-yu Wang"
+  ],
+  "container": "ZFW \u2013 Advances in Economic Geography",
+  "publisher": "Walter de Gruyter GmbH",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00010": {
+  "source": "Crossref + doi.org",
+  "doi": "10.33774/apsa-2026-wxct2",
+  "url": "https://doi.org/10.33774/apsa-2026-wxct2",
+  "handle_ok": true,
+  "title": "AI, Geopolitics, and National Security (Chapter 8)",
+  "authors": [
+   "Sarah Kreps",
+   "Michael Horowitz",
+   "Ben Buchanan",
+   "Erica Lonergan"
+  ],
+  "container": "",
+  "publisher": "Cambridge University Press (CUP)",
+  "type": "posted-content",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00012": {
+  "source": "Crossref + doi.org",
+  "doi": "10.59075/jsrd.v7i9.646",
+  "url": "https://doi.org/10.59075/jsrd.v7i9.646",
+  "handle_ok": true,
+  "title": "THE U.S.\u2013CHINA SEMICONDUCTOR RIVALRY: EXPORT CONTROLS, CHINA\u2019S TECHNOLOGICAL ADAPTATION, AND STRATEGIC IMPLICATIONS",
+  "authors": [
+   "Zaigham Abbas",
+   "Dr. Fouzia Amin",
+   "Ali Ahsan Hundal"
+  ],
+  "container": "JOURNAL OF SOCIAL RESEARCH DEVELOPMENT",
+  "publisher": "Ali Institute of Research & Skills Development",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00013": {
+  "source": "Crossref + doi.org",
+  "doi": "10.68156/21ttdz17",
+  "url": "https://doi.org/10.68156/21ttdz17",
+  "handle_ok": true,
+  "title": "SEMICONDUCTOR GEOPOLITICS, TECHNO-NATIONALISM, AND STRATEGIC DECOUPLING CHINA\u2013WEST COMPETITION IN THE GLOBAL TECHNOLOGICAL ORDER",
+  "authors": [
+   "Dr. Syed Rizwan Haider Bukhari",
+   "Ehsanullah khan",
+   "Muhammad Kashif Naseem"
+  ],
+  "container": "Insights (Bhalwal) International Journal of Humanities, Management, and Social Sciences",
+  "publisher": "Global Heritage Research Center for Languages and Literature",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00014": {
+  "source": "Crossref + doi.org",
+  "doi": "10.62327/rj3nfd17t4",
+  "url": "https://doi.org/10.62327/rj3nfd17t4",
+  "handle_ok": true,
+  "title": "Weaponized Interdependence and Dynamics of Partial Decoupling: Chokepoints, Adaptation, and the Security Dilemma in Advanced Technologies",
+  "authors": [
+   "Mofei Shen"
+  ],
+  "container": "Hemispheres",
+  "publisher": "Tufts University - Tisch Library",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00025": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1111/1758-5899.13388",
+  "url": "https://doi.org/10.1111/1758-5899.13388",
+  "handle_ok": true,
+  "title": "The geopolitics of supply chains: <scp>EU</scp> efforts to ensure security of supply",
+  "authors": [
+   "Andrew Glencross"
+  ],
+  "container": "Global Policy",
+  "publisher": "Wiley",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00028": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1007/978-981-97-8209-3_8",
+  "url": "https://doi.org/10.1007/978-981-97-8209-3_8",
+  "handle_ok": true,
+  "title": "Chips on the Deck: US-China Rivalry and Reorganizing the Supply Chains of Semiconductors",
+  "authors": [
+   "Yongwook Ryu"
+  ],
+  "container": "The South China Sea: The Geo-political Epicenter of the Indo-Pacific?",
+  "publisher": "Springer Nature Singapore",
+  "type": "book-chapter",
+  "issued_year": 2025,
+  "years_seen": [
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [
+   "is-part-of"
+  ],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00029": {
+  "source": "Crossref + doi.org",
+  "doi": "10.2991/978-94-6239-642-5_51",
+  "url": "https://doi.org/10.2991/978-94-6239-642-5_51",
+  "handle_ok": true,
+  "title": "Restructuring of Supply Chains Amid De-Globalization: A Case Study of the Semiconductor Industry",
+  "authors": [
+   "Yuxuan Hong"
+  ],
+  "container": "Advances in Economics, Business and Management Research",
+  "publisher": "Atlantis Press International BV",
+  "type": "book-chapter",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [
+   "is-part-of"
+  ],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00031": {
+  "source": "Crossref + doi.org",
+  "doi": "10.65072/jebim.v1i1.3",
+  "url": "https://doi.org/10.65072/jebim.v1i1.3",
+  "handle_ok": true,
+  "title": "Impact of Geopolitical Risks on Global Supply Chain Strategies: Evidence from the Semiconductor Industry",
+  "authors": [
+   "Kamran Jamshed",
+   "Olusola David Animashaun"
+  ],
+  "container": "Journal of Emerging Business Innovation Management",
+  "publisher": "Global Scientific Hub",
+  "type": "journal-article",
+  "issued_year": 2025,
+  "years_seen": [
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00032": {
+  "result": "PASS",
+  "why": "lookup failed: HTTP Error 404: Not Found",
+  "doi": "10.34669/wi.wjds/6.3.5",
+  "manual_check": "DOI registered at DataCite; title, author (Wuttke), publisher (Weizenbaum Institute, Weizenbaum Journal of the Digital Society) and year 2026 match",
+  "source": "DataCite + doi.org",
+  "container": "",
+  "authors": []
+ },
+ "R00033": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1111/1758-5899.13096",
+  "url": "https://doi.org/10.1111/1758-5899.13096",
+  "handle_ok": true,
+  "title": "Mister Chips goes to Brussels: On the Pros and Cons of a Semiconductor Policy in the<scp>EU</scp>",
+  "authors": [
+   "Bob Hanck\u00e9",
+   "Angela Garcia Calvo"
+  ],
+  "container": "Global Policy",
+  "publisher": "Wiley",
+  "type": "journal-article",
+  "issued_year": 2022,
+  "years_seen": [
+   2022
+  ],
+  "title_sim": 0.994,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00040": {
+  "source": "Crossref + doi.org",
+  "doi": "10.31031/cojts.2024.05.000608",
+  "url": "https://doi.org/10.31031/cojts.2024.05.000608",
+  "handle_ok": true,
+  "title": "Revitalizing US Semiconductor Manufacturing: A Review of the CHIPS Act and its Implications for National Security and Economic Competitiveness",
+  "authors": [
+   "Nima Vafai"
+  ],
+  "container": "COJ Technical &amp; Scientific Research",
+  "publisher": "Crimson Publishers",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024,
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00044": {
+  "source": "Crossref + doi.org",
+  "doi": "10.17265/1548-6605/2024.07.004",
+  "url": "https://doi.org/10.17265/1548-6605/2024.07.004",
+  "handle_ok": true,
+  "title": "The Evolution and Trend of US Export Control Laws and China\u2019s Response",
+  "authors": [
+   "YANG Yueyi"
+  ],
+  "container": "US-China Law Review",
+  "publisher": "David Publishing Company",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00046": {
+  "source": "Crossref + doi.org",
+  "doi": "10.52783/crlsj.384",
+  "url": "https://doi.org/10.52783/crlsj.384",
+  "handle_ok": true,
+  "title": "Emerging Technology and Economic Security of the United States: The US Export Control Policy Toward China",
+  "authors": [],
+  "container": "Contemporary Readings in Law and Social Justice",
+  "publisher": "Science Research Society",
+  "type": "journal-article",
+  "issued_year": 2023,
+  "years_seen": [
+   2023,
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00051": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1007/s12689-021-00092-4",
+  "url": "https://doi.org/10.1007/s12689-021-00092-4",
+  "handle_ok": true,
+  "title": "The 2020 Chinese export control law: a new compliance nightmare on the foreign trade law horizon?",
+  "authors": [
+   "Dominic K\u00f6stner",
+   "Marcus Nonn"
+  ],
+  "container": "China-EU Law Journal",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article",
+  "issued_year": 2021,
+  "years_seen": [
+   2021,
+   2023
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00058": {
+  "source": "Crossref + doi.org",
+  "doi": "10.33021/aegis.v8i1.5462",
+  "url": "https://doi.org/10.33021/aegis.v8i1.5462",
+  "handle_ok": true,
+  "title": "From Global Value Chains to Strategic Autonomy: The Limit of Interdependence in the US-China Semiconductor Rivalry",
+  "authors": [
+   "Budi Riyanto",
+   "Revy Marlina"
+  ],
+  "container": "AEGIS : Journal of International Relations",
+  "publisher": "Universitas Presiden",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024,
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00063": {
+  "source": "Crossref + doi.org",
+  "doi": "10.5539/ijbm.v20n3p57",
+  "url": "https://doi.org/10.5539/ijbm.v20n3p57",
+  "handle_ok": true,
+  "title": "Big-tech Strategic Partnerships in Artificial Intelligence",
+  "authors": [
+   "Neeti Gupta",
+   "Florian Urmetzer",
+   "Shahzad Ansari"
+  ],
+  "container": "International Journal of Business and Management",
+  "publisher": "Canadian Center of Science and Education",
+  "type": "journal-article",
+  "issued_year": 2025,
+  "years_seen": [
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00064": {
+  "source": "Crossref + doi.org",
+  "doi": "10.14763/2024.2.1768",
+  "url": "https://doi.org/10.14763/2024.2.1768",
+  "handle_ok": true,
+  "title": "Platform power in AI: The evolution of cloud infrastructures in the political economy of artificial intelligence",
+  "authors": [
+   "Dieuwertje Luitse"
+  ],
+  "container": "Internet Policy Review",
+  "publisher": "Internet Policy Review, Alexander von Humboldt Institute for Internet and Society",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00065": {
+  "source": "Crossref + doi.org",
+  "doi": "10.60082/2563-4631.1110",
+  "url": "https://doi.org/10.60082/2563-4631.1110",
+  "handle_ok": true,
+  "title": "Legal Infrastructure for Inclusive Tech Development: Artificial Intelligence in the Global South",
+  "authors": [
+   "Jake Okechukwu Effoduh",
+   "Kingsley Eze",
+   "Victor Ufot"
+  ],
+  "container": "The Transnational Human Rights Review",
+  "publisher": "Osgoode Hall Law School, York University",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024,
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00066": {
+  "source": "Crossref + doi.org",
+  "doi": "10.5210/spir.v2023i0.13510",
+  "url": "https://doi.org/10.5210/spir.v2023i0.13510",
+  "handle_ok": true,
+  "title": "BIG AI: THE CLOUD AS MARKETPLACE AND INFRASTRUCTURE",
+  "authors": [
+   "Fernando N Van der Vlist",
+   "Anne Helmond",
+   "Fabian Ferrari"
+  ],
+  "container": "AoIR Selected Papers of Internet Research",
+  "publisher": "University of Illinois Libraries",
+  "type": "journal-article",
+  "issued_year": 2023,
+  "years_seen": [
+   2023,
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00067": {
+  "source": "Crossref + doi.org",
+  "doi": "10.71265/q0527965",
+  "url": "https://doi.org/10.71265/q0527965",
+  "handle_ok": true,
+  "title": "Redefining Digital Sovereignty",
+  "authors": [
+   "Chee Hae Chung"
+  ],
+  "container": "Technology and Regulation",
+  "publisher": "Open Press Tilburg University",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 0.385,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS",
+  "manual_check": "Crossref stores the subtitle separately; title + subtitle match"
+ },
+ "R00074": {
+  "source": "Crossref + doi.org",
+  "doi": "10.64153/gtla9857",
+  "url": "https://doi.org/10.64153/gtla9857",
+  "handle_ok": true,
+  "title": "China\u2019s outbound AI strategy starts with models and governance and ends with chips",
+  "authors": [
+   "Alicia Garc\u00eda-Herrero",
+   "Th\u00e9o Storella"
+  ],
+  "container": "Analysis 2026",
+  "publisher": "Bruegel",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00077": {
+  "source": "Crossref + doi.org",
+  "doi": "10.70393/6a69656173.333733",
+  "url": "https://doi.org/10.70393/6a69656173.333733",
+  "handle_ok": true,
+  "title": "AI Chips and the Economics of Computer",
+  "authors": [
+   "Wenqiang Lu"
+  ],
+  "container": "Journal of Industrial Engineering and Applied Science",
+  "publisher": "Southern United Academy of Sciences Limited",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00083": {
+  "source": "Crossref + doi.org",
+  "doi": "10.3389/frai.2026.1796682",
+  "url": "https://doi.org/10.3389/frai.2026.1796682",
+  "handle_ok": true,
+  "title": "Sovereign AI supercomputers: a global landscape review of unprecedented biomedical research infrastructure",
+  "authors": [
+   "Lansaol Yang",
+   "Michael E. Bryan",
+   "Eduardo Veiga",
+   "Ian Lowenhoff",
+   "Alex Wan",
+   "Isam Mina",
+   "Tracey Allen",
+   "Javier Antonio Alfaro",
+   "Gareth Bloomfield",
+   "Julian Beach",
+   "Kristen Dahlgren",
+   "Nick K. Davis",
+   "Elisa Fontana",
+   "Spyridon Gennatas",
+   "Qamar Ghafoor",
+   "Franck Housseau",
+   "Daniel Lubelski",
+   "Zhehao Zhang",
+   "Matt Hancock",
+   "William Ince",
+   "Dominic James",
+   "Sam Khan",
+   "Victoria Kunene",
+   "John McGrane",
+   "Gerard Cathal Millen",
+   "Benjamin Moxley-Wyles",
+   "David Narganes-Carlon",
+   "Miranda Payne",
+   "Paul J. Ross",
+   "Rene Roux",
+   "Michael Rowe",
+   "Rebecca Lee",
+   "Jerry S. H. Lee",
+   "Justin K. H. Liu",
+   "Deepak Aggarwal",
+   "Aaron B. S. Teoh",
+   "Chrissie Thirlwell",
+   "Michael Tilby",
+   "Stefan Symeonides",
+   "Isabella Watts",
+   "David B. Agus",
+   "Santa J. Ono",
+   "Tim Elliott",
+   "Paul Calleja",
+   "Lennard Y. W. Lee"
+  ],
+  "container": "Frontiers in Artificial Intelligence",
+  "publisher": "Frontiers Media SA",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00091": {
+  "source": "Crossref + doi.org",
+  "doi": "10.23962/ajic.i35.20800",
+  "url": "https://doi.org/10.23962/ajic.i35.20800",
+  "handle_ok": true,
+  "title": "Understanding interrelationships between AI and digital public infrastructure (DPI) in India and Brazil",
+  "authors": [
+   "Amrita Sengupta",
+   "Alexandre Costa Barbosa",
+   "Mila T. Samdub"
+  ],
+  "container": "The African Journal of Information and Communication (AJIC)",
+  "publisher": "Wits School of Literature, Language and Media (SLLM)",
+  "type": "journal-article",
+  "issued_year": 2025,
+  "years_seen": [
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00092": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1002/poi3.358",
+  "url": "https://doi.org/10.1002/poi3.358",
+  "handle_ok": true,
+  "title": "The cloud sovereignty nexus: How the European Union seeks to reverse strategic dependencies in its digital ecosystem",
+  "authors": [
+   "Filippo Gualtiero Blancato"
+  ],
+  "container": "Policy &amp; Internet",
+  "publisher": "Wiley",
+  "type": "journal-article",
+  "issued_year": 2023,
+  "years_seen": [
+   2023,
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00095": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1080/14650045.2022.2050070",
+  "url": "https://doi.org/10.1080/14650045.2022.2050070",
+  "handle_ok": true,
+  "title": "Contested Spatialities of Digital Sovereignty",
+  "authors": [
+   "Georg Glasze",
+   "Ama\u00ebl Cattaruzza",
+   "Fr\u00e9d\u00e9rick Douzet",
+   "Finn Dammann",
+   "Marie-Gabrielle Bertran",
+   "Clotilde B\u00f4mont",
+   "Matthias Braun",
+   "Didier Danet",
+   "Alix Desforges",
+   "Aude G\u00e9ry",
+   "St\u00e9phane Grumbach",
+   "Patrik Hummel",
+   "Kevin Limonier",
+   "Max M\u00fcn\u00dfinger",
+   "Florian Nicolai",
+   "Louis P\u00e9tiniaud",
+   "Jan Winkler",
+   "Caroline Zanin"
+  ],
+  "container": "Geopolitics",
+  "publisher": "Informa UK Limited",
+  "type": "journal-article",
+  "issued_year": 2022,
+  "years_seen": [
+   2022,
+   2023
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00099": {
+  "result": "FAIL-RECLASSIFIED",
+  "why": "lookup failed: HTTP Error 404: Not Found",
+  "doi": "10.2760/7132257",
+  "manual_check": "DOI 10.2760/7132257 registered at the EU Publications Office (doiRA = OP): a European Commission (JRC) report = public-body grey literature -> background, not corpus (protocol E2)",
+  "source": "doi.org RA lookup",
+  "container": "",
+  "authors": []
+ },
+ "R00100": {
+  "source": "Crossref + doi.org",
+  "doi": "10.14763/2020.4.1532",
+  "url": "https://doi.org/10.14763/2020.4.1532",
+  "handle_ok": true,
+  "title": "Digital sovereignty",
+  "authors": [
+   "Julia Pohle",
+   "Thorsten Thiel"
+  ],
+  "container": "Internet Policy Review",
+  "publisher": "Internet Policy Review, Alexander von Humboldt Institute for Internet and Society",
+  "type": "journal-article",
+  "issued_year": 2020,
+  "years_seen": [
+   2020
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00101": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1007/s44206-022-00025-z",
+  "url": "https://doi.org/10.1007/s44206-022-00025-z",
+  "handle_ok": true,
+  "title": "European Digital Sovereignty: A Layered Approach",
+  "authors": [
+   "Haroon Sheikh"
+  ],
+  "container": "Digital Society",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article",
+  "issued_year": 2022,
+  "years_seen": [
+   2022
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00104": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1111/jcms.13462",
+  "url": "https://doi.org/10.1111/jcms.13462",
+  "handle_ok": true,
+  "title": "In Search of Digital Sovereignty and Strategic Autonomy: Normative Power Europe to the Test of Its Geopolitical Ambitions",
+  "authors": [
+   "Dennis Broeders",
+   "Fabio Cristiano",
+   "Monica Kaminska"
+  ],
+  "container": "JCMS: Journal of Common Market Studies",
+  "publisher": "Wiley",
+  "type": "journal-article",
+  "issued_year": 2023,
+  "years_seen": [
+   2023
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00109": {
+  "result": "PASS",
+  "why": "lookup failed: HTTP Error 404: Not Found",
+  "doi": "10.15166/2499-8249/663",
+  "manual_check": "DOI registered at DataCite; title, authors (Beaucillon, Poli), venue (European Papers) and year 2023 match",
+  "source": "DataCite + doi.org",
+  "container": "",
+  "authors": []
+ },
+ "R00119": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1093/ijlit/eaae001",
+  "url": "https://doi.org/10.1093/ijlit/eaae001",
+  "handle_ok": true,
+  "title": "Law and the political economy of AI production",
+  "authors": [
+   "Petros Terzis"
+  ],
+  "container": "International Journal of Law and Information Technology",
+  "publisher": "Oxford University Press (OUP)",
+  "type": "journal-article",
+  "issued_year": 2023,
+  "years_seen": [
+   2023,
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00163": {
+  "source": "Crossref + doi.org",
+  "doi": "10.3389/frobt.2026.1877762",
+  "url": "https://doi.org/10.3389/frobt.2026.1877762",
+  "handle_ok": true,
+  "title": "OpenAI single-agent LLM architecture reduces computational overhead relative to multi-agent orchestration in a simulated mars rover decision-support benchmark",
+  "authors": [
+   "Dan Sanabria"
+  ],
+  "container": "Frontiers in Robotics and AI",
+  "publisher": "Frontiers Media SA",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [
+   "has-part"
+  ],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00165": {
+  "source": "Crossref + doi.org",
+  "doi": "10.52710/cfs.1067",
+  "url": "https://doi.org/10.52710/cfs.1067",
+  "handle_ok": true,
+  "title": "Autonomous Evaluation Architectures: Multi-Agent LLM Pipelines, Browser-Grounded Testing: Programmatic Alignment via DSPy, and Adversarial Robustness in Production Orchestration Systems",
+  "authors": [
+   "Venkata Chandra Sekhar Sastry Chilkuri"
+  ],
+  "container": "Computer Fraud and Security",
+  "publisher": "Auricle Global Society of Education and Research",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00166": {
+  "source": "Crossref + doi.org",
+  "doi": "10.65923/cr7cd998",
+  "url": "https://doi.org/10.65923/cr7cd998",
+  "handle_ok": true,
+  "title": "LangChain &amp; LangGraph in Production: Architectures for Multi-Agent LLM Systems",
+  "authors": [
+   "Karthik Pelluru"
+  ],
+  "container": "Journal of Data and Digital Innovation",
+  "publisher": "Nex-Gen Unit for Zealous Minds (NUZM)",
+  "type": "journal-article",
+  "issued_year": 2025,
+  "years_seen": [
+   2025,
+   2026
+  ],
+  "title_sim": 0.98,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00168": {
+  "source": "Crossref + doi.org",
+  "doi": "10.63278/jicrcr.vi.3596",
+  "url": "https://doi.org/10.63278/jicrcr.vi.3596",
+  "handle_ok": true,
+  "title": "Privacy-Preserving LLM Infrastructure With Multi-Agent Orchestration And RAG-Driven Retrieval",
+  "authors": [
+   "Chirag Agarwal",
+   "Naresh Erukulla",
+   "Rachit Gupta"
+  ],
+  "container": "Journal of International Crisis and Risk Communication Research",
+  "publisher": "TechnoFit Academic Publishers LLC",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00170": {
+  "source": "Crossref + doi.org",
+  "doi": "10.12732/ijam.v38i12s.1392",
+  "url": "https://doi.org/10.12732/ijam.v38i12s.1392",
+  "handle_ok": true,
+  "title": "CLOUD-NATIVE ORCHESTRATION PATTERNS FOR MULTI-AGENT HEALTHCARE LLMS",
+  "authors": [
+   "Vallikranth Ayyagari"
+  ],
+  "container": "International Journal of Applied Mathematics",
+  "publisher": "Academic Publications",
+  "type": "journal-article",
+  "issued_year": 2025,
+  "years_seen": [
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00178": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1007/s44336-024-00009-2",
+  "url": "https://doi.org/10.1007/s44336-024-00009-2",
+  "handle_ok": true,
+  "title": "A survey on LLM-based multi-agent systems: workflow, infrastructure, and challenges",
+  "authors": [
+   "Xinyi Li",
+   "Sai Wang",
+   "Siqi Zeng",
+   "Yu Wu",
+   "Yi Yang"
+  ],
+  "container": "Vicinagearth",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00189": {
+  "source": "Crossref + doi.org",
+  "doi": "10.55524/ijirem.2026.13.2.23",
+  "url": "https://doi.org/10.55524/ijirem.2026.13.2.23",
+  "handle_ok": true,
+  "title": "Hierarchical Agentic AI Framework for Autonomous Task Planning using Large Language Model Reasoning",
+  "authors": [
+   "Nagaraju Tanguturi",
+   "R. Praveen Kumar"
+  ],
+  "container": "International Journal of Innovative Research in Engineering and Management",
+  "publisher": "Innovative Research Publication",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00191": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1038/s41524-026-02139-1",
+  "url": "https://doi.org/10.1038/s41524-026-02139-1",
+  "handle_ok": true,
+  "title": "Hierarchical Multi-agent Large Language Model Reasoning for Autonomous Heterogeneous Catalyst Discovery",
+  "authors": [
+   "Samuel Rothfarb",
+   "Megan C. Davis",
+   "Ivana Matanovic",
+   "Baikun Li",
+   "Edward F. Holby",
+   "Wilton J. M. Kort-Kamp"
+  ],
+  "container": "npj Computational Materials",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00192": {
+  "source": "Crossref + doi.org",
+  "doi": "10.51483/ijaiml.6.6s.2026.202-211",
+  "url": "https://doi.org/10.51483/ijaiml.6.6s.2026.202-211",
+  "handle_ok": true,
+  "title": "Hierarchical Multi-Agent LLM Framework For Autonomous Task Planning And Execution",
+  "authors": [
+   "Saranya Sampathkumar",
+   "Rajashri CK",
+   "Dr. Raman Chadha",
+   "Amruta Prasad Kharade",
+   "Gayathri B",
+   "Nishi Agarwal",
+   "Urakov Khuvondik"
+  ],
+  "container": "International Journal of Artificial Intelligence and Machine Learning",
+  "publisher": "SvedbergOpen",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00193": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1002/widm.70111",
+  "url": "https://doi.org/10.1002/widm.70111",
+  "handle_ok": true,
+  "title": "Exploring Large Language Model\u2010Based Intelligent Agents: Definitions, Methods, and Prospects",
+  "authors": [
+   "Yuheng Cheng",
+   "Ceyao Zhang",
+   "Zhengwen Zhang",
+   "Xiangrui Meng",
+   "Sirui Hong",
+   "Wenhao Li",
+   "Zihao Wang",
+   "Zekai Wang",
+   "Feng Yin",
+   "Junhua Zhao",
+   "Xiuqiang He"
+  ],
+  "container": "WIREs Data Mining and Knowledge Discovery",
+  "publisher": "Wiley",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00260": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1002/sta4.70057",
+  "url": "https://doi.org/10.1002/sta4.70057",
+  "handle_ok": true,
+  "title": "On Large Language Models in National Security Applications",
+  "authors": [
+   "William\u00a0N. Caballero",
+   "Phillip\u00a0R. Jenkins"
+  ],
+  "container": "Stat",
+  "publisher": "Wiley",
+  "type": "journal-article",
+  "issued_year": 2025,
+  "years_seen": [
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00262": {
+  "source": "Crossref + doi.org",
+  "doi": "10.33545/27076571.2026.v7.i2a.261",
+  "url": "https://doi.org/10.33545/27076571.2026.v7.i2a.261",
+  "handle_ok": true,
+  "title": "AI multi-agent reinforcement learning (MARL) for conflict resolution and forecasting in international relations policy",
+  "authors": [
+   "Antony D Miller"
+  ],
+  "container": "International Journal of Computing and Artificial Intelligence",
+  "publisher": "Comprehensive Publications",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00272": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1007/978-3-032-11892-9_3",
+  "url": "https://doi.org/10.1007/978-3-032-11892-9_3",
+  "handle_ok": true,
+  "title": "Crowds, Machines and Foresight: Combining Volunteer Crowds and Large Language Models to Sharpen Strategic Forecasts",
+  "authors": [
+   "Tuomas Husu"
+  ],
+  "container": "Inevitable Instability in Russia",
+  "publisher": "Springer Nature Switzerland",
+  "type": "book-chapter",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [
+   "is-part-of"
+  ],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00277": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1007/978-981-95-8371-3_6",
+  "url": "https://doi.org/10.1007/978-981-95-8371-3_6",
+  "handle_ok": true,
+  "title": "Regulatory Challenges and Opportunities of Export Controls on Quantum Computing",
+  "authors": [
+   "Peter Alexander Earls Davis",
+   "Mateo Aboy",
+   "Timo Minssen"
+  ],
+  "container": "Perspectives in Law, Business and Innovation",
+  "publisher": "Springer Nature Singapore",
+  "type": "book-chapter",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [
+   "is-part-of"
+  ],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00283": {
+  "source": "Crossref + doi.org",
+  "doi": "10.33545/26633140.2026.v8.i5a.276",
+  "url": "https://doi.org/10.33545/26633140.2026.v8.i5a.276",
+  "handle_ok": true,
+  "title": "Generative artificial intelligence in international trade documentation: Efficiency gains, hallucination risks, and compliance liability for export-import enterprises",
+  "authors": [
+   "Chanida Mingkwan"
+  ],
+  "container": "International Journal of Foreign Trade and International Business",
+  "publisher": "Comprehensive Publications",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00290": {
+  "source": "Crossref + doi.org",
+  "doi": "10.54097/9wszed25",
+  "url": "https://doi.org/10.54097/9wszed25",
+  "handle_ok": true,
+  "title": "Supply Chain Optimization Based on Large Language Models (LLMs): Global Supply Chain Risk Assessment",
+  "authors": [
+   "Xuezhi Wu",
+   "Wenqing Bao"
+  ],
+  "container": "Journal of Computer Science and Artificial Intelligence",
+  "publisher": "Darcy & Roy Press Co. Ltd.",
+  "type": "journal-article",
+  "issued_year": 2025,
+  "years_seen": [
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00310": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1016/j.inffus.2025.103599",
+  "url": "https://doi.org/10.1016/j.inffus.2025.103599",
+  "handle_ok": true,
+  "title": "AI Agents vs. Agentic AI: A Conceptual taxonomy, applications and challenges",
+  "authors": [
+   "Ranjan Sapkota",
+   "Konstantinos I. Roumeliotis",
+   "Manoj Karkee"
+  ],
+  "container": "Information Fusion",
+  "publisher": "Elsevier BV",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2025,
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00315": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1080/24701475.2019.1593667",
+  "url": "https://doi.org/10.1080/24701475.2019.1593667",
+  "handle_ok": true,
+  "title": "Facebook\u2019s evolution: development of a platform-as-infrastructure",
+  "authors": [
+   "Anne Helmond",
+   "David B. Nieborg",
+   "Fernando N. van der Vlist"
+  ],
+  "container": "Internet Histories",
+  "publisher": "Informa UK Limited",
+  "type": "journal-article",
+  "issued_year": 2019,
+  "years_seen": [
+   2019
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00318": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1177/20539517211025061",
+  "url": "https://doi.org/10.1177/20539517211025061",
+  "handle_ok": true,
+  "title": "How partners mediate platform power: Mapping business and data partnerships in the social media ecosystem",
+  "authors": [
+   "Fernando N van der Vlist",
+   "Anne Helmond"
+  ],
+  "container": "Big Data &amp; Society",
+  "publisher": "SAGE Publications",
+  "type": "journal-article",
+  "issued_year": 2021,
+  "years_seen": [
+   2021
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00342": {
+  "source": "Crossref + doi.org",
+  "doi": "10.5210/spir.v2024i0.14088",
+  "url": "https://doi.org/10.5210/spir.v2024i0.14088",
+  "handle_ok": true,
+  "title": "THE POLITICAL ECONOMY OF AI AS PLATFORM: INFRASTRUCTURES, POWER, AND THE AI INDUSTRY",
+  "authors": [
+   "Fernando N. Van der Vlist",
+   "Anne Helmond",
+   "Dieuwertje M. R. Luitse",
+   "Bernhard Rieder",
+   "Sam Hind",
+   "Max Kanderske"
+  ],
+  "container": "AoIR Selected Papers of Internet Research",
+  "publisher": "University of Illinois Libraries",
+  "type": "journal-article",
+  "issued_year": 2025,
+  "years_seen": [
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00349": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1609/aies.v7i1.31683",
+  "url": "https://doi.org/10.1609/aies.v7i1.31683",
+  "handle_ok": true,
+  "title": "Compute North vs. Compute South: The Uneven Possibilities of  Compute-based AI Governance Around the Globe",
+  "authors": [
+   "Vili Lehdonvirta",
+   "B\u00f3x\u012b W\u00fa",
+   "Zoe Hawkins"
+  ],
+  "container": "Proceedings of the AAAI/ACM Conference on AI, Ethics, and Society",
+  "publisher": "Association for the Advancement of Artificial Intelligence (AAAI)",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024
+  ],
+  "title_sim": 0.995,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00353": {
+  "source": "Crossref + doi.org",
+  "doi": "10.21203/rs.3.rs-11317705/v1",
+  "url": "https://doi.org/10.21203/rs.3.rs-11317705/v1",
+  "handle_ok": true,
+  "title": "AI, Structural Power and Governance Fragmentation: A Systematic Review and the Geopolitical AI Power Framework",
+  "authors": [
+   "Alfredo Merlet"
+  ],
+  "container": "",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "posted-content",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00369": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1080/21670811.2023.2287464",
+  "url": "https://doi.org/10.1080/21670811.2023.2287464",
+  "handle_ok": true,
+  "title": "Escape Me If You Can: How AI Reshapes News Organisations\u2019 Dependency on Platform Companies",
+  "authors": [
+   "Felix M. Simon"
+  ],
+  "container": "Digital Journalism",
+  "publisher": "Informa UK Limited",
+  "type": "journal-article",
+  "issued_year": 2023,
+  "years_seen": [
+   2023,
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00389": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1177/2053951720982012",
+  "url": "https://doi.org/10.1177/2053951720982012",
+  "handle_ok": true,
+  "title": "Data sovereignty: A review",
+  "authors": [
+   "Patrik Hummel",
+   "Matthias Braun",
+   "Max Tretter",
+   "Peter Dabrock"
+  ],
+  "container": "Big Data &amp; Society",
+  "publisher": "SAGE Publications",
+  "type": "journal-article",
+  "issued_year": 2021,
+  "years_seen": [
+   2021
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00390": {
+  "source": "Crossref + doi.org",
+  "doi": "10.14763/2021.3.1575",
+  "url": "https://doi.org/10.14763/2021.3.1575",
+  "handle_ok": true,
+  "title": "Safeguarding European values with digital sovereignty: an analysis of statements and policies",
+  "authors": [
+   "Huw Roberts",
+   "Josh Cowls",
+   "Federico Casolari",
+   "Jessica Morley",
+   "Mariarosaria Taddeo",
+   "Luciano Floridi"
+  ],
+  "container": "Internet Policy Review",
+  "publisher": "Internet Policy Review, Alexander von Humboldt Institute for Internet and Society",
+  "type": "journal-article",
+  "issued_year": 2021,
+  "years_seen": [
+   2021
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00391": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1007/s44206-024-00146-7",
+  "url": "https://doi.org/10.1007/s44206-024-00146-7",
+  "handle_ok": true,
+  "title": "Digital Sovereignty: A Descriptive Analysis and a Critical Evaluation of Existing Models",
+  "authors": [
+   "Samuele Fratini",
+   "Emmie Hine",
+   "Claudio Novelli",
+   "Huw Roberts",
+   "Luciano Floridi"
+  ],
+  "container": "Digital Society",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00392": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1007/s11023-019-09508-4",
+  "url": "https://doi.org/10.1007/s11023-019-09508-4",
+  "handle_ok": true,
+  "title": "Ethics of AI and Cybersecurity When Sovereignty is at Stake",
+  "authors": [
+   "Paul Timmers"
+  ],
+  "container": "Minds and Machines",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article",
+  "issued_year": 2019,
+  "years_seen": [
+   2019
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00393": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1007/s10676-024-09810-5",
+  "url": "https://doi.org/10.1007/s10676-024-09810-5",
+  "handle_ok": true,
+  "title": "Digital sovereignty and artificial intelligence: a normative approach",
+  "authors": [
+   "Huw Roberts"
+  ],
+  "container": "Ethics and Information Technology",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [
+   "has-preprint"
+  ],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00394": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1007/s11115-025-00968-0",
+  "url": "https://doi.org/10.1007/s11115-025-00968-0",
+  "handle_ok": true,
+  "title": "Trust in Digital Sovereignty: A Review of Security, Privacy, and Governance Challenges",
+  "authors": [
+   "Sanjay Misra",
+   "Kousik Barik",
+   "Petter Kvalvik"
+  ],
+  "container": "Public Organization Review",
+  "publisher": "Springer Science and Business Media LLC",
+  "type": "journal-article",
+  "issued_year": 2025,
+  "years_seen": [
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00005": {
+  "result": "PASS",
+  "why": "lookup failed: HTTP Error 404: Not Found",
+  "doi": "10.82556/stair.v21i1.605",
+  "manual_check": "DOI registered at DataCite (Crossref 404 is expected); DataCite title, author (Walker-Munro), venue (St Antony's International Review) and year 2026 match",
+  "source": "DataCite + doi.org",
+  "container": "",
+  "authors": []
+ },
+ "R00042": {
+  "source": "Crossref + doi.org",
+  "doi": "10.25518/2952-7597.57",
+  "url": "https://doi.org/10.25518/2952-7597.57",
+  "handle_ok": true,
+  "title": "The Extraterritorial Reach of US Export Control Law",
+  "authors": [
+   "Joop Voetelink"
+  ],
+  "container": "Journal of Strategic Trade Control",
+  "publisher": "University of Liege",
+  "type": "journal-article",
+  "issued_year": 2023,
+  "years_seen": [
+   2023
+  ],
+  "title_sim": 0.756,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS",
+  "manual_check": "Crossref stores the subtitle 'The Foreign Direct Product Rules' separately; title + subtitle match"
+ },
+ "R00096": {
+  "source": "Crossref + doi.org",
+  "doi": "10.36250/01328_08",
+  "url": "https://doi.org/10.36250/01328_08",
+  "handle_ok": true,
+  "title": "Digital Sovereignty of the European Union",
+  "authors": [
+   "D\u00f3ra Moln\u00e1r"
+  ],
+  "container": "European Strategic Autonomy and Hungary",
+  "publisher": "Ludovika Egyetemi Kiad\u00f3",
+  "type": "book-chapter",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [
+   "is-part-of"
+  ],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00117": {
+  "source": "Crossref + doi.org",
+  "doi": "10.60087/jaigs.v10i01.506",
+  "url": "https://doi.org/10.60087/jaigs.v10i01.506",
+  "handle_ok": true,
+  "title": "Strategic Energy Security and Economic Growth: Financing Solutions for Critical Infrastructure, LNG Expansion, and the AI Economy",
+  "authors": [
+   "S M Emdad Ullah"
+  ],
+  "container": "Journal of Artificial Intelligence General science (JAIGS) ISSN:3006-4023",
+  "publisher": "Open Knowledge",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00176": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1016/j.aiopen.2026.02.006",
+  "url": "https://doi.org/10.1016/j.aiopen.2026.02.006",
+  "handle_ok": true,
+  "title": "TRiSM for Agentic AI: A review of Trust, Risk, and Security Management in LLM-based Agentic Multi-Agent Systems",
+  "authors": [
+   "Shaina Raza",
+   "Ranjan Sapkota",
+   "Manoj Karkee",
+   "Christos Emmanouilidis"
+  ],
+  "container": "AI Open",
+  "publisher": "Elsevier BV",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00182": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1109/access.2026.3698694",
+  "url": "https://doi.org/10.1109/access.2026.3698694",
+  "handle_ok": true,
+  "title": "From LLM Reasoning to Autonomous AI Agents: A Comprehensive Review",
+  "authors": [
+   "Mohamed Amine Ferrag",
+   "Norbert Tihanyi",
+   "M\u00e9rouane Debbah"
+  ],
+  "container": "IEEE Access",
+  "publisher": "Institute of Electrical and Electronics Engineers (IEEE)",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00190": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1613/jair.1.18675",
+  "url": "https://doi.org/10.1613/jair.1.18675",
+  "handle_ok": true,
+  "title": "Agentic Large Language Models, a Survey",
+  "authors": [
+   "Aske Plaat",
+   "Max Van Duijn",
+   "Niki Van Stein",
+   "Mike Preuss",
+   "Peter Van der Putten",
+   "Kees Joost Batenburg"
+  ],
+  "container": "Journal of Artificial Intelligence Research",
+  "publisher": "AI Access Foundation",
+  "type": "journal-article",
+  "issued_year": 2025,
+  "years_seen": [
+   2025,
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00339": {
+  "source": "Crossref + doi.org",
+  "doi": "10.5210/spir.v2024i0.14916",
+  "url": "https://doi.org/10.5210/spir.v2024i0.14916",
+  "handle_ok": true,
+  "title": "SCALING AI IN THE CLOUD: THE DISRUPTION OF \u201cCLOUDIFICATION\u201d IN CONNECTED AND AUTONOMOUS VEHICLES",
+  "authors": [
+   "Alex Gekker",
+   "Sam Hind",
+   "Gabriel Pereira",
+   "Fernando Van der Vlist"
+  ],
+  "container": "AoIR Selected Papers of Internet Research",
+  "publisher": "University of Illinois Libraries",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00396": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1111/gec3.12728",
+  "url": "https://doi.org/10.1111/gec3.12728",
+  "handle_ok": true,
+  "title": "Rethinking geographies of sovereignty: Towards a conceptual framework of situated sovereignty",
+  "authors": [
+   "Bastian Lange",
+   "Marco P\u00fctz",
+   "Bianca Herlo"
+  ],
+  "container": "Geography Compass",
+  "publisher": "Wiley",
+  "type": "journal-article",
+  "issued_year": 2023,
+  "years_seen": [
+   2023
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00001": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1177/14614448231214811",
+  "url": "https://doi.org/10.1177/14614448231214811",
+  "handle_ok": true,
+  "title": "Observe, inspect, modify: Three conditions for generative AI governance",
+  "authors": [
+   "Fabian Ferrari",
+   "Jos\u00e9 van Dijck",
+   "Antal van den Bosch"
+  ],
+  "container": "New Media &amp; Society",
+  "publisher": "SAGE Publications",
+  "type": "journal-article",
+  "issued_year": 2023,
+  "years_seen": [
+   2023,
+   2025
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00003": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1016/j.jrt.2026.100178",
+  "url": "https://doi.org/10.1016/j.jrt.2026.100178",
+  "handle_ok": true,
+  "title": "Opaque procurement: How transparency deficits compromise democratic digital sovereignty",
+  "authors": [
+   "Bart Anthony Kamphorst",
+   "Sofie de Wilde de Ligny",
+   "Fabian Ferrari",
+   "Mirko Tobias Sch\u00e4fer"
+  ],
+  "container": "Journal of Responsible Technology",
+  "publisher": "Elsevier BV",
+  "type": "journal-article",
+  "issued_year": 2026,
+  "years_seen": [
+   2026
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00062": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1177/20539517241232630",
+  "url": "https://doi.org/10.1177/20539517241232630",
+  "handle_ok": true,
+  "title": "Big AI: Cloud infrastructure dependence and the industrialisation of artificial intelligence",
+  "authors": [
+   "Fernando van der Vlist",
+   "Anne Helmond",
+   "Fabian Ferrari"
+  ],
+  "container": "Big Data &amp; Society",
+  "publisher": "SAGE Publications",
+  "type": "journal-article",
+  "issued_year": 2024,
+  "years_seen": [
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00321": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1177/26349825231193226",
+  "url": "https://doi.org/10.1177/26349825231193226",
+  "handle_ok": true,
+  "title": "Neural production networks: AI\u2019s infrastructural geographies",
+  "authors": [
+   "Fabian Ferrari"
+  ],
+  "container": "Environment and Planning F",
+  "publisher": "SAGE Publications",
+  "type": "journal-article",
+  "issued_year": 2023,
+  "years_seen": [
+   2023
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00340": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1177/10245294231218335",
+  "url": "https://doi.org/10.1177/10245294231218335",
+  "handle_ok": true,
+  "title": "State roles in platform governance: AI\u2019s regulatory geographies",
+  "authors": [
+   "Fabian Ferrari"
+  ],
+  "container": "Competition &amp; Change",
+  "publisher": "SAGE Publications",
+  "type": "journal-article",
+  "issued_year": 2023,
+  "years_seen": [
+   2023,
+   2024
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ },
+ "R00333": {
+  "source": "Crossref + doi.org",
+  "doi": "10.1177/1461444820940293",
+  "url": "https://doi.org/10.1177/1461444820940293",
+  "handle_ok": true,
+  "title": "Seeing the forest for the trees: Visualizing platformization and its governance",
+  "authors": [
+   "Jos\u00e9 Van Dijck"
+  ],
+  "container": "New Media &amp; Society",
+  "publisher": "SAGE Publications",
+  "type": "journal-article",
+  "issued_year": 2020,
+  "years_seen": [
+   2020,
+   2021
+  ],
+  "title_sim": 1.0,
+  "updates": [],
+  "retracted": false,
+  "result": "PASS"
+ }
+}
